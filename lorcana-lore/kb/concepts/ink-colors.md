@@ -5,16 +5,18 @@ type: concept
 first_appearance: set:01-the-first-chapter
 related: []
 sources:
+  - https://disneylorcana.com/en/amber/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] 6 色のインク。日本語公式は Steel=「スティール」[official: r4]。Chromicon の銘文: Amber『弱き者を慰めよ』, Amethyst『力のために力を求めるな』, Emerald『変化の風を信じよ』, Ruby『恐れを置いていけ』, Sapphire『知識は永遠』, Steel『意志強き者、戦いに強し』（r2 の日本語要約）[official]。
+- 新公式サイトにインク色ごとの固定ページ（/en/amber/ など）がある [official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -25,6 +27,7 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - なし
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
+- 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

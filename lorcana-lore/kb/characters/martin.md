@@ -11,8 +11,9 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://www.takaratomy.co.jp/products/disneylorcana/story/shimmering-skies/chromicons/
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+  - https://disneylorcana.com/en/news/2026/06/flood-ink-evolved/
 confidence: official
-motivation: {summary: "", source: "", confidence: ""}
+motivation: {summary: "好奇心（\"Driven by curiosity\" — 洪水を起こした Illumineer）", source: "https://disneylorcana.com/en/product/books/", confidence: "official（Martin と特定するのは r1 の章ページ検索要約）"}
 flavor:
   - {card: "Alan-a-Dale – Rockin' Rooster", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Amber Coil", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
@@ -20,7 +21,7 @@ flavor:
   - {card: "Alan-a-Dale – Loyal Bard", set: set:12-wilds-unknown, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Gazelle – Pop Diva", set: set:14-hyperia-city, source: "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"}
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
 updated: 2026-12-12
 ---
 
@@ -29,6 +30,8 @@ updated: 2026-12-12
 - Archazia's Island で Amber/Emerald の Coil を装着（癒しのエネルギー）[official: r2]。Shimmering Skies で Chromicons がより大きな謎の一部にすぎないと気づく [official: r4]。Venturo とは以前からの友人とされる [secondary: r4]。
 - Alan-a-Dale（set5）が "our floodborn friends" へ歌う「Martin and the Flood」に登場 [official: r2]。
 - Set14 のカードで "Martin the Illumineer"（リズムギター担当, Gazelle – Pop Diva）と明示 [official: r2]。
+- 2026 年の公式記事: Shanzay・Martin・Venturo がロルカナに来て間もなく洪水が起きた [official: r1]。
+- 削除済み章 "The Roar of Rushing Ink" の検索要約: 奥の通路で鍵のかかったロアブックを見つけ、インクキャスターで音を奏でて開いてしまう。公式あらすじは「好奇心から 1 人が誤って洪水を起こした」[official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -47,6 +50,7 @@ updated: 2026-12-12
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: 解決済み: r2 は当初 Martin を Floodborn と分類したが、set14 #4 "Martin the Illumineer" により r2 自身が訂正（Illumineer で確定）。
+- 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

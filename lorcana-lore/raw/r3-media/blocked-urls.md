@@ -77,3 +77,6 @@ method: WebFetch/curl が proxy 403（許可ホスト外）で読めなかった
 - [B] https://wiki.mushureport.com/wiki/Lorcana_Storylore
 - [B] https://wiki.mushureport.com/wiki/Illumineer's_Quest_-_The_Great_Hunny_Rescue
 - [B] https://sparkl.gg/lorcana/illumineers-quest-the-great-hunny-rescue/
+- [A/B] https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_9-13
+- [A/B] https://screenrant.com/disney-lorcana-hyperia-city-release-date-cards-products-prerelease/
+- [A/B] https://www.disneylorcana.com/wp-json/wp/v2/posts (REST API、権限分類器で拒否)

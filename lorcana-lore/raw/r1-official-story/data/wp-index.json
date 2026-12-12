@@ -1,0 +1,1646 @@
+{
+ "collected": "2026-12-12",
+ "source": "https://disneylorcana.com/wp-json/wp/v2/{posts,pages}",
+ "note": "Index only (public repo; full text not redistributed). Live site migrated to WordPress ~Aug 2026; old /en-US/story/* pages now 404; posts from 2026-04..2026-06 (except flood-ink-evolved) missing from new site.",
+ "count": 234,
+ "items": [
+  {
+   "type": "page",
+   "date": "2026-08-11",
+   "url": "https://disneylorcana.com/en/",
+   "title": "Landing",
+   "words": 548
+  },
+  {
+   "type": "page",
+   "date": "2026-08-12",
+   "url": "https://disneylorcana.com/en/product/",
+   "title": "Product",
+   "words": 0
+  },
+  {
+   "type": "page",
+   "date": "2026-08-13",
+   "url": "https://disneylorcana.com/en/play/",
+   "title": "Play",
+   "words": 351
+  },
+  {
+   "type": "page",
+   "date": "2026-08-20",
+   "url": "https://disneylorcana.com/en/product/gateway/chain-stores/",
+   "title": "Chain Stores",
+   "words": 123
+  },
+  {
+   "type": "page",
+   "date": "2026-08-20",
+   "url": "https://disneylorcana.com/en/product/gateway/",
+   "title": "Gateway",
+   "words": 587
+  },
+  {
+   "type": "page",
+   "date": "2026-08-20",
+   "url": "https://disneylorcana.com/en/product/deep-trouble/",
+   "title": "Deep Trouble",
+   "words": 379
+  },
+  {
+   "type": "page",
+   "date": "2026-08-21",
+   "url": "https://disneylorcana.com/en/product/palace-heist/",
+   "title": "Palace Heist",
+   "words": 298
+  },
+  {
+   "type": "page",
+   "date": "2026-08-24",
+   "url": "https://disneylorcana.com/en/archive/",
+   "title": "Archive",
+   "words": 0
+  },
+  {
+   "type": "page",
+   "date": "2026-08-24",
+   "url": "https://disneylorcana.com/en/steel/",
+   "title": "Steel",
+   "words": 38
+  },
+  {
+   "type": "page",
+   "date": "2026-08-24",
+   "url": "https://disneylorcana.com/en/sapphire/",
+   "title": "Sapphire",
+   "words": 42
+  },
+  {
+   "type": "page",
+   "date": "2026-08-24",
+   "url": "https://disneylorcana.com/en/ruby/",
+   "title": "Ruby",
+   "words": 32
+  },
+  {
+   "type": "page",
+   "date": "2026-08-24",
+   "url": "https://disneylorcana.com/en/emerald/",
+   "title": "Emerald",
+   "words": 47
+  },
+  {
+   "type": "page",
+   "date": "2026-08-24",
+   "url": "https://disneylorcana.com/en/amethyst/",
+   "title": "Amethyst",
+   "words": 67
+  },
+  {
+   "type": "page",
+   "date": "2026-08-24",
+   "url": "https://disneylorcana.com/en/amber/",
+   "title": "Amber",
+   "words": 52
+  },
+  {
+   "type": "page",
+   "date": "2026-08-24",
+   "url": "https://disneylorcana.com/en/product/collection-starter-set/retailers/",
+   "title": "Retailers",
+   "words": 113
+  },
+  {
+   "type": "page",
+   "date": "2026-08-24",
+   "url": "https://disneylorcana.com/en/product/collection-starter-set/",
+   "title": "Collection Starter Set",
+   "words": 329
+  },
+  {
+   "type": "page",
+   "date": "2026-08-25",
+   "url": "https://disneylorcana.com/en/privacy-policy/",
+   "title": "Privacy policy",
+   "words": 3653
+  },
+  {
+   "type": "page",
+   "date": "2026-08-25",
+   "url": "https://disneylorcana.com/en/product/scrooge-mcduck-gift-box/",
+   "title": "Scrooge Mcduck Gift Box",
+   "words": 110
+  },
+  {
+   "type": "page",
+   "date": "2026-08-25",
+   "url": "https://disneylorcana.com/en/product/fabled/",
+   "title": "Fabled",
+   "words": 649
+  },
+  {
+   "type": "page",
+   "date": "2026-08-25",
+   "url": "https://disneylorcana.com/en/play/what-events-await-you/",
+   "title": "What events await you?",
+   "words": 139
+  },
+  {
+   "type": "page",
+   "date": "2026-08-25",
+   "url": "https://disneylorcana.com/en/play/ways-to-play/",
+   "title": "Ways to play",
+   "words": 361
+  },
+  {
+   "type": "page",
+   "date": "2026-08-26",
+   "url": "https://disneylorcana.com/en/product/great-hunny-rescue/",
+   "title": "Great Hunny Rescue",
+   "words": 596
+  },
+  {
+   "type": "page",
+   "date": "2026-08-26",
+   "url": "https://disneylorcana.com/en/product/wilds-unknown/",
+   "title": "Wilds unknown",
+   "words": 764
+  },
+  {
+   "type": "page",
+   "date": "2026-08-26",
+   "url": "https://disneylorcana.com/en/app/",
+   "title": "App",
+   "words": 334
+  },
+  {
+   "type": "page",
+   "date": "2026-08-26",
+   "url": "https://disneylorcana.com/en/product/2-player-starter-set/",
+   "title": "2 Player Starter Set",
+   "words": 136
+  },
+  {
+   "type": "page",
+   "date": "2026-08-26",
+   "url": "https://disneylorcana.com/en/product/winterspell/",
+   "title": "Winterspell",
+   "words": 838
+  },
+  {
+   "type": "page",
+   "date": "2026-08-27",
+   "url": "https://disneylorcana.com/en/product/rise-of-the-floodborn/",
+   "title": "Rise of the Floodborn",
+   "words": 614
+  },
+  {
+   "type": "page",
+   "date": "2026-08-27",
+   "url": "https://disneylorcana.com/en/product/into-the-inklands/",
+   "title": "Into the Inklands",
+   "words": 646
+  },
+  {
+   "type": "page",
+   "date": "2026-08-27",
+   "url": "https://disneylorcana.com/en/product/hyperia-city/",
+   "title": "Hyperia City",
+   "words": 959
+  },
+  {
+   "type": "page",
+   "date": "2026-08-27",
+   "url": "https://disneylorcana.com/en/product/books/",
+   "title": "Books",
+   "words": 877
+  },
+  {
+   "type": "page",
+   "date": "2026-08-27",
+   "url": "https://disneylorcana.com/en/product/azurite-sea/",
+   "title": "Azurite Sea",
+   "words": 1078
+  },
+  {
+   "type": "page",
+   "date": "2026-08-27",
+   "url": "https://disneylorcana.com/en/product/archazias-island/",
+   "title": "Archazias Island",
+   "words": 589
+  },
+  {
+   "type": "page",
+   "date": "2026-08-27",
+   "url": "https://disneylorcana.com/en/product/attack-of-the-vine/",
+   "title": "Attack of the Vine",
+   "words": 823
+  },
+  {
+   "type": "page",
+   "date": "2026-08-28",
+   "url": "https://disneylorcana.com/en/product/ursulas-return/",
+   "title": "Ursulas Return",
+   "words": 711
+  },
+  {
+   "type": "page",
+   "date": "2026-08-28",
+   "url": "https://disneylorcana.com/en/product/the-first-chapter/",
+   "title": "The First Chapter",
+   "words": 566
+  },
+  {
+   "type": "page",
+   "date": "2026-08-28",
+   "url": "https://disneylorcana.com/en/product/shimmering-skies/",
+   "title": "Shimmering Skies",
+   "words": 789
+  },
+  {
+   "type": "page",
+   "date": "2026-09-02",
+   "url": "https://disneylorcana.com/en/product/cosmic-quest/",
+   "title": "Cosmic Quest",
+   "words": 62
+  },
+  {
+   "type": "page",
+   "date": "2026-09-02",
+   "url": "https://disneylorcana.com/en/product/into-the-inkdark/",
+   "title": "Into the Inkdark",
+   "words": 182
+  },
+  {
+   "type": "page",
+   "date": "2026-09-03",
+   "url": "https://disneylorcana.com/en/legal-notice/",
+   "title": "Legal Notice",
+   "words": 166
+  },
+  {
+   "type": "page",
+   "date": "2026-09-14",
+   "url": "https://disneylorcana.com/en/contact/",
+   "title": "Contact",
+   "words": 138
+  },
+  {
+   "type": "page",
+   "date": "2026-09-25",
+   "url": "https://disneylorcana.com/en/product-archive/",
+   "title": "Product Archive",
+   "words": 125
+  },
+  {
+   "type": "page",
+   "date": "2026-09-25",
+   "url": "https://disneylorcana.com/en/product/elsa-gift-box/",
+   "title": "Elsa Gift Box",
+   "words": 187
+  },
+  {
+   "type": "page",
+   "date": "2026-09-25",
+   "url": "https://disneylorcana.com/en/product/reign-of-jafar/",
+   "title": "Reign of Jafar",
+   "words": 821
+  },
+  {
+   "type": "page",
+   "date": "2026-09-28",
+   "url": "https://disneylorcana.com/en/product/whispers/",
+   "title": "Whispers",
+   "words": 497
+  },
+  {
+   "type": "page",
+   "date": "2026-10-07",
+   "url": "https://disneylorcana.com/en/how-to-play/",
+   "title": "How To Play",
+   "words": 102
+  },
+  {
+   "type": "page",
+   "date": "2026-10-16",
+   "url": "https://disneylorcana.com/en/play/lorcana-challenge/",
+   "title": "Lorcana Challenge",
+   "words": 579
+  },
+  {
+   "type": "page",
+   "date": "2026-10-16",
+   "url": "https://disneylorcana.com/en/digital/error/",
+   "title": "Confirmation Failed",
+   "words": 29
+  },
+  {
+   "type": "page",
+   "date": "2026-10-16",
+   "url": "https://disneylorcana.com/en/digital/success/",
+   "title": "Subscription Confirmed",
+   "words": 33
+  },
+  {
+   "type": "page",
+   "date": "2026-10-16",
+   "url": "https://disneylorcana.com/en/digital/",
+   "title": "Digital",
+   "words": 170
+  },
+  {
+   "type": "page",
+   "date": "2026-10-19",
+   "url": "https://disneylorcana.com/en/resources/",
+   "title": "Resources",
+   "words": 308
+  },
+  {
+   "type": "page",
+   "date": "2026-10-19",
+   "url": "https://disneylorcana.com/en/how-to-play-tcg/",
+   "title": "How To Play Disney Lorcana – For TCG Players",
+   "words": 76
+  },
+  {
+   "type": "page",
+   "date": "2026-10-19",
+   "url": "https://disneylorcana.com/en/how-to-play-collectors/",
+   "title": "How To Play Disney Lorcana – For Collectors",
+   "words": 57
+  },
+  {
+   "type": "page",
+   "date": "2026-10-21",
+   "url": "https://disneylorcana.com/en/d23/",
+   "title": "D23",
+   "words": 468
+  },
+  {
+   "type": "page",
+   "date": "2026-10-28",
+   "url": "https://disneylorcana.com/en/sharing/backup/",
+   "title": "Backup Link",
+   "words": 39
+  },
+  {
+   "type": "page",
+   "date": "2026-10-28",
+   "url": "https://disneylorcana.com/en/sharing/deck/",
+   "title": "Shared Deck",
+   "words": 38
+  },
+  {
+   "type": "page",
+   "date": "2026-10-28",
+   "url": "https://disneylorcana.com/en/sharing/",
+   "title": "Sharing",
+   "words": 0
+  },
+  {
+   "type": "page",
+   "date": "2026-10-29",
+   "url": "https://disneylorcana.com/en/information-on-ravensburger-play-hub-tiers-and-faq/",
+   "title": "Information on Ravensburger Play Hub Tiers and FAQ",
+   "words": 1957
+  },
+  {
+   "type": "post",
+   "date": "2022-11-14",
+   "url": "https://disneylorcana.com/en/news/2022/11/s6-announcement-massrelease/",
+   "title": "AZURITE SEA AVAILABLE WORLDWIDE",
+   "words": 77
+  },
+  {
+   "type": "post",
+   "date": "2023-03-13",
+   "url": "https://disneylorcana.com/en/news/2023/03/lorcast-march202024/",
+   "title": "ANNOUNCING THE INAUGURAL LORECAST",
+   "words": 128
+  },
+  {
+   "type": "post",
+   "date": "2023-07-26",
+   "url": "https://disneylorcana.com/en/news/2023/07/designer_diary_ukge2023/",
+   "title": "UKGE Designer Diary",
+   "words": 475
+  },
+  {
+   "type": "post",
+   "date": "2023-08-02",
+   "url": "https://disneylorcana.com/en/news/2023/08/gen-con-2023/",
+   "title": "Disney Lorcana TCG at Gen Con 2023",
+   "words": 469
+  },
+  {
+   "type": "post",
+   "date": "2023-08-03",
+   "url": "https://disneylorcana.com/en/news/2023/08/gen-con-2023-contest/",
+   "title": "A Mysterious Sixth Rarity: Enchanted",
+   "words": 189
+  },
+  {
+   "type": "post",
+   "date": "2023-08-16",
+   "url": "https://disneylorcana.com/en/news/2023/08/enchanted-reveal/",
+   "title": "Enchanted Cards Revealed",
+   "words": 273
+  },
+  {
+   "type": "post",
+   "date": "2023-08-18",
+   "url": "https://disneylorcana.com/en/news/2023/08/set1-trailer/",
+   "title": "Enchantment Awaits",
+   "words": 40
+  },
+  {
+   "type": "post",
+   "date": "2023-09-12",
+   "url": "https://disneylorcana.com/en/news/2023/09/s2-announcement/",
+   "title": "First Look – Rise of the Floodborn",
+   "words": 403
+  },
+  {
+   "type": "post",
+   "date": "2023-10-26",
+   "url": "https://disneylorcana.com/en/news/2023/10/rotf-reveal-01/",
+   "title": "Rise of the Floodborn Reveal: Mulan – Reflecting",
+   "words": 492
+  },
+  {
+   "type": "post",
+   "date": "2023-11-06",
+   "url": "https://disneylorcana.com/en/news/2023/11/rotf-reveal-02/",
+   "title": "Rise of the Floodborn Reveal: Shere Khan – Menacing Predator",
+   "words": 435
+  },
+  {
+   "type": "post",
+   "date": "2023-11-07",
+   "url": "https://disneylorcana.com/en/news/2023/11/rotf-reveal-03/",
+   "title": "Rise of the Floodborn Reveal: Flynn Rider – His Own Biggest Fan",
+   "words": 523
+  },
+  {
+   "type": "post",
+   "date": "2023-11-08",
+   "url": "https://disneylorcana.com/en/news/2023/11/rotf-reveal-04/",
+   "title": "Rise of the Floodborn Reveal: Peter Pan’s Shadow – Not Sewn On",
+   "words": 396
+  },
+  {
+   "type": "post",
+   "date": "2023-11-09",
+   "url": "https://disneylorcana.com/en/news/2023/11/rotf-reveal-05/",
+   "title": "Rise of the Floodborn Reveal: Alice – Growing Girl",
+   "words": 414
+  },
+  {
+   "type": "post",
+   "date": "2023-11-13",
+   "url": "https://disneylorcana.com/en/news/2023/11/rotf-reveal-06/",
+   "title": "Rise of the Floodborn Reveal: Namaari – Morning Mist",
+   "words": 507
+  },
+  {
+   "type": "post",
+   "date": "2023-11-15",
+   "url": "https://disneylorcana.com/en/news/2023/11/s2appcatalog/",
+   "title": "Upcoming Cards Revealed",
+   "words": 89
+  },
+  {
+   "type": "post",
+   "date": "2023-11-17",
+   "url": "https://disneylorcana.com/en/news/2023/11/s2hobby_release/",
+   "title": "Disney Lorcana’s ‘Rise of the Floodborn’ Now Available Worldwide!",
+   "words": 208
+  },
+  {
+   "type": "post",
+   "date": "2023-11-28",
+   "url": "https://disneylorcana.com/en/news/2023/11/s2mass_release/",
+   "title": "Disney Lorcana’s Rise of the Floodborn",
+   "words": 153
+  },
+  {
+   "type": "post",
+   "date": "2023-12-05",
+   "url": "https://disneylorcana.com/en/news/2023/12/s3-announcement-1/",
+   "title": "Announcing Into the Inklands",
+   "words": 145
+  },
+  {
+   "type": "post",
+   "date": "2024-02-24",
+   "url": "https://disneylorcana.com/en/news/2024/02/inklands-cards-revealed/",
+   "title": "Into the Inklands Cards Revealed",
+   "words": 87
+  },
+  {
+   "type": "post",
+   "date": "2024-03-06",
+   "url": "https://disneylorcana.com/en/news/2024/03/inklands-championships/",
+   "title": "Set Championships Begin Soon",
+   "words": 168
+  },
+  {
+   "type": "post",
+   "date": "2024-03-07",
+   "url": "https://disneylorcana.com/en/news/2024/03/s3-announcement-massrelease/",
+   "title": "INTO THE INKLANDS AVAILABLE EVERYWHERE!",
+   "words": 78
+  },
+  {
+   "type": "post",
+   "date": "2024-03-19",
+   "url": "https://disneylorcana.com/en/news/2024/03/challenge-announcement/",
+   "title": "Join the Challenge",
+   "words": 152
+  },
+  {
+   "type": "post",
+   "date": "2024-03-19",
+   "url": "https://disneylorcana.com/en/news/2024/03/announcement-march-20-2024/",
+   "title": "URSULA’S RETURN SURFACES SOON",
+   "words": 119
+  },
+  {
+   "type": "post",
+   "date": "2024-04-05",
+   "url": "https://disneylorcana.com/en/news/2024/04/op_announcement_april_5_2024/",
+   "title": "Disney Lorcana Challenge Update",
+   "words": 506
+  },
+  {
+   "type": "post",
+   "date": "2024-05-14",
+   "url": "https://disneylorcana.com/en/news/2024/05/artist_spotlight_s4_jochem-vangool/",
+   "title": "Artist Spotlight – Jochem Van Gool",
+   "words": 728
+  },
+  {
+   "type": "post",
+   "date": "2024-05-17",
+   "url": "https://disneylorcana.com/en/news/2024/05/artist_spotlight_s4_koni/",
+   "title": "Artist Spotlight – Koni",
+   "words": 227
+  },
+  {
+   "type": "post",
+   "date": "2024-05-17",
+   "url": "https://disneylorcana.com/en/news/2024/05/artist_spotlight_s4_malia_ewart/",
+   "title": "Artist Spotlight – Malia Ewart",
+   "words": 296
+  },
+  {
+   "type": "post",
+   "date": "2024-05-21",
+   "url": "https://disneylorcana.com/en/news/2024/05/set4-cards-revealed/",
+   "title": "Full Set Unveiled – Ursula’s Return",
+   "words": 72
+  },
+  {
+   "type": "post",
+   "date": "2024-05-29",
+   "url": "https://disneylorcana.com/en/news/2024/05/s4-announcement-massrelease/",
+   "title": "URSULA’S RETURN AVAILABLE WORLDWIDE",
+   "words": 88
+  },
+  {
+   "type": "post",
+   "date": "2024-05-30",
+   "url": "https://disneylorcana.com/en/news/2024/05/artist_spotlight_s4_adam-ford/",
+   "title": "Artist Spotlight – Adam Ford",
+   "words": 297
+  },
+  {
+   "type": "post",
+   "date": "2024-05-30",
+   "url": "https://disneylorcana.com/en/news/2024/05/another-lorecast-is-coming-soon/",
+   "title": "ANOTHER LORECAST IS COMING SOON",
+   "words": 68
+  },
+  {
+   "type": "post",
+   "date": "2024-06-05",
+   "url": "https://disneylorcana.com/en/news/2024/06/artist_spotlight_s4_brittney-hackett/",
+   "title": "Artist Spotlight – Brittney Hackett",
+   "words": 280
+  },
+  {
+   "type": "post",
+   "date": "2024-06-05",
+   "url": "https://disneylorcana.com/en/news/2024/06/artist_spotlight_s4_brian-kesinger/",
+   "title": "Artist Spotlight – Brian Kesinger",
+   "words": 346
+  },
+  {
+   "type": "post",
+   "date": "2024-06-05",
+   "url": "https://disneylorcana.com/en/news/2024/06/artist_spotlight_s4_lisanne-koeteeuw/",
+   "title": "Artist Spotlight – Lisanne Koeteeuw",
+   "words": 399
+  },
+  {
+   "type": "post",
+   "date": "2024-06-05",
+   "url": "https://disneylorcana.com/en/news/2024/06/artist_spotlight_s4_jared-matthews/",
+   "title": "Artist Spotlight – Jared Matthews",
+   "words": 272
+  },
+  {
+   "type": "post",
+   "date": "2024-06-09",
+   "url": "https://disneylorcana.com/en/news/2024/06/gen-con-2024/",
+   "title": "Disney Lorcana TCG at Gen Con 2024",
+   "words": 990
+  },
+  {
+   "type": "post",
+   "date": "2024-06-17",
+   "url": "https://disneylorcana.com/en/news/2024/06/artist_spotlight_s5_brian-weisz/",
+   "title": "Artist Spotlight – Brian Weisz",
+   "words": 443
+  },
+  {
+   "type": "post",
+   "date": "2024-06-17",
+   "url": "https://disneylorcana.com/en/news/2024/06/artist-spotlight-nicolas-ky/",
+   "title": "Artist Spotlight – Nicolas Ky",
+   "words": 261
+  },
+  {
+   "type": "post",
+   "date": "2024-06-18",
+   "url": "https://disneylorcana.com/en/news/2024/06/artist_spotlight_s5_luca-pinelli/",
+   "title": "Artist Spotlight – Luca Pinelli",
+   "words": 291
+  },
+  {
+   "type": "post",
+   "date": "2024-06-18",
+   "url": "https://disneylorcana.com/en/news/2024/06/artist_spotlight_s5_french-carlomagno/",
+   "title": "Artist Spotlight – French Carlomagno",
+   "words": 262
+  },
+  {
+   "type": "post",
+   "date": "2024-06-27",
+   "url": "https://disneylorcana.com/en/news/2024/06/s5-announcement/",
+   "title": "START THE CELEBRATION WITH SHIMMERING SKIES",
+   "words": 91
+  },
+  {
+   "type": "post",
+   "date": "2024-07-10",
+   "url": "https://disneylorcana.com/en/news/2024/07/july2024-errata/",
+   "title": "Errata Update",
+   "words": 448
+  },
+  {
+   "type": "post",
+   "date": "2024-07-18",
+   "url": "https://disneylorcana.com/en/news/2024/07/artist_spotlight_s5_stefano-spagunuolo/",
+   "title": "Artist Spotlight – Stefano Spagnuolo",
+   "words": 230
+  },
+  {
+   "type": "post",
+   "date": "2024-07-23",
+   "url": "https://disneylorcana.com/en/news/2024/07/artist_spotlight_s5_jihaui-eva-gao/",
+   "title": "Artist Spotlight – Jihaui Eva Gao",
+   "words": 194
+  },
+  {
+   "type": "post",
+   "date": "2024-08-07",
+   "url": "https://disneylorcana.com/en/news/2024/08/set5-cards-revealed/",
+   "title": "Full Set Unveiled – Shimmering Skies",
+   "words": 72
+  },
+  {
+   "type": "post",
+   "date": "2024-08-09",
+   "url": "https://disneylorcana.com/en/news/2024/08/s5-announcement-massrelease/",
+   "title": "SHIMMERING SKIES AVAILABLE WORLDWIDE",
+   "words": 56
+  },
+  {
+   "type": "post",
+   "date": "2024-08-09",
+   "url": "https://disneylorcana.com/en/news/2024/08/s5-announcement-hobbyrelease/",
+   "title": "THE CELEBRATION STARTS TODAY​",
+   "words": 124
+  },
+  {
+   "type": "post",
+   "date": "2024-08-19",
+   "url": "https://disneylorcana.com/en/news/2024/08/events_challenge2024_toronto_announcement/",
+   "title": "Exciting Adventures Await at the Disney Lorcana Toronto Challenge!",
+   "words": 89
+  },
+  {
+   "type": "post",
+   "date": "2024-08-21",
+   "url": "https://disneylorcana.com/en/news/2024/08/lorecast-sept-10-2024/",
+   "title": "TIME FOR ANOTHER LORECAST",
+   "words": 60
+  },
+  {
+   "type": "post",
+   "date": "2024-08-26",
+   "url": "https://disneylorcana.com/en/news/2024/08/events_challenge2024_toronto_winner/",
+   "title": "Diego Saz Claims Victory at the Disney Lorcana Toronto Challenge!",
+   "words": 51
+  },
+  {
+   "type": "post",
+   "date": "2024-09-13",
+   "url": "https://disneylorcana.com/en/news/2024/09/artist_spotlight_s6_sam-nielson/",
+   "title": "Artist Spotlight – Sam Nielson",
+   "words": 349
+  },
+  {
+   "type": "post",
+   "date": "2024-09-13",
+   "url": "https://disneylorcana.com/en/news/2024/09/artist_spotlight_s6_ian-macdonald/",
+   "title": "Artist Spotlight – Ian MacDonald",
+   "words": 666
+  },
+  {
+   "type": "post",
+   "date": "2024-09-21",
+   "url": "https://disneylorcana.com/en/news/2024/09/events_challenge2024_birmingham_announcement/",
+   "title": "Birmingham Hosts Disney Lorcana Challenge at NEC",
+   "words": 100
+  },
+  {
+   "type": "post",
+   "date": "2024-09-21",
+   "url": "https://disneylorcana.com/en/news/2024/09/events_challenge2024_lasvegas_announcement/",
+   "title": "Disney Lorcana Challenge in Las Vegas",
+   "words": 109
+  },
+  {
+   "type": "post",
+   "date": "2024-09-23",
+   "url": "https://disneylorcana.com/en/news/2024/09/events_challenge2024_birmingham_winner/",
+   "title": "Federico Marinangeli Triumphs at Birmingham Disney Lorcana Challenge",
+   "words": 49
+  },
+  {
+   "type": "post",
+   "date": "2024-09-23",
+   "url": "https://disneylorcana.com/en/news/2024/09/events_challenge2024_lasvegas_winner/",
+   "title": "Zan Syed Seizes the Win at the Las Vegas Disney Lorcana Challenge",
+   "words": 46
+  },
+  {
+   "type": "post",
+   "date": "2024-09-24",
+   "url": "https://disneylorcana.com/en/news/2024/09/artist_spotlight_s6_cristian-romero/",
+   "title": "Artist Spotlight – Cristian Romero",
+   "words": 470
+  },
+  {
+   "type": "post",
+   "date": "2024-10-01",
+   "url": "https://disneylorcana.com/en/news/2024/10/artist_spotlight_s6_samanta-erdini/",
+   "title": "Artist Spotlight – Samanta Erdini",
+   "words": 273
+  },
+  {
+   "type": "post",
+   "date": "2024-10-02",
+   "url": "https://disneylorcana.com/en/news/2024/10/ultrapro/",
+   "title": "Ravensburger Partners with Ultra PRO for High-End Disney Lorcana Accessories",
+   "words": 187
+  },
+  {
+   "type": "post",
+   "date": "2024-10-09",
+   "url": "https://disneylorcana.com/en/news/2024/10/artist_spotlight_s6_geoffrey-boudout/",
+   "title": "Artist Spotlight – Geoffrey Boudout",
+   "words": 369
+  },
+  {
+   "type": "post",
+   "date": "2024-10-16",
+   "url": "https://disneylorcana.com/en/news/2024/10/artist_spotlight_s6_diogo-saito/",
+   "title": "Artist Spotlight – Diogo Saito",
+   "words": 426
+  },
+  {
+   "type": "post",
+   "date": "2024-10-28",
+   "url": "https://disneylorcana.com/en/news/2024/10/events_challenge2024_seattle_winner/",
+   "title": "Congratulations to Luke Goodwin",
+   "words": 87
+  },
+  {
+   "type": "post",
+   "date": "2024-11-05",
+   "url": "https://disneylorcana.com/en/news/2024/11/artist_spotlight_s6_douglas-de-la-hoz/",
+   "title": "Artist Spotlight – Douglas De La Hoz",
+   "words": 328
+  },
+  {
+   "type": "post",
+   "date": "2024-11-12",
+   "url": "https://disneylorcana.com/en/news/2024/11/set6-cards-revealed/",
+   "title": "AZURITE SEA FULLY UNVEILED",
+   "words": 45
+  },
+  {
+   "type": "post",
+   "date": "2024-11-13",
+   "url": "https://disneylorcana.com/en/news/2024/11/s6-announcement/",
+   "title": "SET SAIL FOR THE AZURITE SEA",
+   "words": 109
+  },
+  {
+   "type": "post",
+   "date": "2024-11-14",
+   "url": "https://disneylorcana.com/en/news/2024/11/s6-announcement-hobbyrelease/",
+   "title": "CAST OFF FOR THE AZURITE SEA",
+   "words": 83
+  },
+  {
+   "type": "post",
+   "date": "2024-12-11",
+   "url": "https://disneylorcana.com/en/news/2024/12/events_challenge2024_oceania/",
+   "title": "Disney Lorcana Challenge is Coming to Oceania",
+   "words": 283
+  },
+  {
+   "type": "post",
+   "date": "2025-01-13",
+   "url": "https://disneylorcana.com/en/news/2025/01/2024_12_op_nachampionship_winner/",
+   "title": "Edmond Chiu Wins the Disney Lorcana North American Championship!",
+   "words": 191
+  },
+  {
+   "type": "post",
+   "date": "2025-01-23",
+   "url": "https://disneylorcana.com/en/news/2025/01/2025-01-23_op_melbourne-challenge/",
+   "title": "Play with other Illumineers at Disney Lorcana Challenge Melbourne",
+   "words": 515
+  },
+  {
+   "type": "post",
+   "date": "2025-01-29",
+   "url": "https://disneylorcana.com/en/news/2025/01/valentine-pack-rush/",
+   "title": "A Valentine’s Day Treat: Play Pack Rush for Free",
+   "words": 146
+  },
+  {
+   "type": "post",
+   "date": "2025-02-04",
+   "url": "https://disneylorcana.com/en/news/2025/02/2025-2-10_new-franchises/",
+   "title": "PET PALS POUNCE INTO THE REALM",
+   "words": 356
+  },
+  {
+   "type": "post",
+   "date": "2025-02-05",
+   "url": "https://disneylorcana.com/en/news/2025/02/2025-2-10_archazias-island-mechanics/",
+   "title": "Archazia’s Island Game Dev Digest",
+   "words": 627
+  },
+  {
+   "type": "post",
+   "date": "2025-02-06",
+   "url": "https://disneylorcana.com/en/news/2025/02/2025-2-10_archazias-island-narrative/",
+   "title": "Enter Archazia’s Island",
+   "words": 355
+  },
+  {
+   "type": "post",
+   "date": "2025-02-06",
+   "url": "https://disneylorcana.com/en/news/2025/02/state-of-play/",
+   "title": "Disney Lorcana Challenge Series: State of Play",
+   "words": 814
+  },
+  {
+   "type": "post",
+   "date": "2025-02-10",
+   "url": "https://disneylorcana.com/en/news/2025/02/2025-2-10_dual-ink/",
+   "title": "Introducing Dual-Ink Cards",
+   "words": 473
+  },
+  {
+   "type": "post",
+   "date": "2025-02-18",
+   "url": "https://disneylorcana.com/en/news/2025/02/2025-2-19_card-interview/",
+   "title": "Creative Spotlight with Anna Stosik",
+   "words": 459
+  },
+  {
+   "type": "post",
+   "date": "2025-02-26",
+   "url": "https://disneylorcana.com/en/news/2025/02/2025-2-app-update/",
+   "title": "February 2025 App Update",
+   "words": 235
+  },
+  {
+   "type": "post",
+   "date": "2025-04-08",
+   "url": "https://disneylorcana.com/en/news/2025/04/april-card-ban/",
+   "title": "Update to Core Constructed Format",
+   "words": 805
+  },
+  {
+   "type": "post",
+   "date": "2025-04-22",
+   "url": "https://disneylorcana.com/en/news/2025/04/disney-retail-locations/",
+   "title": "Heading to Disney Resorts for Spring Break? Here’s Where to Buy Disney Lorcana!",
+   "words": 236
+  },
+  {
+   "type": "post",
+   "date": "2025-04-24",
+   "url": "https://disneylorcana.com/en/news/2025/04/2025-4_asia/",
+   "title": "Disney Lorcana TCG Coming to More Markets in Asia in 2025",
+   "words": 292
+  },
+  {
+   "type": "post",
+   "date": "2025-05-06",
+   "url": "https://disneylorcana.com/en/news/2025/05/2025-5_next-chapter/",
+   "title": "Disney Lorcana Turns the Page to the Next Chapter",
+   "words": 929
+  },
+  {
+   "type": "post",
+   "date": "2025-05-06",
+   "url": "https://disneylorcana.com/en/news/2025/05/2025-5_bambi/",
+   "title": "BAMBI AND FRIENDS ARRIVE",
+   "words": 67
+  },
+  {
+   "type": "post",
+   "date": "2025-05-06",
+   "url": "https://disneylorcana.com/en/news/2025/05/2025-5_narrative/",
+   "title": "HIS REIGN BEGINS",
+   "words": 403
+  },
+  {
+   "type": "post",
+   "date": "2025-05-06",
+   "url": "https://disneylorcana.com/en/news/2025/05/2025-5_game-dev/",
+   "title": "DISCOVER MORE DUAL-INK CARDS",
+   "words": 159
+  },
+  {
+   "type": "post",
+   "date": "2025-05-14",
+   "url": "https://disneylorcana.com/en/news/2025/05/2025-5_reign-of-jafar-enchanteds/",
+   "title": "Creative Spotlight – Reign of Jafar Enchanted Style",
+   "words": 476
+  },
+  {
+   "type": "post",
+   "date": "2025-05-15",
+   "url": "https://disneylorcana.com/en/news/2025/05/reign-of-jafar-game-dev-digest/",
+   "title": "Reign of Jafar Game Dev Digest",
+   "words": 578
+  },
+  {
+   "type": "post",
+   "date": "2025-06-13",
+   "url": "https://disneylorcana.com/en/news/2025/06/2025-6-ravensburger-play-hub-live/",
+   "title": "Ravensburger Play Hub is Live",
+   "words": 285
+  },
+  {
+   "type": "post",
+   "date": "2025-07-02",
+   "url": "https://disneylorcana.com/en/news/2025/07/2025-06-disney-lorcana-world-champion-crowned/",
+   "title": "First Disney Lorcana World Champion Crowned",
+   "words": 714
+  },
+  {
+   "type": "post",
+   "date": "2025-07-25",
+   "url": "https://disneylorcana.com/en/news/2025/07/disney-lorcana-at-gen-con-2025/",
+   "title": "Disney Lorcana at Gen Con 2025",
+   "words": 1214
+  },
+  {
+   "type": "post",
+   "date": "2025-08-01",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-07-lorcana-celebrates-two-years/",
+   "title": "Disney Lorcana TCG Celebrates Two Years, Drops Iconic New Set Info at Gen Con 2025",
+   "words": 589
+  },
+  {
+   "type": "post",
+   "date": "2025-08-04",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-8-familiar-faces/",
+   "title": "Familiar Faces Return in Fabled",
+   "words": 407
+  },
+  {
+   "type": "post",
+   "date": "2025-08-04",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-8-superstars-and-pachyderms-enter-play/",
+   "title": "SUPERSTARS AND PACHYDERMS ENTER PLAY",
+   "words": 194
+  },
+  {
+   "type": "post",
+   "date": "2025-08-04",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-8-fabled-promo-cards-and-prizes/",
+   "title": "Fabled Promo Cards and Prizes",
+   "words": 319
+  },
+  {
+   "type": "post",
+   "date": "2025-08-04",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-8-stunning-new-rarities/",
+   "title": "STUNNING NEW RARITIES",
+   "words": 160
+  },
+  {
+   "type": "post",
+   "date": "2025-08-04",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-07-disney-lorcana-collection-quest/",
+   "title": "Disney Lorcana Collection Quest",
+   "words": 156
+  },
+  {
+   "type": "post",
+   "date": "2025-08-07",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-07-disney-lorcana-challenge-qualifier-new-zealand/",
+   "title": "Disney Lorcana Challenge Qualifier – New Zealand Details",
+   "words": 351
+  },
+  {
+   "type": "post",
+   "date": "2025-08-12",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-08-fabled-decks/",
+   "title": "Game Dev Digest – Fabled Deck Tech",
+   "words": 518
+  },
+  {
+   "type": "post",
+   "date": "2025-08-18",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-8-release-notes-fabled/",
+   "title": "Disney Lorcana TCG Set Release Notes: Fabled",
+   "words": 3602
+  },
+  {
+   "type": "post",
+   "date": "2025-08-28",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-8-magical-places-belle/",
+   "title": "Discover Magical Places Promo Cards",
+   "words": 272
+  },
+  {
+   "type": "post",
+   "date": "2025-08-28",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-8-fabled-prerelease-primer/",
+   "title": "Fabled Prerelease Guide",
+   "words": 2006
+  },
+  {
+   "type": "post",
+   "date": "2025-08-28",
+   "url": "https://disneylorcana.com/en/news/2025/08/2025-8-updates-on-challenge-events/",
+   "title": "Updates On Challenge Events!",
+   "words": 507
+  },
+  {
+   "type": "post",
+   "date": "2025-09-18",
+   "url": "https://disneylorcana.com/en/news/2025/09/2025-8-puzzles-glimmers-of-the-realm/",
+   "title": "Glimmers of the Realm: The First Puzzle Series",
+   "words": 633
+  },
+  {
+   "type": "post",
+   "date": "2025-09-18",
+   "url": "https://disneylorcana.com/en/news/2025/09/2025-9-10_deck_building_tips/",
+   "title": "Building a Winning Disney Lorcana Deck",
+   "words": 3005
+  },
+  {
+   "type": "post",
+   "date": "2025-09-22",
+   "url": "https://disneylorcana.com/en/news/2025/09/2025-6-qa-enchanted-iconic/",
+   "title": "CREATIVE SPOTLIGHT – Fabled Artworks",
+   "words": 429
+  },
+  {
+   "type": "post",
+   "date": "2025-09-23",
+   "url": "https://disneylorcana.com/en/news/2025/09/2025-9-heroes_hurrah/",
+   "title": "Quest to win with these Disney Lorcana Heroes",
+   "words": 965
+  },
+  {
+   "type": "post",
+   "date": "2025-10-09",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-9-card_types_examination-songs/",
+   "title": "The Songs That Make Disney Lorcana Really Sing",
+   "words": 880
+  },
+  {
+   "type": "post",
+   "date": "2025-10-14",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-10-black-cauldron/",
+   "title": "CASE FILE #2 – The Black Cauldron",
+   "words": 194
+  },
+  {
+   "type": "post",
+   "date": "2025-10-14",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-10-gargoyles/",
+   "title": "CASE FILE #1 – Gargoyles",
+   "words": 94
+  },
+  {
+   "type": "post",
+   "date": "2025-10-15",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-10_whispers-in-the-well-press-release/",
+   "title": "Disney Lorcana TCG Shines Light on Mystery and Intrigue in Whispers in the Well",
+   "words": 692
+  },
+  {
+   "type": "post",
+   "date": "2025-10-16",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/",
+   "title": "Case File #3 Some Good Deduction",
+   "words": 214
+  },
+  {
+   "type": "post",
+   "date": "2025-10-21",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-10-whispers-new-classifications/",
+   "title": "Case File #4 – Whispers",
+   "words": 329
+  },
+  {
+   "type": "post",
+   "date": "2025-10-23",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-10-sleepy-hollow-reveal/",
+   "title": "DID YOU CRACK THE CASE?",
+   "words": 201
+  },
+  {
+   "type": "post",
+   "date": "2025-10-24",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-10-enchanted-q-and-a/",
+   "title": "CREATIVE SPOTLIGHT – WHISPERS IN THE WELL ARTWORKS",
+   "words": 618
+  },
+  {
+   "type": "post",
+   "date": "2025-10-28",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-10-community-play/",
+   "title": "Building Community Through Play",
+   "words": 914
+  },
+  {
+   "type": "post",
+   "date": "2025-10-29",
+   "url": "https://disneylorcana.com/en/news/2025/10/2025-10-prizes-and-promos/",
+   "title": "Whispers in the Well Prizes and Promos",
+   "words": 543
+  },
+  {
+   "type": "post",
+   "date": "2025-11-06",
+   "url": "https://disneylorcana.com/en/news/2025/11/2025-11-whispers-in-the-well-prerelease-guide/",
+   "title": "Whispers in the Well Prerelease Guide",
+   "words": 2996
+  },
+  {
+   "type": "post",
+   "date": "2025-11-17",
+   "url": "https://disneylorcana.com/en/news/2025/11/2025-10_release-notes/",
+   "title": "Set Release Notes: Whispers in the Well",
+   "words": 2826
+  },
+  {
+   "type": "post",
+   "date": "2025-11-20",
+   "url": "https://disneylorcana.com/en/news/2025/11/2025-10_disney-lorcana-challenge-bologna/",
+   "title": "Recap: Disney Lorcana Challenge Bologna",
+   "words": 2231
+  },
+  {
+   "type": "post",
+   "date": "2025-11-20",
+   "url": "https://disneylorcana.com/en/news/2025/11/2025-10-milwaukee-recap/",
+   "title": "DLC MILWAUKEE RECAP",
+   "words": 2733
+  },
+  {
+   "type": "post",
+   "date": "2025-12-01",
+   "url": "https://disneylorcana.com/en/news/2025/12/2025-10-whispers-in-the-well-survey/",
+   "title": "Take the Whispers in the Well Survey",
+   "words": 56
+  },
+  {
+   "type": "post",
+   "date": "2025-12-04",
+   "url": "https://disneylorcana.com/en/news/2025/12/infinity-weekend/",
+   "title": "GET READY FOR A WEEKEND OF INFINITY EVENTS",
+   "words": 217
+  },
+  {
+   "type": "post",
+   "date": "2025-12-04",
+   "url": "https://disneylorcana.com/en/news/2025/12/2025-10-whispers-themed_deck/",
+   "title": "A Haunting New Deck",
+   "words": 841
+  },
+  {
+   "type": "post",
+   "date": "2025-12-15",
+   "url": "https://disneylorcana.com/en/news/2025/12/2025-12-december-product-announcement/",
+   "title": "Disney Lorcana TCG Introduces Exciting New Offerings for 2026",
+   "words": 1066
+  },
+  {
+   "type": "post",
+   "date": "2025-12-16",
+   "url": "https://disneylorcana.com/en/news/2025/12/2025-12-explore-distant-lands/",
+   "title": "Explore Distant Lands with Location Cards",
+   "words": 879
+  },
+  {
+   "type": "post",
+   "date": "2025-12-17",
+   "url": "https://disneylorcana.com/en/news/2025/12/2025-12-community-spotlight-constellation-collective/",
+   "title": "Community Spotlight: Constellation Collective",
+   "words": 942
+  },
+  {
+   "type": "post",
+   "date": "2025-12-19",
+   "url": "https://disneylorcana.com/en/news/2025/12/2025-12-villains-deck/",
+   "title": "Building a Deck of Villainous Whispers",
+   "words": 2706
+  },
+  {
+   "type": "post",
+   "date": "2026-01-14",
+   "url": "https://disneylorcana.com/en/news/2026/01/2026-01-6_new_core-_constructed_decks/",
+   "title": "The Whispers in the Well Set Championship",
+   "words": 2653
+  },
+  {
+   "type": "post",
+   "date": "2026-01-15",
+   "url": "https://disneylorcana.com/en/news/2026/01/2026-1-challenge-richmond/",
+   "title": "Recap: Disney Lorcana Challenge Richmond",
+   "words": 3307
+  },
+  {
+   "type": "post",
+   "date": "2026-01-20",
+   "url": "https://disneylorcana.com/en/news/2026/01/2026-01-winterspell-press-release/",
+   "title": "Disney Lorcana TCG Brings Flurries of Fun in Winterspell",
+   "words": 497
+  },
+  {
+   "type": "post",
+   "date": "2026-01-22",
+   "url": "https://disneylorcana.com/en/news/2026/01/carols-of-the-realm/",
+   "title": "Carols of the Realm",
+   "words": 710
+  },
+  {
+   "type": "post",
+   "date": "2026-01-27",
+   "url": "https://disneylorcana.com/en/news/2026/01/casting-a-winterspell/",
+   "title": "Casting a (Winter)spell",
+   "words": 483
+  },
+  {
+   "type": "post",
+   "date": "2026-01-29",
+   "url": "https://disneylorcana.com/en/news/2026/01/winterspell-creative-spotlight/",
+   "title": "Creative Spotlight – Winterspell Artworks",
+   "words": 801
+  },
+  {
+   "type": "post",
+   "date": "2026-02-10",
+   "url": "https://disneylorcana.com/en/news/2026/02/winterspell-release-notes/",
+   "title": "Disney Lorcana TCG Set Release Notes: Winterspell",
+   "words": 1830
+  },
+  {
+   "type": "post",
+   "date": "2026-02-17",
+   "url": "https://disneylorcana.com/en/news/2026/02/winterspell-whats-in-a-set/",
+   "title": "What’s in a Set?",
+   "words": 550
+  },
+  {
+   "type": "post",
+   "date": "2026-02-19",
+   "url": "https://disneylorcana.com/en/news/2026/02/winterspell-pre-release-guide/",
+   "title": "Winterspell Prerelease Guide",
+   "words": 2379
+  },
+  {
+   "type": "post",
+   "date": "2026-03-02",
+   "url": "https://disneylorcana.com/en/news/2026/03/winterspell-survey/",
+   "title": "Take the Winterspell Survey",
+   "words": 59
+  },
+  {
+   "type": "post",
+   "date": "2026-03-06",
+   "url": "https://disneylorcana.com/en/news/2026/03/challenge-melbourne-2026/",
+   "title": "Recap: Disney Lorcana Challenge Melbourne",
+   "words": 3203
+  },
+  {
+   "type": "post",
+   "date": "2026-03-12",
+   "url": "https://disneylorcana.com/en/news/2026/03/lilo-stitch-theme-deck/",
+   "title": "Rock n’ Roll with Lilo & Stitch!",
+   "words": 927
+  },
+  {
+   "type": "post",
+   "date": "2026-03-13",
+   "url": "https://disneylorcana.com/en/news/2026/03/challenge-ghent/",
+   "title": "Disney Lorcana Challenge Ghent Recap",
+   "words": 4694
+  },
+  {
+   "type": "post",
+   "date": "2026-03-13",
+   "url": "https://disneylorcana.com/en/news/2026/03/disney-lorcana-challenge-championships-information/",
+   "title": "Disney Lorcana Challenge 2026 Championships Ticket Information",
+   "words": 926
+  },
+  {
+   "type": "post",
+   "date": "2026-03-19",
+   "url": "https://disneylorcana.com/en/news/2026/03/item-cards/",
+   "title": "Beginner’s Guide to Item Cards",
+   "words": 1167
+  },
+  {
+   "type": "post",
+   "date": "2026-03-26",
+   "url": "https://disneylorcana.com/en/news/2026/03/card-bans/",
+   "title": "Ravensburger Bans Card in Infinity Constructed Format",
+   "words": 310
+  },
+  {
+   "type": "post",
+   "date": "2026-03-26",
+   "url": "https://disneylorcana.com/en/news/2026/03/scrooge-mcduck-themed/",
+   "title": "Deckbuilding – A Winter Boost!",
+   "words": 2530
+  },
+  {
+   "type": "post",
+   "date": "2026-04-02",
+   "url": "https://disneylorcana.com/en/news/2026/04/taipei-challenge/",
+   "title": "Taipei Challenge Recap",
+   "words": 2964
+  },
+  {
+   "type": "post",
+   "date": "2026-06-23",
+   "url": "https://disneylorcana.com/en/news/2026/06/flood-ink-evolved/",
+   "title": "Flood Ink Evolved",
+   "words": 405
+  },
+  {
+   "type": "post",
+   "date": "2026-07-02",
+   "url": "https://disneylorcana.com/en/news/2026/07/angriff-der-ranke-creative-spotlight/",
+   "title": "Attack of the Vine! Creative Spotlight",
+   "words": 567
+  },
+  {
+   "type": "post",
+   "date": "2026-07-09",
+   "url": "https://disneylorcana.com/en/news/2026/07/disney-lorcana-tcg-set-release-notes-attack-of-the-vine/",
+   "title": "Set Release Notes: Attack of the Vine!",
+   "words": 6374
+  },
+  {
+   "type": "post",
+   "date": "2026-07-14",
+   "url": "https://disneylorcana.com/en/news/2026/07/another-prerelease-is-nearly-here/",
+   "title": "Another Prerelease is Nearly Here",
+   "words": 656
+  },
+  {
+   "type": "post",
+   "date": "2026-07-14",
+   "url": "https://disneylorcana.com/en/news/2026/07/d23-the-ultimate-disney-fan-event-showcases-disney-lorcana-trading-card-game/",
+   "title": "D23: The Ultimate Disney Fan Event Showcases Disney Lorcana Trading Card Game",
+   "words": 979
+  },
+  {
+   "type": "post",
+   "date": "2026-07-15",
+   "url": "https://disneylorcana.com/en/news/2026/07/collection-quest-events-coming-to-stores-in-the-united-states-and-canada-this-august/",
+   "title": "Collection Quest Events Coming to Stores in the United States and Canada This August!",
+   "words": 480
+  },
+  {
+   "type": "post",
+   "date": "2026-07-21",
+   "url": "https://disneylorcana.com/en/news/2026/07/disney-lorcana-trading-card-game-at-gen-con-2026/",
+   "title": "Disney Lorcana Trading Card Game at Gen Con 2026",
+   "words": 685
+  },
+  {
+   "type": "post",
+   "date": "2026-07-23",
+   "url": "https://disneylorcana.com/en/news/2026/07/power-panda-pop/",
+   "title": "Power Panda Pop!",
+   "words": 1739
+  },
+  {
+   "type": "post",
+   "date": "2026-07-28",
+   "url": "https://disneylorcana.com/en/news/2026/07/disney-lorcana-sammelkartenspiel-collection-quests-im-disneyland-paris-und-im-disneyland-hong-kong/",
+   "title": "New Collection Quests in Paris and Hong Kong",
+   "words": 193
+  },
+  {
+   "type": "post",
+   "date": "2026-07-30",
+   "url": "https://disneylorcana.com/en/news/2026/07/whats-new-in-attack-of-the-vine/",
+   "title": "What’s New in Attack of the Vine!",
+   "words": 1625
+  },
+  {
+   "type": "post",
+   "date": "2026-07-31",
+   "url": "https://disneylorcana.com/en/news/2026/07/monster-inc-decks/",
+   "title": "Let’s Scare and Care Together!",
+   "words": 1493
+  },
+  {
+   "type": "post",
+   "date": "2026-08-04",
+   "url": "https://disneylorcana.com/en/news/2026/08/rotation/",
+   "title": "EVERYTHING YOU NEED TO KNOW ABOUT ROTATION AS A NEW PLAYER",
+   "words": 869
+  },
+  {
+   "type": "post",
+   "date": "2026-08-04",
+   "url": "https://disneylorcana.com/en/news/2026/08/attack-of-the-vine-survey/",
+   "title": "Attack of the Vine! Survey",
+   "words": 57
+  },
+  {
+   "type": "post",
+   "date": "2026-08-06",
+   "url": "https://disneylorcana.com/en/news/2026/08/beginners-tips/",
+   "title": "Learning the Disney Lorcana TCG: Important Beginners Tips",
+   "words": 1049
+  },
+  {
+   "type": "post",
+   "date": "2026-08-08",
+   "url": "https://disneylorcana.com/en/news/2026/08/format-coconut/",
+   "title": "New Multiplayer Format Open Beta",
+   "words": 1177
+  },
+  {
+   "type": "post",
+   "date": "2026-08-13",
+   "url": "https://disneylorcana.com/en/news/",
+   "title": "News",
+   "words": 890
+  },
+  {
+   "type": "post",
+   "date": "2026-08-15",
+   "url": "https://disneylorcana.com/en/news/2026/08/d23-announcements/",
+   "title": "Disney Lorcana TCG Announces Digital Game at D23",
+   "words": 799
+  },
+  {
+   "type": "post",
+   "date": "2026-09-22",
+   "url": "https://disneylorcana.com/en/news/2026/09/disney-lorcana-trading-card-game-heads-to-hyperia-city/",
+   "title": "Disney Lorcana Trading Card Game Heads to Hyperia City",
+   "words": 688
+  },
+  {
+   "type": "post",
+   "date": "2026-09-24",
+   "url": "https://disneylorcana.com/en/news/2026/09/get-ready-for-some-city-living/",
+   "title": "Get Ready for Some City Living",
+   "words": 242
+  },
+  {
+   "type": "post",
+   "date": "2026-09-29",
+   "url": "https://disneylorcana.com/en/news/2026/09/ink-drop-deep-dive/",
+   "title": "Ink drop deep dive",
+   "words": 543
+  },
+  {
+   "type": "post",
+   "date": "2026-10-08",
+   "url": "https://disneylorcana.com/en/news/2026/10/hyperia-city-prerelease-guide/",
+   "title": "IT’S ALMOST PRERELEASE",
+   "words": 559
+  },
+  {
+   "type": "post",
+   "date": "2026-10-15",
+   "url": "https://disneylorcana.com/en/news/2026/10/hyperia-city-coco-themed-deck/",
+   "title": "A Coco Themed Deck",
+   "words": 683
+  },
+  {
+   "type": "post",
+   "date": "2026-10-15",
+   "url": "https://disneylorcana.com/en/news/2026/10/timeless-tales-and-totally-rockin-tunes/",
+   "title": "TiMELESS tALES AND tOTALLY rOCKIN’ tUNES",
+   "words": 228
+  },
+  {
+   "type": "post",
+   "date": "2026-10-19",
+   "url": "https://disneylorcana.com/en/news/2026/10/disney-lorcana-tcg-set-release-notes-hyperia-city/",
+   "title": "disney Lorcana  TCG Set Release Notes : Hyperia city",
+   "words": 5721
+  },
+  {
+   "type": "post",
+   "date": "2026-10-29",
+   "url": "https://disneylorcana.com/en/news/2026/10/disney-lorcana-tcg-products-from-d23-the-ultimate-disney-fan-event-now-available-online-2/",
+   "title": "Disney Lorcana TCG Products from D23: The Ultimate Disney Fan Event Now Available Online",
+   "words": 435
+  },
+  {
+   "type": "post",
+   "date": "2026-11-03",
+   "url": "https://disneylorcana.com/en/news/2026/11/update-to-core-constructed-format-and-format-coconut/",
+   "title": "Update to Core Constructed Format and [Format Coconut]",
+   "words": 921
+  },
+  {
+   "type": "post",
+   "date": "2026-11-05",
+   "url": "https://disneylorcana.com/en/news/2026/11/cats-of-hyperia-city/",
+   "title": "Cats of Hyperia City!",
+   "words": 1512
+  },
+  {
+   "type": "post",
+   "date": "2026-11-05",
+   "url": "https://disneylorcana.com/en/news/2026/11/disney-lorcana-tcg-hunny-rescue-playmat-coming-soon/",
+   "title": "Disney Lorcana TCG Hunny Rescue Playmat Coming Soon",
+   "words": 445
+  },
+  {
+   "type": "post",
+   "date": "2026-11-16",
+   "url": "https://disneylorcana.com/en/news/2026/11/london-challenge-recap/",
+   "title": "London Challenge Recap",
+   "words": 2355
+  },
+  {
+   "type": "post",
+   "date": "2026-11-19",
+   "url": "https://disneylorcana.com/en/news/2026/11/princess-power-cards/",
+   "title": "Princess Power Cards",
+   "words": 606
+  },
+  {
+   "type": "post",
+   "date": "2026-11-19",
+   "url": "https://disneylorcana.com/en/news/2026/11/the-disney-lorcana-tcg-returns-to-the-epcot-international-festival-of-the-arts-in-2027/",
+   "title": "The Disney Lorcana TCG returns to the EPCOT International Festival of the Arts in 2027",
+   "words": 790
+  },
+  {
+   "type": "post",
+   "date": "2026-11-20",
+   "url": "https://disneylorcana.com/en/news/2026/11/disney-lorcana-digital-game-dev-blog-1/",
+   "title": "Disney Lorcana Digital Game Dev Blog #1",
+   "words": 685
+  },
+  {
+   "type": "post",
+   "date": "2026-12-07",
+   "url": "https://disneylorcana.com/en/news/2026/12/recap-2026-disney-lorcana-tcg-world-championship/",
+   "title": "2026 World Championship Recap",
+   "words": 2229
+  }
+ ]
+}

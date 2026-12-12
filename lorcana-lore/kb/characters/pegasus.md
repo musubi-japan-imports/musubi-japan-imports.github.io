@@ -10,9 +10,8 @@ sources:
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
 flavor: []
-conflicts:
-  - "プロモカード名: 「Searching High and Low」（小売）/「Searching Far and Wide」（wiki）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md]
+conflicts: []
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r3-media/20261212-round2-conflict-resolution.md]
 updated: 2026-12-12
 ---
 
@@ -27,5 +26,6 @@ updated: 2026-12-12
 - [[character:rayyan]]
 
 ## 矛盾・未解決
-- conflict: プロモカード名: 「Searching High and Low」（小売）/「Searching Far and Wide」（wiki）
+- なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: 解決: Quest of Wonders のプロモは "Pegasus - Searching High and Low"（Promo #15）。

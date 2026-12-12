@@ -10,7 +10,7 @@ sources:
   - https://cuberoomblog.com/lorcana-archazias-island-info/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-release: ja: 2025-12-27
+release: {ja: "2025-12-27"}
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
 raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-full-read-supplement.md]

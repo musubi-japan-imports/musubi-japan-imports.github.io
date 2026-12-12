@@ -10,14 +10,14 @@ sources:
 confidence: secondary
 motivation: {summary: "行方不明の師（Archazia）を探す", source: "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027", confidence: "official（師=Archazia は secondary）"}
 flavor: []
-conflicts:
-  - "Pegasus カードのバージョン名が資料で食い違う（Searching High and Low / Searching Far and Wide）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md]
+conflicts: []
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r3-media/20261212-round2-conflict-resolution.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [secondary] 過去の Illumineer。Quest of Wonders の日記の著者とされ、glimmer の Peter Pan・Pegasus と行方不明の師（Archazia）を探す。「Peter Pan - Searching High and Low」「Pegasus - Searching Far and Wide」を生み出した Illumineer と紹介される [secondary: wiki]。
+- Pegasus プロモのフレーバーで話者として登場: "This Pegasus can carry almost anything on his back—even a terrified archivist." [r3, via search summary]。
 
 ## 時系列での登場
 - （未収集）
@@ -29,5 +29,6 @@ updated: 2026-12-12
 - [[character:pegasus]]
 
 ## 矛盾・未解決
-- conflict: Pegasus カードのバージョン名が資料で食い違う（Searching High and Low / Searching Far and Wide）
+- なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: 解決: Quest of Wonders のプロモは "Pegasus - Searching High and Low"（Promo #15）。

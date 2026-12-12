@@ -16,10 +16,10 @@
 ## 取り込み状況
 | raw ブランチ | 取り込んだコミット | 取り込み日 | 備考 |
 |---|---|---|---|
-| claude/lorcana-raw-r3-media | de83abc（00d2fff → de83abc） | 2026-12-12 | 大半は検索要約経由（[via search summary]）。Illumineer's Quest Q1/Q2 のカード本文のみ npm lorcana-oracle（LorcanaJSON 由来）で本文確認 |
+| claude/lorcana-raw-r3-media | 3933ae9（00d2fff → de83abc → 9e51d4f → 3933ae9） | 2026-12-12 | 大半は検索要約経由（[via search summary]）。Illumineer's Quest Q1/Q2 のカード本文のみ npm lorcana-oracle（LorcanaJSON 由来）で本文確認 |
 | claude/lorcana-raw-r2-card-flavor | c2ec91e（e840e83 → 3d5fcdb → fd053cb → c2ec91e） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
 | claude/lorcana-raw-r4-community-ja | 3a4d82a（692c838 → 3a4d82a） | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
-| claude/lorcana-raw-r1-official-story | — | — | 未着 |
+| claude/lorcana-raw-r1-official-story | 初回（official-source-map, sets-01-04, wp-index.json） | 2026-12-12 | 製品ページ・ニュースは WP REST API で本文取得。旧 /story/* は 404 で検索要約のみ。05–16 は続報待ち |
 
 ## 正規 ID と raw 側の別 ID（エイリアス）
 | 正規 ID | raw で使われた別 ID | 理由 |
@@ -31,6 +31,12 @@
 | media:iq-deep-trouble | media:illumineers-quest-deep-trouble, set:q1-deep-trouble (r2) | r3 の ID を正とする |
 | media:iq-palace-heist | media:illumineers-quest-palace-heist, set:q2-palace-heist (r2) | 同上 |
 | media:iq-great-hunny-rescue | media:illumineers-quest-hunny-rescue, set:q3-hunny-rescue (r2) | 同上 |
+| concept:vine-replica | concept:vine-made-glimmer (r3) | r2 の ID を正とする |
+| location:heart-of-the-vine | character:the-vine-maw (r3) | 最終ボスは中心部エンティティに統合 |
+| event:the-flood | concept:ink-flood (r1) | 出来事として扱う |
+| concept:story-star | concept:story-stars (r1) | 単数形 |
+| concept:triton-trident / concept:hexwell-crown | item:king-tritons-trident / item:hexwell-crown (r1) | PROTOCOL に item: 型はないため concept: に統一 |
+| concept:entangled-glimmer | concept:entangled-glimmers (r1) | 単数形 |
 | location:vine-chamber | character:chamber-guardian (r3) | ボスは部屋の番人として部屋エンティティに統合 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 

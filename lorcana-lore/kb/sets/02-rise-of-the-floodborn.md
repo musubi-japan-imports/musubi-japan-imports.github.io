@@ -9,19 +9,22 @@ sources:
   - https://wdwnt.com/2023/12/story-trailer-disney-lorcana-ink-flood-unleashed
   - https://www.takaratomy.co.jp/products/disneylorcana/story/rise-of-the-floodborn/
   - https://dengekionline.com/article/202504/38812
+  - https://disneylorcana.com/en/product/rise-of-the-floodborn/
+  - https://disneylorcana.com/en/news/2023/09/s2-announcement/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
-release: ja: 2025-03-22
+release: {en: "2023-11-17（ホビー店）/ 2023-12-01（一般）", ja: "2025-03-22"}
 coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Martin が施錠 lorebook を開け、インクの洪水から Floodborn が生まれる（ロア動画 2023-11）。Player's Guide で Illumineer が複数召喚されたことが判明 [secondary]。
 - 日本語版（タカラトミー）: 「フラッドボーンの渾沌」 発売 2025-03-22 [r4]。
+- 英語版 2023-11-17（ホビー店）/ 12-01（一般）。大イルミナの爆発と混合インクの洪水、floodborn の誕生、Triton の三叉槍の流出 [official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -36,6 +39,7 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

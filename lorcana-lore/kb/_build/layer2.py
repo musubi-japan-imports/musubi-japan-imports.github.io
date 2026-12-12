@@ -212,6 +212,7 @@ add("media:iq-palace-heist","r4-community-ja",R4C,["https://screenrant.com/disne
 add("media:ja-edition","r4-community-ja",R4G,["https://www.disney.co.jp/shopping/itemnews/20240911_01",TT+"news/other/20909/"],summary="2024-08-29 プレスリリースで発表（東京おもちゃショー2024）。公式サイト "+TT+"、公式 X @DisneyLOR_JP。日本語版はローテーションを英語版に追いつくまで実施しない [secondary]。セット別の和名・発売日は各 set エンティティ参照。")
 
 exec(open(os.path.join(os.path.dirname(__file__),'layer3.py')).read())
+exec(open(os.path.join(os.path.dirname(__file__),'layer4.py')).read())
 # ---------- r2 フレーバー割当 ----------
 for it in items:
     targets = set(it["ents"]) | {it["setid"]}
@@ -235,4 +236,4 @@ for e in E:
 # release を dict で出すための整形
 for e in E:
     r=e["extra"].get("release")
-    if isinstance(r,dict): e["extra"]["release"]=", ".join(f"{k}: {v}" for k,v in r.items())
+    if isinstance(r,dict): e["extra"]["release"]="{"+", ".join(f'{k}: "{v}"' for k,v in sorted(r.items()))+"}"

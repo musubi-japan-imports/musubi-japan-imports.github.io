@@ -16,11 +16,9 @@ sources:
 confidence: official
 release: 2026-09-01
 conflicts:
-  - "形式: 版元=日記形式の物語本 / Fandom wiki=graphic novel / GameSpot=art book"
-  - "プロモカード名: 小売「Pegasus – Searching High and Low」/ wiki「Pegasus - Searching Far and Wide」"
   - "語り手: 検索要約の一つは Shanzay 視点、wiki は Rayyan 視点。本文=Rayyan、余白注=Shanzay で両立と解釈可能（未確認）"
   - "陰謀・裏切りの具体内容は未収集"
-raw: [raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r3-media/media-catalog.md]
+raw: [raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-round2-conflict-resolution.md]
 updated: 2026-12-12
 ---
 
@@ -30,6 +28,7 @@ updated: 2026-12-12
 - 行方不明の師は Archazia [secondary: GameSpot]。日記の著者は過去の Illumineer Rayyan [secondary: wiki]。
 - 全冊にプロモカード付属。D23 2026 で先行販売、ほぼ完売との報道 [secondary]。
 - 「裏切り」の当事者は公開情報からは不明（公式説明は "a tragic betrayal" のみ）[r3]。
+- 付属プロモは "Pegasus - Searching High and Low"（Disney Lorcana Promo Cards #15）で決着。フレーバー（Rayyan）: "This Pegasus can carry almost anything on his back—even a terrified archivist."（「怯えた記録係」が物語中の人物を示唆 [community]）。形式は版元説明（日記・手書きメモ・挿絵などの ephemera）を採用 [r3, via search summary]。
 
 ## 時系列での登場
 - 2026-08 D23 2026 で先行販売 [secondary]
@@ -47,8 +46,7 @@ updated: 2026-12-12
 - [[event:d23-2026-lorcana-panel]]
 
 ## 矛盾・未解決
-- conflict: 形式: 版元=日記形式の物語本 / Fandom wiki=graphic novel / GameSpot=art book
-- conflict: プロモカード名: 小売「Pegasus – Searching High and Low」/ wiki「Pegasus - Searching Far and Wide」
 - conflict: 語り手: 検索要約の一つは Shanzay 視点、wiki は Rayyan 視点。本文=Rayyan、余白注=Shanzay で両立と解釈可能（未確認）
 - conflict: 陰謀・裏切りの具体内容は未収集
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: 解決: プロモ名は "Searching High and Low"（wiki の "Searching Far and Wide" は誤り）。形式は作中書物形式の物語本（graphic novel / art book は二次の言い換え）。

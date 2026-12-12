@@ -3,13 +3,13 @@ id: concept:vine-replica
 names: {en: "Vine replicas (\"Created by the Vine\")", ja: ""}
 type: concept
 first_appearance: set:13-attack-of-the-vine
-related: []
+related: [concept:entangled-glimmer, concept:illusion-glimmer]
 sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r3-media/20261212-great-hunny-rescue-card-text.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -21,11 +21,12 @@ updated: 2026-12-12
 - （未収集）
 
 ## 関連
-- なし
+- [[concept:entangled-glimmer]]
+- [[concept:illusion-glimmer]]
 
 ## 矛盾・未解決
 - なし
-- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Yzma / Isabela Madrigal / Sulley / 4*Town – Made by the Vine**（media:iq-great-hunny-rescue #7/12/13/22）

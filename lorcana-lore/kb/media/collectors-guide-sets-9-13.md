@@ -10,9 +10,8 @@ sources:
   - https://www.miniaturemarket.com/Lorcana-TCG-Official-Collector-s-Guide-Sets-9-13-New-Arrival/RVN13000011
 confidence: official
 conflicts:
-  - "収録セット: 公式/Asmodee は Fabled・Whispers in the Well・Winterspell・Attack of the Vine! を挙げ、Miniature Market は Attack of the Vine! の代わりに「Wilds Kingdom」（Wilds Unknown の誤記か）を挙げる。9–13 は 5 セットなので両方収録の可能性 [r3-media]"
-  - "収録 Illumineer's Quest が Great Hunny Rescue かは推定"
-raw: [raw/r3-media/20261212-collectors-guides.md, raw/r3-media/media-catalog.md]
+  - "発売日: 公式告知 2026-11-01 / wiki は 2027-02-01 に延期と記載"
+raw: [raw/r3-media/20261212-collectors-guides.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-round2-conflict-resolution.md]
 updated: 2026-12-12
 ---
 
@@ -31,6 +30,6 @@ updated: 2026-12-12
 - [[media:iq-great-hunny-rescue]]
 
 ## 矛盾・未解決
-- conflict: 収録セット: 公式/Asmodee は Fabled・Whispers in the Well・Winterspell・Attack of the Vine! を挙げ、Miniature Market は Attack of the Vine! の代わりに「Wilds Kingdom」（Wilds Unknown の誤記か）を挙げる。9–13 は 5 セットなので両方収録の可能性 [r3-media]
-- conflict: 収録 Illumineer's Quest が Great Hunny Rescue かは推定
+- conflict: 発売日: 公式告知 2026-11-01 / wiki は 2027-02-01 に延期と記載
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: 解決: 収録は Fabled / Whispers in the Well / Winterspell / Wilds Unknown / Attack of the Vine! ＋ Illumineer's Quest（「Wilds Kingdom」は誤記）。

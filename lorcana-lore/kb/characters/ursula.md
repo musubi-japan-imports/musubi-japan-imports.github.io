@@ -7,6 +7,8 @@ related: [set:04-ursulas-return, media:iq-deep-trouble, concept:entangled-glimme
 sources:
   - https://www.disneylorcana.com/en-US/product/deep-trouble
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://disneylorcana.com/en/news/2024/03/announcement-march-20-2024/
+  - https://disneylorcana.com/en/product/ursulas-return/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 motivation: {summary: "Lorcana の支配（そのために Hexwell Crown・Triton の三叉槍・最強のロアを求める）", source: "https://www.disneylorcana.com/en-US/product/deep-trouble ; https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json", confidence: "official"}
@@ -19,8 +21,9 @@ flavor:
   - {card: "Ursula's Stolen Trident", set: media:iq-deep-trouble, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Elsa – Storm Chaser", set: media:iq-deep-trouble, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Flotsam – Riffraff", set: set:03-into-the-inklands, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
-conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+conflicts:
+  - "Ursula が「大イルミナから解き放たれた」経緯（洪水との関係）は公式に記述なし"
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -28,6 +31,7 @@ updated: 2026-12-12
 - [official] Lorcana の支配を狙って台頭し、entangled glimmers の群れを率いる（Illumineer's Quest: Deep Trouble のボス）[official]。
 - 「計画のため」最強のロアを求め（set3）、Hexwell Crown と Triton の三叉槍を狙い、グリマーを絡め取る（set4）[official: r2]。
 - ヴィランを勧誘していた（Nessus は海の魔女の申し出を追い返した）。Anna 誘拐 [official: r2]。
+- 公式 [r1]: "A powerful Ursula glimmer, unleashed from the Great Illuminary, is at last ready to put plans into motion. How far will the sea witch go to gain power over all Lorcana?" 後の記事は「Ursula glimmer が Hexwell Crown を悪用した」と書く。
 
 ## 時系列での登場
 - （未収集）
@@ -43,8 +47,9 @@ updated: 2026-12-12
 - [[concept:rules-of-villainy]]
 
 ## 矛盾・未解決
-- なし
+- conflict: Ursula が「大イルミナから解き放たれた」経緯（洪水との関係）は公式に記述なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
