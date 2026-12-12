@@ -73,3 +73,14 @@
 - 停止時点の成果: kb は 151 エンティティ。英語版の発売日は Set1〜15 まで埋まった。Archazia、Vine の初出、Fabled、王冠の矛盾は決着した。R2 が新しい経路を開いた: Lorcast スナップショット（Set12〜14、Q3）と hexastix の PDF・ルールのミラー。
 - 要対応: R5 のブランチに、公式サイト全文 1.1MB（raw/r5-questions/data/disneylorcana-wp-en-20261212.txt）が push されている。公開リポジトリなので削除を推奨。ユーザーの判断待ち。
 - 未処理の指示: R5 の Q12〜（Council ほか）、R6 の人物、R1 の公式窓口と追加の問い、R3 の 9–13 発売日と短編、R4 の Set10/11 和名。
+
+### 2026-12-12 10:47 Wave 2 完了（全セッション待機）
+- kb は 173 エンティティ、map はノード 180・エッジ 1,162。網羅率 63%。official_story が done なのは 9 セット。日本語名が未確定なのは 85 件。
+- R6 の人物相関表（関係 41 件）をグラフに組み込み、ビューアで関係名と出典を表示できるようにした。
+- R5 は自分で全文ダンプを削除した。ただし Git 履歴には残っている（完全に消すかはユーザーの判断待ち）。
+- **教訓**: 問い駆動（R5）と公式窓口（R1）の組み合わせは効率が高い。並行 9 本だと約 30 分で利用上限に達する。
+
+**Wave 3 案（ユーザーの判断後に開始）**: 並行は 3〜4 本に絞る（保管・マップ＋調査 1〜2 本）。
+1. R1: 公式本文の P1 群 — official_story が partial の Set1・5・6・12・14・15・16、洪水を起こした Illumineer（公式ロア動画のキャプション）、Curator の世界創造を英語版で確認。
+2. R5: Winterspell の呪文の主、王冠の行方、Inkdark と Inkwell、Khan と Hades、Ursula を裏切った女性グリマー。
+3. 許可ホスト次第: takaratomy（和名 85 件）、web.archive.org（旧 /story 章）、mushureport（短編・Storylore 表）、reddit/goodreads（Quest of Wonders）。
