@@ -56,3 +56,12 @@ queries: ["R1 への確認依頼 6 項目（books / deep-trouble / palace-heist 
 | Great Hunny Rescue の発売日 | 2026-10-02（Lorcast dataset。公式ページには日付なし） | official via dataset |
 | Collector's Guide 9–13 の発売日 | **未決着**（現存の公式ページに記載がない） | — |
 | Collector's Guide 5–8 の発売日 | 2026-02-01 | 公式 books ページ |
+
+## 追補（統制指示: 9–13 発売日・書き下ろし短編 5 編の実在確認）
+- [secondary] Collector's Guide 9–13: 当初 2026-11-01（Ravensburger 2026-04 告知、Lorcana Player、GameSpot）。wiki は「2027-02-01 に延期」。公式の延期告知は見つからず、Miniature Market は依然「2026-11 予定」。2026-12-12 時点で発売の報告もない。→ **未決着のまま。延期説が有力（11-01 は経過済み）だが公式根拠なし。** [via search summary]
+  - 出典: https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_9-13 ; https://lorcanaplayer.com/product/official-collectors-guide-sets-9-13/ ; https://www.miniaturemarket.com/Lorcana-TCG-Official-Collector-s-Guide-Sets-9-13-Preorder/RVN13000011
+- [secondary] 書き下ろし短編: 3 タイトル（"Encountering Archazia"、"The Vanishing Act"、"The Mole and the Street Rat"）は Mushu Report wiki の Storylore 表にのみ出現（Archazia's Island 編 / Reign of Jafar 編に配置）。wiki 以外（公式・小売・レビュー）での言及は見つからず。→ **実在は wiki のみが根拠。community 寄りの secondary として扱う。** [via search summary]
+  - 出典: https://wiki.mushureport.com/wiki/Lorcana_Storylore
+  - 関連（wiki 要約）: Archazia's Island 編では Shanzay・Martin・Venturo が Archazia が宮殿に囚われていると知り、解放された Basil の glimmer の助けで砂時計に閉じ込められた Archazia を見つける。→ "The Mole and the Street Rat" の "mole" は Basil（ネズミ探偵）か。
+  - エンティティ: [[character:shanzay]] [[character:martin]] [[character:venturo]] [[character:basil]] [[character:archazia]]
+- "A Fantastic Discovery" / "Adventures on the Horizon" の検索は利用上限で未実施 → 次回。
