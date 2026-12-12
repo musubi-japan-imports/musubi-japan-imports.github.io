@@ -779,6 +779,20 @@
    ]
   },
   {
+   "id": "concept:story-star-cage",
+   "label": "Story Star Cage",
+   "type": "concept",
+   "names": {
+    "en": "Story Star Cage"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-great-hunny-rescue",
+   "path": "kb/concepts/story-star-cage.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
+   ]
+  },
+  {
    "id": "concept:story-star",
    "label": "Story Star / ストーリー・スター",
    "type": "concept",
@@ -790,7 +804,8 @@
    "first_appearance": "set:01-the-first-chapter",
    "path": "kb/concepts/story-star.md",
    "sources": [
-    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
    ]
   },
   {
@@ -848,6 +863,7 @@
    "first_appearance": "set:13-attack-of-the-vine",
    "path": "kb/concepts/vineling.md",
    "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
@@ -934,7 +950,8 @@
     "https://www.gamesradar.com/tabletop-gaming/everything-you-need-to-know-about-disney-lorcana-winterspell/",
     "https://thecardtable.gg/lore/",
     "https://tvtropes.org/pmwiki/pmwiki.php/TabletopGame/DisneyLorcana",
-    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
    ]
   },
   {
@@ -1033,6 +1050,20 @@
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
+   ]
+  },
+  {
+   "id": "location:heart-of-the-vine",
+   "label": "Heart of the Vine",
+   "type": "location",
+   "names": {
+    "en": "Heart of the Vine"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-great-hunny-rescue",
+   "path": "kb/locations/heart-of-the-vine.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
    ]
   },
   {
@@ -1201,6 +1232,76 @@
    ]
   },
   {
+   "id": "location:vine-chamber",
+   "label": "Chamber (inside the Vine)",
+   "type": "location",
+   "names": {
+    "en": "Chamber (inside the Vine)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-great-hunny-rescue",
+   "path": "kb/locations/vine-chamber.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
+   ]
+  },
+  {
+   "id": "location:vine-darkness",
+   "label": "Darkness (inside the Vine)",
+   "type": "location",
+   "names": {
+    "en": "Darkness (inside the Vine)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-great-hunny-rescue",
+   "path": "kb/locations/vine-darkness.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
+   ]
+  },
+  {
+   "id": "location:vine-entrance",
+   "label": "Vine Entrance",
+   "type": "location",
+   "names": {
+    "en": "Vine Entrance"
+   },
+   "confidence": "official",
+   "first_appearance": "set:13-attack-of-the-vine",
+   "path": "kb/locations/vine-entrance.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
+   ]
+  },
+  {
+   "id": "location:vine-garden",
+   "label": "Garden (inside the Vine)",
+   "type": "location",
+   "names": {
+    "en": "Garden (inside the Vine)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-great-hunny-rescue",
+   "path": "kb/locations/vine-garden.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
+   ]
+  },
+  {
+   "id": "location:vine-staircase",
+   "label": "Staircase (inside the Vine)",
+   "type": "location",
+   "names": {
+    "en": "Staircase (inside the Vine)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-great-hunny-rescue",
+   "path": "kb/locations/vine-staircase.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
+   ]
+  },
+  {
    "id": "media:collectors-guide-sets-1-4",
    "label": "Disney Lorcana TCG – Official Collector's Guide: Sets 1–4",
    "type": "media",
@@ -1342,7 +1443,8 @@
     "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue",
     "https://mightymeeple.com/products/mickey-mouse-rescued-from-the-entrance-1-37-illumineers-quest-the-great-hunny-rescue",
     "https://mightymeeple.com/products/sulley-rescued-from-the-garden-4-37-illumineers-quest-the-great-hunny-rescue",
-    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
    ]
   },
   {
@@ -3367,11 +3469,57 @@
    "confidence": "official"
   },
   {
+   "from": "concept:story-star-cage",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:story-star-cage",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:story-star-cage",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:story-star-cage",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/concepts/story-star-cage.md"
+  },
+  {
+   "from": "concept:story-star-cage",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/concepts/story-star-cage.md"
+  },
+  {
    "from": "concept:story-star",
    "to": "set:01-the-first-chapter",
    "relation": "first_appearance",
    "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
    "confidence": "official"
+  },
+  {
+   "from": "concept:story-star",
+   "to": "concept:story-star-cage",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:story-star",
+   "to": "concept:story-star-cage",
+   "relation": "mentions",
+   "source": "kb/concepts/story-star.md"
   },
   {
    "from": "concept:thought-scrolls",
@@ -3398,7 +3546,7 @@
    "from": "concept:vineling",
    "to": "set:13-attack-of-the-vine",
    "relation": "first_appearance",
-   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
    "confidence": "official"
   },
   {
@@ -3572,6 +3720,55 @@
   },
   {
    "from": "faction:the-vine",
+   "to": "location:vine-entrance",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:vine-darkness",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:vine-garden",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:vine-staircase",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:vine-chamber",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:heart-of-the-vine",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "concept:story-star-cage",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
    "to": "set:13-attack-of-the-vine",
    "relation": "mentions",
    "source": "kb/factions/the-vine.md"
@@ -3627,6 +3824,48 @@
   {
    "from": "faction:the-vine",
    "to": "set:12-wilds-unknown",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:vine-entrance",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:vine-darkness",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:vine-garden",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:vine-staircase",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:vine-chamber",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "location:heart-of-the-vine",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "concept:story-star-cage",
    "relation": "mentions",
    "source": "kb/factions/the-vine.md"
   },
@@ -3801,6 +4040,39 @@
    "relation": "first_appearance",
    "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
    "confidence": "official"
+  },
+  {
+   "from": "location:heart-of-the-vine",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:heart-of-the-vine",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:heart-of-the-vine",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:heart-of-the-vine",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/locations/heart-of-the-vine.md"
+  },
+  {
+   "from": "location:heart-of-the-vine",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/locations/heart-of-the-vine.md"
   },
   {
    "from": "location:hyperia-city",
@@ -3982,6 +4254,171 @@
    "relation": "first_appearance",
    "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
    "confidence": "official"
+  },
+  {
+   "from": "location:vine-chamber",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-chamber",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-chamber",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-chamber",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/locations/vine-chamber.md"
+  },
+  {
+   "from": "location:vine-chamber",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/locations/vine-chamber.md"
+  },
+  {
+   "from": "location:vine-darkness",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-darkness",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-darkness",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-darkness",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/locations/vine-darkness.md"
+  },
+  {
+   "from": "location:vine-darkness",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/locations/vine-darkness.md"
+  },
+  {
+   "from": "location:vine-entrance",
+   "to": "set:13-attack-of-the-vine",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-entrance",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-entrance",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-entrance",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/locations/vine-entrance.md"
+  },
+  {
+   "from": "location:vine-entrance",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/locations/vine-entrance.md"
+  },
+  {
+   "from": "location:vine-garden",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-garden",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-garden",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-garden",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/locations/vine-garden.md"
+  },
+  {
+   "from": "location:vine-garden",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/locations/vine-garden.md"
+  },
+  {
+   "from": "location:vine-staircase",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-staircase",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-staircase",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:vine-staircase",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/locations/vine-staircase.md"
+  },
+  {
+   "from": "location:vine-staircase",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/locations/vine-staircase.md"
   },
   {
    "from": "media:collectors-guide-sets-1-4",
@@ -4368,6 +4805,55 @@
   },
   {
    "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-entrance",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-darkness",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-garden",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-staircase",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-chamber",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:heart-of-the-vine",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:story-star-cage",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
    "to": "set:13-attack-of-the-vine",
    "relation": "mentions",
    "source": "kb/media/iq-great-hunny-rescue.md"
@@ -4417,6 +4903,48 @@
   {
    "from": "media:iq-great-hunny-rescue",
    "to": "concept:story-star",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-entrance",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-darkness",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-garden",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-staircase",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:vine-chamber",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "location:heart-of-the-vine",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:story-star-cage",
    "relation": "mentions",
    "source": "kb/media/iq-great-hunny-rescue.md"
   },
@@ -5408,5 +5936,5 @@
    "source": "kb/sets/14-hyperia-city.md"
   }
  ],
- "generated_from": "0f670e8 2026-12-12"
+ "generated_from": "24fd652 2026-12-12"
 }

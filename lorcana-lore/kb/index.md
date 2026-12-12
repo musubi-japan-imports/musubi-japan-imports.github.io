@@ -17,7 +17,7 @@
 | raw ブランチ | 取り込んだコミット | 取り込み日 | 備考 |
 |---|---|---|---|
 | claude/lorcana-raw-r3-media | 00d2fff | 2026-12-12 | 全記述が検索要約経由（本文未確認） |
-| claude/lorcana-raw-r2-card-flavor | 3d5fcdb（e840e83 → 追加 push） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
+| claude/lorcana-raw-r2-card-flavor | fd053cb（e840e83 → 3d5fcdb → fd053cb） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
 | claude/lorcana-raw-r4-community-ja | 692c838 | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
 | claude/lorcana-raw-r1-official-story | — | — | 未着 |
 
@@ -33,7 +33,7 @@
 | media:iq-great-hunny-rescue | media:illumineers-quest-hunny-rescue, set:q3-hunny-rescue (r2) | 同上 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（115 件）
+## エンティティ一覧（122 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -97,6 +97,7 @@
 | [`location:edge-of-lorcana`](locations/edge-of-lorcana.md) | Edge of Lorcana | — | official |
 | [`location:great-illuminary`](locations/great-illuminary.md) | Great Illuminary | 大イルミナ | official |
 | [`location:hall-of-lorcana`](locations/hall-of-lorcana.md) | Hall of Lorcana | — | official |
+| [`location:heart-of-the-vine`](locations/heart-of-the-vine.md) | Heart of the Vine | — | official |
 | [`location:hyperia-city`](locations/hyperia-city.md) | Hyperia City | ハイペリアシティ | official |
 | [`location:inklands`](locations/inklands.md) | Inklands | インクランド | official |
 | [`location:inkwell-caverns`](locations/inkwell-caverns.md) | Inkwell Caverns | — | official |
@@ -108,6 +109,11 @@
 | [`location:port-authority`](locations/port-authority.md) | Port Authority (Center Hub) | — | official |
 | [`location:remote-inklands`](locations/remote-inklands.md) | Remote Inklands (desert ruins) | — | official |
 | [`location:ring-of-stones`](locations/ring-of-stones.md) | Ring of Stones | — | official |
+| [`location:vine-chamber`](locations/vine-chamber.md) | Chamber (inside the Vine) | — | official |
+| [`location:vine-darkness`](locations/vine-darkness.md) | Darkness (inside the Vine) | — | official |
+| [`location:vine-entrance`](locations/vine-entrance.md) | Vine Entrance | — | official |
+| [`location:vine-garden`](locations/vine-garden.md) | Garden (inside the Vine) | — | official |
+| [`location:vine-staircase`](locations/vine-staircase.md) | Staircase (inside the Vine) | — | official |
 
 ### 概念 (concepts)
 | ID | English | 日本語 | 信頼度 |
@@ -132,6 +138,7 @@
 | [`concept:prophecy`](concepts/prophecy.md) | Madrigal prophecy | — | official |
 | [`concept:sorcerers-spellbook`](concepts/sorcerers-spellbook.md) | The Sorcerer's Spellbook | — | official |
 | [`concept:story-star`](concepts/story-star.md) | Story Star | ストーリー・スター | official |
+| [`concept:story-star-cage`](concepts/story-star-cage.md) | Story Star Cage | — | official |
 | [`concept:thought-scrolls`](concepts/thought-scrolls.md) | Thought scrolls | — | official |
 | [`concept:triton-trident`](concepts/triton-trident.md) | Triton's trident | — | official |
 | [`concept:vine-replica`](concepts/vine-replica.md) | Vine replicas ("Created by the Vine") | — | official |

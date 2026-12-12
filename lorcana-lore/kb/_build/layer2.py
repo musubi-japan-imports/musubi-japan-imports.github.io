@@ -54,7 +54,9 @@ items = []
 for f in sorted(glob.glob(os.path.join(RAWROOT, "r2-card-flavor", "20261212-*.md"))):
     if "recurring" in f: continue
     txt = open(f).read()
-    m = re.search(r"（\[\[(set:[^\]]+)\]\]）", txt); setid = canon(m.group(1))
+    m = re.search(r"（\[\[(set:[^\]]+)\]\]）", txt)
+    if not m or "## 物語的に重要なフレーバーテキスト" not in txt: continue
+    setid = canon(m.group(1))
     ms = re.search(r"^source(?:_en)?: (\S+)", txt, re.M); fsrc = ms.group(1) if ms else GH
     sec = txt.split("## 物語的に重要なフレーバーテキスト", 1)[1].split("\n## ", 1)[0]
     for blk in re.split(r"\n(?=- \*\*\[)", sec):

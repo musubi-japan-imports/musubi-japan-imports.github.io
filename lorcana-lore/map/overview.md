@@ -1,8 +1,8 @@
 # ロルカナ・ストーリー全体図
 
-_自動生成: `map/build.py` / kb スナップショット 0f670e8 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット 24fd652 2026-12-12_
 
-ノード 115・エッジ 546。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
+ノード 122・エッジ 611。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 
 ## 1. ストーリー年表
 
@@ -56,7 +56,7 @@ timeline
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 9 / 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター / set:10 / concept:whisper, character:hana, media:hanas-herborium / r2 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 10 / ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） / set:11 / faction:the-vine, character:shanzay, character:elsa / r2, r4 / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 11 / Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡 / set:12 / faction:the-vine, character:amazu / r2 / official
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 12 / Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Piglet 救出で Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） / set:13 / iq-great-hunny-rescue / faction:the-vine, concept:vine-replica / r2, r3 / official / secondary
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 12 / Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Illumineers が Vine 内部（入口・暗闇・庭・階段・部屋）を進み、Heart of the Vine で最終ボス The Vine Maw を倒して Piglet 救出、Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） / set:13 / iq-great-hunny-rescue / faction:the-vine, concept:vine-replica / r2, r3 / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 13 / Hyperia City（水路のある都市）。新しい Illumineer の一団が Port Authority に到着、Cordelia。Merlin が鍛造し Shere Khan の Khan Industries が流通させるインクドロップ。ジオードの出所が謎 / set:14 / location:hyperia-city, concept:ink-drops, character:cordelia / r2, r3, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ ? / Shanzay が古い lorebook（Rayyan の日記）を見つけ余白に注を書く（現在時点、時期不明） / — / character:shanzay, media:quest-of-wonders / r3 / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2023-08 / media:video-teaser-2023 / media:video-story-trailer-launch / 物語ティーザー / 発売ストーリートレーラー / set:01 / wdwnt / official
@@ -78,10 +78,10 @@ timeline
 
 ```mermaid
 graph LR
+    faction_the_vine[["The Vine"]]
     character_martin(["Martin / マーティン"])
     character_archazia(["Archazia / アーケイジア"])
     location_great_illuminary[/"Great Illuminary / 大イルミナ"/]
-    faction_the_vine[["The Vine"]]
     concept_hexwell_crown{{"Hexwell Crown"}}
     concept_illumineer{{"Illumineer / イルミニア"}}
     character_the_curator(["The Curator / キュレーター"])
@@ -96,18 +96,18 @@ graph LR
     character_venturo(["Venturo / ヴェンチュロ"])
     concept_entangled_glimmer{{"Entangled glimmers"}}
     concept_inkcaster{{"Inkcaster / インクキャスター"}}
+    concept_story_star_cage{{"Story Star Cage"}}
+    concept_story_star{{"Story Star / ストーリー・スター"}}
     location_archazias_island[/"Archazia's Island"/]
     character_piglet(["Piglet / ピグレット"])
     character_merlin(["Merlin"])
     concept_lore{{"Lore / ロア"}}
-    concept_story_star{{"Story Star / ストーリー・スター"}}
-    character_pegasus(["Pegasus"])
-    character_peter_pan(["Peter Pan / ピーター・パン"])
-    character_cordelia(["Cordelia"])
-    concept_coil{{"Coils"}}
-    location_merlins_shop_and_smithy[/"Merlin's Shop and Smithy (Magical Market)"/]
-    character_winnie_the_pooh(["Winnie the Pooh / くまのプーさん"])
-    concept_glimmer{{"Glimmer / グリマー"}}
+    location_heart_of_the_vine[/"Heart of the Vine"/]
+    location_vine_chamber[/"Chamber (inside the Vine)"/]
+    location_vine_darkness[/"Darkness (inside the Vine)"/]
+    location_vine_entrance[/"Vine Entrance"/]
+    location_vine_garden[/"Garden (inside the Vine)"/]
+    location_vine_staircase[/"Staircase (inside the Vine)"/]
     character_archazia -->|related| location_archazias_island
     character_archazia -->|related| character_rayyan
     character_archazia -->|related| concept_hexwell_crown
@@ -119,39 +119,25 @@ graph LR
     character_martin -->|related| concept_lorebook
     character_martin -->|related| concept_floodborn
     character_martin -->|related| location_great_illuminary
-    character_martin -->|related| concept_coil
     character_martin -->|related| character_venturo
     character_martin -->|mentions| concept_lorebook
     character_martin -->|mentions| concept_floodborn
     character_martin -->|mentions| location_great_illuminary
-    character_martin -->|mentions| concept_coil
     character_martin -->|mentions| character_venturo
     character_merlin -->|related| concept_ink_drops
-    character_merlin -->|related| location_merlins_shop_and_smithy
     character_merlin -->|mentions| concept_ink_drops
-    character_merlin -->|mentions| location_merlins_shop_and_smithy
-    character_pegasus -->|related| character_rayyan
-    character_pegasus -->|mentions| character_rayyan
-    character_peter_pan -->|related| character_rayyan
-    character_peter_pan -->|mentions| character_rayyan
     character_piglet -->|related| faction_the_vine
     character_piglet -->|mentions| faction_the_vine
     character_rayyan -->|related| character_archazia
-    character_rayyan -->|related| character_peter_pan
-    character_rayyan -->|related| character_pegasus
     character_rayyan -->|mentions| character_archazia
-    character_rayyan -->|mentions| character_peter_pan
-    character_rayyan -->|mentions| character_pegasus
     character_shanzay -->|related| character_rayyan
     character_shanzay -->|related| character_martin
     character_shanzay -->|related| character_venturo
     character_shanzay -->|related| character_archazia
-    character_shanzay -->|related| concept_coil
     character_shanzay -->|mentions| character_rayyan
     character_shanzay -->|mentions| character_martin
     character_shanzay -->|mentions| character_venturo
     character_shanzay -->|mentions| character_archazia
-    character_shanzay -->|mentions| concept_coil
     character_the_curator -->|related| location_great_illuminary
     character_the_curator -->|related| concept_illumineer
     character_the_curator -->|related| concept_lore
@@ -166,24 +152,16 @@ graph LR
     character_ursula -->|mentions| concept_hexwell_crown
     character_venturo -->|related| character_martin
     character_venturo -->|related| character_merlin
-    character_venturo -->|related| concept_coil
     character_venturo -->|related| concept_lorebook
     character_venturo -->|mentions| character_martin
     character_venturo -->|mentions| character_merlin
-    character_venturo -->|mentions| concept_coil
     character_venturo -->|mentions| concept_lorebook
-    character_winnie_the_pooh -->|related| character_piglet
-    character_winnie_the_pooh -->|mentions| character_piglet
     concept_entangled_glimmer -->|related| character_ursula
-    concept_entangled_glimmer -->|related| concept_glimmer
     concept_entangled_glimmer -->|mentions| character_ursula
-    concept_entangled_glimmer -->|mentions| concept_glimmer
     concept_floodborn -->|related| character_martin
     concept_floodborn -->|related| concept_lorebook
     concept_floodborn -->|mentions| character_martin
     concept_floodborn -->|mentions| concept_lorebook
-    concept_glimmer -->|related| concept_entangled_glimmer
-    concept_glimmer -->|mentions| concept_entangled_glimmer
     concept_hexwell_crown -->|related| character_jafar
     concept_hexwell_crown -->|related| character_ursula
     concept_hexwell_crown -->|related| character_archazia
@@ -196,26 +174,20 @@ graph LR
     concept_illumineer -->|related| character_martin
     concept_illumineer -->|related| character_shanzay
     concept_illumineer -->|related| concept_story_star
-    concept_illumineer -->|related| character_cordelia
     concept_illumineer -->|mentions| character_the_curator
     concept_illumineer -->|mentions| location_great_illuminary
     concept_illumineer -->|mentions| character_venturo
     concept_illumineer -->|mentions| character_martin
     concept_illumineer -->|mentions| character_shanzay
     concept_illumineer -->|mentions| concept_story_star
-    concept_illumineer -->|mentions| character_cordelia
     concept_ink_drops -->|related| character_merlin
-    concept_ink_drops -->|related| location_merlins_shop_and_smithy
     concept_ink_drops -->|related| concept_inkcaster
     concept_ink_drops -->|mentions| character_merlin
-    concept_ink_drops -->|mentions| location_merlins_shop_and_smithy
     concept_ink_drops -->|mentions| concept_inkcaster
     concept_inkcaster -->|related| concept_story_star
     concept_inkcaster -->|related| concept_lorebook
-    concept_inkcaster -->|related| character_cordelia
     concept_inkcaster -->|mentions| concept_story_star
     concept_inkcaster -->|mentions| concept_lorebook
-    concept_inkcaster -->|mentions| character_cordelia
     concept_lore -->|related| concept_illumineer
     concept_lore -->|related| character_the_curator
     concept_lore -->|mentions| concept_illumineer
@@ -224,10 +196,38 @@ graph LR
     concept_lorebook -->|related| concept_floodborn
     concept_lorebook -->|mentions| character_martin
     concept_lorebook -->|mentions| concept_floodborn
+    concept_story_star_cage -->|related| faction_the_vine
+    concept_story_star_cage -->|mentions| faction_the_vine
+    concept_story_star -->|related| concept_story_star_cage
+    concept_story_star -->|mentions| concept_story_star_cage
     faction_the_vine -->|related| character_piglet
+    faction_the_vine -->|related| location_vine_entrance
+    faction_the_vine -->|related| location_vine_darkness
+    faction_the_vine -->|related| location_vine_garden
+    faction_the_vine -->|related| location_vine_staircase
+    faction_the_vine -->|related| location_vine_chamber
+    faction_the_vine -->|related| location_heart_of_the_vine
+    faction_the_vine -->|related| concept_story_star_cage
     faction_the_vine -->|mentions| character_piglet
+    faction_the_vine -->|mentions| location_vine_entrance
+    faction_the_vine -->|mentions| location_vine_darkness
+    faction_the_vine -->|mentions| location_vine_garden
+    faction_the_vine -->|mentions| location_vine_staircase
+    faction_the_vine -->|mentions| location_vine_chamber
+    faction_the_vine -->|mentions| location_heart_of_the_vine
+    faction_the_vine -->|mentions| concept_story_star_cage
     location_archazias_island -->|related| character_archazia
     location_archazias_island -->|mentions| character_archazia
+    location_great_illuminary -->|related| character_the_curator
+    location_great_illuminary -->|related| character_martin
+    location_great_illuminary -->|related| concept_lorebook
+    location_great_illuminary -->|mentions| character_the_curator
+    location_great_illuminary -->|mentions| character_martin
+    location_great_illuminary -->|mentions| concept_lorebook
+    location_heart_of_the_vine -->|related| faction_the_vine
+    location_heart_of_the_vine -->|mentions| faction_the_vine
+    location_hyperia_city -->|related| concept_ink_drops
+    location_hyperia_city -->|mentions| concept_ink_drops
 ```
 
 形: (キャラ) /場所/ {{概念}} [[勢力]]。点線 = community 出典のみ。

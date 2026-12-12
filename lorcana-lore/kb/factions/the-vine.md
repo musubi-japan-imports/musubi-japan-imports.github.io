@@ -3,7 +3,7 @@ id: faction:the-vine
 names: {en: "The Vine", ja: ""}
 type: faction
 first_appearance: set:11-winterspell
-related: [set:13-attack-of-the-vine, media:iq-great-hunny-rescue, character:piglet, concept:vine-replica, concept:vineling, concept:mixed-ink, character:hana, character:hades, set:11-winterspell, set:12-wilds-unknown]
+related: [set:13-attack-of-the-vine, media:iq-great-hunny-rescue, character:piglet, concept:vine-replica, concept:vineling, concept:mixed-ink, character:hana, character:hades, set:11-winterspell, set:12-wilds-unknown, location:vine-entrance, location:vine-darkness, location:vine-garden, location:vine-staircase, location:vine-chamber, location:heart-of-the-vine, concept:story-star-cage]
 sources:
   - https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/
   - https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue
@@ -13,10 +13,11 @@ sources:
   - https://thecardtable.gg/lore/
   - https://tvtropes.org/pmwiki/pmwiki.php/TabletopGame/DisneyLorcana
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+  - https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json
 confidence: secondary
 conflicts:
   - "初出: r4 の二次情報は Whispers in the Well（Set10）で露見とするが、r2 のカード言及は Set11 から（Set10 カードには vine 語なし）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
@@ -25,6 +26,7 @@ updated: 2026-12-12
 - カード上の出現は Winterspell から（vine 言及: set11:8, set12:15, set13:45）[official: r2]。ミックスインクに満ちた巨大な蔓。凍結呪文が裏目に出る（set11）→ ロルカナを覆う（set12）→ 洪水のインクを吸い、ロルカナのインクを吸い尽くす脅威（Hana）、グリマーの複製・vineling を生み、城やストーンサークルを奪う（set13）[official: r2]。
 - [secondary: r4] Whispers in the Well で侵略的なインクウェル植物として露見。Winterspell で Elsa が凍らせようとして魔法が衝突、終わらない吹雪が起きたが Vine は霜の下で繁茂。The Card Table は Set10–13 を "Arc III: Whispers and the Vine" とまとめる。
 - Great Hunny Rescue のカード: Vine はミックスインクを糧にし、種がさらなるミックスインクを求めて根を伸ばす。囁くような笑い声＝意志の示唆 [official: r2]。
+- Vine の内部は部屋に分かれ、入口・暗闇・庭・階段・部屋・中心（Heart of the Vine）がある。Vine 側キャラは Vineling に分類（"Made by the Vine" の複製も Vineling）[official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -40,6 +42,13 @@ updated: 2026-12-12
 - [[character:hades]]
 - [[set:11-winterspell]]
 - [[set:12-wilds-unknown]]
+- [[location:vine-entrance]]
+- [[location:vine-darkness]]
+- [[location:vine-garden]]
+- [[location:vine-staircase]]
+- [[location:vine-chamber]]
+- [[location:heart-of-the-vine]]
+- [[concept:story-star-cage]]
 
 ## 矛盾・未解決
 - conflict: 初出: r4 の二次情報は Whispers in the Well（Set10）で露見とするが、r2 のカード言及は Set11 から（Set10 カードには vine 語なし）
