@@ -1,0 +1,512 @@
+#!/usr/bin/env python3
+"""kb/ から map/ を生成する（マップセッション用）。
+
+使い方:  python3 lorcana-lore/map/build.py
+生成物:  map/graph.json, map/coverage.md, map/overview.md, map/gaps.md
+
+- kb/<type>/<slug>.md の frontmatter（PROTOCOL.md の kb 形式）を読む。
+- 本文中の [[type:slug]] 参照と [official]/[secondary]/[community] タグも拾う。
+- kb に無い事実は足さない。ここで作るのは「構造」と「穴の一覧」だけ。
+- map/gaps-notes.md（手書きの考察・優先度づけ）があれば gaps.md の先頭に差し込む。
+
+網羅率の判定に使う任意フィールド（保管セッションが書けば精度が上がる）:
+  set ファイル:  coverage: {official_story: full|partial|none, flavor_text: ..., media: ..., ja_names: ..., motivations: ...}
+  character:     motivation: "..."   flavor: ["..."]   （または本文に「動機」「フレーバー」見出し）
+  共通:          set / sets / appears_in: [set:...]   conflicts: [...]
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+try:
+    import yaml  # type: ignore
+except ImportError:  # pragma: no cover
+    yaml = None
+
+ROOT = Path(__file__).resolve().parent.parent
+KB = ROOT / "kb"
+MAP = ROOT / "map"
+
+LINK_RE = re.compile(r"\[\[([a-z]+):([A-Za-z0-9_\-]+)\]\]")
+ID_RE = re.compile(r"^(set|character|location|concept|faction|media|event):[A-Za-z0-9_\-]+$")
+CONF_RE = re.compile(r"\[(official|secondary|community)\]")
+URL_RE = re.compile(r"https?://[^\s)\]>\"']+")
+CONF_RANK = {"official": 3, "secondary": 2, "community": 1, None: 0}
+TYPES = ["set", "character", "location", "concept", "faction", "media", "event"]
+COV_KEYS = [
+    ("official_story", "公式ストーリー"),
+    ("flavor_text", "フレーバーテキスト"),
+    ("media", "関連メディア"),
+    ("ja_names", "日本語名称"),
+    ("motivations", "キャラ動機"),
+]
+
+
+# ---------------------------------------------------------------- parsing
+def split_frontmatter(text: str):
+    m = re.match(r"^---[ \t]*\n(.*?)\n---[ \t]*(?:\n|$)(.*)$", text, re.S)
+    if not m:
+        return {}, text
+    return parse_yaml(m.group(1)), m.group(2)
+
+
+def parse_yaml(head: str) -> dict:
+    if yaml is not None:
+        try:
+            data = yaml.safe_load(head)
+            if isinstance(data, dict):
+                return data
+        except Exception:
+            pass
+    # 最小限のフォールバック: key: value / [a, b] / {k: v}
+    out = {}
+    for line in head.splitlines():
+        m = re.match(r"^([A-Za-z_]+):\s*(.*)$", line)
+        if not m:
+            continue
+        k, v = m.group(1), m.group(2).strip()
+        if v.startswith("[") and v.endswith("]"):
+            out[k] = [x.strip().strip("'\"") for x in v[1:-1].split(",") if x.strip()]
+        elif v.startswith("{") and v.endswith("}"):
+            d = {}
+            for kv in v[1:-1].split(","):
+                if ":" in kv:
+                    a, b = kv.split(":", 1)
+                    d[a.strip()] = b.strip().strip("'\"")
+            out[k] = d
+        else:
+            out[k] = v.strip("'\"")
+    return out
+
+
+def as_list(v):
+    if v is None:
+        return []
+    if isinstance(v, (list, tuple)):
+        return [x for x in v if x is not None]
+    return [v]
+
+
+def sections(body: str) -> dict:
+    """## 見出し → 本文"""
+    out, cur, buf = {}, "_", []
+    for line in body.splitlines():
+        m = re.match(r"^##\s+(.+?)\s*$", line)
+        if m:
+            out[cur] = "\n".join(buf).strip()
+            cur, buf = m.group(1), []
+        else:
+            buf.append(line)
+    out[cur] = "\n".join(buf).strip()
+    return out
+
+
+def meaningful(text: str) -> bool:
+    t = re.sub(r"[\s\-・…（）()]|なし|未調査|TBD|不明", "", text or "")
+    return len(t) >= 4
+
+
+def load_kb():
+    ents = {}
+    for p in sorted(KB.rglob("*.md")):
+        if p.name in ("timeline.md", "sources.md") and p.parent == KB:
+            continue
+        text = p.read_text(encoding="utf-8")
+        fm, body = split_frontmatter(text)
+        eid = str(fm.get("id") or "").strip()
+        if not ID_RE.match(eid):
+            # ディレクトリ名から推測（kb/characters/foo.md -> character:foo）
+            t = p.parent.name.rstrip("s")
+            eid = f"{t}:{p.stem}"
+            fm.setdefault("_id_guessed", True)
+        fm["_path"] = str(p.relative_to(ROOT))
+        fm["_body"] = body
+        fm["_sections"] = sections(body)
+        ents[eid] = fm
+    return ents
+
+
+def first_url(text: str):
+    m = URL_RE.search(text or "")
+    return m.group(0) if m else None
+
+
+def label_of(eid, fm):
+    names = fm.get("names") if fm else None
+    if isinstance(names, dict):
+        en, ja = names.get("en"), names.get("ja")
+        if en and ja:
+            return f"{en} / {ja}"
+        if en or ja:
+            return str(en or ja)
+    return eid.split(":", 1)[1].replace("-", " ")
+
+
+# ---------------------------------------------------------------- graph
+def build_graph(ents):
+    nodes, edges, seen = {}, [], set()
+
+    def add_node(eid, fm=None, stub=False):
+        if eid in nodes:
+            return
+        t = eid.split(":", 1)[0]
+        n = {"id": eid, "label": label_of(eid, fm), "type": t}
+        if fm:
+            names = fm.get("names") if isinstance(fm.get("names"), dict) else {}
+            n.update({
+                "names": {k: str(v) for k, v in names.items() if v},
+                "confidence": fm.get("confidence"),
+                "first_appearance": fm.get("first_appearance"),
+                "path": fm.get("_path"),
+                "sources": [str(s) for s in as_list(fm.get("sources"))],
+            })
+            m = re.match(r"^(\d+)", eid.split(":", 1)[1])
+            if t == "set" and m:
+                n["order"] = int(m.group(1))
+        if stub:
+            n["stub"] = True  # 参照されているが kb にファイルが無い
+        nodes[eid] = n
+
+    def add_edge(a, b, rel, src, conf=None):
+        if a == b or not ID_RE.match(str(b)):
+            return
+        key = (a, b, rel)
+        if key in seen:
+            return
+        seen.add(key)
+        if b not in nodes and b not in ents:
+            add_node(b, stub=True)
+        e = {"from": a, "to": b, "relation": rel, "source": src}
+        if conf:
+            e["confidence"] = conf
+        edges.append(e)
+
+    for eid, fm in ents.items():
+        add_node(eid, fm)
+    for eid, fm in ents.items():
+        fsrc = (as_list(fm.get("sources")) or [fm["_path"]])[0]
+        conf = fm.get("confidence")
+        if fm.get("first_appearance"):
+            add_edge(eid, str(fm["first_appearance"]), "first_appearance", str(fsrc), conf)
+        for k in ("set", "sets", "appears_in"):
+            for s in as_list(fm.get(k)):
+                add_edge(eid, str(s), "appears_in", str(fsrc), conf)
+        for r in as_list(fm.get("related")):
+            if isinstance(r, dict):  # {id:..., relation:..., source:...}
+                add_edge(eid, str(r.get("id")), str(r.get("relation") or "related"),
+                         str(r.get("source") or fsrc), r.get("confidence") or conf)
+            else:
+                add_edge(eid, str(r), "related", str(fsrc), conf)
+        # 本文の [[type:slug]] — その行の URL と信頼度を出典として使う
+        for line in fm["_body"].splitlines():
+            for m in LINK_RE.finditer(line):
+                tgt = f"{m.group(1)}:{m.group(2)}"
+                cm = CONF_RE.search(line)
+                add_edge(eid, tgt, "mentions", first_url(line) or fm["_path"],
+                         cm.group(1) if cm else None)
+    return {"nodes": list(nodes.values()), "edges": edges}
+
+
+# ---------------------------------------------------------------- coverage
+def set_members(ents, graph):
+    sets = sorted([n for n in graph["nodes"] if n["type"] == "set"],
+                  key=lambda n: (n.get("order", 999), n["id"]))
+    members = defaultdict(set)
+    for e in graph["edges"]:
+        if e["to"].startswith("set:"):
+            members[e["to"]].add(e["from"])
+        if e["from"].startswith("set:"):
+            members[e["from"]].add(e["to"])
+    return sets, members
+
+
+def has_kw(fm, *kws):
+    secs = fm.get("_sections", {})
+    return any(any(k in h for k in kws) and meaningful(v) for h, v in secs.items())
+
+
+def coverage(ents, graph):
+    sets, members = set_members(ents, graph)
+    rows = []
+    for s in sets:
+        sid = s["id"]
+        fm = ents.get(sid, {})
+        mem = [m for m in members[sid] if m in ents]
+        chars = [m for m in mem if m.startswith("character:")]
+        explicit = fm.get("coverage") if isinstance(fm.get("coverage"), dict) else {}
+        cells = {}
+        # 公式ストーリー
+        story_ok = fm and fm.get("confidence") == "official" and (
+            has_kw(fm, "概要", "ストーリー", "物語", "あらすじ") or meaningful(fm["_sections"].get("_", "")))
+        cells["official_story"] = ("full" if story_ok else ("partial" if fm and has_kw(fm, "概要", "ストーリー", "物語") else "none"))
+        # フレーバー
+        fl = [c for c in chars if ents[c].get("flavor") or has_kw(ents[c], "フレーバー", "flavor", "Flavor")]
+        cells["flavor_text"] = ratio(len(fl), len(chars)) if chars else ("partial" if fm and has_kw(fm, "フレーバー", "flavor") else "none")
+        # 関連メディア
+        med = [m for m in mem if m.startswith("media:")]
+        cells["media"] = "full" if len(med) >= 2 else ("partial" if med else "none")
+        # 日本語名称
+        withja = [m for m in mem + [sid] if m in ents and isinstance(ents[m].get("names"), dict) and ents[m]["names"].get("ja")]
+        tot = len([m for m in mem + [sid] if m in ents])
+        cells["ja_names"] = ratio(len(withja), tot) if tot else "none"
+        # 動機
+        mot = [c for c in chars if ents[c].get("motivation") or has_kw(ents[c], "動機", "目的", "motivation")]
+        cells["motivations"] = ratio(len(mot), len(chars)) if chars else "none"
+        for k, _ in COV_KEYS:
+            if explicit.get(k):
+                cells[k] = str(explicit[k])
+        rows.append({"set": s, "cells": cells, "n_members": len(mem), "n_chars": len(chars),
+                     "counts": {"flavor": (len(fl), len(chars)), "media": len(med),
+                                "ja": (len(withja), tot), "mot": (len(mot), len(chars))}})
+    return rows
+
+
+def ratio(a, b):
+    if b == 0:
+        return "none"
+    r = a / b
+    return "full" if r >= 0.8 else ("partial" if r > 0 else "none")
+
+
+MARK = {"full": "●", "partial": "◐", "none": "○"}
+
+
+def score(rows):
+    pts = {"full": 2, "partial": 1, "none": 0}
+    tot = sum(pts.get(r["cells"][k], 0) for r in rows for k, _ in COV_KEYS)
+    mx = 2 * len(rows) * len(COV_KEYS)
+    return (100 * tot // mx) if mx else 0
+
+
+def write_coverage(rows, stamp):
+    L = [f"# 網羅率表（セット × 情報種別）", "",
+         f"_自動生成: `map/build.py` / kb スナップショット {stamp}_", "",
+         "凡例: ● 充足（≥80% / 公式出典あり） ◐ 一部 ○ 未収集。括弧内は 該当数/母数。", ""]
+    if not rows:
+        L += ["kb にセットのエンティティ（`kb/sets/*.md` または `set:` 参照）がまだありません。", ""]
+    else:
+        L.append(f"**総合スコア: {score(rows)}%**（● = 2 点、◐ = 1 点）\n")
+        L.append("| セット | 紐づくエンティティ | " + " | ".join(h for _, h in COV_KEYS) + " |")
+        L.append("|---|---:|" + "---|" * len(COV_KEYS))
+        for r in rows:
+            c, n = r["cells"], r["counts"]
+            det = {
+                "official_story": "",
+                "flavor_text": f" ({n['flavor'][0]}/{n['flavor'][1]})" if n["flavor"][1] else "",
+                "media": f" ({n['media']})",
+                "ja_names": f" ({n['ja'][0]}/{n['ja'][1]})",
+                "motivations": f" ({n['mot'][0]}/{n['mot'][1]})" if n["mot"][1] else "",
+            }
+            stub = " ⚠stub" if r["set"].get("stub") else ""
+            L.append(f"| `{r['set']['id']}`{stub} | {r['n_members']} | " +
+                     " | ".join(MARK.get(c[k], c[k]) + det[k] for k, _ in COV_KEYS) + " |")
+        L.append("")
+        L.append("⚠stub = 参照はあるが `kb/sets/` にファイルが無いセット。")
+    (MAP / "coverage.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+
+
+# ---------------------------------------------------------------- overview
+def mid(eid):
+    return re.sub(r"[^A-Za-z0-9_]", "_", eid)
+
+
+def mlabel(s):
+    return str(s).replace('"', "'").replace("[", "(").replace("]", ")")
+
+
+def read_timeline():
+    p = KB / "timeline.md"
+    if not p.exists():
+        return []
+    items = []
+    for line in p.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^\s*[-*]\s+(.*)$", line)
+        if m:
+            items.append(m.group(1).strip())
+    return items
+
+
+def write_overview(ents, graph, rows, stamp):
+    nodes = {n["id"]: n for n in graph["nodes"]}
+    deg = defaultdict(int)
+    for e in graph["edges"]:
+        deg[e["from"]] += 1
+        deg[e["to"]] += 1
+    L = ["# ロルカナ・ストーリー全体図", "", f"_自動生成: `map/build.py` / kb スナップショット {stamp}_", "",
+         f"ノード {len(graph['nodes'])}・エッジ {len(graph['edges'])}。"
+         "インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。", ""]
+
+    # 1. 年表
+    L += ["## 1. ストーリー年表", ""]
+    sets = [r["set"] for r in rows]
+    tl = read_timeline()
+    if sets:
+        L += ["```mermaid", "timeline", "    title セット順のストーリー"]
+        for s in sets:
+            evs = sorted({e["from"] for e in graph["edges"] if e["to"] == s["id"] and e["from"].startswith("event:")} |
+                         {e["to"] for e in graph["edges"] if e["from"] == s["id"] and e["to"].startswith("event:")})
+            tl_lab = lambda x: mlabel(x).replace(":", "：")
+            line = f"    {tl_lab(s['label'])}"
+            if evs:
+                line += " : " + " : ".join(tl_lab(nodes[x]["label"]) for x in evs[:6])
+            else:
+                line += " : （出来事未収集）"
+            L.append(line)
+        L += ["```", ""]
+    else:
+        L += ["（kb にセットがまだありません）", ""]
+    if tl:
+        L += ["### kb/timeline.md の項目", ""] + [f"- {x}" for x in tl[:80]] + [""]
+
+    # 2. 主要エンティティの関係図
+    L += ["## 2. 主要キャラ・場所・概念の関係", ""]
+    core = [n for n in graph["nodes"] if n["type"] in ("character", "location", "concept", "faction")]
+    core = sorted(core, key=lambda n: -deg[n["id"]])[:30]
+    cs = {n["id"] for n in core}
+    ce = [e for e in graph["edges"] if e["from"] in cs and e["to"] in cs]
+    if core:
+        L += ["```mermaid", "graph LR"]
+        shape = {"character": ('(["', '"])'), "location": ('[/"', '"/]'), "concept": ('{{"', '"}}'), "faction": ('[["', '"]]')}
+        for n in core:
+            a, b = shape[n["type"]]
+            L.append(f"    {mid(n['id'])}{a}{mlabel(n['label'])}{b}")
+        for e in ce[:120]:
+            arrow = "-.->" if e.get("confidence") == "community" else "-->"
+            L.append(f"    {mid(e['from'])} {arrow}|{mlabel(e['relation'])}| {mid(e['to'])}")
+        L += ["```", "", "形: (キャラ) /場所/ {{概念}} [[勢力]]。点線 = community 出典のみ。", ""]
+    else:
+        L += ["（まだありません）", ""]
+
+    # 3. セット間のつながり（共有エンティティ数）
+    L += ["## 3. セット間のストーリーのつながり", ""]
+    _, members = set_members(ents, graph)
+    pairs = []
+    sl = [s["id"] for s in sets]
+    for i, a in enumerate(sl):
+        for b in sl[i + 1:]:
+            shared = (members[a] & members[b]) - {a, b}
+            if shared:
+                pairs.append((a, b, sorted(shared)))
+    seq = [(sl[i], sl[i + 1]) for i in range(len(sl) - 1)]
+    if sl:
+        L += ["```mermaid", "graph LR"]
+        for s in sets:
+            L.append(f"    {mid(s['id'])}[\"{mlabel(s['label'])}\"]")
+        for a, b in seq:
+            L.append(f"    {mid(a)} --> {mid(b)}")
+        for a, b, sh in pairs:
+            L.append(f"    {mid(a)} -.-|{len(sh)} 共有| {mid(b)}")
+        L += ["```", "", "実線 = 発売順、点線 = 同じエンティティ（キャラ・場所・概念）が両方のセットに紐づく数。", ""]
+        if pairs:
+            L += ["| セット A | セット B | 共有エンティティ |", "|---|---|---|"]
+            for a, b, sh in sorted(pairs, key=lambda x: -len(x[2]))[:40]:
+                L.append(f"| `{a}` | `{b}` | " + ", ".join(f"`{x}`" for x in sh[:8]) + (" …" if len(sh) > 8 else "") + " |")
+            L.append("")
+    else:
+        L += ["（まだありません）", ""]
+    (MAP / "overview.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+
+
+# ---------------------------------------------------------------- gaps
+def write_gaps(ents, graph, rows, stamp):
+    nodes = {n["id"]: n for n in graph["nodes"]}
+    items = []  # (priority, category, text)
+
+    def add(p, cat, txt):
+        items.append((p, cat, txt))
+
+    # stub: 参照されているが kb に無い
+    refcount = defaultdict(int)
+    for e in graph["edges"]:
+        refcount[e["to"]] += 1
+    for n in graph["nodes"]:
+        if n.get("stub"):
+            p = 1 if n["type"] == "set" or refcount[n["id"]] >= 3 else 2
+            add(p, "未作成エンティティ", f"`{n['id']}` が {refcount[n['id']]} 件参照されているが kb にファイルが無い。")
+    # 矛盾
+    for eid, fm in ents.items():
+        for c in as_list(fm.get("conflicts")) + as_list(fm.get("conflict")):
+            add(1, "矛盾", f"`{eid}`: {c}")
+        sec = next((v for h, v in fm["_sections"].items() if "矛盾" in h or "未解決" in h), "")
+        if meaningful(sec):
+            first = " / ".join(l.strip("-* ").strip() for l in sec.splitlines() if l.strip())[:200]
+            add(1, "矛盾・未解決", f"`{eid}`: {first}")
+    # community のみ
+    for eid, fm in ents.items():
+        conf = fm.get("confidence")
+        body_confs = set(CONF_RE.findall(fm["_body"]))
+        if conf == "community" or (body_confs and body_confs <= {"community"}):
+            add(1 if eid.split(":")[0] in ("set", "concept", "event") else 2,
+                "community のみ", f"`{eid}` の根拠が community だけ。公式（disneylorcana.com の story/news、カード本文）で裏取りが必要。")
+    # 出典なし
+    for eid, fm in ents.items():
+        if not as_list(fm.get("sources")) and not URL_RE.search(fm["_body"]):
+            add(1, "出典なし", f"`{eid}` に出典 URL が無い（PROTOCOL 違反）。")
+    # 日本語名なし
+    noja = [eid for eid, fm in ents.items() if not (isinstance(fm.get("names"), dict) and fm["names"].get("ja"))]
+    if noja:
+        add(2, "日本語名称", f"日本語名が未確定: {len(noja)} 件 — " + ", ".join(f"`{x}`" for x in noja[:15]) + (" …" if len(noja) > 15 else ""))
+    # 動機なし
+    nomot = [eid for eid, fm in ents.items() if eid.startswith("character:") and not (fm.get("motivation") or has_kw(fm, "動機", "目的", "motivation"))]
+    if nomot:
+        add(3, "キャラ動機", f"動機の記述が無いキャラ: {len(nomot)} 件 — " + ", ".join(f"`{x}`" for x in nomot[:15]) + (" …" if len(nomot) > 15 else ""))
+    # 孤立ノード
+    linked = {e["from"] for e in graph["edges"]} | {e["to"] for e in graph["edges"]}
+    iso = [n["id"] for n in graph["nodes"] if n["id"] not in linked]
+    if iso:
+        add(3, "孤立", f"どこにもつながっていないエンティティ: " + ", ".join(f"`{x}`" for x in iso[:20]))
+    # first_appearance なし
+    nofa = [eid for eid, fm in ents.items() if not eid.startswith(("set:", "media:")) and not fm.get("first_appearance")]
+    if nofa:
+        add(3, "初登場セット", f"first_appearance 未設定: {len(nofa)} 件 — " + ", ".join(f"`{x}`" for x in nofa[:15]))
+    # 網羅率の穴
+    for r in rows:
+        miss = [h for k, h in COV_KEYS if r["cells"][k] == "none"]
+        if miss:
+            add(1 if "公式ストーリー" in miss else 2, "網羅率", f"`{r['set']['id']}`: 未収集 → " + "、".join(miss))
+    if not ents:
+        add(1, "kb 空", "kb にエンティティがまだ無い。保管セッションの初回取り込み待ち。")
+
+    items.sort(key=lambda x: (x[0], x[1]))
+    L = ["# 穴・矛盾・次に調べること", "", f"_自動生成: `map/build.py` / kb スナップショット {stamp}_", "",
+         "優先度: **P1** すぐ調べる（骨格・正史・矛盾） / **P2** 次のラウンド / **P3** 余裕があれば", ""]
+    notes = MAP / "gaps-notes.md"
+    if notes.exists():
+        L += ["## 考察と具体的な問い（手書き: map/gaps-notes.md）", "", notes.read_text(encoding="utf-8").strip(), ""]
+    L += ["## 自動検出", ""]
+    if not items:
+        L.append("（検出なし）")
+    for i, (p, cat, txt) in enumerate(items, 1):
+        L.append(f"{i}. **P{p}** [{cat}] {txt}")
+    (MAP / "gaps.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    return items
+
+
+# ---------------------------------------------------------------- main
+def main():
+    stamp = sys.argv[1] if len(sys.argv) > 1 else ""
+    if not stamp:
+        import subprocess
+        try:
+            stamp = subprocess.run(["git", "log", "-1", "--format=%h %cs", "--", str(KB)], cwd=ROOT,
+                                   capture_output=True, text=True).stdout.strip() or "未コミット"
+        except Exception:
+            stamp = "?"
+    ents = load_kb()
+    graph = build_graph(ents)
+    graph["generated_from"] = stamp
+    (MAP / "graph.json").write_text(json.dumps(graph, ensure_ascii=False, indent=1), encoding="utf-8")
+    rows = coverage(ents, graph)
+    write_coverage(rows, stamp)
+    write_overview(ents, graph, rows, stamp)
+    items = write_gaps(ents, graph, rows, stamp)
+    print(f"entities={len(ents)} nodes={len(graph['nodes'])} edges={len(graph['edges'])} "
+          f"sets={len(rows)} coverage={score(rows)}% gaps={len(items)}")
+
+
+if __name__ == "__main__":
+    main()

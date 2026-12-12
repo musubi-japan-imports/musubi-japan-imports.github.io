@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ロルカナ関係図</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1c1a;--muted:#6b675f;--line:#d9d5cc;--panel:#fff;--accent:#5b4bd6;
+ --set:#c2410c;--character:#2563eb;--location:#059669;--concept:#9333ea;--faction:#b45309;--media:#0891b2;--event:#db2777}
+@media (prefers-color-scheme:dark){:root{--bg:#15151a;--fg:#ecebe8;--muted:#9a978f;--line:#34333a;--panel:#1d1d24;--accent:#a196ff}}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;}body{display:flex;flex-direction:column;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,"Hiragino Sans","Noto Sans JP",sans-serif}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0 12px 0 0}
+input[type=search]{padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);min-width:180px}
+label.t{display:inline-flex;align-items:center;gap:4px;font-size:12px;cursor:pointer}
+label.t i{width:10px;height:10px;border-radius:50%;display:inline-block}
+#stat{color:var(--muted);font-size:12px;margin-left:auto}
+main{display:flex;flex:1;min-height:0}
+#wrap{flex:1;position:relative;overflow:hidden}
+svg{width:100%;height:100%;display:block;cursor:grab}
+svg text{font-size:11px;fill:var(--fg);pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+line.e{stroke:var(--line);stroke-width:1}
+line.e.community{stroke-dasharray:4 3}
+line.e.hl{stroke:var(--accent);stroke-width:2}
+circle.n{stroke:var(--bg);stroke-width:1.5;cursor:pointer}
+circle.n.stub{fill-opacity:.25;stroke-dasharray:2 2}
+g.dim{opacity:.12}
+aside{width:340px;max-width:45%;border-left:1px solid var(--line);background:var(--panel);overflow:auto;padding:14px 16px}
+aside h2{font-size:15px;margin:0 0 4px}
+aside .meta{color:var(--muted);font-size:12px}
+aside ul{padding-left:18px}
+aside a{color:var(--accent);word-break:break-all}
+#drop{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:var(--muted);text-align:center;padding:16px}
+@media (max-width:700px){main{flex-direction:column}aside{width:100%;max-width:none;height:40%;border-left:0;border-top:1px solid var(--line)}#wrap{height:60%}}
+</style>
+</head>
+<body>
+<header>
+ <h1>ロルカナ関係図</h1>
+ <input type="search" id="q" placeholder="検索（名前・ID）">
+ <span id="types"></span>
+ <span id="stat"></span>
+</header>
+<main>
+ <div id="wrap">
+  <svg id="svg"><g id="vp"><g id="E"></g><g id="N"></g></g></svg>
+  <div id="drop"><div>graph.json を読み込めませんでした（file:// で開いた場合など）。</div>
+   <div>ファイルを選ぶ: <input type="file" id="file" accept=".json"></div>
+   <div>または <code>cd lorcana-lore && python3 -m http.server</code> で <code>/map/</code> を開く</div></div>
+ </div>
+ <aside id="info"><p class="meta">ノードをクリックすると関係と出典を表示します。ドラッグで移動、ホイールで拡大。</p></aside>
+</main>
+<script>
+const TYPES=["set","character","location","concept","faction","media","event"];
+const NS="http://www.w3.org/2000/svg";
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue("--"+n).trim();
+let G=null,nodes=[],edges=[],byId={},active=new Set(TYPES),sel=null,view={x:0,y:0,k:1};
+const svg=document.getElementById("svg"),vp=document.getElementById("vp"),EG=document.getElementById("E"),NG=document.getElementById("N");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function load(g){
+ G=g;nodes=g.nodes.map(n=>({...n}));byId={};nodes.forEach(n=>byId[n.id]=n);
+ edges=g.edges.filter(e=>byId[e.from]&&byId[e.to]).map(e=>({...e,s:byId[e.from],t:byId[e.to]}));
+ nodes.forEach(n=>n.deg=0);edges.forEach(e=>{e.s.deg++;e.t.deg++});
+ const W=svg.clientWidth||800,H=svg.clientHeight||600,sets=nodes.filter(n=>n.type==="set").sort((a,b)=>(a.order??999)-(b.order??999));
+ sets.forEach((n,i)=>{n.x=W*.1+W*.8*(i+.5)/sets.length;n.y=H*.12;n.fixedY=true});
+ nodes.forEach((n,i)=>{if(n.x==null){const a=i*2.399,r=40+8*Math.sqrt(i);n.x=W/2+r*Math.cos(a);n.y=H/2+r*Math.sin(a)}});
+ layout(300);draw();
+ document.getElementById("stat").textContent=`ノード ${nodes.length} / エッジ ${edges.length}`+(g.generated_from?` / kb ${g.generated_from}`:"");
+ if(!nodes.length)document.getElementById("info").innerHTML='<p class="meta">graph.json は空です（kb 取り込み待ち）。</p>';
+}
+function layout(iter){
+ const vis=nodes.filter(n=>active.has(n.type));
+ for(let it=0;it<iter;it++){
+  const T=1-it/iter;
+  for(let i=0;i<vis.length;i++)for(let j=i+1;j<vis.length;j++){
+   const a=vis[i],b=vis[j];let dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy+.01;if(d2>90000)continue;
+   const f=900/d2;a.vx=(a.vx||0)+dx*f;a.vy=(a.vy||0)+dy*f;b.vx=(b.vx||0)-dx*f;b.vy=(b.vy||0)-dy*f}
+  for(const e of edges){if(!active.has(e.s.type)||!active.has(e.t.type))continue;
+   const dx=e.t.x-e.s.x,dy=e.t.y-e.s.y,d=Math.sqrt(dx*dx+dy*dy)+.01,f=(d-80)*.02;
+   e.s.vx=(e.s.vx||0)+dx/d*f;e.s.vy=(e.s.vy||0)+dy/d*f;e.t.vx=(e.t.vx||0)-dx/d*f;e.t.vy=(e.t.vy||0)-dy/d*f}
+  const W=svg.clientWidth||800,H=svg.clientHeight||600;
+  for(const n of vis){n.vx=((n.vx||0)+(W/2-n.x)*.002)*.6;n.vy=((n.vy||0)+(H/2-n.y)*.002)*.6;
+   const m=Math.min(10,Math.hypot(n.vx,n.vy))/(Math.hypot(n.vx,n.vy)||1);
+   n.x+=n.vx*m*(T+.1);if(!n.fixedY)n.y+=n.vy*m*(T+.1)}
+ }
+}
+function draw(){
+ EG.innerHTML="";NG.innerHTML="";
+ const q=document.getElementById("q").value.trim().toLowerCase();
+ const nb=new Set();if(sel){nb.add(sel.id);edges.forEach(e=>{if(e.s===sel)nb.add(e.t.id);if(e.t===sel)nb.add(e.s.id)})}
+ for(const e of edges){if(!active.has(e.s.type)||!active.has(e.t.type))continue;
+  const l=document.createElementNS(NS,"line");l.setAttribute("x1",e.s.x);l.setAttribute("y1",e.s.y);l.setAttribute("x2",e.t.x);l.setAttribute("y2",e.t.y);
+  l.setAttribute("class","e"+(e.confidence==="community"?" community":"")+(sel&&(e.s===sel||e.t===sel)?" hl":""));
+  const t=document.createElementNS(NS,"title");t.textContent=`${e.from} —${e.relation}→ ${e.to}\n${e.source||""}`;l.appendChild(t);
+  if(sel&&!(e.s===sel||e.t===sel))l.style.opacity=.15;EG.appendChild(l)}
+ for(const n of nodes){if(!active.has(n.type))continue;
+  const g=document.createElementNS(NS,"g");const hit=q&&((n.label||"").toLowerCase().includes(q)||n.id.includes(q));
+  if((sel&&!nb.has(n.id))||(q&&!hit))g.setAttribute("class","dim");
+  const r=n.type==="set"?9:4+Math.min(8,Math.sqrt(n.deg||0)*2);
+  const c=document.createElementNS(NS,"circle");c.setAttribute("cx",n.x);c.setAttribute("cy",n.y);c.setAttribute("r",r);
+  c.setAttribute("fill",css(n.type)||"#888");c.setAttribute("class","n"+(n.stub?" stub":""));c.dataset.id=n.id;g.appendChild(c);
+  if(n.type==="set"||n.deg>=3||nb.has(n.id)||hit){const t=document.createElementNS(NS,"text");t.setAttribute("x",n.x+r+3);t.setAttribute("y",n.y+4);t.textContent=n.label;g.appendChild(t)}
+  NG.appendChild(g)}
+ vp.setAttribute("transform",`translate(${view.x},${view.y}) scale(${view.k})`);
+}
+function show(n){
+ sel=n;draw();if(!n)return;
+ const out=edges.filter(e=>e.s===n),inn=edges.filter(e=>e.t===n);
+ const li=(e,o)=>`<li><a href="#" data-id="${esc(o.id)}">${esc(o.label)}</a> <span class="meta">${esc(e.relation)}${e.confidence?" · "+esc(e.confidence):""}</span>${e.source?`<br><span class="meta">${/^https?:/.test(e.source)?`<a href="${esc(e.source)}" target="_blank" rel="noopener">${esc(e.source)}</a>`:esc(e.source)}</span>`:""}</li>`;
+ const names=n.names?Object.entries(n.names).map(([k,v])=>`${esc(k)}: ${esc(v)}`).join(" / "):"";
+ document.getElementById("info").innerHTML=`<h2>${esc(n.label)}</h2><div class="meta"><code>${esc(n.id)}</code> · ${esc(n.type)}${n.confidence?" · "+esc(n.confidence):""}${n.stub?" · kb 未作成":""}</div>
+ ${names?`<p>${names}</p>`:""}${n.first_appearance?`<p class="meta">初登場: ${esc(n.first_appearance)}</p>`:""}${n.path?`<p class="meta">${esc(n.path)}</p>`:""}
+ ${out.length?`<h3>→ 出る関係 (${out.length})</h3><ul>${out.map(e=>li(e,e.t)).join("")}</ul>`:""}
+ ${inn.length?`<h3>← 入る関係 (${inn.length})</h3><ul>${inn.map(e=>li(e,e.s)).join("")}</ul>`:""}
+ ${n.sources&&n.sources.length?`<h3>出典</h3><ul>${n.sources.map(s=>`<li><a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a></li>`).join("")}</ul>`:""}`;
+}
+document.getElementById("info").addEventListener("click",ev=>{const a=ev.target.closest("a[data-id]");if(a){ev.preventDefault();show(byId[a.dataset.id])}});
+// type filters
+const ty=document.getElementById("types");
+TYPES.forEach(t=>{const l=document.createElement("label");l.className="t";l.innerHTML=`<input type="checkbox" checked><i style="background:var(--${t})"></i>${t}`;
+ l.querySelector("input").onchange=e=>{e.target.checked?active.add(t):active.delete(t);draw()};ty.appendChild(l)});
+document.getElementById("q").oninput=draw;
+// pan / zoom / drag
+let drag=null;
+const pt=ev=>({x:(ev.offsetX-view.x)/view.k,y:(ev.offsetY-view.y)/view.k});
+svg.addEventListener("pointerdown",ev=>{const id=ev.target.dataset&&ev.target.dataset.id;
+ drag=id?{node:byId[id],moved:false}:{pan:true,x:ev.clientX-view.x,y:ev.clientY-view.y};svg.setPointerCapture(ev.pointerId)});
+svg.addEventListener("pointermove",ev=>{if(!drag)return;
+ if(drag.node){const p=pt(ev);drag.node.x=p.x;drag.node.y=p.y;drag.moved=true;draw()}
+ else{view.x=ev.clientX-drag.x;view.y=ev.clientY-drag.y;vp.setAttribute("transform",`translate(${view.x},${view.y}) scale(${view.k})`)}});
+svg.addEventListener("pointerup",ev=>{if(drag&&drag.node&&!drag.moved)show(drag.node);else if(drag&&drag.pan&&ev.target===svg)show(null);drag=null});
+svg.addEventListener("wheel",ev=>{ev.preventDefault();const k=Math.max(.2,Math.min(5,view.k*(ev.deltaY<0?1.1:.9)));
+ view.x=ev.offsetX-(ev.offsetX-view.x)*k/view.k;view.y=ev.offsetY-(ev.offsetY-view.y)*k/view.k;view.k=k;draw()},{passive:false});
+// load
+const fail=()=>{document.getElementById("drop").style.display="flex"};
+document.getElementById("file").onchange=ev=>{const f=ev.target.files[0];if(!f)return;f.text().then(t=>{document.getElementById("drop").style.display="none";load(JSON.parse(t))})};
+fetch("graph.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(load).catch(fail);
+</script>
+</body>
+</html>
