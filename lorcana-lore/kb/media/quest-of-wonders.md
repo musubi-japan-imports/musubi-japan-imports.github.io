@@ -3,7 +3,7 @@ id: media:quest-of-wonders
 names: {en: "Disney Lorcana Quest of Wonders: An Illumineer's Lorebook", ja: ""}
 type: media
 first_appearance: 
-related: [character:shanzay, character:rayyan, character:peter-pan, character:pegasus, character:archazia, concept:lorebook, set:07-archazias-island, event:d23-2026-lorcana-panel]
+related: [character:shanzay, character:rayyan, character:peter-pan, character:pegasus, character:archazia, concept:lorebook, set:07-archazias-island, event:d23-2026-lorcana-panel, character:barnaby]
 sources:
   - https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027
   - https://www.disneylorcana.com/en-US/news/2026/04/books-announcement
@@ -24,7 +24,7 @@ conflicts:
   - "陰謀・裏切りの具体内容は未収集"
   - "発売日: 2026-09-01 / 米国版 09-03 とする表記あり"
   - "裏切りの当事者は未公開（Curator / 最初の Illumineers / Rayyan 自身?）"
-raw: [raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q05-quest-of-wonders.md, raw/r3-media/20261212-official-verification-via-r1.md]
+raw: [raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q05-quest-of-wonders.md, raw/r3-media/20261212-official-verification-via-r1.md, raw/r6-characters/rayyan.md]
 updated: 2026-12-12
 ---
 
@@ -52,6 +52,7 @@ updated: 2026-12-12
 - [[concept:lorebook]]
 - [[set:07-archazias-island]]
 - [[event:d23-2026-lorcana-panel]]
+- [[character:barnaby]]
 
 ## 矛盾・未解決
 - conflict: 語り手: 検索要約の一つは Shanzay 視点、wiki は Rayyan 視点。本文=Rayyan、余白注=Shanzay で両立と解釈可能（未確認）

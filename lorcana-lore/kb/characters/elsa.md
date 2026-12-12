@@ -3,7 +3,7 @@ id: character:elsa
 names: {en: "Elsa", ja: "エルサ"}
 type: character
 first_appearance: 
-related: [event:endless-winter]
+related: [event:endless-winter, faction:the-vine]
 sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
@@ -13,7 +13,7 @@ flavor:
   - {card: "Elsa – Storm Chaser", set: media:iq-deep-trouble, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Elsa – Concerned Sister", set: set:11-winterspell, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -26,11 +26,15 @@ updated: 2026-12-12
 
 ## 関連
 - [[event:endless-winter]]
+- [[faction:the-vine]]
 
 ## 矛盾・未解決
 - なし
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:elsa — 凍結に失敗した → faction:the-vine（set11, official（conflict あり））
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Elsa – Storm Chaser**（media:iq-deep-trouble 42/204 EN 4）

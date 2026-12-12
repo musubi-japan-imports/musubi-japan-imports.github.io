@@ -12,7 +12,7 @@ sources:
 confidence: official
 conflicts:
   - "Set3 で三叉槍を奪った「謎の影」の正体（報道のみ）。Q1 では Ursula が所持"
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -32,6 +32,9 @@ updated: 2026-12-12
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:ursula — 奪った → concept:triton-trident（set4/Q1, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Ursula's Stolen Trident**（media:iq-deep-trouble 31/31 EN Q1）

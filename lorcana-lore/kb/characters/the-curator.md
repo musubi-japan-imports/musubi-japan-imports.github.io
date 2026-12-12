@@ -20,7 +20,8 @@ conflicts:
   - "性格付け: mushureport「物語の断片に最初に手を伸ばした者」/ thegamer「ほとんど何もわかっていない謎の魔術師」"
   - "正体・過去・失踪理由は未解決（r4 open mysteries #1, #2）"
   - "「Curator と最初の Illumineers が消えた」（wiki）は、最初の Illumineer の一人 Archazia の生存（公式）と部分的に矛盾。失踪は「大イルミナから去った」の意味と読むのが妥当（r5 の判断）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r5-questions/q02-curator-original-illumineers.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
+  - "世界との関係: 日本語ルールマニュアル「キュレーターが世界を作った」/ 英語 Player's Guide は「ロアを収集・保存した」のみ"
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r5-questions/q02-curator-original-illumineers.md, raw/r6-characters/the-curator.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
 updated: 2026-12-12
 ---
 
@@ -45,9 +46,17 @@ updated: 2026-12-12
 - conflict: 性格付け: mushureport「物語の断片に最初に手を伸ばした者」/ thegamer「ほとんど何もわかっていない謎の魔術師」
 - conflict: 正体・過去・失踪理由は未解決（r4 open mysteries #1, #2）
 - conflict: 「Curator と最初の Illumineers が消えた」（wiki）は、最初の Illumineer の一人 Archazia の生存（公式）と部分的に矛盾。失踪は「大イルミナから去った」の意味と読むのが妥当（r5 の判断）
+- conflict: 世界との関係: 日本語ルールマニュアル「キュレーターが世界を作った」/ 英語 Player's Guide は「ロアを収集・保存した」のみ
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:the-curator — 創設した → location:great-illuminary（太古, secondary）
+- character:the-curator — 弟子に名付けた → concept:illumineer（太古, secondary）
+- character:archazia — 弟子だった（可能性） → character:the-curator（太古, secondary）
+- character:the-curator — 小物の作り手 → character:the-sultan（set10, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **The Sultan – Playful Monarch**（set:10-whispers-in-the-well 151/204 EN 10）

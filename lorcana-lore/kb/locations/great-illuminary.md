@@ -20,7 +20,7 @@ sources:
 confidence: official
 conflicts:
   - "Set2 リーク記事の \"Great Illusionary\" は誤記"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -54,6 +54,10 @@ updated: 2026-12-12
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: 解決: 公式和名は「大イルミナ」（ja カタログ 1-12, 1-47 ほか）。Illuminary 単独は「イルミナ」。「グレート・イルミナリー」は非公式サイトの表記。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:the-curator — 創設した → location:great-illuminary（太古, secondary）
+- character:shanzay — 持ち主不明のインクキャスターを発見した → location:great-illuminary（set10, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Magic Broom – Bucket Brigade**（media:iq-deep-trouble 47/204 EN 1、日本語名: 魔法のほうき – バケツリレー）

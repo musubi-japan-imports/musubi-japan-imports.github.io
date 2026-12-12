@@ -2,8 +2,8 @@
 id: character:ursula
 names: {en: "Ursula", ja: "アースラ"}
 type: character
-first_appearance: set:04-ursulas-return
-related: [set:04-ursulas-return, media:iq-deep-trouble, concept:entangled-glimmer, concept:triton-trident, concept:hexwell-crown, character:hades, event:anna-abduction, concept:rules-of-villainy]
+first_appearance: set:01-the-first-chapter
+related: [set:04-ursulas-return, media:iq-deep-trouble, concept:entangled-glimmer, concept:triton-trident, concept:hexwell-crown, character:hades, event:anna-abduction, concept:rules-of-villainy, character:jafar]
 sources:
   - https://www.disneylorcana.com/en-US/product/deep-trouble
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
@@ -23,7 +23,8 @@ flavor:
   - {card: "Flotsam – Riffraff", set: set:03-into-the-inklands, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts:
   - "Ursula が「大イルミナから解き放たれた」経緯（洪水との関係）は公式に記述なし"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+  - "Ursula's Trickery の「もう一人のグリマー」（Ursula を裏切った女性グリマー）は誰か未記載（set4 Ursula – Mad Sea Witch \"After her\"）"
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r6-characters/ursula.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -45,12 +46,24 @@ updated: 2026-12-12
 - [[character:hades]]
 - [[event:anna-abduction]]
 - [[concept:rules-of-villainy]]
+- [[character:jafar]]
 
 ## 矛盾・未解決
 - conflict: Ursula が「大イルミナから解き放たれた」経緯（洪水との関係）は公式に記述なし
+- conflict: Ursula's Trickery の「もう一人のグリマー」（Ursula を裏切った女性グリマー）は誰か未記載（set4 Ursula – Mad Sea Witch "After her"）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
+- 注: first_appearance はカード初出（set:01-the-first-chapter）。物語の主筋での初登場は set:03-into-the-inklands（r6）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:ursula — 絡め取った → character:jafar（set4/Q1, official）
+- character:ursula — 奪った → concept:hexwell-crown（set4/Q1, official）
+- character:ursula — 奪った → concept:triton-trident（set4/Q1, official）
+- character:hades — 囮として利用した → character:ursula（set4, official）
+- character:hans — Anna を連れていった → character:ursula（G1/Q1, official）
+- faction:the-vine — 複製した → character:ursula（set13, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Minnie Mouse – Wild-Eyed Diver**（media:iq-deep-trouble 12/31 EN Q1）

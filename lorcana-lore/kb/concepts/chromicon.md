@@ -10,7 +10,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -30,6 +30,9 @@ updated: 2026-12-12
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
 - 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:merlin — 幻視でクロミコンを見つけた → concept:chromicon（set5, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Amber Chromicon**（media:iq-palace-heist 32/204 EN 5）

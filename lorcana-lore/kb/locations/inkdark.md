@@ -10,7 +10,7 @@ sources:
 confidence: official
 conflicts:
   - "Inkwell Caverns（Set10）と同じ地下世界か別の場所か未確認"
-raw: [raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r3-media/20261212-official-verification-via-r1.md]
+raw: [raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r3-media/20261212-official-verification-via-r1.md, raw/r6-characters/relationships.md]
 updated: 2026-12-12
 ---
 
@@ -28,3 +28,6 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - conflict: Inkwell Caverns（Set10）と同じ地下世界か別の場所か未確認
 - 注: r1/r3: 公式 WP 本文。
+
+## 関係（r6 相関表）
+- character:hades — 地下で陰謀を進める → location:inkdark（2027, official）

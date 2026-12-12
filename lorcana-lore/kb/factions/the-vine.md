@@ -3,7 +3,7 @@ id: faction:the-vine
 names: {en: "The Vine", ja: "ヴァインズ"}
 type: faction
 first_appearance: set:11-winterspell
-related: [set:13-attack-of-the-vine, media:iq-great-hunny-rescue, character:piglet, concept:vine-replica, concept:vineling, concept:mixed-ink, character:hana, character:hades, set:11-winterspell, set:12-wilds-unknown, location:vine-entrance, location:vine-darkness, location:vine-garden, location:vine-staircase, location:vine-chamber, location:heart-of-the-vine, concept:story-star-cage, concept:team-shift, event:endless-winter]
+related: [set:13-attack-of-the-vine, media:iq-great-hunny-rescue, character:piglet, concept:vine-replica, concept:vineling, concept:mixed-ink, character:hana, character:hades, set:11-winterspell, set:12-wilds-unknown, location:vine-entrance, location:vine-darkness, location:vine-garden, location:vine-staircase, location:vine-chamber, location:heart-of-the-vine, concept:story-star-cage, concept:team-shift, event:endless-winter, character:ursula]
 sources:
   - https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/
   - https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue
@@ -25,7 +25,7 @@ confidence: secondary
 conflicts:
   - "Vine の発生源（なぜ Inklands に生えたか）と最終決着は公式に未記述（Hunny Rescue・Collector's Guide 9–13 待ち）"
   - "和訳のゆれ: vine = 「つる」（11-68 凍りついたつる）/「ヴァインズ」（Set13 以降）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r5-questions/q03-vine-first-appearance.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r5-questions/q03-vine-first-appearance.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/the-vine.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
@@ -39,6 +39,7 @@ updated: 2026-12-12
 - **初出は Set11 Winterspell（r5 で決着）**: "Having discovered a mysterious plant growing out of the Inklands, an Elsa glimmer attempts to prevent this vine's growth by freezing it."（2026-01-20）。2026-01-20 より前の公式記事・製品ページ・Set10 カードに "vine" は 0 件。Set10 は伏線（Case File #3 の地下の森、Hana's Herborium、The Bitterwood）。"While we trekked back to the Great Illuminary during the events of Wilds Unknown, the vine sucked up all the magical mixed ink"（Flood Ink Evolved, 2026-06-23）[official]。
 - 公式（Set13）: "With flood ink flowing through the vine, it was now able to bloom a new species never seen before: Vinelings." / "To protect itself, it has begun trapping various glimmers and replicating them as leafy Vinelings." アート担当: "a giant vine coursing with ink energy is wantonly destroying the realm" [official: r1]。
 - 和名: セット名「ヴァインズ・アタック!」、《ヴァインズの源泉》= Source of the Vine（13-72）。Set11 の 11-68 Frozen Vine は「凍りついた**つる**」[r4]。
+- Q3 の「乾いた、囁くような笑い声」が Set10 の Whispers や Curator の謎とつながるかは未確認 [community: r6]。
 
 ## 時系列での登場
 - （未収集）
@@ -63,6 +64,7 @@ updated: 2026-12-12
 - [[concept:story-star-cage]]
 - [[concept:team-shift]]
 - [[event:endless-winter]]
+- [[character:ursula]]
 
 ## 矛盾・未解決
 - conflict: Vine の発生源（なぜ Inklands に生えたか）と最終決着は公式に未記述（Hunny Rescue・Collector's Guide 9–13 待ち）
@@ -71,7 +73,16 @@ updated: 2026-12-12
 - 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: 解決: 初出は Set11（r4 の「Set10 で露見」は Set10 の伏線を初出と読み違えたもの）。
 - 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:elsa — 凍結に失敗した → faction:the-vine（set11, official（conflict あり））
+- character:shanzay — 凍結に失敗した → faction:the-vine（set11, official（conflict あり））
+- character:martin — 一行を率いた → faction:the-vine（set12, official）
+- character:hana — 研究し、警告した → faction:the-vine（set13, official）
+- faction:the-vine — 複製した → character:ursula（set13, official）
+- character:hades — 利用しようとした → faction:the-vine（set13, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Yzma / Isabela Madrigal / Sulley / 4*Town – Made by the Vine**（media:iq-great-hunny-rescue #7/12/13/22）

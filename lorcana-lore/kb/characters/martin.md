@@ -3,7 +3,7 @@ id: character:martin
 names: {en: "Martin", ja: "マーティン"}
 type: character
 first_appearance: set:02-rise-of-the-floodborn
-related: [media:video-rotf-lore, set:02-rise-of-the-floodborn, concept:lorebook, concept:floodborn, location:great-illuminary, concept:coil, character:venturo, concept:chromicon]
+related: [media:video-rotf-lore, set:02-rise-of-the-floodborn, concept:lorebook, concept:floodborn, location:great-illuminary, concept:coil, character:venturo, concept:chromicon, event:the-flood, faction:the-vine]
 sources:
   - https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn
   - https://wdwnt.com/2023/12/story-trailer-disney-lorcana-ink-flood-unleashed
@@ -21,8 +21,8 @@ flavor:
   - {card: "Alan-a-Dale – Loyal Bard", set: set:12-wilds-unknown, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Gazelle – Pop Diva", set: set:14-hyperia-city, source: "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"}
 conflicts:
-  - "洪水の起点: 公式記事は \"one of them accidentally unleashes a flood\"（Collector's Guide 1–4）/ \"mistakenly flooded\"（2026）とだけ書き、Martin の名は出さない。Martin が原因なのはカード（歌の題名）が裏付け。「lorebook を開けた」という具体的行為は削除済み章ページの検索要約のみ（公式本文で未確認）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+  - "洪水の起点の根拠: 公式ロア動画（2023-11、キャプション \"Martin finds a mysterious, locked lorebook hidden in the Great Illuminary…\"、wdwnt 経由）とカードの歌題「Martin and the Flood」は Martin を示す / 公式記事・Collector's Guide のあらすじは名前を伏せる（\"one of them accidentally\"）。動画本体は未視聴"
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r6-characters/martin.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
 updated: 2026-12-12
 ---
 
@@ -47,13 +47,24 @@ updated: 2026-12-12
 - [[concept:coil]]
 - [[character:venturo]]
 - [[concept:chromicon]]
+- [[event:the-flood]]
+- [[faction:the-vine]]
 
 ## 矛盾・未解決
-- conflict: 洪水の起点: 公式記事は "one of them accidentally unleashes a flood"（Collector's Guide 1–4）/ "mistakenly flooded"（2026）とだけ書き、Martin の名は出さない。Martin が原因なのはカード（歌の題名）が裏付け。「lorebook を開けた」という具体的行為は削除済み章ページの検索要約のみ（公式本文で未確認）
+- conflict: 洪水の起点の根拠: 公式ロア動画（2023-11、キャプション "Martin finds a mysterious, locked lorebook hidden in the Great Illuminary…"、wdwnt 経由）とカードの歌題「Martin and the Flood」は Martin を示す / 公式記事・Collector's Guide のあらすじは名前を伏せる（"one of them accidentally"）。動画本体は未視聴
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: 解決済み: r2 は当初 Martin を Floodborn と分類したが、set14 #4 "Martin the Illumineer" により r2 自身が訂正（Illumineer で確定）。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
+- 注: first_appearance は 2023-11 のロア動画（set:02）。カード上の初出は set5。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:martin — lorebook を開いて洪水を起こした → event:the-flood（set2, official（動画））
+- character:martin — 旧友 → character:venturo（—, secondary）
+- character:martin — 初代組の仲間 → （相互）（set2〜, official（WP））
+- character:alan-a-dale — 歌に歌う → character:martin（set5, set12, official）
+- character:martin — 一行を率いた → faction:the-vine（set12, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Alan-a-Dale – Rockin' Rooster**（set:05-shimmering-skies 20/204 EN 5）

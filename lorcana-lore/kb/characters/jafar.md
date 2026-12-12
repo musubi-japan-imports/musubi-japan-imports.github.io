@@ -2,7 +2,7 @@
 id: character:jafar
 names: {en: "Jafar", ja: "ジャファー"}
 type: character
-first_appearance: set:08-reign-of-jafar
+first_appearance: set:02-rise-of-the-floodborn
 related: [set:08-reign-of-jafar, media:iq-palace-heist, concept:hexwell-crown, character:basil, concept:entangled-glimmer, concept:illusion-glimmer, concept:reforged-crown, location:jafars-palace, event:jafars-reign]
 sources:
   - https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion
@@ -20,8 +20,9 @@ flavor:
   - {card: "Hypnotic Deduction", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Jafar – Tyrannical Hypnotist", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Seeking the Half Crown", set: set:06-azurite-sea, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
-conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+conflicts:
+  - "王冠の片割れ入手の順序: 公式記事は「一方を奪ってから Basil に残りを探させた」/ カードは set5 で既に Basil に探させ、set6 で片割れを手にしている。set7 Treasure Guardian の「何年も探し続けて」は長期の探索を示す"
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r6-characters/jafar.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
@@ -45,10 +46,19 @@ updated: 2026-12-12
 - [[event:jafars-reign]]
 
 ## 矛盾・未解決
-- なし
+- conflict: 王冠の片割れ入手の順序: 公式記事は「一方を奪ってから Basil に残りを探させた」/ カードは set5 で既に Basil に探させ、set6 で片割れを手にしている。set7 Treasure Guardian の「何年も探し続けて」は長期の探索を示す
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r3 の Illumineer's Quest カード本文は npm lorcana-oracle（LorcanaJSON 由来）のデータで本文確認済み = official (via dataset)。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
+- 注: first_appearance はカード初出（set:02-rise-of-the-floodborn）。物語の主筋での初登場は set:05-shimmering-skies（r6）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:ursula — 絡め取った → character:jafar（set4/Q1, official）
+- character:jafar — 催眠して操った → character:basil（set5〜7, official）
+- character:jafar — 宮殿と島を奪った → character:archazia / location:archazias-island（set7〜8, official）
+- character:venturo — 幻影に対抗した → character:jafar（set8, official）
+- character:illumineers — 王冠を盗み返した → character:jafar（Q2, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Jafar – Double-Crossing Vizier**（media:iq-deep-trouble 8/31 EN Q1）

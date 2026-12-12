@@ -47,7 +47,7 @@
 | location:vine-chamber | character:chamber-guardian (r3) | ボスは部屋の番人として部屋エンティティに統合 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（171 件）
+## エンティティ一覧（173 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -75,6 +75,7 @@
 |---|---|---|---|
 | [`character:amazu`](characters/amazu.md) | Amazu | アマズ | official |
 | [`character:archazia`](characters/archazia.md) | Archazia | アーケイジア | official |
+| [`character:barnaby`](characters/barnaby.md) | Barnaby | — | secondary |
 | [`character:basil`](characters/basil.md) | Basil | バジル | official |
 | [`character:belle`](characters/belle.md) | Belle | ベル | official |
 | [`character:boo`](characters/boo.md) | Boo | — | official |
@@ -86,6 +87,7 @@
 | [`character:judy-hopps`](characters/judy-hopps.md) | Judy Hopps | ジュディ・ホップス | official |
 | [`character:kanga`](characters/kanga.md) | Kanga | — | official |
 | [`character:lionheart`](characters/lionheart.md) | Lionheart | — | official |
+| [`character:madam-mim`](characters/madam-mim.md) | Madam Mim | — | official |
 | [`character:maleficent`](characters/maleficent.md) | Maleficent | マレフィセント | official |
 | [`character:martin`](characters/martin.md) | Martin | マーティン | official |
 | [`character:merlin`](characters/merlin.md) | Merlin | マーリン | official |
@@ -257,6 +259,7 @@
 | faction:the-vine | ヴァインズ（Set13 以降）/ つる（11-68） | 和訳のゆれ |
 | character:venturo | ヴェンチューロ（disneylorcana.jp） | 公式和名はヴェンチュロ |
 | location:great-illuminary | グレート・イルミナリー（disneylorcana.jp）/ Great Illusionary（Set2 リーク誤記）/ イルミナの塔（塔部分） | 公式和名は大イルミナ |
+| character:cordelia | Cordellia | Lady のカードの誤植 |
 | set:14-hyperia-city | ハイベリアシティ | 販売ページの誤記 |
 | set:12-wilds-unknown | Wilds Kingdom | Miniature Market の誤記と推定 |
 | media:official-short-stories | "The Roar of Rushing Ink" = "The Hall of Lorcana" | wiki による別名 |

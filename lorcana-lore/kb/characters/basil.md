@@ -3,7 +3,7 @@ id: character:basil
 names: {en: "Basil", ja: "バジル"}
 type: character
 first_appearance: set:02-rise-of-the-floodborn
-related: []
+related: [character:archazia]
 sources:
   - https://disneylorcana.com/en/news/2025/05/2025-5_narrative/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
@@ -18,8 +18,9 @@ flavor:
   - {card: "Basil – Hypnotized Mouse", set: set:06-azurite-sea, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Olivia Flaversham – The Toymaker's Daughter", set: set:06-azurite-sea, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Basil – Secret Informer", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
-conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md]
+conflicts:
+  - "催眠がいつ解けたか未記載（set8 Undercover Detective は解けて潜入中か、まだ Jafar 側か曖昧）"
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/basil.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md]
 updated: 2026-12-12
 ---
 
@@ -31,12 +32,17 @@ updated: 2026-12-12
 - （未収集）
 
 ## 関連
-- なし
+- [[character:archazia]]
 
 ## 矛盾・未解決
-- なし
+- conflict: 催眠がいつ解けたか未記載（set8 Undercover Detective は解けて潜入中か、まだ Jafar 側か曖昧）
 - 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:jafar — 催眠して操った → character:basil（set5〜7, official）
+- character:basil — 足跡を追った → character:archazia（set6, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Basil – Perceptive Investigator**（set:02-rise-of-the-floodborn 140/204 EN 2、日本語名: バジル – 鋭い私立探偵）

@@ -3,7 +3,7 @@ id: character:archazia
 names: {en: "Archazia", ja: "アーケイジア"}
 type: character
 first_appearance: set:07-archazias-island
-related: [set:07-archazias-island, location:archazias-island, media:quest-of-wonders, character:rayyan, concept:thought-scrolls, location:azurite-sea, concept:hexwell-crown, concept:dual-inkcasting, concept:inkcaster]
+related: [set:07-archazias-island, location:archazias-island, media:quest-of-wonders, character:rayyan, concept:thought-scrolls, location:azurite-sea, concept:hexwell-crown, concept:dual-inkcasting, concept:inkcaster, character:the-curator, concept:illumineer, character:shanzay]
 sources:
   - https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative
   - https://www.gamespot.com/articles/disney-lorcana-quest-of-wonders-art-book/1100-6539698/
@@ -22,7 +22,7 @@ flavor:
   - {card: "Tanana – Tribal Elder", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Duchess – Elegant Feline", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r5-questions/q01-archazia-identity.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r5-questions/q01-archazia-identity.md, raw/r6-characters/archazia.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
 updated: 2026-12-12
 ---
 
@@ -47,6 +47,9 @@ updated: 2026-12-12
 - [[concept:hexwell-crown]]
 - [[concept:dual-inkcasting]]
 - [[concept:inkcaster]]
+- [[character:the-curator]]
+- [[concept:illumineer]]
+- [[character:shanzay]]
 
 ## 矛盾・未解決
 - なし
@@ -54,7 +57,16 @@ updated: 2026-12-12
 - 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: 解決: 「巨大なフクロウ」と「第一世代 Illumineer」は両立（フクロウは装束と象徴）。r2 の索引ラベル「巨大フクロウの創造者」は誤り。
 - 注: 残る謎: 翼が本物か装束か。失踪した師（Quest of Wonders）としての失踪時期。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:archazia — 弟子だった（可能性） → character:the-curator（太古, secondary）
+- character:rayyan — 師として捜索した → character:archazia（過去（Quest of Wonders）, official（師）/ secondary（名前））
+- character:archazia — 割れた王冠の片割れを持ち去った → concept:hexwell-crown（set5〜6, official（足跡）/ secondary）
+- character:basil — 足跡を追った → character:archazia（set6, official）
+- character:archazia — dual inkcasting を教えた → concept:illumineer（set7, official）
+- character:archazia — 会話した → character:shanzay（set7, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Basil – Hypnotized Mouse**（set:06-azurite-sea 79/204 EN 6）

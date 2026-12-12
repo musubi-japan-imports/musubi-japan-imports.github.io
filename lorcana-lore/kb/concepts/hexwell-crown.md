@@ -14,7 +14,7 @@ sources:
 confidence: secondary
 conflicts:
   - "Ursula 敗北後の王冠片の行方: r1（公式エピローグの検索要約）= Illumineers が回収し Hall of Lorcana で保護 / r4（mushureport, secondary）= Archazia が片割れを持ち帰った。両方の片割れの話で両立する可能性"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -44,6 +44,10 @@ updated: 2026-12-12
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:ursula — 奪った → concept:hexwell-crown（set4/Q1, official）
+- character:archazia — 割れた王冠の片割れを持ち去った → concept:hexwell-crown（set5〜6, official（足跡）/ secondary）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **The Hexwell Crown**（media:iq-deep-trouble 29/31 EN Q1）

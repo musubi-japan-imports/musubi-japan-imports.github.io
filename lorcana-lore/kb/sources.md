@@ -89,7 +89,7 @@
 | https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion | icv2.com | secondary | r3-media | 2026-12-12 | character:jafar, concept:hexwell-crown, media:iq-palace-heist |
 | https://lorcana-atari.jp/expansion/attack-of-the-vine/card/072 | lorcana-atari.jp | secondary | r4-community-ja | 2026-12-12 | faction:the-vine |
 | https://lorcana.fandom.com/wiki/Illumineers_(In-Universe) | lorcana.fandom.com | secondary | r4-community-ja | 2026-12-12 | character:the-curator, concept:illumineer |
-| https://lorcana.fandom.com/wiki/Quest_Of_Wonders:_An_Illumineer's_Lorebook | lorcana.fandom.com | secondary | r3-media | 2026-12-12 | character:rayyan, media:quest-of-wonders |
+| https://lorcana.fandom.com/wiki/Quest_Of_Wonders:_An_Illumineer's_Lorebook | lorcana.fandom.com | secondary | r3-media, r6-characters | 2026-12-12 | character:barnaby, character:rayyan, media:quest-of-wonders |
 | https://lorcana.fandom.com/wiki/Venturo_(Illumineer) | lorcana.fandom.com | secondary | r4-community-ja | 2026-12-12 | character:venturo |
 | https://lorcanacollectors.com/lorcana-sets-release-order/ | lorcanacollectors.com | community | r4-community-ja | 2026-12-12 | location:hyperia-city |
 | https://lorcanalab.com/article-25/ | lorcanalab.com | secondary | r4-community-ja | 2026-12-12 | set:10-whispers-in-the-well, set:11-winterspell |
@@ -135,7 +135,7 @@
 | https://wiki.mushureport.com/wiki/Lorcana_Storylore | wiki.mushureport.com | secondary | r3-media, r4-community-ja | 2026-12-12 | character:archazia, character:venturo |
 | https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_1-4 | wiki.mushureport.com | secondary | r3-media | 2026-12-12 | media:short-story-a-fantastic-discovery, media:short-story-adventures-on-the-horizon |
 | https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8 | wiki.mushureport.com | secondary | r3-media | 2026-12-12 | media:short-story-encountering-archazia, media:short-story-the-mole-and-the-street-rat, media:short-story-the-vanishing-act |
-| https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook | wiki.mushureport.com | secondary | r3-media | 2026-12-12 | character:pegasus, character:rayyan, media:quest-of-wonders |
+| https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook | wiki.mushureport.com | secondary | r3-media, r6-characters | 2026-12-12 | character:barnaby, character:pegasus, character:rayyan, media:quest-of-wonders |
 | https://wiki.mushureport.com/wiki/Rise_of_the_Floodborn:_The_Roar_of_Rushing_Ink | wiki.mushureport.com | secondary | r3-media | 2026-12-12 | media:official-short-stories |
 | https://wiki.mushureport.com/wiki/The_First_Chapter_-_Player's_Guide | wiki.mushureport.com | secondary | r3-media | 2026-12-12 | concept:illumineer, media:players-guide |
 | https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027 | www.amazon.com | official | r3-media | 2026-12-12 | character:pegasus, character:peter-pan, character:shanzay, concept:glimmer, concept:lorebook, media:quest-of-wonders |
@@ -219,3 +219,4 @@
 - [r4-community-ja] 公式 ja カタログ × en カタログのカード番号突合で、Set1–4 のフレーバー中の訳語が official で一括で取れる（ロアの書、ロルカナの殿堂、カラミティ 等）。Set10/11 はキュレーターズ・ライブラリー（JA10 型番）、Set11–14 はショップ単品ページ（メルカード、C-labo、マナソース、DMM マイカ）で和名＋型番。
 - [r2-card-flavor] データ取得経路のまとめは raw/r2-card-flavor/access-routes.md。
 - [r1-official-story] 未発売セットの製品ページ（/en/product/into-the-inkdark/, /en/product/cosmic-quest/）は公開済みであらすじが読める。プレスリリース（"SEATTLE, WA" で始まる記事）に次の 1〜3 セットの予告がまとまっている。
+- [r6-characters] 人物名でカード全件（[C] 公式カタログ CSV / [L] Lorcast CSV）を抽出し、公式 WP と検索要約で補った人物中心の再構成。手法は raw/r6-characters/method-notes.md。

@@ -2,8 +2,8 @@
 id: character:hades
 names: {en: "Hades", ja: "ハデス"}
 type: character
-first_appearance: 
-related: [set:15-into-the-inkdark]
+first_appearance: set:01-the-first-chapter
+related: [set:15-into-the-inkdark, character:ursula, faction:the-vine, location:inkdark]
 sources:
   - https://disneylorcana.com/en/product/into-the-inkdark/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
@@ -15,8 +15,9 @@ flavor:
   - {card: "Glimmer vs Glimmer", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Cetus – Mighty Serpent", set: set:13-attack-of-the-vine, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Hades – Meticulous Schemer", set: set:13-attack-of-the-vine, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
-conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+conflicts:
+  - "Set4 の「俺の計画」の中身は未回収。Set15 Inkdark へ直接つながるかは未確認"
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/hades.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
@@ -24,17 +25,28 @@ updated: 2026-12-12
 - [official] Ursula の計画に裏で便乗し、Attack of the Vine! では Vine を利用しようとする [official: r2 カード要約]。
 - Set15 Into the Inkdark の "meticulous plotter" / "villainous hothead" が Hades と推定 [community: r5]。
 - Set15: ロルカナの地下深くで「燃えるような野心」を抱く（公式）[official: r1]。
+- Set4 で Ursula を囮として利用（「俺の計画」）、Set13 で Vine を利用しようとする、2027 Set15 で Inkdark の黒幕 [official: r6]。Set15 製品ページの "meticulous plotter" は Set4 Hades のサブタイトル（緻密な計略家）と同じ語で意図的な呼応と見られる [community]。
 
 ## 時系列での登場
 - （未収集）
 
 ## 関連
 - [[set:15-into-the-inkdark]]
+- [[character:ursula]]
+- [[faction:the-vine]]
+- [[location:inkdark]]
 
 ## 矛盾・未解決
-- なし
+- conflict: Set4 の「俺の計画」の中身は未回収。Set15 Inkdark へ直接つながるかは未確認
 - 注: 解決: Set15 の策略家は Hades（公式）。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
+- 注: first_appearance はカード初出（set:01-the-first-chapter）。物語の主筋での初登場は set:04-ursulas-return（r6）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:hades — 囮として利用した → character:ursula（set4, official）
+- character:hades — 利用しようとした → faction:the-vine（set13, official）
+- character:hades — 地下で陰謀を進める → location:inkdark（2027, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Hades – Meticulous Plotter**（set:04-ursulas-return 145/204 EN 4、日本語名: ハデス – 緻密な計略家）
