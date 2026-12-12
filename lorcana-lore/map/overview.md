@@ -1,8 +1,8 @@
 # ロルカナ・ストーリー全体図
 
-_自動生成: `map/build.py` / kb スナップショット 33e3f62 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット 34229e1 2026-12-12_
 
-ノード 180・エッジ 1162。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
+ノード 183・エッジ 1200。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 
 ## 1. ストーリー年表
 
@@ -18,7 +18,7 @@ timeline
     Archazia's Island / アーケイジアと魔法の島 : 古代の Illumineer Archazia、dual-inkcasting、Coils、Jafar 戴冠 : （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を : Illumineers が大イルミナ復興のため Archazia の島へ。フクロウの装束と仮面をまとう古代の Illum
     Reign of Jafar / ジャファーの王権 : high sultan Jafar の治世、幻影 : Jafar's reign as 'high sultan'
     Fabled / FABLED 物語のおもいで : FABLED 物語のおもいで（特別プロモパック） : Fabled： 大イルミナへの帰還、王女たちの祝宴（物語上の休止・再出発）
-    Whispers in the Well / キュレーターズ・ライブラリー WHISPERS IN THE WELL（英題のまま） : 新アーク開始： 破れたロアブック、Whispers、地下の森 : 新アーク開始。大イルミナの奥の洞窟群へ、破れたロアブックのページの跡をたどって Inkwell Caverns へ（廃墟
+    Whispers in the Well / キュレーターズ・ライブラリー WHISPERS IN THE WELL（英題のまま） : 新アーク開始： 破れたロアブック、Whispers、地下の森 : 新アーク開始（Case Files #1–4 の公式謎解き → Sleepy Hollow 参戦）。Ariel のグリマ
     Winterspell / キュレーターズ・ライブラリー Winterspell（英題のまま） : Vine 初出、Elsa が凍らせようとする : The endless winter (Winterspell)
     Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ！ : Vine がロルカナを覆う、Amazu : 領域の果ての危険な地形を越えて大イルミナへ帰る旅（Martin が先頭に立つ）。その間に Vine が混合インク（flo
     Attack of the Vine! / ヴァインズ・アタック! : Vine が混合インクを吸い尽くす、Vineling : flood ink から Vineling が誕生（生まれつき Floodborn）、Vine はグリマーを捕らえて葉の
@@ -54,7 +54,7 @@ timeline
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ ? / （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を探す旅。陰謀と裏切り / set:07 前日譚的 / character:rayyan, character:archazia, media:quest-of-wonders / r3 / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 1 / プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚 / set:01 / concept:illumineer, concept:inkcaster / r3, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 2 / Shanzay・Martin・Venturo がロルカナに来て間もなく、そのうち 1 人が好奇心から誤って洪水を起こす（公式。カードの歌「Martin and the Flood」で Martin と分かる。施錠 lorebook をインクキャスターで開けたという描写は削除済み章の検索要約のみ）。大イルミナで爆発、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn 化、ロア（ピーター・パンの短剣、呪文書、三叉槍?）が流出。Venturo が洪水に足をすくわれる / set:02 / event:the-flood, character:martin, concept:floodborn / r2, r3, r4 / official
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 3 / 散らばったロアを「悪い手に落ちる前に」Hall of Lorcana へ戻すため、Illumineers とグリマー（とヴィラン）がインクランドを探索。人魚の姉妹の一人が行方不明（event:missing-mermaid）。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 / set:03 / location:inklands, location:edge-of-lorcana / r2 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 3 / 散らばったロアを「悪い手に落ちる前に」Hall of Lorcana へ戻すため（三叉槍は「影」が回収、正体不明）、Illumineers とグリマー（とヴィラン）がインクランドを探索。人魚の姉妹の一人が行方不明（event:missing-mermaid）。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 / set:03 / location:inklands, location:edge-of-lorcana / r2 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 4 / 大イルミナから解き放たれた Ursula glimmer が計画を動かす。Ursula が Hexwell Crown と Triton の三叉槍を手に入れ、グリマー（Minnie、Jafar ほか）を絡め取る。Minnie 囚われ、Ursula が Hans を使って Anna を攫う（event:anna-abduction）、Belle は野獣の傷（病的な物質）を癒やす薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に。エピローグ "The Missing Piece": Ursula 敗北後、Illumineers が泥の中から王冠の破片を見つけ Hall of Lorcana の保護球で守る（Venturo がドローン、Shanzay が Sleepy と Kronk を見張りに） / set:04 / iq-deep-trouble / character:ursula, concept:hexwell-crown / r2, r3, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 5 / イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chromicons を集めて修復。Jafar が Basil を催眠して王冠を追う。Martin は Chromicons がより大きな謎の一部と気づく / set:05 / concept:chromicon, character:merlin, character:jafar / r2, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 5.5 / Ursula に勝った後、大イルミナのそばで領域を挙げた祝祭。騒ぎの中で、海の向こうの隠された島を示す謎めいた地図が見つかる（event:festival-and-cryptic-map）。七人の小人が騎士として見張り。Jafar が王冠の破片を持つ Basil を脅す（Set5 エピローグ） / set:05 / event:festival-and-cryptic-map / r1, r5 / official
@@ -62,7 +62,7 @@ timeline
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 7 / Illumineers が大イルミナ復興のため Archazia の島へ。フクロウの装束と仮面をまとう古代の Illumineer Archazia（最初の Illumineers の一人）が、失われた技法 dual-inkcasting を教える。Martin/Shanzay/Venturo が Coils を装着。島の中心の城塞の奥に伝説の鍛冶場。背後で陰謀（Basil の催眠） / set:07 / location:archazias-island, concept:coil, concept:hexwell / r2, r3 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 8 / Jafar が Archazia の宮殿の深部で王冠を再鍛造し戴冠、"Supreme Sorcerer of Lorcana" に。島を砂で荒れ地に、城塞を要塞に変える。Jafar が「high sultan」として治世、森に砂が広がる（event:jafars-reign）。幻影の glimmer（スカラベで対抗）、金庫にロアを隠す。Illumineers が宮殿（Ink Moat〜Crystal Gate）に潜入し The Reforged Crown（= Hexwell Crown と推定）を奪還（Palace Heist）。[secondary] Jafar が Archazia の島を堕落させ、Archazia は砂時計に閉じ込められる / set:08 / iq-palace-heist / character:jafar, media:iq-palace-heist / r2, r3 / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 8.5 / Fabled: 大イルミナへの帰還、王女たちの祝宴（物語上の休止・再出発） / set:09 / set:09-fabled / r5 / official
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 9 / 新アーク開始。大イルミナの奥の洞窟群へ、破れたロアブックのページの跡をたどって Inkwell Caverns へ（廃墟、地下の森、The Black Cauldron と Horned King）。大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター / set:10 / concept:whisper, character:hana, media:hanas-herborium / r2 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 9 / 新アーク開始（Case Files #1–4 の公式謎解き → Sleepy Hollow 参戦）。Ariel のグリマーが Whisper になる異変。大イルミナの奥の洞窟群へ、破れたロアブックのページの跡をたどって Inkwell Caverns へ（廃墟、地下の森、The Black Cauldron と Horned King）。大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター / set:10 / concept:whisper, character:hana, media:hanas-herborium / r2 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 10 / 「花が眠る間に別の何かが芽吹いた」（Beast's Castle）。Inklands から謎の Vine が生え、Elsa が凍らせようとして冬の衝撃波 → 終わらない冬（event:endless-winter）、Anna の助けで終わる。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） / set:11 / faction:the-vine, character:shanzay, character:elsa / r2, r4 / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 11 / 領域の果ての危険な地形を越えて大イルミナへ帰る旅（Martin が先頭に立つ）。その間に Vine が混合インク（flood ink）をすべて吸い上げる。Vine がロルカナを覆い世界が「大きくなった」。Vine の花に戦意を失わせる作用。ヴィランの「評議会（the Council）」が暗躍。Illumineer Amazu、辺境インクランドの砂漠遺跡 / set:12 / faction:the-vine, character:amazu / r2 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 12 / flood ink から Vineling が誕生（生まれつき Floodborn）、Vine はグリマーを捕らえて葉の複製を作る。flood ink を失ったグリマーは絆の力で Shift（Team）。Vine がロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Illumineers が Vine 内部（入口・暗闇・庭・階段・部屋）を進み、Heart of the Vine で最終ボス The Vine Maw を倒して Piglet 救出、Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） / set:13 / iq-great-hunny-rescue / faction:the-vine, concept:vine-replica / r2, r3 / official / secondary
@@ -92,22 +92,23 @@ graph LR
     faction_the_vine[["The Vine / ヴァインズ"]]
     character_jafar(["Jafar / ジャファー"])
     character_archazia(["Archazia / アーケイジア"])
+    character_ursula(["Ursula / アースラ"])
     location_hyperia_city[/"Hyperia City / ハイペリアシティ"/]
     location_jafars_palace[/"Jafar's palace"/]
-    character_ursula(["Ursula / アースラ"])
     character_martin(["Martin / マーティン"])
     concept_hexwell_crown{{"Hexwell Crown / ヘックスウェルの王冠"}}
     location_great_illuminary[/"Great Illuminary / 大イルミナ"/]
     character_shanzay(["Shanzay / シャンザイ"])
+    concept_entangled_glimmer{{"Entangled glimmers / カラミティ"}}
     concept_illumineer{{"Illumineer / イルミニア"}}
     concept_ink_drops{{"Ink drops / インク・ドロップ"}}
     character_rayyan(["Rayyan"])
     character_the_curator(["The Curator / キュレーター"])
     concept_floodborn{{"Floodborn / フラッドボーン"}}
-    concept_entangled_glimmer{{"Entangled glimmers / カラミティ"}}
     character_merlin(["Merlin / マーリン"])
     concept_lorebook{{"Lorebook / ロアの書"}}
     character_hades(["Hades / ハデス"])
+    concept_illusion_glimmer{{"Illusion / phantasm glimmers / イリュージョン（クラス名）"}}
     character_venturo(["Venturo / ヴェンチュロ"])
     concept_story_star{{"Story Star / ストーリー・スター"}}
     concept_inkcaster{{"Inkcaster / インクキャスター"}}
@@ -116,16 +117,13 @@ graph LR
     location_archazias_island[/"Archazia's Island / アーケイジアの島（地名形は推定）"/]
     character_shere_khan(["Shere Khan / シア・カーン"])
     concept_hunnymancy{{"Hunnymancy / Hunny classes"}}
-    character_barnaby(["Barnaby"])
-    concept_illusion_glimmer{{"Illusion / phantasm glimmers / イリュージョン（クラス名）"}}
-    concept_reforged_crown{{"The Reforged Crown"}}
+    concept_vine_replica{{"Vine replicas ('Created by the Vine') / ヴァインズの創造物"}}
+    concept_glimmer{{"Glimmer / グリマー"}}
     character_archazia -->|弟子だった（可能性）| character_the_curator
     character_rayyan -->|師として捜索した| character_archazia
     character_archazia -->|割れた王冠の片割れを持ち去った| concept_hexwell_crown
     character_archazia -->|dual inkcasting を教えた| concept_illumineer
     character_archazia -->|会話した| character_shanzay
-    character_rayyan -->|不信の後に和解し、称号を譲った| character_barnaby
-    character_barnaby -->|失われたページ探しを手伝う| character_shanzay
     character_hades -->|囮として利用した| character_ursula
     character_hades -->|利用しようとした| faction_the_vine
     character_ursula -->|絡め取った| character_jafar
@@ -150,7 +148,6 @@ graph LR
     character_jafar -->|related| concept_hexwell_crown
     character_jafar -->|related| concept_entangled_glimmer
     character_jafar -->|related| concept_illusion_glimmer
-    character_jafar -->|related| concept_reforged_crown
     character_jafar -->|related| location_jafars_palace
     character_martin -->|related| concept_lorebook
     character_martin -->|related| concept_floodborn
@@ -162,16 +159,22 @@ graph LR
     character_ursula -->|related| concept_entangled_glimmer
     character_ursula -->|related| concept_rules_of_villainy
     character_venturo -->|related| concept_lorebook
+    concept_entangled_glimmer -->|related| concept_glimmer
+    concept_entangled_glimmer -->|related| concept_illusion_glimmer
+    concept_entangled_glimmer -->|related| concept_vine_replica
     concept_floodborn -->|related| concept_lorebook
-    concept_hexwell_crown -->|related| concept_reforged_crown
+    concept_glimmer -->|related| concept_illusion_glimmer
+    concept_glimmer -->|related| concept_vine_replica
     concept_illumineer -->|related| location_great_illuminary
     concept_illumineer -->|related| character_venturo
     concept_illumineer -->|related| character_martin
     concept_illumineer -->|related| character_shanzay
     concept_illumineer -->|related| concept_story_star
+    concept_illusion_glimmer -->|related| concept_vine_replica
     concept_ink_drops -->|related| concept_inkcaster
     concept_inkcaster -->|related| concept_story_star
     concept_inkcaster -->|related| concept_lorebook
+    faction_the_vine -->|related| concept_vine_replica
     location_archazias_palace -->|related| character_archazia
     location_archazias_palace -->|related| location_archazias_island
     location_archazias_palace -->|related| concept_hexwell_crown
@@ -245,6 +248,7 @@ graph LR
     set_10_whispers_in_the_well -.-|1 共有| set_11_winterspell
     set_10_whispers_in_the_well -.-|1 共有| set_12_wilds_unknown
     set_10_whispers_in_the_well -.-|1 共有| set_13_attack_of_the_vine
+    set_10_whispers_in_the_well -.-|1 共有| set_16_cosmic_quest
     set_11_winterspell -.-|2 共有| set_12_wilds_unknown
     set_11_winterspell -.-|2 共有| set_13_attack_of_the_vine
     set_12_wilds_unknown -.-|2 共有| set_13_attack_of_the_vine
@@ -285,6 +289,7 @@ graph LR
 | `set:10-whispers-in-the-well` | `set:11-winterspell` | `media:collectors-guide-sets-9-13` |
 | `set:10-whispers-in-the-well` | `set:12-wilds-unknown` | `media:collectors-guide-sets-9-13` |
 | `set:10-whispers-in-the-well` | `set:13-attack-of-the-vine` | `media:collectors-guide-sets-9-13` |
+| `set:10-whispers-in-the-well` | `set:16-cosmic-quest` | `character:ariel` |
 | `set:14-hyperia-city` | `set:15-into-the-inkdark` | `event:d23-2026-lorcana-panel` |
 | `set:14-hyperia-city` | `set:16-cosmic-quest` | `event:d23-2026-lorcana-panel` |
 | `set:15-into-the-inkdark` | `set:16-cosmic-quest` | `event:d23-2026-lorcana-panel` |

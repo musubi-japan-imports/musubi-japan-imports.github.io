@@ -39,6 +39,18 @@
    ]
   },
   {
+   "id": "character:ariel",
+   "label": "Ariel",
+   "type": "character",
+   "names": {
+    "en": "Ariel"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/characters/ariel.md",
+   "sources": []
+  },
+  {
    "id": "character:barnaby",
    "label": "Barnaby",
    "type": "character",
@@ -513,6 +525,18 @@
    "sources": [
     "https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/"
    ]
+  },
+  {
+   "id": "character:the-queen",
+   "label": "The Queen (Snow White)",
+   "type": "character",
+   "names": {
+    "en": "The Queen (Snow White)"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/characters/the-queen.md",
+   "sources": []
   },
   {
    "id": "character:ursula",
@@ -2061,6 +2085,21 @@
    ]
   },
   {
+   "id": "media:case-files",
+   "label": "Case Files #1–#4 (Whispers in the Well)",
+   "type": "media",
+   "names": {
+    "en": "Case Files #1–#4 (Whispers in the Well)"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/media/case-files.md",
+   "sources": [
+    "https://disneylorcana.com/en/news/2025/10/2025-10-gargoyles/",
+    "https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/"
+   ]
+  },
+  {
    "id": "media:collectors-guide-sets-1-4",
    "label": "Disney Lorcana TCG – Official Collector's Guide: Sets 1–4",
    "type": "media",
@@ -3196,6 +3235,45 @@
    "to": "character:shanzay",
    "relation": "mentions",
    "source": "kb/characters/archazia.md"
+  },
+  {
+   "from": "character:ariel",
+   "to": "concept:whisper",
+   "relation": "related",
+   "source": "kb/characters/ariel.md",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ariel",
+   "to": "set:10-whispers-in-the-well",
+   "relation": "related",
+   "source": "kb/characters/ariel.md",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ariel",
+   "to": "set:16-cosmic-quest",
+   "relation": "related",
+   "source": "kb/characters/ariel.md",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ariel",
+   "to": "concept:whisper",
+   "relation": "mentions",
+   "source": "kb/characters/ariel.md"
+  },
+  {
+   "from": "character:ariel",
+   "to": "set:10-whispers-in-the-well",
+   "relation": "mentions",
+   "source": "kb/characters/ariel.md"
+  },
+  {
+   "from": "character:ariel",
+   "to": "set:16-cosmic-quest",
+   "relation": "mentions",
+   "source": "kb/characters/ariel.md"
   },
   {
    "from": "character:barnaby",
@@ -4564,6 +4642,19 @@
    "source": "kb/characters/the-horned-king.md"
   },
   {
+   "from": "character:the-queen",
+   "to": "concept:villain-council",
+   "relation": "related",
+   "source": "kb/characters/the-queen.md",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-queen",
+   "to": "concept:villain-council",
+   "relation": "mentions",
+   "source": "kb/characters/the-queen.md"
+  },
+  {
    "from": "character:ursula",
    "to": "set:01-the-first-chapter",
    "relation": "first_appearance",
@@ -4996,6 +5087,20 @@
   },
   {
    "from": "concept:entangled-glimmer",
+   "to": "concept:illusion-glimmer",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "concept:vine-replica",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:entangled-glimmer",
    "to": "character:ursula",
    "relation": "mentions",
    "source": "kb/concepts/entangled-glimmer.md"
@@ -5021,6 +5126,18 @@
   {
    "from": "concept:entangled-glimmer",
    "to": "character:minnie-mouse",
+   "relation": "mentions",
+   "source": "kb/concepts/entangled-glimmer.md"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "concept:illusion-glimmer",
+   "relation": "mentions",
+   "source": "kb/concepts/entangled-glimmer.md"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "concept:vine-replica",
    "relation": "mentions",
    "source": "kb/concepts/entangled-glimmer.md"
   },
@@ -5125,6 +5242,20 @@
   },
   {
    "from": "concept:glimmer",
+   "to": "concept:illusion-glimmer",
+   "relation": "related",
+   "source": "https://dengekionline.com/article/202504/38812",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:glimmer",
+   "to": "concept:vine-replica",
+   "relation": "related",
+   "source": "https://dengekionline.com/article/202504/38812",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:glimmer",
    "to": "media:quest-of-wonders",
    "relation": "mentions",
    "source": "kb/concepts/glimmer.md"
@@ -5132,6 +5263,18 @@
   {
    "from": "concept:glimmer",
    "to": "concept:entangled-glimmer",
+   "relation": "mentions",
+   "source": "kb/concepts/glimmer.md"
+  },
+  {
+   "from": "concept:glimmer",
+   "to": "concept:illusion-glimmer",
+   "relation": "mentions",
+   "source": "kb/concepts/glimmer.md"
+  },
+  {
+   "from": "concept:glimmer",
+   "to": "concept:vine-replica",
    "relation": "mentions",
    "source": "kb/concepts/glimmer.md"
   },
@@ -5472,6 +5615,20 @@
   },
   {
    "from": "concept:illusion-glimmer",
+   "to": "concept:entangled-glimmer",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illusion-glimmer",
+   "to": "concept:vine-replica",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illusion-glimmer",
    "to": "media:iq-palace-heist",
    "relation": "mentions",
    "source": "kb/concepts/illusion-glimmer.md"
@@ -5479,6 +5636,18 @@
   {
    "from": "concept:illusion-glimmer",
    "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/concepts/illusion-glimmer.md"
+  },
+  {
+   "from": "concept:illusion-glimmer",
+   "to": "concept:entangled-glimmer",
+   "relation": "mentions",
+   "source": "kb/concepts/illusion-glimmer.md"
+  },
+  {
+   "from": "concept:illusion-glimmer",
+   "to": "concept:vine-replica",
    "relation": "mentions",
    "source": "kb/concepts/illusion-glimmer.md"
   },
@@ -6172,7 +6341,33 @@
   },
   {
    "from": "concept:villain-council",
+   "to": "character:the-queen",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:villain-council",
+   "to": "character:hades",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:villain-council",
    "to": "concept:rules-of-villainy",
+   "relation": "mentions",
+   "source": "kb/concepts/villain-council.md"
+  },
+  {
+   "from": "concept:villain-council",
+   "to": "character:the-queen",
+   "relation": "mentions",
+   "source": "kb/concepts/villain-council.md"
+  },
+  {
+   "from": "concept:villain-council",
+   "to": "character:hades",
    "relation": "mentions",
    "source": "kb/concepts/villain-council.md"
   },
@@ -6222,6 +6417,19 @@
    "relation": "first_appearance",
    "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
    "confidence": "official"
+  },
+  {
+   "from": "concept:whisper",
+   "to": "character:ariel",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:whisper",
+   "to": "character:ariel",
+   "relation": "mentions",
+   "source": "kb/concepts/whisper.md"
   },
   {
    "from": "event:anna-abduction",
@@ -6547,6 +6755,13 @@
   },
   {
    "from": "event:missing-mermaid",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:missing-mermaid",
    "to": "location:inklands",
    "relation": "mentions",
    "source": "kb/events/missing-mermaid.md"
@@ -6554,6 +6769,12 @@
   {
    "from": "event:missing-mermaid",
    "to": "concept:lore",
+   "relation": "mentions",
+   "source": "kb/events/missing-mermaid.md"
+  },
+  {
+   "from": "event:missing-mermaid",
+   "to": "character:ursula",
    "relation": "mentions",
    "source": "kb/events/missing-mermaid.md"
   },
@@ -6594,6 +6815,13 @@
   },
   {
    "from": "event:the-flood",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://disneylorcana.com/en/news/2023/09/s2-announcement/",
+   "confidence": "official"
+  },
+  {
+   "from": "event:the-flood",
    "to": "concept:storyborn",
    "relation": "mentions",
    "source": "kb/events/the-flood.md"
@@ -6613,6 +6841,12 @@
   {
    "from": "event:the-flood",
    "to": "concept:triton-trident",
+   "relation": "mentions",
+   "source": "kb/events/the-flood.md"
+  },
+  {
+   "from": "event:the-flood",
+   "to": "character:ursula",
    "relation": "mentions",
    "source": "kb/events/the-flood.md"
   },
@@ -8452,6 +8686,45 @@
    "source": "kb/locations/wandering-straits.md"
   },
   {
+   "from": "media:case-files",
+   "to": "set:10-whispers-in-the-well",
+   "relation": "related",
+   "source": "https://disneylorcana.com/en/news/2025/10/2025-10-gargoyles/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:case-files",
+   "to": "concept:whisper",
+   "relation": "related",
+   "source": "https://disneylorcana.com/en/news/2025/10/2025-10-gargoyles/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:case-files",
+   "to": "concept:the-black-cauldron",
+   "relation": "related",
+   "source": "https://disneylorcana.com/en/news/2025/10/2025-10-gargoyles/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:case-files",
+   "to": "set:10-whispers-in-the-well",
+   "relation": "mentions",
+   "source": "kb/media/case-files.md"
+  },
+  {
+   "from": "media:case-files",
+   "to": "concept:whisper",
+   "relation": "mentions",
+   "source": "kb/media/case-files.md"
+  },
+  {
+   "from": "media:case-files",
+   "to": "concept:the-black-cauldron",
+   "relation": "mentions",
+   "source": "kb/media/case-files.md"
+  },
+  {
    "from": "media:collectors-guide-sets-1-4",
    "to": "set:01-the-first-chapter",
    "relation": "related",
@@ -10263,6 +10536,13 @@
   },
   {
    "from": "set:10-whispers-in-the-well",
+   "to": "media:case-files",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "set:10-whispers-in-the-well",
    "to": "media:collectors-guide-sets-9-13",
    "relation": "mentions",
    "source": "kb/sets/10-whispers-in-the-well.md"
@@ -10288,6 +10568,12 @@
   {
    "from": "set:10-whispers-in-the-well",
    "to": "concept:whisper",
+   "relation": "mentions",
+   "source": "kb/sets/10-whispers-in-the-well.md"
+  },
+  {
+   "from": "set:10-whispers-in-the-well",
+   "to": "media:case-files",
    "relation": "mentions",
    "source": "kb/sets/10-whispers-in-the-well.md"
   },
@@ -10604,5 +10890,5 @@
    "source": "kb/sets/16-cosmic-quest.md"
   }
  ],
- "generated_from": "33e3f62 2026-12-12"
+ "generated_from": "34229e1 2026-12-12"
 }

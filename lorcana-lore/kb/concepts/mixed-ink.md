@@ -11,13 +11,14 @@ sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r5-questions/q14-mixed-ink-story-star-control-types.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] 混ざり合ったインク。変化をもたらし（Belle, set4）、ヒロにも難問（set7）、Vine はミックスインクに満ちている（set11）[official: r2]。洪水は 6 色すべてが混ざったインクだった [official: r4]。
 - 公式では "flood ink" とも呼ぶ。Set12 の間に Vine がすべて吸い上げ、Set13 で Vineling を生む。以降グリマーは flood ink なしで Shift する [official: r1]。
+- **r5 の整理**: mixed ink（= flood ink）は 6 色が混ざって暴走したインクで、Set2 の洪水の正体。グリマーが触れると Floodborn に変わる（Shift の源）。Vine は Set12 でこれを吸い尽くして不安定に成長し、Vineling を生む。Set11 で Elsa が凍らせきれなかったのも Vine が mixed ink で満ちていたから。
 
 ## 時系列での登場
 - （未収集）
@@ -29,6 +30,7 @@ updated: 2026-12-12
 - なし
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
 - 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
+- 注: r5-questions: 公式カード（Lorcast スナップショット）と公式 WP 本文から推論。推論部分は community と明記。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

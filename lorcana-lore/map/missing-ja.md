@@ -1,8 +1,8 @@
 # 日本語名が無いエンティティ（R4 の和名補完用）
 
-_自動生成: `map/build.py` / kb スナップショット 33e3f62 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット 34229e1 2026-12-12_
 
-**85 件。** カード列は、kb のフレーバー節で名前が出てくるカード（カード名・セット・番号）。そのエンティティ自身のカードとは限らない。和名を探すときの手がかりとして使う。
+**88 件。** カード列は、kb のフレーバー節で名前が出てくるカード（カード名・セット・番号）。そのエンティティ自身のカードとは限らない。和名を探すときの手がかりとして使う。
 
 | 種別 | ID | 英語名 | 初出セット | 関連カード（最大 3 枚） |
 |---|---|---|---|---|
@@ -18,7 +18,9 @@ _自動生成: `map/build.py` / kb スナップショット 33e3f62 2026-12-12_
 | character | `character:the-horned-king` | The Horned King | `set:10-whispers-in-the-well` | — |
 | character | `character:cordelia` | Cordelia | `set:14-hyperia-city` | Scuttle – Directing Traffic（set:14-hyperia-city） / Fox Xanatos – Charismatic Outlaw（set:14-hyperia-city） / Creative Inspiration（set:14-hyperia-city） ほか 3 枚 |
 | character | `character:lionheart` | Lionheart | `set:14-hyperia-city` | — |
+| character | `character:ariel` | Ariel | `—` | — |
 | character | `character:madam-mim` | Madam Mim | `—` | — |
+| character | `character:the-queen` | The Queen (Snow White) | `—` | — |
 | location | `location:heart-of-the-vine` | Heart of the Vine | `media:iq-great-hunny-rescue` | — |
 | location | `location:vine-chamber` | Chamber (inside the Vine) | `media:iq-great-hunny-rescue` | — |
 | location | `location:vine-darkness` | Darkness (inside the Vine) | `media:iq-great-hunny-rescue` | — |
@@ -69,6 +71,7 @@ _自動生成: `map/build.py` / kb スナップショット 33e3f62 2026-12-12_
 | media | `media:iq-palace-heist` | Illumineer's Quest: Palace Heist | `set:08-reign-of-jafar` | — |
 | media | `media:hanas-herborium` | Hana's Herborium | `set:10-whispers-in-the-well` | Webby Vanderquack – Knowledge Seeker（set:10-whispers-in-the-well 9/204） / Emily Quackfaster – Level-Headed Librarian（set:10-whispers-in-the-well 80/204） / Diablo – Watchful Raven（set:10-whispers-in-the-well 103/204） ほか 3 枚 |
 | media | `media:iq-great-hunny-rescue` | Illumineer's Quest: The Great Hunny Rescue | `set:13-attack-of-the-vine` | Winnie the Pooh – Hunny Archmage（set:13-attack-of-the-vine 40/207） |
+| media | `media:case-files` | Case Files #1–#4 (Whispers in the Well) | `—` | — |
 | media | `media:collectors-guide-sets-1-4` | Disney Lorcana TCG – Official Collector's Guide: Sets 1–4 | `—` | — |
 | media | `media:collectors-guide-sets-5-8` | Official Collector's Guide: Sets 5–8 | `—` | — |
 | media | `media:collectors-guide-sets-9-13` | Official Collector's Guide: Sets 9–13 | `—` | — |

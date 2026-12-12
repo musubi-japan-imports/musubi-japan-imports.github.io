@@ -3,7 +3,7 @@ id: concept:entangled-glimmer
 names: {en: "Entangled glimmers", ja: "カラミティ"}
 type: concept
 first_appearance: set:04-ursulas-return
-related: [character:ursula, media:iq-deep-trouble, concept:glimmer, character:jafar, character:minnie-mouse]
+related: [character:ursula, media:iq-deep-trouble, concept:glimmer, character:jafar, character:minnie-mouse, concept:illusion-glimmer, concept:vine-replica]
 sources:
   - https://www.disneylorcana.com/en-US/product/deep-trouble
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
@@ -11,7 +11,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r5-questions/q14-mixed-ink-story-star-control-types.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -21,6 +21,7 @@ updated: 2026-12-12
 - Ursula がグリマーを「絡め取る」（Mulan, John Silver, Minnie Mouse のフレーバー）[official: r2]。
 - Minnie Mouse は "The first—and best—of my entangled glimmers."（Ursula）。Jafar も entangle されていた: "With such a strong will, he was difficult to entangle. But I always get my way in the end." [official via dataset: r3]。
 - 公式和訳は「カラミティ」（「カラミティになっちまったグリマー」4-148、《ムーラン - カラミティの仇》4-115）[official: r4 ja カタログ]。総合ルールのクラス Entangled は日本語版に無い。
+- **グリマー支配の 3 型（r5 の比較）**: Ursula = entangle（黒いインクの触手で実在グリマーの心を操る、意志が強いと難しい、協力で癒せる）/ Jafar = 催眠（Basil）＋光と砂の幻影（実体なし、Vanish）/ Vine = 捕獲して mixed ink で植物製の複製（Vineling、最初から Floodborn、Vine だけを守る、本人の救出で解く）。
 
 ## 時系列での登場
 - （未収集）
@@ -31,6 +32,8 @@ updated: 2026-12-12
 - [[concept:glimmer]]
 - [[character:jafar]]
 - [[character:minnie-mouse]]
+- [[concept:illusion-glimmer]]
+- [[concept:vine-replica]]
 
 ## 矛盾・未解決
 - なし

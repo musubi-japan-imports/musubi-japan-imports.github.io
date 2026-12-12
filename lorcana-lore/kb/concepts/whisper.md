@@ -3,7 +3,7 @@ id: concept:whisper
 names: {en: "Whispers", ja: "ささやき（disneylorcana.jp 表記、公式未確認）"}
 type: concept
 first_appearance: set:10-whispers-in-the-well
-related: []
+related: [character:ariel]
 sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://disneylorcana.jp/cardlist/set/whispers-in-the-well/
@@ -11,7 +11,7 @@ sources:
 confidence: official
 conflicts:
   - "和名「ささやき」が公式（キュレーターズ・ライブラリー収録時の訳）か非公式サイト独自訳か未確認"
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r5-questions/q17-ariel-and-missing-mermaid.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
 updated: 2026-12-12
 ---
 
@@ -20,12 +20,13 @@ updated: 2026-12-12
 - 幽霊に見えるが「本当は幽霊じゃない」（Daisy Duck – Ghost Finder, set10）。破れたページを本に戻す呪文 "Alakazam, alakazook, send this page back to its book!"（Begone!）[official: r2]。
 - クラス名「ささやき」は非公式ファンサイト disneylorcana.jp の表記。日本語総合ルール 2.3.0 のクラス一覧には Whisper が無い（日本語版は Set10 を通常発売していない）[r4]。
 - 公式: "These new types of glimmers are not fully formed, having been summoned off torn or damaged Lorebook pages." / "They possess similar traits to their corporeal counterpart, but they are just an echo of it." 破れていないページ（＝インク）と組み合わせると新しい力を得る（ゲーム上の Boost）。発生源は公式でも謎 [official: r1]。[community] wiki は「Curator が昔使っていた研究室」に触れ、黒幕は Curator と示唆。
+- Set10 の Ariel – Ethereal Voice は Whisper（Ariel の異変の正体）[official: r5]。
 
 ## 時系列での登場
 - （未収集）
 
 ## 関連
-- なし
+- [[character:ariel]]
 
 ## 矛盾・未解決
 - conflict: 和名「ささやき」が公式（キュレーターズ・ライブラリー収録時の訳）か非公式サイト独自訳か未確認

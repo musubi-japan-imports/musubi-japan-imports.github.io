@@ -32,7 +32,8 @@
 | https://disneylorcana.com/en/news/2025/05/2025-5_narrative/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | character:basil, concept:hexwell-crown, event:jafars-reign, location:archazias-palace, location:jafars-palace, set:08-reign-of-jafar |
 | https://disneylorcana.com/en/news/2025/05/2025-5_next-chapter/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | set:08-reign-of-jafar, set:09-fabled |
 | https://disneylorcana.com/en/news/2025/09/2025-6-qa-enchanted-iconic/ | disneylorcana.com | official | r5-questions | 2026-12-12 | set:09-fabled |
-| https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | character:the-horned-king, concept:inkcaster, concept:the-black-cauldron, faction:the-vine, location:inkwell-caverns, location:the-bitterwood, set:10-whispers-in-the-well |
+| https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | character:the-horned-king, concept:inkcaster, concept:the-black-cauldron, faction:the-vine, location:inkwell-caverns, location:the-bitterwood, media:case-files, set:10-whispers-in-the-well |
+| https://disneylorcana.com/en/news/2025/10/2025-10-gargoyles/ | disneylorcana.com | official | r5-questions | 2026-12-12 | media:case-files |
 | https://disneylorcana.com/en/news/2025/10/2025-10-prizes-and-promos/ | disneylorcana.com | official | r5-questions | 2026-12-12 | character:venturo |
 | https://disneylorcana.com/en/news/2025/10/2025-10-whispers-new-classifications/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | concept:whisper, set:10-whispers-in-the-well |
 | https://disneylorcana.com/en/news/2025/10/2025-10_whispers-in-the-well-press-release/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | set:09-fabled, set:10-whispers-in-the-well |

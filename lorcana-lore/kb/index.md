@@ -47,7 +47,7 @@
 | location:vine-chamber | character:chamber-guardian (r3) | ボスは部屋の番人として部屋エンティティに統合 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（173 件）
+## エンティティ一覧（176 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -75,6 +75,7 @@
 |---|---|---|---|
 | [`character:amazu`](characters/amazu.md) | Amazu | アマズ | official |
 | [`character:archazia`](characters/archazia.md) | Archazia | アーケイジア | official |
+| [`character:ariel`](characters/ariel.md) | Ariel | — | official |
 | [`character:barnaby`](characters/barnaby.md) | Barnaby | — | secondary |
 | [`character:basil`](characters/basil.md) | Basil | バジル | official |
 | [`character:belle`](characters/belle.md) | Belle | ベル | official |
@@ -105,6 +106,7 @@
 | [`character:shere-khan`](characters/shere-khan.md) | Shere Khan | シア・カーン | official |
 | [`character:the-curator`](characters/the-curator.md) | The Curator | キュレーター | official |
 | [`character:the-horned-king`](characters/the-horned-king.md) | The Horned King | — | official |
+| [`character:the-queen`](characters/the-queen.md) | The Queen (Snow White) | — | official |
 | [`character:ursula`](characters/ursula.md) | Ursula | アースラ | official |
 | [`character:venturo`](characters/venturo.md) | Venturo | ヴェンチュロ | official |
 | [`character:violet-parr`](characters/violet-parr.md) | Violet Parr | — | official |
@@ -207,6 +209,7 @@
 ### メディア (media)
 | ID | English | 日本語 | 信頼度 |
 |---|---|---|---|
+| [`media:case-files`](media/case-files.md) | Case Files #1–#4 (Whispers in the Well) | — | official |
 | [`media:collectors-guide-sets-1-4`](media/collectors-guide-sets-1-4.md) | Disney Lorcana TCG – Official Collector's Guide: Sets 1–4 | — | official |
 | [`media:collectors-guide-sets-5-8`](media/collectors-guide-sets-5-8.md) | Official Collector's Guide: Sets 5–8 | — | official |
 | [`media:collectors-guide-sets-9-13`](media/collectors-guide-sets-9-13.md) | Official Collector's Guide: Sets 9–13 | — | official |

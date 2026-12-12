@@ -14,7 +14,7 @@ sources:
 confidence: official
 conflicts:
   - "Hyperia City の「裏路地と水路の何か」の正体、Set15 Inkdark（Hades）との関係は未確認"
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q11-hyperia-city.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q11-hyperia-city.md, raw/r5-questions/q12-the-council.md]
 updated: 2026-12-12
 ---
 
@@ -24,6 +24,7 @@ updated: 2026-12-12
 - カード [official: r2]: 水路のある都市。Port Authority、Central Station、Khan Stadium、Khan Industries、Institute of Technology、Merlin's Shop and Smithy、The Beanstalk、Land of the Dead – Marigold Bridge などのロケーション。新しい Illumineer の一団が Port Authority に到着する。「この街にも秘密が隠れている」（David Xanatos）。
 - 伏線 [official: r2]: Powerline のコンサート（set9）、Prophetic Vision（set13）"The vision showed the city but not the source of its power."、Sir Ector の「マーヴィン」（set5）。
 - r5 の整理: 物語の軸は ink drops の発見と Shere Khan の Khan Industries による独占（"home to an ink drop empire"）、その裏で路地と水路に何かがいる。Cordelia の台詞が 7 枚。市長は Lionheart。Set15 Inkdark とのつながりは未確定 [official / 推測]。
+- Set13 Prophetic Vision "The vision showed the city but not the source of its power." → 都市＝Hyperia City、力の源＝ink drops と読める。誰の予知かは不記載 [r5]。
 
 ## 時系列での登場
 - （未収集）

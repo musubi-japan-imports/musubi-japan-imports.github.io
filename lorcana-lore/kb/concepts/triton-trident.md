@@ -11,8 +11,8 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts:
-  - "Set3 で三叉槍を奪った「謎の影」の正体（報道のみ）。Q1 では Ursula が所持"
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+  - "「影」の正体: 公式未公開。候補 Hades（Hotheaded Ruler / Meticulous Plotter）・Jafar（Double-Crossing Vizier）はいずれも推測"
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r5-questions/q18-trident-shadow-and-ursula-release.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -20,6 +20,7 @@ updated: 2026-12-12
 - [official] Ursula が Hexwell Crown とともに狙う（set4 Flotsam/Jetsam/Ursula's Plan）[official: r2]。洪水で流された大事なロアの一つ [r4、要原文確認]。
 - Ursula's Stolen Trident: "With my magic, the trident has powers the foolish sea king never imagined!" [official via dataset: r3]。
 - 洪水で流出した大切なロアの一つ（"treasured lore went with it, including King Triton's powerful trident"）[official: r1]。Set3 の公式トレーラーで謎の影が三叉槍を奪うという報道 [secondary, 未確認]。
+- **経路（r5）**: Set2 の洪水で大イルミナから流出 [official] → Set3 で「影」が回収 [secondary: 公式トレーラー報道] → Set4 で Jetsam が「裏切られたグリマー」から奪う（"He snatched the trident from the betrayed glimmer."）[official] → Ursula が王冠と三叉槍の両方を持つ（Q1）。影は Ursula と取引して出し抜かれたグリマーと読むのが最も整合的 [community]。
 
 ## 時系列での登場
 - （未収集）
@@ -28,9 +29,10 @@ updated: 2026-12-12
 - なし
 
 ## 矛盾・未解決
-- conflict: Set3 で三叉槍を奪った「謎の影」の正体（報道のみ）。Q1 では Ursula が所持
+- conflict: 「影」の正体: 公式未公開。候補 Hades（Hotheaded Ruler / Meticulous Plotter）・Jafar（Double-Crossing Vizier）はいずれも推測
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
+- 注: r5-questions: 公式カード（Lorcast スナップショット）と公式 WP 本文から推論。推論部分は community と明記。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## 関係（r6 相関表）
