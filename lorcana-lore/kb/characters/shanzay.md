@@ -9,6 +9,7 @@ sources:
   - https://www.takaratomy.co.jp/products/disneylorcana/story/
   - https://disneylorcana.jp/story/29/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://disneylorcana.com/en/news/2026/06/flood-ink-evolved/
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
 flavor:
@@ -21,7 +22,7 @@ flavor:
 conflicts:
   - "日本語表記: タカラトミー「シャンザイ」/ disneylorcana.jp「シャンサイ」/ r2 の独自音写「シャンゼイ」（公式訳ではない）"
   - "英語綴り: Shanzay / Shayzan（community 報告）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
@@ -29,6 +30,8 @@ updated: 2026-12-12
 - [official] Illumineer。Quest of Wonders で「読むな」と警告された古い lorebook を見つけて読み、余白にメモを書き込む [official]。
 - Illumineer。タカラトミー story「マーティンはのんびりとヴェンチュロのテントへ向かい、シャンザイはその場にひとり残された」[official: r4]。
 - カード: Amethyst/Steel Coil（set7）、Archazia と会話（Heihei, set7）、Enigmatic/Mystical Inkcaster（set10/11）、凍結呪文が裏目に出て大イルミナまで凍る（Winterspell, set11）、Petrify / Aladdin（set13）[official: r2]。
+- 2026 年の公式記事: Shanzay・Martin・Venturo がロルカナに来て間もなく洪水が起きた [official: r1]。
+- Set4 エピローグの検索要約: 王冠の破片の見張りに Sleepy と Kronk のグリマーを置いた [r1, via search summary]。
 
 ## 時系列での登場
 - （未収集）
@@ -46,6 +49,7 @@ updated: 2026-12-12
 - conflict: 日本語表記: タカラトミー「シャンザイ」/ disneylorcana.jp「シャンサイ」/ r2 の独自音写「シャンゼイ」（公式訳ではない）
 - conflict: 英語綴り: Shanzay / Shayzan（community 報告）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

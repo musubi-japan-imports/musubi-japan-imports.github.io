@@ -14,12 +14,13 @@ sources:
   - https://www.si.com/esports/lorcana/disney-lorcana-set-2-leaked-name-the-rise-of-the-floodborn
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+  - https://disneylorcana.com/en/product/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts:
   - "日本語表記: タカラトミー公式「大イルミナ」/ disneylorcana.jp（運営者未確認）「グレート・イルミナリー」"
   - "Set2 リーク記事の \"Great Illusionary\" は誤記"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -30,6 +31,7 @@ updated: 2026-12-12
 - 「巨大な物語の鍛冶場」かつロアの保管庫。Shimmering Skies で崩れ始め、Chromicons で修復を図る。Whispers in the Well では放棄された研究室、Winterspell では凍結が及ぶ [official: r2 カード]。
 - [secondary] Curator が建て、機械仕掛けで物語の保管庫（図書館）として機能させた（mushureport / thegamer）。
 - Set14 のジョーク: 光るステージを見て「だから『イルミナ』って呼ぶのか？」（Yax）[official: r2]。
+- "At the center of this wondrous place is the Great Illuminary, where Illumineers wield magical ink to create glimmers of beloved Disney characters" [official: r1 製品ページ]。
 
 ## 時系列での登場
 - （未収集）
@@ -48,6 +50,7 @@ updated: 2026-12-12
 - conflict: 日本語表記: タカラトミー公式「大イルミナ」/ disneylorcana.jp（運営者未確認）「グレート・イルミナリー」
 - conflict: Set2 リーク記事の "Great Illusionary" は誤記
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

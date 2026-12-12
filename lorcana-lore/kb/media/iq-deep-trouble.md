@@ -11,11 +11,12 @@ sources:
   - https://www.laughingplace.com/w/disney-merchandise/disney-lorcana-illumineers-quest-deep-trouble-review/
   - https://www.npmjs.com/package/lorcana-oracle
   - https://github.com/LorcanaJSON/LorcanaJSON
+  - https://disneylorcana.com/en/news/2024/03/announcement-march-20-2024/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -25,6 +26,7 @@ updated: 2026-12-12
 - 構築済みデッキは Yen Sid と Mulan。勝利条件は各プレイヤー 20 lore、Ursula 40 lore [secondary]。
 - 第 1 年目ストーリーのクライマックスと評される [secondary]。
 - カード本文 [official via dataset]: 31 枚、セット日付 2024-05-31。Ursula が glimmer を entangle して手下にする（Anna, Bruno Madrigal, Captain Hook, Flotsam/Jetsam, Gaston, HeiHei, Hercules, Jafar, Mad Hatter, Magica De Spell, Minnie Mouse, Prince Eric, Shark, Tamatoa, Triton's Daughters）。Hexwell Crown を戴き（"the crown unlocked a deeper magic"）、Triton の三叉槍も奪っている。アクションは海の災害（Capsize, Tsunami, Whirlpool 等）と "Entangling Magic"。
+- 公式: "Ursula is rising to seize power over Lorcana! Stand against her and her horde of entangled glimmers to save the realm." [official: r1]
 
 ## 時系列での登場
 - 2024-05（Set4 Ursula's Return と同時）
@@ -46,6 +48,7 @@ updated: 2026-12-12
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r3 の Illumineer's Quest カード本文は npm lorcana-oracle（LorcanaJSON 由来）のデータで本文確認済み = official (via dataset)。
+- 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

@@ -2,7 +2,7 @@
 
 _自動生成: `map/build.py` / kb スナップショット ba94278 2026-12-12_
 
-ノード 148・エッジ 822。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
+ノード 148・エッジ 834。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 
 ## 1. ストーリー年表
 
@@ -10,7 +10,7 @@ _自動生成: `map/build.py` / kb スナップショット ba94278 2026-12-12_
 timeline
     title セット順のストーリー（kb/timeline.md の要点＋event エンティティ）
     The First Chapter / THE FIRST CHAPTER 物語のはじまり : 大イルミナ、Curator の仕事を継ぐ Illumineer、インクキャスターでグリマー召喚 : プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚
-    Rise of the Floodborn / フラッドボーンの渾沌 : Martin が lorebook を開け洪水 → Floodborn、ロア流出 : Martin が施錠 lorebook を開け、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn  : The Flood (ink flood) / （インクの）洪水 / フラッド
+    Rise of the Floodborn / フラッドボーンの渾沌 : Martin が lorebook を開け洪水 → Floodborn、ロア流出 : Shanzay・Martin・Venturo がロルカナに来て間もなく、Martin が好奇心から施錠 lorebook : The Flood (ink flood) / （インクの）洪水 / フラッド
     Into the Inklands / インクランド探訪 : 流出ロアを求めインクランド探索、Venturo カード初出 : The missing mermaid
     Ursula's Return / 逆襲のアースラ : Ursula が Hexwell Crown・三叉槍を狙う、Minnie 囚われ、Belle の薔薇 : Ursula's abduction of Anna
     Shimmering Skies / 星々の輝き : 大イルミナ崩壊、Merlin の幻視、6 Chromicons : イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chrom
@@ -28,10 +28,10 @@ timeline
 
 ### kb/timeline.md の項目
 
-- ［A. セット発売順（現実世界の時系列）］ 1 / set:01-the-first-chapter / The First Chapter / THE FIRST CHAPTER 物語のはじまり / 未収集（トレーラー 2023-08） / 2025-01-25 / 大イルミナ、Curator の仕事を継ぐ Illumineer、インクキャスターでグリマー召喚 / r3, r4 / official / secondary(JA 日付)
-- ［A. セット発売順（現実世界の時系列）］ 2 / set:02-rise-of-the-floodborn / Rise of the Floodborn / フラッドボーンの渾沌 / 未収集（ロア動画 2023-11） / 2025-03-22 / Martin が lorebook を開け洪水 → Floodborn、ロア流出 / r2, r3, r4 / official
-- ［A. セット発売順（現実世界の時系列）］ 3 / set:03-into-the-inklands / Into the Inklands / インクランド探訪 / 未収集 / 2025-05-17 / 流出ロアを求めインクランド探索、Venturo カード初出 / r2, r4 / official / secondary
-- ［A. セット発売順（現実世界の時系列）］ 4 / set:04-ursulas-return / Ursula's Return / 逆襲のアースラ / 2024-05 頃（Deep Trouble と同時） / 2025-07-12 / Ursula が Hexwell Crown・三叉槍を狙う、Minnie 囚われ、Belle の薔薇 / r2, r3, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 1 / set:01-the-first-chapter / The First Chapter / THE FIRST CHAPTER 物語のはじまり / 2023-08〜09（r1） / 2025-01-25 / 大イルミナ、Curator の仕事を継ぐ Illumineer、インクキャスターでグリマー召喚 / r3, r4 / official / secondary(JA 日付)
+- ［A. セット発売順（現実世界の時系列）］ 2 / set:02-rise-of-the-floodborn / Rise of the Floodborn / フラッドボーンの渾沌 / 2023-11-17 ホビー店 / 12-01 一般（r1） / 2025-03-22 / Martin が lorebook を開け洪水 → Floodborn、ロア流出 / r2, r3, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 3 / set:03-into-the-inklands / Into the Inklands / インクランド探訪 / 2024-02-23 ホビー店 / 03-08 一般（r1） / 2025-05-17 / 流出ロアを求めインクランド探索、Venturo カード初出 / r2, r4 / official / secondary
+- ［A. セット発売順（現実世界の時系列）］ 4 / set:04-ursulas-return / Ursula's Return / 逆襲のアースラ / 2024-05-17 ホビー店 / 05-31 一般（r1） / 2025-07-12 / Ursula が Hexwell Crown・三叉槍を狙う、Minnie 囚われ、Belle の薔薇 / r2, r3, r4 / official
 - ［A. セット発売順（現実世界の時系列）］ 5 / set:05-shimmering-skies / Shimmering Skies / 星々の輝き / 未収集 / 2025-09-06 / 大イルミナ崩壊、Merlin の幻視、6 Chromicons / r2, r4 / official
 - ［A. セット発売順（現実世界の時系列）］ 6 / set:06-azurite-sea / Azurite Sea / 大いなるアズライト / 未収集 / 2025-10-31 / 海賊の章（Smee）、フクロウが王冠片を持ち去る / r2, r4 / official
 - ［A. セット発売順（現実世界の時系列）］ 7 / set:07-archazias-island / Archazia's Island / アーケイジアと魔法の島 / 2025（Lore カード記事 2025-02） / 2025-12-27 / Archazia の島、Coils、王冠復元・Jafar 戴冠 / r2, r3 / official
@@ -41,14 +41,14 @@ timeline
 - ［A. セット発売順（現実世界の時系列）］ 11 / set:11-winterspell / Winterspell / （単独発売なし） / 未収集 / — / Vine 出現（カード上）、凍結呪文が裏目 / r2, r4 / official / secondary
 - ［A. セット発売順（現実世界の時系列）］ 12 / set:12-wilds-unknown / Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ！ / 2026-05-08 / 2026-05-08（日英同時） / Vine がロルカナを覆う、Illumineer Amazu / r2, r4 / official
 - ［A. セット発売順（現実世界の時系列）］ 13 / set:13-attack-of-the-vine / Attack of the Vine! / ヴァインズ・アタック! / 未収集 / 2026-07-17（conflict あり） / Vine がインクを吸い尽くす、複製グリマー・vineling / r2, r4 / official / secondary
-- ［A. セット発売順（現実世界の時系列）］ 14 / set:14-hyperia-city / Hyperia City / ハイペリアシティ / プレリリース 2026-10-16 / 2026-10-16 / metro meets fantasy の街、Coco 初登場、インクドロップ、新 Illumineer Cordelia / r2, r3, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 14 / set:14-hyperia-city / Hyperia City / ハイペリアシティ / 2026-10-23（プレリリース 10-16） / 2026-10-16 / metro meets fantasy の街、Coco 初登場、インクドロップ、新 Illumineer Cordelia / r2, r3, r4 / official
 - ［A. セット発売順（現実世界の時系列）］ — / set:g1-gateway / Gateway / — / 未収集 / — / 入門製品 / r2 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 0 / Curator が大イルミナを建て、ストーリー・スターの力で物語を集め再構築しようとした。弟子＝最初の Illumineers。何時代も後に Curator と最初の Illumineers が失踪 / — / character:the-curator, concept:story-star / r4（ルールマニュアル=official、建設・失踪=secondary） / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ ? / （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を探す旅。陰謀と裏切り / set:07 前日譚的 / character:rayyan, character:archazia, media:quest-of-wonders / r3 / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 1 / プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚 / set:01 / concept:illumineer, concept:inkcaster / r3, r4 / official
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 2 / Martin が施錠 lorebook を開け、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn 化、ロア（ピーター・パンの短剣、呪文書、三叉槍?）が流出。Venturo が洪水に足をすくわれる / set:02 / event:the-flood, character:martin, concept:floodborn / r2, r3, r4 / official
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 3 / 流出ロアを求めグリマーとヴィランがインクランドを探索。人魚の姉妹の一人が行方不明（event:missing-mermaid）。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 / set:03 / location:inklands, location:edge-of-lorcana / r2 / official
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 4 / Ursula が Hexwell Crown と Triton の三叉槍を手に入れ、グリマー（Minnie、Jafar ほか）を絡め取る。Minnie 囚われ、Ursula が Hans を使って Anna を攫う（event:anna-abduction）、Belle は野獣の傷（病的な物質）を癒やす薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に / set:04 / iq-deep-trouble / character:ursula, concept:hexwell-crown / r2, r3, r4 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 2 / Shanzay・Martin・Venturo がロルカナに来て間もなく、Martin が好奇心から施錠 lorebook を開け（インクキャスターで音を奏でて）、大イルミナで爆発、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn 化、ロア（ピーター・パンの短剣、呪文書、三叉槍?）が流出。Venturo が洪水に足をすくわれる / set:02 / event:the-flood, character:martin, concept:floodborn / r2, r3, r4 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 3 / 散らばったロアを「悪い手に落ちる前に」Hall of Lorcana へ戻すため、Illumineers とグリマー（とヴィラン）がインクランドを探索。人魚の姉妹の一人が行方不明（event:missing-mermaid）。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 / set:03 / location:inklands, location:edge-of-lorcana / r2 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 4 / 大イルミナから解き放たれた Ursula glimmer が計画を動かす。Ursula が Hexwell Crown と Triton の三叉槍を手に入れ、グリマー（Minnie、Jafar ほか）を絡め取る。Minnie 囚われ、Ursula が Hans を使って Anna を攫う（event:anna-abduction）、Belle は野獣の傷（病的な物質）を癒やす薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に。エピローグ "The Missing Piece": Ursula 敗北後、Illumineers が泥の中から王冠の破片を見つけ Hall of Lorcana の保護球で守る（Venturo がドローン、Shanzay が Sleepy と Kronk を見張りに） / set:04 / iq-deep-trouble / character:ursula, concept:hexwell-crown / r2, r3, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 5 / イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chromicons を集めて修復。Jafar が Basil を催眠して王冠を追う。Martin は Chromicons がより大きな謎の一部と気づく / set:05 / concept:chromicon, character:merlin, character:jafar / r2, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 6 / アズライト海（Smee の企み）。巨大なフクロウ（Archazia）が王冠片を持って海を越えた痕跡 / set:06 / location:azurite-sea, character:archazia / r2, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 7 / Illumineers が大イルミナ復興のため Archazia の島へ。Martin/Shanzay/Venturo が Coils を装着。Hexwell の力で王冠が復元し Jafar が戴冠 / set:07 / location:archazias-island, concept:coil, concept:hexwell / r2, r3 / official
@@ -71,7 +71,7 @@ timeline
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-08 / event:d23-2026-lorcana-panel / D23 2026 パネル / set:14 / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-09-01 / media:quest-of-wonders / Quest of Wonders: An Illumineer's Lorebook / set:07 / Amazon / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-10-02（Lorcast） / media:iq-great-hunny-rescue / Illumineer's Quest: The Great Hunny Rescue / set:13 / 小売 / ScreenRant / secondary
-- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-11-01 / media:collectors-guide-sets-9-13 / Official Collector's Guide: Sets 9–13 / set:09–13 / disneylorcana.com / official
+- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-11-01（wiki は 2027-02-01 延期と記載） / media:collectors-guide-sets-9-13 / Official Collector's Guide: Sets 9–13 / set:09–13 / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2027（見込み） / media:visual-guide / media:digital-game / Visual Guide / デジタル版 / — / 報道 / secondary
 
 ## 2. 主要キャラ・場所・概念の関係
@@ -86,9 +86,9 @@ graph LR
     concept_hexwell_crown{{"Hexwell Crown"}}
     location_great_illuminary[/"Great Illuminary / 大イルミナ"/]
     character_ursula(["Ursula / アースラ"])
+    concept_entangled_glimmer{{"Entangled glimmers"}}
     concept_floodborn{{"Floodborn / フラッドボーン"}}
     concept_illumineer{{"Illumineer / イルミニア"}}
-    concept_entangled_glimmer{{"Entangled glimmers"}}
     concept_lorebook{{"Lorebook"}}
     character_the_curator(["The Curator / キュレーター"])
     concept_ink_drops{{"Ink drops"}}
@@ -97,9 +97,9 @@ graph LR
     character_shanzay(["Shanzay / シャンザイ"])
     character_venturo(["Venturo / ヴェンチュロ"])
     concept_rules_of_villainy{{"Rules of Villainy / 悪役のルール"}}
+    concept_illusion_glimmer{{"Illusion / phantasm glimmers"}}
     concept_inkcaster{{"Inkcaster / インクキャスター"}}
     character_piglet(["Piglet / ピグレット"])
-    concept_illusion_glimmer{{"Illusion / phantasm glimmers"}}
     concept_lore{{"Lore / ロア"}}
     concept_reforged_crown{{"The Reforged Crown"}}
     concept_story_star_cage{{"Story Star Cage"}}
@@ -107,7 +107,7 @@ graph LR
     location_archazias_island[/"Archazia's Island"/]
     concept_glimmer{{"Glimmer / グリマー"}}
     character_merlin(["Merlin"])
-    location_clockwork_sawblades[/"Clockwork Sawblades (Treacherous Trap)"/]
+    concept_dreamborn{{"Dreamborn / ドリームボーン"}}
     character_archazia -->|related| location_archazias_island
     character_archazia -->|related| character_rayyan
     character_archazia -->|related| concept_hexwell_crown
@@ -166,6 +166,10 @@ graph LR
     character_venturo -->|mentions| character_martin
     character_venturo -->|mentions| character_merlin
     character_venturo -->|mentions| concept_lorebook
+    concept_dreamborn -->|related| concept_floodborn
+    concept_dreamborn -->|related| concept_glimmer
+    concept_dreamborn -->|mentions| concept_floodborn
+    concept_dreamborn -->|mentions| concept_glimmer
     concept_entangled_glimmer -->|related| character_ursula
     concept_entangled_glimmer -->|related| concept_glimmer
     concept_entangled_glimmer -->|related| character_jafar
@@ -174,8 +178,10 @@ graph LR
     concept_entangled_glimmer -->|mentions| character_jafar
     concept_floodborn -->|related| character_martin
     concept_floodborn -->|related| concept_lorebook
+    concept_floodborn -->|related| concept_dreamborn
     concept_floodborn -->|mentions| character_martin
     concept_floodborn -->|mentions| concept_lorebook
+    concept_floodborn -->|mentions| concept_dreamborn
     concept_glimmer -->|related| concept_entangled_glimmer
     concept_glimmer -->|mentions| concept_entangled_glimmer
     concept_hexwell_crown -->|related| character_jafar
@@ -222,12 +228,6 @@ graph LR
     concept_rules_of_villainy -->|mentions| character_ursula
     concept_story_star_cage -->|related| faction_the_vine
     concept_story_star_cage -->|mentions| faction_the_vine
-    concept_story_star -->|related| concept_story_star_cage
-    concept_story_star -->|mentions| concept_story_star_cage
-    faction_the_vine -->|related| character_piglet
-    faction_the_vine -->|related| concept_story_star_cage
-    faction_the_vine -->|mentions| character_piglet
-    faction_the_vine -->|mentions| concept_story_star_cage
 ```
 
 形: (キャラ) /場所/ {{概念}} [[勢力]]。点線 = community 出典のみ。

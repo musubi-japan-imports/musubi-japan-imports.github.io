@@ -13,11 +13,11 @@ sources:
   - https://www.disneylorcana.com/en-GB/product/hyperia-city
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
-release: ja: 2026-10-16
+release: {en: "2026-10-23", ja: "2026-10-16"}
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r3-media/20261212-round2-conflict-resolution.md]
 updated: 2026-12-12
 ---
 
@@ -26,6 +26,7 @@ updated: 2026-12-12
 - 日本語版（タカラトミー）: 「ハイペリアシティ」 発売 2026-10-16 [r4]。
 - 日本語版カード番号は英語版のセット番号（14）を使う。日本での発売順は 11 番目 [secondary: lorcanalab]。
 - カード 242 枚（フレーバーあり 112）。Floodborn が 0 枚。中心テーマはインクドロップとジオード、新 Illumineer Cordelia [official: r2]。
+- 英語版発売 2026-10-23、プレリリース 10-16。製品: booster、Illumineer's Trove（$49.99）、2-Player Starter Set（$29.99）、Prerelease Box、Beast Gift Box（11-13）。Hyperia City 専用の lorebook / Collector's Guide / Illumineer's Quest は見つからない [secondary, via search summary]。
 
 ## 時系列での登場
 - （未収集）

@@ -10,7 +10,7 @@ sources:
   - https://www.family-and-disney.fun/14th_hyperiacity_curators/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-release: ja: （単独発売なし。キュレーターズ・ライブラリー枠で収録）
+release: {ja: "（単独発売なし。キュレーターズ・ライブラリー枠で収録）"}
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: none, motivations: none}
 conflicts: []
 raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-full-read-supplement.md]

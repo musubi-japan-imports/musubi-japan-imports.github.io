@@ -13,7 +13,7 @@ sources:
   - https://www.takaratomy.co.jp/products/disneylorcana/news/other/66614/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: secondary
-release: ja: 2026-05-08（英語版と同時）
+release: {ja: "2026-05-08（英語版と同時）"}
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定"

@@ -13,12 +13,12 @@ sources:
   - https://mightymeeple.com/products/sulley-rescued-from-the-garden-4-37-illumineers-quest-the-great-hunny-rescue
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/main/data/raw/lorcast/2026-12-01/sets
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts:
-  - "発売日: 2026-10-02（多数説、Lorcast の released_at も 10-02）/ 10-03 / 10-13 / 10-23"
   - "r3 は「全 37 枚」を \"Rescued from the X\" 系と読める記述をしたが、r2 によれば該当は 4 枚（37 はセット全体）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r3-media/20261212-great-hunny-rescue-card-text.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -27,6 +27,7 @@ updated: 2026-12-12
 - [community] 「Entrance」「Garden」は Vine 内部の部屋（chambers）名と推定。
 - カード [official: r2, Lorcast]: 37 枚（フレーバーあり 20）。Vine が作った複製グリマー "Made by the Vine"（Set13 の "Created by the Vine" の続き）。Vine からミックスインクが噴き出し、種は「さらなるミックスインクを求めて根を伸ばす」＝ Vine はミックスインクを糧にする。乾いた囁くような笑い声（Bramble Bully）が Vine 側の意志を示唆。プーの仲間は Hunny Barbarian / Paladin / Rogue / Ranger / Archmage / Scholar という冒険者クラス名で登場。カード名に "Story Star Cage"。
 - Vine 内部: Entrance / Darkness / Garden / Staircase（"Rescued from the X" は 4 枚のみ）、Chamber（ボス Chamber Guardian）、最終ボス The Vine Maw → Heart of the Vine。The Stalk。プーの仲間のクラス: Tigger=Hunny Barbarian, Rabbit=Paladin, Roo=Rogue, Owl=Ranger, Pooh=Archmage, Eeyore=Scholar [official: r2]。
+- Made by the Vine の複製: Yzma, Kronk, Flynn Rider, Isabela Madrigal, Sulley, Pete, Cruella De Vil, Rapunzel, Ming Lee, 4*Town。Ursula の entangle、Jafar の illusion に続く「ボスごとの glimmer 支配」の第 3 形態 [r3 の整理]。Roo の "Mama" は Kanga 同行の示唆 [community]。
 
 ## 時系列での登場
 - 2026-08 Gen Con で先行
@@ -51,9 +52,9 @@ updated: 2026-12-12
 - [[concept:story-star-cage]]
 
 ## 矛盾・未解決
-- conflict: 発売日: 2026-10-02（多数説、Lorcast の released_at も 10-02）/ 10-03 / 10-13 / 10-23
 - conflict: r3 は「全 37 枚」を "Rescued from the X" 系と読める記述をしたが、r2 によれば該当は 4 枚（37 はセット全体）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: 解決: 発売日は 2026-10-02（Lorcast released_at、r2/r3 一致）。10-03 は Gen Con 先行後の表記揺れ、10-13/10-23 は小売誤記と判断。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

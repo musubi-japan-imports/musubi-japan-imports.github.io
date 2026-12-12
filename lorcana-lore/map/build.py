@@ -285,7 +285,8 @@ def coverage(ents, graph):
             ev = str(explicit.get(k) or "")
             if ev in rank and rank[ev] > rank.get(cells[k], 0):
                 cells[k] = "full" if rank[ev] == 2 else ev
-        rows.append({"set": s, "cells": cells, "n_members": len(mem), "n_chars": len(chars),
+        rel = fm.get("release") if isinstance(fm.get("release"), dict) else ({"en": fm.get("release")} if fm.get("release") else {})
+        rows.append({"set": s, "cells": cells, "release": {k: str(v) for k, v in rel.items() if filled(v)}, "n_members": len(mem), "n_chars": len(chars),
                      "counts": {"flavor": (len(fl), len(chars)), "media": len(med),
                                 "ja": (len(withja), tot), "mot": (len(mot), len(chars))}})
     return rows
@@ -316,8 +317,8 @@ def write_coverage(rows, stamp):
         L += ["kb にセットのエンティティ（`kb/sets/*.md` または `set:` 参照）がまだありません。", ""]
     else:
         L.append(f"**総合スコア: {score(rows)}%**（● = 2 点、◐ = 1 点）\n")
-        L.append("| セット | 紐づくエンティティ | " + " | ".join(h for _, h in COV_KEYS) + " |")
-        L.append("|---|---:|" + "---|" * len(COV_KEYS))
+        L.append("| セット | 発売日 EN / JA | 紐づくエンティティ | " + " | ".join(h for _, h in COV_KEYS) + " |")
+        L.append("|---|---|---:|" + "---|" * len(COV_KEYS))
         for r in rows:
             c, n = r["cells"], r["counts"]
             det = {
@@ -328,7 +329,9 @@ def write_coverage(rows, stamp):
                 "motivations": f" ({n['mot'][0]}/{n['mot'][1]})" if n["mot"][1] else "",
             }
             stub = " ⚠stub" if r["set"].get("stub") else ""
-            L.append(f"| `{r['set']['id']}`{stub} | {r['n_members']} | " +
+            rel = r.get("release") or {}
+            rs = f"{rel.get('en') or '—'} / {rel.get('ja') or '—'}".replace("|", "/")
+            L.append(f"| `{r['set']['id']}`{stub} | {rs} | {r['n_members']} | " +
                      " | ".join(MARK.get(c[k], c[k]) + det[k] for k, _ in COV_KEYS) + " |")
         L.append("")
         L.append("⚠stub = 参照はあるが `kb/sets/` にファイルが無いセット。")
@@ -551,6 +554,9 @@ def write_gaps(ents, graph, rows, stamp):
         if miss:
             p = 1 if k == "official_story" else (2 if k in ("flavor_text", "ja_names") else 3)
             add(p, "網羅率", f"{h} が未収集のセット {len(miss)}/{len(rows)}: " + ", ".join(f"`{x}`" for x in miss))
+    norel = [r["set"]["id"] for r in rows if not r.get("release", {}).get("en")]
+    if norel:
+        add(2, "発売日", f"英語版の発売日が無いセット {len(norel)}/{len(rows)}: " + ", ".join(f"`{x}`" for x in norel))
     if not ents:
         add(1, "kb 空", "kb にエンティティがまだ無い。保管セッションの初回取り込み待ち。")
 
