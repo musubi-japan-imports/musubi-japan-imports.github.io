@@ -13,6 +13,7 @@
 | q07 | 英語版の発売日（gaps P1 #5） | 解決（official） | Set1〜14 と予定の Set15・Cosmic Quest。archive との食い違い 3 件を記録 |
 | q08 | 公式本文によるセット別の骨格（gaps P1 #1） | 解決（official） | Set1〜15 の公式要約を表にした。full 候補は Set2,3,4,7,8,10,11,13 |
 | q09 | Pegasus プロモの版名 | 解決（official） | Pegasus＝Searching High and Low、Peter Pan＝Searching Far and Wide（wiki は入れ替えた誤り） |
+| q10 | Martin・Shanzay・Venturo の役割（P2 #7） | 解決 | Martin＝音楽家で洪水の当事者、のちにリーダー。Shanzay＝神秘・記録。Venturo＝発明家。Cordelia・Amazu・Hana も公式の Illumineer |
 
 ## data/
 - `disneylorcana-wp-en-20261212.txt`: disneylorcana.com の WP REST API（posts 176 件、pages 58 件、英語）を本文ごと平文化したもの。2026-12-12 取得。`=== <date> <url>` で区切ってある。
