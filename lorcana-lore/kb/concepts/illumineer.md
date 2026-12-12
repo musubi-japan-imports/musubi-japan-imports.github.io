@@ -13,11 +13,12 @@ sources:
   - https://lorcana.fandom.com/wiki/Illumineers_(In-Universe)
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://disneylorcana.com/en/product/books/
+  - https://disneylorcana.com/en/news/2025/02/2025-2-10_dual-ink/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q02-curator-original-illumineers.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
 updated: 2026-12-12
 ---
 
@@ -28,6 +29,7 @@ updated: 2026-12-12
 - 作中に登場する個別の Illumineer: Venturo, Martin, Shanzay, Hana, Amazu, Rayyan（過去）、Archazia（第一世代とされる, secondary）。
 - Hyperia City では新しい Illumineer の一団が Port Authority に到着。グリマーは特定の Illumineer と組み（"my Illumineer"）、その依頼で動く [official: r2 set14]。
 - Illumineer の目的: 魔法のインクでグリマーを呼び出し、貴重な story stars を集め守る [official: r1]。
+- "the original Illumineers"（最初の Illumineers）は公式用語。Archazia はその一人 [official: r5]。
 
 ## 時系列での登場
 - （未収集）
@@ -47,6 +49,7 @@ updated: 2026-12-12
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

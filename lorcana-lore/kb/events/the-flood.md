@@ -1,6 +1,6 @@
 ---
 id: event:the-flood
-names: {en: "The Flood (ink flood)", ja: "（インクの）洪水 / フラッド"}
+names: {en: "The Flood (ink flood)", ja: "フラッド（文脈により大水・洪水。ボゴ署長は「インクの大量漏洩」）"}
 type: event
 first_appearance: set:02-rise-of-the-floodborn
 related: [concept:storyborn, concept:dreamborn, concept:mixed-ink, concept:triton-trident]
@@ -8,11 +8,11 @@ sources:
   - https://disneylorcana.com/en/news/2023/09/s2-announcement/
   - https://disneylorcana.com/en/product/rise-of-the-floodborn/
   - https://disneylorcana.com/en/news/2026/06/flood-ink-evolved/
-  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 

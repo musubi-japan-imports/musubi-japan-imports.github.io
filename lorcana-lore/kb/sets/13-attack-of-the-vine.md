@@ -3,27 +3,31 @@ id: set:13-attack-of-the-vine
 names: {en: "Attack of the Vine!", ja: "ヴァインズ・アタック!"}
 type: set
 first_appearance: set:13-attack-of-the-vine
-related: [faction:the-vine, media:iq-great-hunny-rescue, media:collectors-guide-sets-9-13]
+related: [faction:the-vine, media:iq-great-hunny-rescue, media:collectors-guide-sets-9-13, concept:team-shift]
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/04/books-announcement
   - https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/
   - https://premium.gamepedia.jp/toreca/archives/26066
   - https://snkrdunk.com/en/magazine/2026/07/24/disney-lorcana-attack-of-the-vines-japanese-price-guide-iconic-rares-top-hits-secondary-market-values/
   - https://takaratomymall.jp/shop/c/cLorcana/
+  - https://disneylorcana.com/en/product-archive/
+  - https://disneylorcana.com/en/product/attack-of-the-vine/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-release: {ja: "2026-07-17"}
-coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
+release: {en: "先行 2026-07-17 / 一般 2026-07-24", ja: "2026-07-17"}
+coverage: {official_story: done, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定"
   - "日本語版発売日: 2026-07-17（複数の二次情報）/ タカラトミーモール一覧の「2026年11月24日から順次お届け」（再販配送日と推定）"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+  - "Enchanted のアート様式名: \"Cinemagic\"（Creative Spotlight）/ \"Cinemayhem\"（What's New 記事）。参考年代も '50s〜'70s / '60s〜'80s で食い違う"
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q08-official-story-backbone.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] the Vine アークのセット。Illumineer's Quest: The Great Hunny Rescue が完結編 [secondary]。
 - 日本語版（タカラトミー）: 「ヴァインズ・アタック!」 発売 2026-07-17 [r4]。
+- 公式: Vine は Wilds Unknown の間に混合インク（flood ink）をすべて吸い上げ、不安定になって際限なく育つ。flood ink から新種 Vineling が生まれた（生まれたときから Floodborn で Shift 不要）。Vine は自分を守るためグリマーを捕らえて葉の Vineling（"Created by the Vine"）として複製し、複製は元の善悪にかかわらず宿主を守ることしか知らない。flood ink が無くなったため、グリマーたちは絆の力で flood ink なしに Shift できるようになった（Team / Duo Shift / Combo Shift）。新作品は Monsters, Inc.（Scare Floor）、Turning Red（4*Town のコンサート）、Up。製品ページ: "勇敢な園遊会（garden party）が根の奥深くへ遠征" → Great Hunny Rescue へ [official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -32,11 +36,15 @@ updated: 2026-12-12
 - [[faction:the-vine]]
 - [[media:iq-great-hunny-rescue]]
 - [[media:collectors-guide-sets-9-13]]
+- [[concept:team-shift]]
 
 ## 矛盾・未解決
 - conflict: 解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定
 - conflict: 日本語版発売日: 2026-07-17（複数の二次情報）/ タカラトミーモール一覧の「2026年11月24日から順次お届け」（再販配送日と推定）
+- conflict: Enchanted のアート様式名: "Cinemagic"（Creative Spotlight）/ "Cinemayhem"（What's New 記事）。参考年代も '50s〜'70s / '60s〜'80s で食い違う
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

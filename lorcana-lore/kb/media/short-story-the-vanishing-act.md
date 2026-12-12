@@ -8,7 +8,7 @@ sources:
   - https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8
 confidence: secondary
 conflicts: []
-raw: [raw/r3-media/20261212-collectors-guides.md]
+raw: [raw/r3-media/20261212-collectors-guides.md, raw/r3-media/20261212-official-verification-via-r1.md]
 updated: 2026-12-12
 ---
 
@@ -23,3 +23,4 @@ updated: 2026-12-12
 
 ## 矛盾・未解決
 - なし
+- 注: 公式 books ページに短編タイトルの記載なし → secondary（wiki のみ）のまま。

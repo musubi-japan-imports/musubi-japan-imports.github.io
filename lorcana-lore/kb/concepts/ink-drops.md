@@ -1,23 +1,27 @@
 ---
 id: concept:ink-drops
-names: {en: "Ink drops", ja: ""}
+names: {en: "Ink drops", ja: "インク・ドロップ"}
 type: concept
 first_appearance: set:14-hyperia-city
 related: [set:14-hyperia-city, character:merlin, character:shere-khan, location:khan-industries, location:merlins-shop-and-smithy, concept:inkcaster]
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+  - https://disneylorcana.com/en/news/2026/09/get-ready-for-some-city-living/
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts:
   - "ジオード＝インクドロップの原料は r2 の推定（カードは両者を並べて語るのみ）"
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+  - "ink drops の出所（Merlin が作る / Inkdark で採れる / Vine 後のインクの行方と関係?）は未解決"
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Set14 Hyperia City の新メカニクス。物語上の意味は未確認。
 - カード [official: r2 set14]: 「力のしずく」。ジオード（晶洞石）が原料と推定され、Merlin が鍛造（"You need a strong arm and a strong mind to craft these ink drops."）、Shere Khan の Khan Industries（「インクドロップ帝国」）が流通させ、Big Hero 6 の面々が研究（効果 6%・80% 向上、インクキャスター強化の構想、研究事故 Ink Explosion）。ジオードの出所が Set14 の謎（Elisa Maza「このジオードはどこから来ているの？」）。
+- 公式: "the recent discovery and development of ink drops now allows Illumineers to supercharge their inkcasting abilities"。"You never know who might be trying to get their paws on this precious resource." [official: r1/r5]
 
 ## 時系列での登場
 - （未収集）
@@ -32,6 +36,7 @@ updated: 2026-12-12
 
 ## 矛盾・未解決
 - conflict: ジオード＝インクドロップの原料は r2 の推定（カードは両者を並べて語るのみ）
+- conflict: ink drops の出所（Merlin が作る / Inkdark で採れる / Vine 後のインクの行方と関係?）は未解決
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 

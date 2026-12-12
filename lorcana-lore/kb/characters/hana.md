@@ -13,12 +13,14 @@ flavor:
   - {card: "Emily Quackfaster – Level-Headed Librarian", set: set:10-whispers-in-the-well, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Source of the Vine", set: set:13-attack-of-the-vine, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r5-questions/q03-vine-first-appearance.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Illumineer。著作『Hana's Herborium』（Whispers in the Well のカードで初出）。単身でインクランドの動植物を調べたとされる [secondary: r4]。Attack of the Vine! では Vine がロルカナのインクを吸い尽くす脅威を語る [official: r2 カード]。
+- Set13 #72 Source of the Vine: "Soon it'll drain every drop of ink in Lorcana . . ." —Hana。Set13 #171 Hana's Inkcaster。Set10 時点で Vine と関わっていたかは未確認（Herborium の唯一の蔵書は誰が借りたのか）[official: r5]。
+- 公式カードで "an Illumineer" と署名される [official: r5]。Shanzay・Martin・Venturo と同じ世代か別の時期に呼ばれたかは未確認。
 
 ## 時系列での登場
 - （未収集）
@@ -29,6 +31,8 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - なし
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: 和名未確認: Hana / Hana's Herborium 関連カードはキュレーターズ・ライブラリー未収録と推定（日本語版に存在しない見込み）[r4]。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

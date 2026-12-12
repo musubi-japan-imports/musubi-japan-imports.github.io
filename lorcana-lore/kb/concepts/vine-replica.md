@@ -1,21 +1,23 @@
 ---
 id: concept:vine-replica
-names: {en: "Vine replicas (\"Created by the Vine\")", ja: ""}
+names: {en: "Vine replicas (\"Created by the Vine\")", ja: "ヴァインズの創造物"}
 type: concept
 first_appearance: set:13-attack-of-the-vine
 related: [concept:entangled-glimmer, concept:illusion-glimmer]
 sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+  - https://disneylorcana.com/en/product/attack-of-the-vine/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r3-media/20261212-great-hunny-rescue-card-text.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r3-media/20261212-great-hunny-rescue-card-text.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Vine が生み出すグリマーの複製（Attack of the Vine!）[official: r2]。
 - Great Hunny Rescue では "Made by the Vine"（"A bloom as flawless as any other the vine has created."）[official: r2]。
+- 公式: 複製は "whether they were good or evil before, they now know only to defend their host" [official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -26,6 +28,7 @@ updated: 2026-12-12
 
 ## 矛盾・未解決
 - なし
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

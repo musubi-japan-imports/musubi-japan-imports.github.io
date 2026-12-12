@@ -1,6 +1,6 @@
 ---
 id: location:edge-of-lorcana
-names: {en: "Edge of Lorcana", ja: ""}
+names: {en: "Edge of Lorcana", ja: "ロルカナの果て"}
 type: location
 first_appearance: set:03-into-the-inklands
 related: []
@@ -9,7 +9,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
@@ -25,7 +25,7 @@ updated: 2026-12-12
 
 ## 矛盾・未解決
 - なし
-- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Ludwig von Drake – Self-Proclaimed Genius**（media:iq-palace-heist 151/204 EN 5）

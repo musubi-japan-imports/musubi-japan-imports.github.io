@@ -12,11 +12,12 @@ sources:
   - https://www.npmjs.com/package/lorcana-oracle
   - https://github.com/LorcanaJSON/LorcanaJSON
   - https://disneylorcana.com/en/news/2024/03/announcement-march-20-2024/
+  - https://disneylorcana.com/en/product-archive/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q07-en-release-dates.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -31,6 +32,7 @@ updated: 2026-12-12
 ## 時系列での登場
 - 2024-05（Set4 Ursula's Return と同時）
 - 2024-05-31（dataset のセット日付）
+- 2024-05-31（公式 product-archive）
 
 ## 関連
 - [[set:04-ursulas-return]]

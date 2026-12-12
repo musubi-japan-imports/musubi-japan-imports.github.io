@@ -16,12 +16,13 @@ flavor:
   - {card: "Lady – Relaxed and Rested", set: set:14-hyperia-city, source: "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"}
   - {card: "Belle's City Guide", set: set:14-hyperia-city, source: "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"}
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-14-hyperia-city.md]
+raw: [raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Illumineer（Hyperia City で登場）。壁画を描く芸術家肌で「この街が大好き。私とインクキャスターと壁画があればいい」。インクキャスター兼スケート（Inkcaster Skates）を使う。グリマー（Lady）を「インクキャスト」すると安心できると語る [official: r2 set14]。
+- 公式カードで "an Illumineer" と署名される [official: r5]。Shanzay・Martin・Venturo と同じ世代か別の時期に呼ばれたかは未確認。
 
 ## 時系列での登場
 - （未収集）

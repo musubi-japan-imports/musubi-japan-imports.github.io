@@ -1,20 +1,25 @@
 ---
 id: concept:whisper
-names: {en: "Whispers", ja: ""}
+names: {en: "Whispers", ja: "ささやき（disneylorcana.jp 表記、公式未確認）"}
 type: concept
 first_appearance: set:10-whispers-in-the-well
 related: []
 sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://disneylorcana.jp/cardlist/set/whispers-in-the-well/
+  - https://disneylorcana.com/en/news/2025/10/2025-10-whispers-new-classifications/
 confidence: official
-conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
+conflicts:
+  - "和名「ささやき」が公式（キュレーターズ・ライブラリー収録時の訳）か非公式サイト独自訳か未確認"
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] 大イルミナの放棄された研究室などに現れる、不完全で幽霊のようなグリマー（Whispers in the Well）[official: r2]。
 - 幽霊に見えるが「本当は幽霊じゃない」（Daisy Duck – Ghost Finder, set10）。破れたページを本に戻す呪文 "Alakazam, alakazook, send this page back to its book!"（Begone!）[official: r2]。
+- クラス名「ささやき」は非公式ファンサイト disneylorcana.jp の表記。日本語総合ルール 2.3.0 のクラス一覧には Whisper が無い（日本語版は Set10 を通常発売していない）[r4]。
+- 公式: "These new types of glimmers are not fully formed, having been summoned off torn or damaged Lorebook pages." / "They possess similar traits to their corporeal counterpart, but they are just an echo of it." 破れていないページ（＝インク）と組み合わせると新しい力を得る（ゲーム上の Boost）。発生源は公式でも謎 [official: r1]。[community] wiki は「Curator が昔使っていた研究室」に触れ、黒幕は Curator と示唆。
 
 ## 時系列での登場
 - （未収集）
@@ -23,8 +28,9 @@ updated: 2026-12-12
 - なし
 
 ## 矛盾・未解決
-- なし
-- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+- conflict: 和名「ささやき」が公式（キュレーターズ・ライブラリー収録時の訳）か非公式サイト独自訳か未確認
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Search for Clues**（set:10-whispers-in-the-well 26/204 EN 10）

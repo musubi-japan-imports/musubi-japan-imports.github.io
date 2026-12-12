@@ -3,35 +3,42 @@ id: set:06-azurite-sea
 names: {en: "Azurite Sea", ja: "大いなるアズライト"}
 type: set
 first_appearance: set:06-azurite-sea
-related: [media:collectors-guide-sets-5-8]
+related: [media:collectors-guide-sets-5-8, event:festival-and-cryptic-map]
 sources:
   - https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008
   - https://gamebiz.jp/news/419663
   - https://www.takaratomy.co.jp/products/disneylorcana/story/azurite-sea/
   - https://dengekionline.com/article/202509/52921
   - https://gamebiz.jp/news/413719
+  - https://disneylorcana.com/en/product-archive/
+  - https://disneylorcana.com/en/product/azurite-sea/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-release: {ja: "2025-10-31"}
+release: {en: "先行 2024-11-15 / 一般 2024-11-27", ja: "2025-10-31"}
 coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
-conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+conflicts:
+  - "英語版一般発売日: 告知記事 2024-11-27 / product-archive 11-25"
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r5-questions/q08-official-story-backbone.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Collector's Guide Sets 5–8 収録。日本語版第 6 弾「大いなるアズライト」2025-10-31 [secondary]。
 - 日本語版（タカラトミー）: 「大いなるアズライト」 発売 2025-10-31 [r4]。
+- 公式: "Following an ancient map, you'll sail the beautiful yet unpredictable Azurite Sea." kakamora の海賊、"the whirlpool of a new mystery"、ココナッツ鎧の海賊・ずる賢い剣士・ロボット連れのライバル発明家。新作品は Big Hero 6 と Chip 'n Dale Rescue Rangers [official: r1]。
 
 ## 時系列での登場
 - （未収集）
 
 ## 関連
 - [[media:collectors-guide-sets-5-8]]
+- [[event:festival-and-cryptic-map]]
 
 ## 矛盾・未解決
-- なし
+- conflict: 英語版一般発売日: 告知記事 2024-11-27 / product-archive 11-25
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

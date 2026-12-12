@@ -3,14 +3,15 @@ id: concept:story-star
 names: {en: "Story Star", ja: "ストーリー・スター"}
 type: concept
 first_appearance: set:01-the-first-chapter
-related: [concept:story-star-cage]
+related: [concept:story-star-cage, location:cosmos, set:16-cosmic-quest]
 sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json
   - https://disneylorcana.com/en/product/books/
+  - https://disneylorcana.com/en/product/cosmic-quest/
 confidence: official
 conflicts: []
-raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r1-official-story/20261212-sets-01-04.md]
+raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r1-official-story/20261212-sets-13-16-and-media.md]
 updated: 2026-12-12
 ---
 
@@ -18,12 +19,15 @@ updated: 2026-12-12
 - [official] ディズニーの物語の断片（日本語ルールマニュアル）。Curator はストーリー・スターの力で物語を集め再構築しようとした。グリマー召喚は本（lorebook）の上にインクキャスターを掲げ、インクとストーリー・スターの光で行う [official: r4]。
 - Great Hunny Rescue にカード名 "Story Star Cage"（意味は未確認）[official: r2]。
 - 公式の基本設定 [official: r1]: "Illumineers use magical ink to summon glimmers … to embark on quests to and collect and protect precious story stars." Illumineer の目的はストーリースターを集め守ること。
+- Set16 Cosmic Quest: "rocket into the mystical, far-off reaches to rescue story stars" [official: r1]。Great Hunny Rescue の Story Star Cage と関連する可能性 [community: r3]。
 
 ## 時系列での登場
 - （未収集）
 
 ## 関連
 - [[concept:story-star-cage]]
+- [[location:cosmos]]
+- [[set:16-cosmic-quest]]
 
 ## 矛盾・未解決
 - なし

@@ -1,89 +1,99 @@
 # 穴・矛盾・次に調べること
 
-_自動生成: `map/build.py` / kb スナップショット ba94278 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット 544e30d 2026-12-12_
 
 優先度: **P1** すぐ調べる（骨格・正史・矛盾） / **P2** 次のラウンド / **P3** 余裕があれば
 
 ## 考察と具体的な問い（手書き: map/gaps-notes.md）
 
-_Mapper の手書き分析（kb スナップショット: archive 37fe5a7。r1 初回（Set1〜4）・r2・r3・r4 を取り込んだ後。エンティティ 148 件）。下の「自動検出」の一覧と合わせて読む。_
+_Mapper の手書き分析（kb スナップショット: archive bca5f90。r1 Set5–16・r2・r3・r4・r5 Q08–Q11 を一括で取り込んだ後。エンティティ 171 件）。下の「自動検出」の一覧と合わせて読む。_
 
 ### 全体の所見
-- **r1（公式ストーリー）が初めて入った。** Set1〜4 の公式の筋が partial になり、Set1〜4 と Set14 の英語版発売日が入った。official_story はまだ full が 1 つも無い。Set5 以降の公式ストーリー本文は手つかず。
-- **情報源の地図が変わった:** disneylorcana.com は 2026-08 頃に WordPress へ移行し、旧 `/story/*` 章ページはすべて 404 になっている。r1 によると WP REST API（`/wp-json/wp/v2/posts`、`/pages`）で投稿を一覧できる。kb の旧 URL（`/en-US/...`）はリンク切れの可能性がある。**次の調査は WP API の投稿一覧から narrative 記事をセット別に洗い出すのが最も効率がよい。**
-- **決着したこと:** Pegasus のプロモ名、Great Hunny Rescue の発売日（10-02）、Collector's Guide 9–13 の収録内容、Quest of Wonders の形式。Martin は Illumineer。セット番号。
-- **物語の骨格**（kb/timeline.md の B 表 0〜13）: Curator → 洪水 → インクランド → Ursula と王冠 → Chromicons → アズライト海 → Archazia の島 → Jafar → Whispers → Vine（Set11〜13）→ Hyperia City。Set1〜4 は r1 で公式に裏付けられつつある。Set5〜14 はカード断片と二次情報に頼っている。
+- **公式ストーリーが大きく進んだ。** official_story が done になったのは Set2・3・4・7・8・9・10・11・13 の 9 セット（r5 Q08 準拠）。partial のまま残るのは **Set1・5・6・12・14・15・16・Gateway**。英語版の発売日は Gateway 以外すべて入った。網羅率は 58% から 63% に上がった。
+- **範囲が広がった:** Set15 Into the Inkdark（2027-02、悪役は Hades、地下の Inkdark が舞台）と Set16 Cosmic Quest（2027 Q2、宇宙で story stars を救う）が加わった。Hyperia City には地区が 6 つ増えた。
+- **決着したこと:** Archazia は古代の Illumineer で、フクロウは装束・称号。Vine の初出は Set11。Reforged Crown は再鍛造された Hexwell Crown。Pegasus と Peter Pan の版名。Guide 5–8 の発売日。Set15 の悪役は Hades。和名の大イルミナ・ヴェンチュロ。
+- **新しく揺らいだ骨格:** 「Martin が lorebook を開けた」は公式本文に無い。公式は "one of them accidentally unleashes a flood" とだけ書いている。Martin が洪水の当人だという裏付けはカードの歌の題名だけ。timeline B 表 2 番の書き方を見直す必要がある。
+- **残る本文未確認:** r3 由来 66 件、r4 由来 21 件は検索要約経由のまま。r1 が使う WP REST API で再確認できるはず。
 
 ### 優先度つきの問い（上位 10）
 | # | 優先 | 問い | 当たる情報源 | 検索クエリ・手順案 |
 |---|---|---|---|---|
-| 1 | P1 | Set5〜14 の公式 narrative 記事の本文（r1 の続き）。official_story を full にできるか | disneylorcana.com の WP REST API（`/wp-json/wp/v2/posts?search=narrative`、`?search=<セット名>`）、Player's Guide PDF | `/wp-json/wp/v2/posts?search=Shimmering%20Skies` / `site:disneylorcana.com/en/ narrative` |
-| 2 | P1 | 英語版の発売日が無いセット（Set5〜13・Gateway）。日本語版の日付は入っている | 公式 WP の news 投稿、Ravensburger のプレスリリース、ICv2 | `/wp-json/wp/v2/posts?search=release` / `site:icv2.com "Disney Lorcana" "Azurite Sea" release` |
-| 3 | P1 | Ursula 敗北後の王冠片の行方。公式エピローグ（検索要約）では Illumineers が回収して Hall of Lorcana で保護、wiki では Archazia。Set6 の「フクロウが王冠片を運んだ」とどうつながるか | r1 が見つけた公式エピローグの本文、Set5〜6 の narrative 記事 | `Lorcana Ursula's Return epilogue crown Hall of Lorcana` |
-| 4 | P1 | Archazia の正体（公式カードでは巨大なフクロウ、wiki では第一世代 Illumineer、砂時計に閉じ込められる）。短編「Encountering Archazia」の内容 | Collector's Guide 5–8 の短編、Set7 の narrative 記事 | `"Encountering Archazia"` / WP API `?search=Archazia` |
-| 5 | P1 | the Council（悪役の評議会、Set12 初出）の正体・構成員と、Set14 の Prophetic Vision の伏線 | Set12〜14 の narrative 記事、カード全文 | `Lorcana "the Council" villains` / WP API `?search=council` |
-| 6 | P1 | Curator と最初の Illumineers の正体・過去・失踪理由 | ルールマニュアル、Lorecast の物語回、Set10 の研究室関連 | `Lorecast Curator` / WP API `?search=Curator` |
-| 7 | P1 | Set3 で三叉槍を奪った「謎の影」の正体、Ursula が大イルミナから解き放たれた経緯（どちらも公式の記述が無い） | Set3〜4 の公式ストーリー（r1 の続き）、Deep Trouble の物語 | `Lorcana Into the Inklands trident shadow` |
-| 8 | P2 | the Vine の初出は Set10 か Set11 か | Set10〜11 の narrative 記事 | WP API `?search=Vine` |
-| 9 | P2 | 日本語の公式表記を確定する（日本語名が無いもの 105 件。map/missing-ja.md を R4 に渡し済み）。大イルミナ／グレート・イルミナリー、シャンザイ／シャンサイ、ヴェンチュロ／ヴェンチューロ | takaratomy.co.jp、ショップの単品ページ | missing-ja.md を参照 |
-| 10 | P2 | Collector's Guide の短編 5 本のあらすじと対応セット（うち 2 本は掲載媒体が矛盾）。Guide 9–13 の発売日（2026-11-01 か、2027-02-01 に延期か） | 公式 WP の投稿、版元の商品ページ | WP API `?search=short%20story` / `"Collector's Guide" "Sets 9-13" delay` |
+| 1 | P1 | official_story が partial のまま残るセット（Set1・5・6・12・14・15・16）の公式 narrative 本文 | 公式 WP REST API の投稿・製品ページ、Player's Guide PDF、D23 2026 のページ | `/wp-json/wp/v2/posts?search=Shimmering` / `?search=Azurite` / `?search=Wilds%20Unknown` / `?search=Hyperia` |
+| 2 | P1 | 洪水を起こしたのは誰か。公式は「Illumineers の 1 人」とだけ書き、Martin の名は出さない。Martin 説の根拠はカードの歌題だけ | Collector's Guide 1–4 の本文、Set2 のロア動画、Set14 "Martin the Illumineer" のカード本文 | `Lorcana Martin flood lorebook official` / WP API `?search=Martin` |
+| 3 | P1 | 王冠の行方。Ursula の敗北後は「Illumineers が回収」（公式エピローグの検索要約）か「Archazia」（wiki）か。Jafar の敗北後の行方は公式の記述が無い | Set4・Set8 の公式エピローグ、Palace Heist の物語、Set9 以降の記事 | `Lorcana crown after Jafar defeat` / WP API `?search=crown` |
+| 4 | P1 | the Council（悪役の評議会、Set12）の正体・構成員。Set15 で Hades が企む計画、Hyperia の「裏路地と水路の何か」とのつながり | Set14・15 の公式記事、Set15 の公開カード | `Lorcana "the Council" Hades Inkdark` / WP API `?search=council` |
+| 5 | P1 | Inkdark（Set15）と Inkwell Caverns（Set10）は同じ地下世界か | Set15 の製品ページ・D23 の記事、Set10 のロケーションカード | `"Inkdark" "Inkwell Caverns" Lorcana` |
+| 6 | P1 | Curator と最初の Illumineers の正体・失踪理由。Hidden Inkcaster（Set4）と Enigmatic Inkcaster（Set10）の持ち主 | Set10 の公式記事（研究室）、ルールマニュアル、Lorecast | WP API `?search=Curator` / `Lorcana Enigmatic Inkcaster owner` |
+| 7 | P1 | Vine の発生源（なぜ Inklands に生えたか）と最終決着 | Great Hunny Rescue の物語、Collector's Guide 9–13、Set13 の公式記事 | `"Great Hunny Rescue" story Vine ending` |
+| 8 | P1 | Set3 で三叉槍を奪った「謎の影」、Ursula が大イルミナから解き放たれた経緯（どちらも公式の記述が無い） | Set3・4 の公式記事本文（done になったセットの本文をもう一度読む） | WP API `?search=trident` / `?search=Ursula` |
+| 9 | P2 | r3 由来 66 件・r4 由来 21 件を一次本文で確かめ直す（WP API で公式本文を取得できるようになった） | 公式 WP REST API、公式カードカタログ | 保管の「注: r3-media は検索要約経由…」が付いた ID を順に照合 |
+| 10 | P2 | 残る和名 83 件（missing-ja.md）。訳語のゆれ: vine（つる／ヴァインズ）、Whisper（「ささやき」は公式訳か） | takaratomy.co.jp、キュレーターズ・ライブラリー収録カード、ショップの単品ページ | missing-ja.md を参照 |
 
 ### P2〜P3（そのほか）
-- P2 悪役のルールの欠番 3・7・10・11 番。Set10 のアリエルの異変。行方不明の人魚（Set3）の結末。
-- P2 Palace Heist の王冠は Reforged Crown か Hexwell Crown か（再鍛造版と推定）。
-- P2 Martin・Shanzay・Venturo の役割。Quest of Wonders の語り手と陰謀の中身。Inkcaster が物語上で何を指すか。
-- P3 動機の記述があるキャラはごく一部。Beast's Castle の花の伏線。日本語版独自のフレーバー（Lantern）。孤立しているエンティティ（Elsa、Maleficent、Mickey、Queen of Hearts 等）。「Illumineer Tales」は実在するか。
-- 運用: kb の出典にある旧 `/en-US/` URL を、WP 移行後の `/en/` URL に置き換える（保管向け）。
+- P2 Archazia に残る謎（翼は本物か装束か、師として失踪した時期）。Quest of Wonders の語り手と陰謀の中身。
+- P2 ink drops の出所（Merlin が作る／Inkdark で採れる）。島の鍛冶場と Hexwell は同じものか。
+- P2 Sulley のデビュー時期。Winterspell が Q1 か Q2 か（記事内で表記が混在）。Cinemagic／Cinemayhem。
+- P2 Set16 Cosmic Quest のフレーバー・物語（予定段階）。Gateway の位置づけ。
+- P2 短編 5 本の掲載媒体（公式 books ページにタイトルが無く、wiki だけが根拠）。行方不明の人魚の結末。悪役のルールの欠番。
+- P3 動機の記述が無いキャラ 27 件、first_appearance が未設定 14 件、孤立 6 件（Mickey、Lorecast、Companion App など）。
+- P3 発売日の細かな食い違い（Azurite Sea 11-27/11-25、Reign of Jafar 06-06/06-05、Wilds Unknown の日本語版「同時発売」）。
 
 ## 自動検出
 
-1. **P1** [出典なし] `character:mr-smee` に出典 URL が無い（PROTOCOL 違反）。
+1. **P1** [出典なし] `character:lionheart` に出典 URL が無い（PROTOCOL 違反）。
 2. **P1** [本文未確認] 66 件のエンティティに注記「注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。」 — 一次ページ本文での確認が必要: `character:archazia`, `character:jafar`, `character:martin`, `character:mulan`, `character:pegasus`, `character:peter-pan`, `character:piglet`, `character:rayyan`, `character:shanzay`, `character:the-curator`, `character:ursula`, `character:venturo` …
 3. **P1** [本文未確認] 21 件のエンティティに注記「注: r4-community-ja は検索抜粋経由（ページ本文未確認）。」 — 一次ページ本文での確認が必要: `character:belle`, `character:elsa`, `character:hana`, `character:merlin`, `character:minnie-mouse`, `character:mr-smee`, `concept:chromicon`, `concept:coil`, `concept:dreamborn`, `concept:hexwell`, `concept:ink-colors`, `concept:ink` …
-4. **P1** [矛盾・未解決] `character:archazia`: 正体: 公式カード=巨大なフクロウ（she）/ 二次（mushureport）=第一世代 Illumineer。両立する可能性あり（Illumineer がフクロウの姿）だが未確認 ／ r2 の索引ラベル「巨大フクロウの創造者」は不正確の可能性（カードは Archazia 自身を giant owl と書く）
-5. **P1** [矛盾・未解決] `character:shanzay`: 日本語表記: タカラトミー「シャンザイ」/ disneylorcana.jp「シャンサイ」/ r2 の独自音写「シャンゼイ」（公式訳ではない） ／ 英語綴り: Shanzay / Shayzan（community 報告）
-6. **P1** [矛盾・未解決] `character:the-curator`: 性格付け: mushureport「物語の断片に最初に手を伸ばした者」/ thegamer「ほとんど何もわかっていない謎の魔術師」 ／ 正体・過去・失踪理由は未解決（r4 open mysteries #1, #2）
-7. **P1** [矛盾・未解決] `character:ursula`: Ursula が「大イルミナから解き放たれた」経緯（洪水との関係）は公式に記述なし
-8. **P1** [矛盾・未解決] `character:venturo`: 日本語表記: タカラトミー「ヴェンチュロ」/ disneylorcana.jp「ヴェンチューロ」
+4. **P1** [矛盾・未解決] `character:amazu`: アマズのインクキャスターの番号: 134/204 / 134/224（ショップ表記の食い違い）
+5. **P1** [矛盾・未解決] `character:martin`: 洪水の起点: 公式記事は "one of them accidentally unleashes a flood"（Collector's Guide 1–4）/ "mistakenly flooded"（2026）とだけ書き、Martin の名は出さない。Martin が原因なのはカード（歌の題名）が裏付け。「lorebook を開けた」という具体的行為は削除済み章ページの検索要約のみ（公式本文で未確認）
+6. **P1** [矛盾・未解決] `character:shanzay`: 日本語表記: タカラトミー「シャンザイ」/ disneylorcana.jp「シャンサイ」/ r2 の独自音写「シャンゼイ」（公式訳ではない） ／ 英語綴り: Shanzay / Shayzan（community 報告）
+7. **P1** [矛盾・未解決] `character:the-curator`: 性格付け: mushureport「物語の断片に最初に手を伸ばした者」/ thegamer「ほとんど何もわかっていない謎の魔術師」 ／ 正体・過去・失踪理由は未解決（r4 open mysteries #1, #2） ／ 「Curator と最初の Illumineers が消えた」（wiki）は、最初の Illumineer の一人 Archazia の生存（公式）と部分的に矛盾。失踪は「大イルミナから去った」の意味と読むのが妥当（r5 の判断）
+8. **P1** [矛盾・未解決] `character:ursula`: Ursula が「大イルミナから解き放たれた」経緯（洪水との関係）は公式に記述なし
 9. **P1** [矛盾・未解決] `concept:floodborn`: 起源: 公式は大イルミナの洪水 / ファン説「製図板にインクがこぼれて生まれた」[community]（公式と矛盾）
 10. **P1** [矛盾・未解決] `concept:hexwell-crown`: Ursula 敗北後の王冠片の行方: r1（公式エピローグの検索要約）= Illumineers が回収し Hall of Lorcana で保護 / r4（mushureport, secondary）= Archazia が片割れを持ち帰った。両方の片割れの話で両立する可能性
-11. **P1** [矛盾・未解決] `concept:ink-drops`: ジオード＝インクドロップの原料は r2 の推定（カードは両者を並べて語るのみ）
-12. **P1** [矛盾・未解決] `concept:lorebook`: Judy Hopps のフレーバー: set2 "that locked lorebook" / set9 再録 "the locked lorebook"（意味差なし）
-13. **P1** [矛盾・未解決] `concept:reforged-crown`: 名称: カード="The Reforged Crown" / 報道="Hexwell Crown"（Palace Heist の争奪対象）。同一物の再鍛造版と推定（未確認）
+11. **P1** [矛盾・未解決] `concept:ink-drops`: ジオード＝インクドロップの原料は r2 の推定（カードは両者を並べて語るのみ） ／ ink drops の出所（Merlin が作る / Inkdark で採れる / Vine 後のインクの行方と関係?）は未解決
+12. **P1** [矛盾・未解決] `concept:inkcaster`: Hidden Inkcaster（Set4）と Enigmatic Inkcaster（Set10）の持ち主は不明（最初の Illumineers / Curator の遺品?）
+13. **P1** [矛盾・未解決] `concept:lorebook`: Judy Hopps のフレーバー: set2 "that locked lorebook" / set9 再録 "the locked lorebook"（意味差なし）
 14. **P1** [矛盾・未解決] `concept:triton-trident`: Set3 で三叉槍を奪った「謎の影」の正体（報道のみ）。Q1 では Ursula が所持
 15. **P1** [矛盾・未解決] `concept:villain-council`: 「the Council」の正体・構成員は未解決
-16. **P1** [矛盾・未解決] `event:missing-mermaid`: 行方不明の人魚の正体・結末は未確認
-17. **P1** [矛盾・未解決] `faction:the-vine`: 初出: r4 の二次情報は Whispers in the Well（Set10）で露見とするが、r2 のカード言及は Set11 から（Set10 カードには vine 語なし）
-18. **P1** [矛盾・未解決] `location:great-illuminary`: 日本語表記: タカラトミー公式「大イルミナ」/ disneylorcana.jp（運営者未確認）「グレート・イルミナリー」 ／ Set2 リーク記事の "Great Illusionary" は誤記
-19. **P1** [矛盾・未解決] `location:heart-of-the-vine`: 「The Heart of the Vine」「The Search for Piglet」が報酬パック名かシナリオ名か未確認
-20. **P1** [矛盾・未解決] `location:vine-entrance`: Set13 の Vine Entrance – Ominous Passageway と同一かは推定
-21. **P1** [矛盾・未解決] `media:collectors-guide-sets-5-8`: 発売日: 正確な日付未確認（小売の 2026-02 表記のみ）
-22. **P1** [矛盾・未解決] `media:collectors-guide-sets-9-13`: 発売日: 公式告知 2026-11-01 / wiki は 2027-02-01 に延期と記載
-23. **P1** [矛盾・未解決] `media:illumineer-tales`: 実在未確認（独立した裏付けなし）
-24. **P1** [矛盾・未解決] `media:iq-great-hunny-rescue`: r3 は「全 37 枚」を "Rescued from the X" 系と読める記述をしたが、r2 によれば該当は 4 枚（37 はセット全体）
-25. **P1** [矛盾・未解決] `media:iq-palace-heist`: プレイ人数: 1–2 人（小売）/ 最大 4 人（wiki） ／ 争奪対象の名称: カード "The Reforged Crown" / 報道 "Hexwell Crown"
-26. **P1** [矛盾・未解決] `media:official-short-stories`: "A Fantastic Discovery" と "Adventures on the Horizon" が公式サイト掲載か Collector's Guide 書き下ろしか不一致 ／ /story/magic の日付: en-GB 2024-07-08 / en-US 2024-09-03 ／ /story/shimmering は en-US と en-GB で本文が食い違うという検索要約（未確認） ／ 2026-04〜06 の公式記事（Wilds Unknown press release, books-announcement, D23）が新サイトから欠落
-27. **P1** [矛盾・未解決] `media:quest-of-wonders`: 語り手: 検索要約の一つは Shanzay 視点、wiki は Rayyan 視点。本文=Rayyan、余白注=Shanzay で両立と解釈可能（未確認） ／ 陰謀・裏切りの具体内容は未収集
-28. **P1** [矛盾・未解決] `media:short-story-a-fantastic-discovery`: 掲載媒体: 公式サイト掲載の短編（wiki の Storylore 一覧、r3 先行ファイル）か Collector's Guide Sets 1–4 の書き下ろし（wiki の Guide ページ）か不一致
-29. **P1** [矛盾・未解決] `media:short-story-adventures-on-the-horizon`: 掲載媒体: 公式サイト掲載の短編（wiki の Storylore 一覧、r3 先行ファイル）か Collector's Guide Sets 1–4 の書き下ろし（wiki の Guide ページ）か不一致
-30. **P1** [矛盾・未解決] `set:01-the-first-chapter`: Lantern（set1 #33 / Gateway 再録）: 英語フレーバー "Lanterns fill the sky on one special night…" に対し日本語版はラプンツェルの台詞『この光は…毎年私の誕生日に現れるのよ…』。日本語版独自フレーバーの可能性（要現物確認）
-31. **P1** [矛盾・未解決] `set:13-attack-of-the-vine`: 日本語版発売日: 2026-07-17（複数の二次情報）/ タカラトミーモール一覧の「2026年11月24日から順次お届け」（再販配送日と推定）
-32. **P1** [矛盾・未解決] `set:14-hyperia-city`: 和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」
-33. **P2** [community のみ] `media:illumineer-tales` の根拠が community だけ。公式（disneylorcana.com の story/news、カード本文）で裏取りが必要。
-34. **P2** [日本語名称] 日本語名が未確定: 105 件 — `character:amazu`, `character:basil`, `character:belle`, `character:cordelia`, `character:elsa`, `character:hades`, `character:hana`, `character:judy-hopps`, `character:maleficent`, `character:merlin`, `character:mickey-mouse`, `character:minnie-mouse`, `character:mirabel-madrigal`, `character:mr-smee`, `character:pegasus` …
-35. **P2** [発売日] 英語版の発売日が無いセット 10/15: `set:05-shimmering-skies`, `set:06-azurite-sea`, `set:07-archazias-island`, `set:08-reign-of-jafar`, `set:09-fabled`, `set:10-whispers-in-the-well`, `set:11-winterspell`, `set:12-wilds-unknown`, `set:13-attack-of-the-vine`, `set:g1-gateway`
-36. **P2** [網羅率] 日本語名称 が未収集のセット 1/15: `set:g1-gateway`
-37. **P3** [キャラ動機] 動機の記述が無いキャラ: 25 件 — `character:amazu`, `character:archazia`, `character:basil`, `character:belle`, `character:cordelia`, `character:elsa`, `character:hades`, `character:hana`, `character:judy-hopps`, `character:maleficent`, `character:merlin`, `character:mickey-mouse`, `character:minnie-mouse`, `character:mirabel-madrigal`, `character:mr-smee` …
-38. **P3** [出典の経路] 42 件のエンティティに注記「注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。」 — 一次ページ本文での確認が必要: `character:amazu`, `character:basil`, `character:cordelia`, `character:hades`, `character:judy-hopps`, `character:maleficent`, `character:mirabel-madrigal`, `character:queen-of-hearts`, `character:shere-khan`, `concept:ink-amplifier`, `concept:inkrunner`, `concept:ley-lines` …
-39. **P3** [出典の経路] 24 件のエンティティに注記「注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除」 — 一次ページ本文での確認が必要: `character:belle`, `character:martin`, `character:shanzay`, `character:ursula`, `character:venturo`, `concept:dreamborn`, `concept:floodborn`, `concept:hexwell-crown`, `concept:illumineer`, `concept:ink-colors`, `concept:story-star`, `concept:storyborn` …
-40. **P3** [出典の経路] 1 件のエンティティに注記「注: 解決済み: r2 は当初 Martin を Floodborn と分類したが、set14 #4 "Martin the Illumineer" により r」 — 一次ページ本文での確認が必要: `character:martin`
-41. **P3** [出典の経路] 2 件のエンティティに注記「注: 解決: Quest of Wonders のプロモは "Pegasus - Searching High and Low"（Promo #15）。」 — 一次ページ本文での確認が必要: `character:pegasus`, `character:rayyan`
-42. **P3** [出典の経路] 1 件のエンティティに注記「注: r2-card-flavor（公式カードカタログ全件精読）由来。」 — 一次ページ本文での確認が必要: `concept:hunnymancy`
-43. **P3** [出典の経路] 1 件のエンティティに注記「注: 「爆発」と「lorebook を開けた」は矛盾ではなく同じ事件の別の面（開封 → 爆発 → 洪水）として扱う。Chief Bogo（set2）の「爆発」証」 — 一次ページ本文での確認が必要: `event:the-flood`
-44. **P3** [出典の経路] 1 件のエンティティに注記「注: 解決: 収録は Fabled / Whispers in the Well / Winterspell / Wilds Unknown / Attack 」 — 一次ページ本文での確認が必要: `media:collectors-guide-sets-9-13`
-45. **P3** [出典の経路] 1 件のエンティティに注記「注: 解決: 発売日は 2026-10-02（Lorcast released_at、r2/r3 一致）。10-03 は Gen Con 先行後の表記揺れ、10」 — 一次ページ本文での確認が必要: `media:iq-great-hunny-rescue`
-46. **P3** [出典の経路] 1 件のエンティティに注記「注: 解決: プロモ名は "Searching High and Low"（wiki の "Searching Far and Wide" は誤り）。形式は作中」 — 一次ページ本文での確認が必要: `media:quest-of-wonders`
-47. **P3** [初登場セット] first_appearance 未設定: 14 件 — `character:elsa`, `character:hades`, `character:maleficent`, `character:mickey-mouse`, `character:mulan`, `character:pegasus`, `character:peter-pan`, `character:piglet`, `character:queen-of-hearts`, `character:winnie-the-pooh`, `character:yen-sid`, `concept:glimmer`, `event:d23-2026-lorcana-panel`, `event:epcot-festival-of-the-arts`
-48. **P3** [孤立] どこにもつながっていないエンティティ: `character:mickey-mouse`, `event:epcot-festival-of-the-arts`, `media:companion-app`, `media:illumineer-tales`, `media:lorecast`, `media:quick-start-books`, `set:g1-gateway`
-49. **P3** [網羅率] 関連メディア が未収集のセット 1/15: `set:g1-gateway`
-50. **P3** [網羅率] キャラ動機 が未収集のセット 10/15: `set:03-into-the-inklands`, `set:05-shimmering-skies`, `set:06-azurite-sea`, `set:07-archazias-island`, `set:09-fabled`, `set:11-winterspell`, `set:12-wilds-unknown`, `set:13-attack-of-the-vine`, `set:14-hyperia-city`, `set:g1-gateway`
+16. **P1** [矛盾・未解決] `concept:whisper`: 和名「ささやき」が公式（キュレーターズ・ライブラリー収録時の訳）か非公式サイト独自訳か未確認
+17. **P1** [矛盾・未解決] `event:jafars-reign`: Jafar 敗北後の王冠の行方は公式に記述なし
+18. **P1** [矛盾・未解決] `event:missing-mermaid`: 行方不明の人魚の正体・結末は未確認
+19. **P1** [矛盾・未解決] `faction:the-vine`: Vine の発生源（なぜ Inklands に生えたか）と最終決着は公式に未記述（Hunny Rescue・Collector's Guide 9–13 待ち） ／ 和訳のゆれ: vine = 「つる」（11-68 凍りついたつる）/「ヴァインズ」（Set13 以降）
+20. **P1** [矛盾・未解決] `location:archazias-palace`: 島の鍛冶場（forge）と Hexwell（Set7 カードの力の源、r4 の wiki は「魔法の炉」）が同じものかは公式に明記なし
+21. **P1** [矛盾・未解決] `location:great-illuminary`: Set2 リーク記事の "Great Illusionary" は誤記
+22. **P1** [矛盾・未解決] `location:heart-of-the-vine`: 「The Heart of the Vine」「The Search for Piglet」が報酬パック名かシナリオ名か未確認
+23. **P1** [矛盾・未解決] `location:hyperia-city`: Hyperia City の「裏路地と水路の何か」の正体、Set15 Inkdark（Hades）との関係は未確認
+24. **P1** [矛盾・未解決] `location:inkdark`: Inkwell Caverns（Set10）と同じ地下世界か別の場所か未確認
+25. **P1** [矛盾・未解決] `location:inkwell-caverns`: Inkdark（Set15）と Inkwell Caverns（Set10）が同じ地下世界かは未確認
+26. **P1** [矛盾・未解決] `location:vine-entrance`: Set13 の Vine Entrance – Ominous Passageway と同一かは推定
+27. **P1** [矛盾・未解決] `media:collectors-guide-sets-9-13`: 発売日: 公式告知 2026-11-01 / wiki は 2027-02-01 に延期と記載
+28. **P1** [矛盾・未解決] `media:illumineer-tales`: 実在未確認（独立した裏付けなし）
+29. **P1** [矛盾・未解決] `media:iq-great-hunny-rescue`: r3 は「全 37 枚」を "Rescued from the X" 系と読める記述をしたが、r2 によれば該当は 4 枚（37 はセット全体）
+30. **P1** [矛盾・未解決] `media:iq-palace-heist`: プレイ人数: 1–2 人（小売）/ 最大 4 人（wiki）
+31. **P1** [矛盾・未解決] `media:official-short-stories`: "A Fantastic Discovery" と "Adventures on the Horizon" が公式サイト掲載か Collector's Guide 書き下ろしか不一致 ／ /story/magic の日付: en-GB 2024-07-08 / en-US 2024-09-03 ／ /story/shimmering は en-US と en-GB で本文が食い違うという検索要約（未確認） ／ 2026-04〜06 の公式記事（Wilds Unknown press release, books-announcement, D23）が新サイトから欠落
+32. **P1** [矛盾・未解決] `media:quest-of-wonders`: 語り手: 検索要約の一つは Shanzay 視点、wiki は Rayyan 視点。本文=Rayyan、余白注=Shanzay で両立と解釈可能（未確認） ／ 陰謀・裏切りの具体内容は未収集 ／ 発売日: 2026-09-01 / 米国版 09-03 とする表記あり ／ 裏切りの当事者は未公開（Curator / 最初の Illumineers / Rayyan 自身?）
+33. **P1** [矛盾・未解決] `media:short-story-a-fantastic-discovery`: 掲載媒体: 公式サイト掲載の短編（wiki の Storylore 一覧、r3 先行ファイル）か Collector's Guide Sets 1–4 の書き下ろし（wiki の Guide ページ）か不一致
+34. **P1** [矛盾・未解決] `media:short-story-adventures-on-the-horizon`: 掲載媒体: 公式サイト掲載の短編（wiki の Storylore 一覧、r3 先行ファイル）か Collector's Guide Sets 1–4 の書き下ろし（wiki の Guide ページ）か不一致
+35. **P1** [矛盾・未解決] `set:01-the-first-chapter`: Lantern（set1 #33 / Gateway 再録）: 英語フレーバー "Lanterns fill the sky on one special night…" に対し日本語版はラプンツェルの台詞『この光は…毎年私の誕生日に現れるのよ…』。日本語版独自フレーバーの可能性（要現物確認） ／ 英語版の先行日（一般に 2023-08-18 とされる）は公式 WP 本文に無い
+36. **P1** [矛盾・未解決] `set:06-azurite-sea`: 英語版一般発売日: 告知記事 2024-11-27 / product-archive 11-25
+37. **P1** [矛盾・未解決] `set:08-reign-of-jafar`: 英語版一般発売日: 告知記事 2025-06-06 / product-archive 06-05
+38. **P1** [矛盾・未解決] `set:11-winterspell`: 発売時期: 2025-08-01 の記事本文で "coming in Q2 2026" と "coming Q1 2026" が混在（実際は 2026-02-20）
+39. **P1** [矛盾・未解決] `set:12-wilds-unknown`: 日本語版は「英語版と同時」2026-05-08 とされるが、英語版の 05-08 は先行（プレリリース）日で一般は 05-15 ／ Sulley（Monsters, Inc.）のデビュー: Wilds Unknown プレスリリース（欠落、検索要約）は言及 / 公式 2026-07 記事は Attack of the Vine! で導入 ／ Illumineers が「なぜ」遠い場所にいたか（帰り道の出発点）は欠落したプレスリリースにあるはずで未確認
+40. **P1** [矛盾・未解決] `set:13-attack-of-the-vine`: 日本語版発売日: 2026-07-17（複数の二次情報）/ タカラトミーモール一覧の「2026年11月24日から順次お届け」（再販配送日と推定） ／ Enchanted のアート様式名: "Cinemagic"（Creative Spotlight）/ "Cinemayhem"（What's New 記事）。参考年代も '50s〜'70s / '60s〜'80s で食い違う
+41. **P1** [矛盾・未解決] `set:14-hyperia-city`: 和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」
+42. **P2** [community のみ] `media:illumineer-tales` の根拠が community だけ。公式（disneylorcana.com の story/news、カード本文）で裏取りが必要。
+43. **P2** [日本語名称] 日本語名が未確定: 83 件 — `character:boo`, `character:cordelia`, `character:hana`, `character:kanga`, `character:lionheart`, `character:rayyan`, `character:the-horned-king`, `character:violet-parr`, `concept:hunnymancy`, `concept:ink-amplifier`, `concept:ley-lines`, `concept:reforged-crown`, `concept:story-star-cage`, `concept:supreme-sorcerer-of-lorcana`, `concept:team-shift` …
+44. **P2** [本文未確認] 1 件のエンティティに注記「注: 和名未確認: Hana / Hana's Herborium 関連カードはキュレーターズ・ライブラリー未収録と推定（日本語版に存在しない見込み）[r4]。」 — 一次ページ本文での確認が必要: `character:hana`
+45. **P2** [発売日] 英語版の発売日が無いセット 1/17: `set:g1-gateway`
+46. **P2** [網羅率] フレーバーテキスト が未収集のセット 1/17: `set:16-cosmic-quest`
+47. **P2** [網羅率] 日本語名称 が未収集のセット 1/17: `set:g1-gateway`
+48. **P3** [キャラ動機] 動機の記述が無いキャラ: 27 件 — `character:amazu`, `character:basil`, `character:belle`, `character:boo`, `character:cordelia`, `character:elsa`, `character:hana`, `character:judy-hopps`, `character:kanga`, `character:lionheart`, `character:maleficent`, `character:merlin`, `character:mickey-mouse`, `character:minnie-mouse`, `character:mirabel-madrigal` …
+49. **P3** [出典の経路] 22 件のエンティティに注記「注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。」 — 一次ページ本文での確認が必要: `character:basil`, `character:merlin`, `concept:chromicon`, `concept:mixed-ink`, `concept:vine-replica`, `concept:vineling`, `concept:whisper`, `faction:the-vine`, `location:inkwell-caverns`, `location:jafars-palace`, `media:collectors-guide-sets-5-8`, `media:iq-great-hunny-rescue` …
+50. **P3** [出典の経路] 24 件のエンティティに注記「注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除」 — 一次ページ本文での確認が必要: `character:belle`, `character:martin`, `character:shanzay`, `character:ursula`, `character:venturo`, `concept:dreamborn`, `concept:floodborn`, `concept:hexwell-crown`, `concept:illumineer`, `concept:ink-colors`, `concept:story-star`, `concept:storyborn` …
+51. **P3** [出典の経路] 1 件のエンティティに注記「注: r1: 公式 WP 本文。和名は r4（検索要約）。」 — 一次ページ本文での確認が必要: `concept:the-black-cauldron`
+52. **P3** [出典の経路] 1 件のエンティティに注記「注: r3: 公式製品ページ。r1: 削除済み章の検索要約。」 — 一次ページ本文での確認が必要: `location:ursulas-lair`
+53. **P3** [出典の経路] 1 件のエンティティに注記「注: 和名なし（日本語版未収録と推定）[r4]。」 — 一次ページ本文での確認が必要: `media:hanas-herborium`
+54. **P3** [初登場セット] first_appearance 未設定: 14 件 — `character:elsa`, `character:hades`, `character:maleficent`, `character:mickey-mouse`, `character:mulan`, `character:pegasus`, `character:peter-pan`, `character:piglet`, `character:queen-of-hearts`, `character:winnie-the-pooh`, `character:yen-sid`, `concept:glimmer`, `event:d23-2026-lorcana-panel`, `event:epcot-festival-of-the-arts`
+55. **P3** [孤立] どこにもつながっていないエンティティ: `character:mickey-mouse`, `event:epcot-festival-of-the-arts`, `media:companion-app`, `media:illumineer-tales`, `media:lorecast`, `media:quick-start-books`, `set:g1-gateway`
+56. **P3** [網羅率] 関連メディア が未収集のセット 3/17: `set:15-into-the-inkdark`, `set:16-cosmic-quest`, `set:g1-gateway`
+57. **P3** [網羅率] キャラ動機 が未収集のセット 9/17: `set:03-into-the-inklands`, `set:05-shimmering-skies`, `set:06-azurite-sea`, `set:09-fabled`, `set:11-winterspell`, `set:12-wilds-unknown`, `set:13-attack-of-the-vine`, `set:16-cosmic-quest`, `set:g1-gateway`

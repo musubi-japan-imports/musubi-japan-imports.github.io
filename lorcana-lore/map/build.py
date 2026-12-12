@@ -515,6 +515,9 @@ def write_gaps(ents, graph, rows, stamp):
             add(1, "矛盾・未解決", f"`{eid}`: " + " ／ ".join(cs)[:400])
         notes = conflict_lines(fm)[1]
         for n in notes:
+            # 解決済みの記録や「公式本文で確認済み」は穴ではない。未確認・暫定・検索経由だけ拾う
+            if re.search(r"解決", n) or not re.search(r"未確認|暫定|検索要約|検索抜粋|推定", n):
+                continue
             provisional[n].append(eid)
     for n, ids in provisional.items():
         add((1 if len(ids) >= 5 else 2) if ("未確認" in n or "暫定" in n) else 3, "本文未確認" if "未確認" in n else "出典の経路",

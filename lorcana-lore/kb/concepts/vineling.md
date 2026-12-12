@@ -1,22 +1,25 @@
 ---
 id: concept:vineling
-names: {en: "Vineling", ja: ""}
+names: {en: "Vineling", ja: "ヴァインリング"}
 type: concept
 first_appearance: set:13-attack-of-the-vine
 related: []
 sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json
+  - https://disneylorcana.com/en/product/attack-of-the-vine/
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Vine から生まれる存在（Attack of the Vine!）[official: r2]。
 - Great Hunny Rescue では Vine 側キャラクターの分類名（"Made by the Vine" の Floodborn 複製もすべて Vineling）[official: r2]。
+- 公式: 生まれたときから Floodborn で Shift 不要（"these Vinelings are Floodborn right from creation, not requiring Shift to power up"）[official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -26,7 +29,8 @@ updated: 2026-12-12
 
 ## 矛盾・未解決
 - なし
-- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Wild Growth**（media:iq-great-hunny-rescue #27）

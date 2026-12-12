@@ -1,9 +1,9 @@
 ---
 id: faction:the-vine
-names: {en: "The Vine", ja: ""}
+names: {en: "The Vine", ja: "ヴァインズ"}
 type: faction
 first_appearance: set:11-winterspell
-related: [set:13-attack-of-the-vine, media:iq-great-hunny-rescue, character:piglet, concept:vine-replica, concept:vineling, concept:mixed-ink, character:hana, character:hades, set:11-winterspell, set:12-wilds-unknown, location:vine-entrance, location:vine-darkness, location:vine-garden, location:vine-staircase, location:vine-chamber, location:heart-of-the-vine, concept:story-star-cage]
+related: [set:13-attack-of-the-vine, media:iq-great-hunny-rescue, character:piglet, concept:vine-replica, concept:vineling, concept:mixed-ink, character:hana, character:hades, set:11-winterspell, set:12-wilds-unknown, location:vine-entrance, location:vine-darkness, location:vine-garden, location:vine-staircase, location:vine-chamber, location:heart-of-the-vine, concept:story-star-cage, concept:team-shift, event:endless-winter]
 sources:
   - https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/
   - https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue
@@ -14,10 +14,18 @@ sources:
   - https://tvtropes.org/pmwiki/pmwiki.php/TabletopGame/DisneyLorcana
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json
+  - https://disneylorcana.com/en/news/2026/01/2026-01-winterspell-press-release/
+  - https://disneylorcana.com/en/product/winterspell/
+  - https://disneylorcana.com/en/news/2026/02/winterspell-whats-in-a-set/
+  - https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/
+  - https://disneylorcana.com/en/product/attack-of-the-vine/
+  - https://www.merdisney.jp/product/4749
+  - https://lorcana-atari.jp/expansion/attack-of-the-vine/card/072
 confidence: secondary
 conflicts:
-  - "初出: r4 の二次情報は Whispers in the Well（Set10）で露見とするが、r2 のカード言及は Set11 から（Set10 カードには vine 語なし）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+  - "Vine の発生源（なぜ Inklands に生えたか）と最終決着は公式に未記述（Hunny Rescue・Collector's Guide 9–13 待ち）"
+  - "和訳のゆれ: vine = 「つる」（11-68 凍りついたつる）/「ヴァインズ」（Set13 以降）"
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r5-questions/q03-vine-first-appearance.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
@@ -28,6 +36,9 @@ updated: 2026-12-12
 - Great Hunny Rescue のカード: Vine はミックスインクを糧にし、種がさらなるミックスインクを求めて根を伸ばす。囁くような笑い声＝意志の示唆 [official: r2]。
 - Vine の内部は部屋に分かれ、入口・暗闇・庭・階段・部屋・中心（Heart of the Vine）がある。Vine 側キャラは Vineling に分類（"Made by the Vine" の複製も Vineling）[official: r2]。
 - 伏線: Beast's Castle – Winter Gardens（set11）"While the flowers slept, something else began to bloom."。Vine の花には戦意を失わせる精神作用（Young MacGuffin, set12）[official: r2]。
+- **初出は Set11 Winterspell（r5 で決着）**: "Having discovered a mysterious plant growing out of the Inklands, an Elsa glimmer attempts to prevent this vine's growth by freezing it."（2026-01-20）。2026-01-20 より前の公式記事・製品ページ・Set10 カードに "vine" は 0 件。Set10 は伏線（Case File #3 の地下の森、Hana's Herborium、The Bitterwood）。"While we trekked back to the Great Illuminary during the events of Wilds Unknown, the vine sucked up all the magical mixed ink"（Flood Ink Evolved, 2026-06-23）[official]。
+- 公式（Set13）: "With flood ink flowing through the vine, it was now able to bloom a new species never seen before: Vinelings." / "To protect itself, it has begun trapping various glimmers and replicating them as leafy Vinelings." アート担当: "a giant vine coursing with ink energy is wantonly destroying the realm" [official: r1]。
+- 和名: セット名「ヴァインズ・アタック!」、《ヴァインズの源泉》= Source of the Vine（13-72）。Set11 の 11-68 Frozen Vine は「凍りついた**つる**」[r4]。
 
 ## 時系列での登場
 - （未収集）
@@ -50,10 +61,16 @@ updated: 2026-12-12
 - [[location:vine-chamber]]
 - [[location:heart-of-the-vine]]
 - [[concept:story-star-cage]]
+- [[concept:team-shift]]
+- [[event:endless-winter]]
 
 ## 矛盾・未解決
-- conflict: 初出: r4 の二次情報は Whispers in the Well（Set10）で露見とするが、r2 のカード言及は Set11 から（Set10 カードには vine 語なし）
+- conflict: Vine の発生源（なぜ Inklands に生えたか）と最終決着は公式に未記述（Hunny Rescue・Collector's Guide 9–13 待ち）
+- conflict: 和訳のゆれ: vine = 「つる」（11-68 凍りついたつる）/「ヴァインズ」（Set13 以降）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: 解決: 初出は Set11（r4 の「Set10 で露見」は Set10 の伏線を初出と読み違えたもの）。
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

@@ -1,10 +1,11 @@
 ---
 id: character:elsa
-names: {en: "Elsa", ja: ""}
+names: {en: "Elsa", ja: "エルサ"}
 type: character
 first_appearance: 
-related: []
+related: [event:endless-winter]
 sources:
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
@@ -12,18 +13,19 @@ flavor:
   - {card: "Elsa – Storm Chaser", set: media:iq-deep-trouble, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Elsa – Concerned Sister", set: set:11-winterspell, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] グリマーは魔法のインクで「再創造」されロルカナに来た、とする Elsa プロモのフレーバー [official: r2]。Winterspell で Vine を凍らせようとし、終わらない吹雪を招いたとされる [secondary: r4]。
+- Winterspell: Vine を凍らせようとして終わらない冬を招き、Anna の助けで終わらせる [official: r1]。
 
 ## 時系列での登場
 - （未収集）
 
 ## 関連
-- なし
+- [[event:endless-winter]]
 
 ## 矛盾・未解決
 - なし

@@ -11,6 +11,7 @@ sources:
   - https://www.thegamer.com/the-disney-lorcana-story-so-far-explained/
   - https://lorcana.fandom.com/wiki/Illumineers_(In-Universe)
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://disneylorcana.com/en/news/2025/02/2025-2-10_dual-ink/
 confidence: official
 motivation: {summary: "ロアの収集と保存", source: "https://cdn.ravensburger.com/lorcana/s1-playersguide-en", confidence: "official"}
 flavor:
@@ -18,7 +19,8 @@ flavor:
 conflicts:
   - "性格付け: mushureport「物語の断片に最初に手を伸ばした者」/ thegamer「ほとんど何もわかっていない謎の魔術師」"
   - "正体・過去・失踪理由は未解決（r4 open mysteries #1, #2）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
+  - "「Curator と最初の Illumineers が消えた」（wiki）は、最初の Illumineer の一人 Archazia の生存（公式）と部分的に矛盾。失踪は「大イルミナから去った」の意味と読むのが妥当（r5 の判断）"
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r5-questions/q02-curator-original-illumineers.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
 updated: 2026-12-12
 ---
 
@@ -26,6 +28,7 @@ updated: 2026-12-12
 - [official] Great Illuminary でロアを収集・保存してきた存在。新たな Illumineer がその仕事を引き継ぐ（Player's Guide）。
 - 日本語ルールマニュアル: キュレーターが世界を作り、ストーリー・スターの力で物語を集め再構築しようとした [official: r4]。Whispers in the Well のカードで「キュレーターが意図した小物」に言及（The Sultan）[official: r2]。
 - [secondary] 大イルミナを建て、弟子を Illumineer と名付けた。何時代も後に最初の Illumineers とともに姿を消した（理由不明）。
+- r5 の検証: 公式記事 234 件とカード全件で Curator の名は Set10 の The Sultan のフレーバー 1 件のみ。正体・失踪理由は公式未公開。"the original Illumineers" は公式用語で、その一人 Archazia は生存している → 「最初の Illumineers が全員消えた」わけではない。Set10 の大イルミナには「放棄された研究室」と持ち主不明の Enigmatic Inkcaster（"Whoever's room this was, I think we just found their inkcaster." —Shanzay）がある [official]。Yen Sid＝Curator 説（Lorcana Player）は推測 [community]。
 
 ## 時系列での登場
 - （未収集）
@@ -41,7 +44,9 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - conflict: 性格付け: mushureport「物語の断片に最初に手を伸ばした者」/ thegamer「ほとんど何もわかっていない謎の魔術師」
 - conflict: 正体・過去・失踪理由は未解決（r4 open mysteries #1, #2）
+- conflict: 「Curator と最初の Illumineers が消えた」（wiki）は、最初の Illumineer の一人 Archazia の生存（公式）と部分的に矛盾。失踪は「大イルミナから去った」の意味と読むのが妥当（r5 の判断）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

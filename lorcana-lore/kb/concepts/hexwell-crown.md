@@ -1,6 +1,6 @@
 ---
 id: concept:hexwell-crown
-names: {en: "Hexwell Crown", ja: ""}
+names: {en: "Hexwell Crown", ja: "ヘックスウェルの王冠"}
 type: concept
 first_appearance: set:08-reign-of-jafar
 related: [character:jafar, media:iq-palace-heist, set:08-reign-of-jafar, character:ursula, character:archazia, character:basil, concept:hexwell, concept:reforged-crown]
@@ -14,7 +14,7 @@ sources:
 confidence: secondary
 conflicts:
   - "Ursula 敗北後の王冠片の行方: r1（公式エピローグの検索要約）= Illumineers が回収し Hall of Lorcana で保護 / r4（mushureport, secondary）= Archazia が片割れを持ち帰った。両方の片割れの話で両立する可能性"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -24,6 +24,7 @@ updated: 2026-12-12
 - [secondary: r4] Ursula 敗北後に砕け、Archazia が片割れを持ち帰った。宴の後に半分が盗まれ、Jafar は Archazia の宮殿で王冠を再鍛造した（mushureport / tvtropes、公式未確認）。
 - Deep Trouble のアイテム "The Hexwell Crown": "When she placed it on her head, Ursula felt a rush of power as the crown unlocked a deeper magic." [official via dataset: r3]。
 - 公式 [r1]: "if the wrong hands grasp them, as the Ursula glimmer once did with the Hexwell Crown, chaos will follow." Set4 エピローグ "The Missing Piece"（削除済み、検索要約）: Ursula 敗北後、隠れ家近くの泥の中から王冠の破片を見つけ Hall of Lorcana へ持ち帰り、保護球で守った。2025-05 の公式記事は Jafar による王冠の再鍛造を扱う。
+- 和名は検索で取れず（r4 Round2）。
 
 ## 時系列での登場
 - （未収集）

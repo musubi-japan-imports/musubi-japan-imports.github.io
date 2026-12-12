@@ -1,16 +1,17 @@
 ---
 id: character:yen-sid
-names: {en: "Yen Sid", ja: ""}
+names: {en: "Yen Sid", ja: "イェン・シッド"}
 type: character
 first_appearance: 
 related: [media:iq-deep-trouble]
 sources:
   - https://www.goonhammer.com/mikey-mouse-club-25-illumineers-quest-deep-trouble-review
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: secondary
 motivation: {summary: "", source: "", confidence: ""}
 flavor: []
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r4-community-ja/20261212-missing-ja-fill.md]
 updated: 2026-12-12
 ---
 

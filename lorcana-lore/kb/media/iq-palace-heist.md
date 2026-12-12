@@ -3,7 +3,7 @@ id: media:iq-palace-heist
 names: {en: "Illumineer's Quest: Palace Heist", ja: ""}
 type: media
 first_appearance: set:08-reign-of-jafar
-related: [set:08-reign-of-jafar, character:jafar, concept:hexwell-crown, media:collectors-guide-sets-5-8, concept:reforged-crown, concept:illusion-glimmer, location:jafars-palace]
+related: [set:08-reign-of-jafar, character:jafar, concept:hexwell-crown, media:collectors-guide-sets-5-8, concept:reforged-crown, concept:illusion-glimmer, location:jafars-palace, concept:supreme-sorcerer-of-lorcana]
 sources:
   - https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion
   - https://gamingtrend.com/reviews/lorcana-illumineers-quest-palace-heist-review-lorcana-perfected
@@ -13,12 +13,12 @@ sources:
   - https://www.disneylorcana.com/en-GB/story/missing-piece-an-epilogue
   - https://www.npmjs.com/package/lorcana-oracle
   - https://github.com/LorcanaJSON/LorcanaJSON
+  - https://disneylorcana.com/en/product/palace-heist/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts:
   - "プレイ人数: 1–2 人（小売）/ 最大 4 人（wiki）"
-  - "争奪対象の名称: カード \"The Reforged Crown\" / 報道 \"Hexwell Crown\""
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r3-media/20261212-official-verification-via-r1.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -40,12 +40,13 @@ updated: 2026-12-12
 - [[concept:reforged-crown]]
 - [[concept:illusion-glimmer]]
 - [[location:jafars-palace]]
+- [[concept:supreme-sorcerer-of-lorcana]]
 
 ## 矛盾・未解決
 - conflict: プレイ人数: 1–2 人（小売）/ 最大 4 人（wiki）
-- conflict: 争奪対象の名称: カード "The Reforged Crown" / 報道 "Hexwell Crown"
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r3 の Illumineer's Quest カード本文は npm lorcana-oracle（LorcanaJSON 由来）のデータで本文確認済み = official (via dataset)。
+- 注: 解決: 争奪対象は Reforged Crown = 再鍛造された Hexwell Crown。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
