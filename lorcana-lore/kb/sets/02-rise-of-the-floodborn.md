@@ -15,7 +15,7 @@ confidence: official
 release: ja: 2025-03-22
 coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -110,3 +110,6 @@ updated: 2026-12-12
   - 原文: "In this new world, the crown could finally be his."
   - 日本語公式訳: 「この新しい世界でなら、ついに王冠が彼のものになるかもしれない。」
   - 要約: 「この新しい世界でなら、王冠はついに自分のものになる」。グリマーにとってロルカナは「新しい世界」。
+- [B] **Virana – Fang Chief**（set:02-rise-of-the-floodborn 95/204 EN 2）
+  - 原文: "“I must make the hard decisions to protect my daughter, especially in this unfamiliar world.”"
+  - 要約: ヴィラーナ（ファングの族長）「この見知らぬ世界で娘を守るため、難しい決断をせねば」。グリマーにとってロルカナは「見知らぬ世界」。

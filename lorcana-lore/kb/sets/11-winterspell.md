@@ -13,7 +13,7 @@ confidence: official
 release: ja: （単独発売なし。キュレーターズ・ライブラリー枠で収録）
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: none, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-11-winterspell.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -52,6 +52,24 @@ updated: 2026-12-12
 - [A] **Winterspell**（set:11-winterspell 199/204 EN 11）
   - 原文: "'Well, that backfired. Anyone know how to thaw an Illuminary?' / —Shanzay, an Illumineer"
   - 要約: シャンゼイ「裏目に出たわね。イルミナの解凍方法知ってる人？」（Winterspell の呪文が大イルミナを凍らせた）。
+- [A] **Beast's Castle – Winter Gardens**（set:11-winterspell 136/204 EN 11）
+  - 原文: "While the flowers slept, something else began to bloom."
+  - 要約: （ビーストの城・冬の庭）花が眠る間に、別の何かが芽吹き始めた。set11 でヴァインの出現を予告。
 - [B] **Nani – No Worries**（set:11-winterspell 184/204 EN 11）
   - 原文: "“For a warming winter tea, add the following Lorcana spices to your cup: frosted peppercorns, silver cardamom, wishing star anise.” / —Hana’s Herborium"
   - 要約: 『ハナのハーバリウム』より冬のお茶のレシピ（ロルカナのスパイス：霜の胡椒、銀のカルダモン、願い星アニス）。
+- [B] **Iduna – Alarmed Queen**（set:11-winterspell 113/204 EN 11）
+  - 原文: "'Oh, dear. Look at the ice! Do you think this means . . . ?'"
+  - 要約: イドゥナ「氷を見て！これってまさか…？」
+- [B] **Agnarr – King of Arendelle**（set:11-winterspell 114/204 EN 11）
+  - 原文: "'It's just as we feared.'"
+  - 要約: アグナル「恐れていた通りだ」。
+- [B] **Roo – Little Helper**（set:11-winterspell 137/204 EN 11）
+  - 原文: "'Look, Mama—the icy magic is going away! Aren't the flowers pretty?'"
+  - 要約: ルー「ママ見て、氷の魔法が消えていく！」
+- [B] **Pleakley – Arctic Naturalist**（set:11-winterspell 18/204 EN 11）
+  - 原文: "'Amazing! This storm has created all sorts of new life forms. I will call you ‘Avis frigida.’'"
+  - 要約: プリークリー「この嵐が新しい生命体を生んだ！」
+- [B] **Mickey Mouse – Tiny Tim's Father**（set:11-winterspell 140/204 EN 11）
+  - 原文: "Tiny Tim loves seeing the Christmas decorations at the Winter Festival. His father, Bob Cratchit, loves every chance to spend time with him."
+  - 要約: 冬祭り（Winter Festival）のクリスマス飾り。

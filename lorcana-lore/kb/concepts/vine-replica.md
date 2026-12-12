@@ -9,7 +9,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -64,3 +64,6 @@ updated: 2026-12-12
 - [B] **Willie the Giant – Created by the Vine**（set:13-attack-of-the-vine 178/207 EN 13）
   - 原文: "The vine's embrace helped shield its replicas from harm."
   - 要約: ヴァインの抱擁が複製たちを害から守った。
+- [B] **Hera – Created by the Vine**（set:13-attack-of-the-vine 55/207 EN 13）
+  - 原文: "You could do a lot worse than make a copy of a goddess."
+  - 要約: ヘラの複製「女神をコピーするのも悪くない」。Created by the Vine シリーズ（HeiHei, Hera, Mulan も）。

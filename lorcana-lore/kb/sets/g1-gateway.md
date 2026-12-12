@@ -9,7 +9,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-g1-gateway.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -35,6 +35,12 @@ updated: 2026-12-12
   - 原文: "As long as he’s around, newcomers to the Great Illuminary will always get a warm welcome."
   - 日本語公式訳: 「彼がいる限り、大イルミナにやって来た者たちは / いつだって温かく迎えられるんだ。」
   - 要約: ミッキーがいる限り、大イルミナにやって来た新参者はいつも温かく迎えられる。
+- [A] **Hans – Noble Scoundrel**（set:g1-gateway 146/204 EN 4）
+  - 原文: "Hans was confident he could bring Anna to Ursula—all he needed was something of Kristoff's to lure her in."
+  - 要約: ハンスはアースラのもとにアナを連れて行けると確信していた。必要なのはクリストフの持ち物で彼女をおびき寄せることだけ（Gateway）。上と同じ事件。
+- [A] **Nessus – River Guardian**（set:g1-gateway 118/204 EN 4）
+  - 原文: "He sent the eels away when they came with the sea witch's offer. He didn't need her help making trouble."
+  - 要約: ネッソスは海の魔女の申し出を持ってきたウナギたちを追い返した。悪さに彼女の助けは要らない。アースラがヴィランを勧誘していた。
 - [B] **Bernard – Brand-New Agent**（set:g1-gateway 2/204 EN 3、日本語名: バーナード – 新参エージェント）
   - 原文: "'You stay there. I'll look for scattered lore.'"
   - 日本語公式訳: 「「ここにいて、ね。散らばったロアがあるかどうか、見て来るから」」

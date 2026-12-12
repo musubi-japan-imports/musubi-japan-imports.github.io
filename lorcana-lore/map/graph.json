@@ -198,7 +198,8 @@
    "first_appearance": "set:05-shimmering-skies",
    "path": "kb/characters/merlin.md",
    "sources": [
-    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
   {
@@ -601,6 +602,20 @@
    ]
   },
   {
+   "id": "concept:hunnymancy",
+   "label": "Hunnymancy / Hunny classes",
+   "type": "concept",
+   "names": {
+    "en": "Hunnymancy / Hunny classes"
+   },
+   "confidence": "official",
+   "first_appearance": "set:13-attack-of-the-vine",
+   "path": "kb/concepts/hunnymancy.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
    "id": "concept:illumineer",
    "label": "Illumineer / イルミニア",
    "type": "concept",
@@ -680,7 +695,8 @@
    "path": "kb/concepts/ink-drops.md",
    "sources": [
     "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
-    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
   {
@@ -731,6 +747,20 @@
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
+   ]
+  },
+  {
+   "id": "concept:ley-lines",
+   "label": "Ley lines",
+   "type": "concept",
+   "names": {
+    "en": "Ley lines"
+   },
+   "confidence": "official",
+   "first_appearance": "set:10-whispers-in-the-well",
+   "path": "kb/concepts/ley-lines.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
   {
@@ -812,6 +842,21 @@
    "sources": [
     "https://www.npmjs.com/package/lorcana-oracle",
     "https://github.com/LorcanaJSON/LorcanaJSON"
+   ]
+  },
+  {
+   "id": "concept:rules-of-villainy",
+   "label": "Rules of Villainy / 悪役のルール",
+   "type": "concept",
+   "names": {
+    "en": "Rules of Villainy",
+    "ja": "悪役のルール"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/concepts/rules-of-villainy.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
   {
@@ -905,6 +950,21 @@
    ]
   },
   {
+   "id": "concept:villain-council",
+   "label": "The Council (villains) / 評議会（r2 訳）",
+   "type": "concept",
+   "names": {
+    "en": "The Council (villains)",
+    "ja": "評議会（r2 訳）"
+   },
+   "confidence": "official",
+   "first_appearance": "set:12-wilds-unknown",
+   "path": "kb/concepts/villain-council.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
    "id": "concept:vine-replica",
    "label": "Vine replicas (\"Created by the Vine\")",
    "type": "concept",
@@ -950,6 +1010,20 @@
    ]
   },
   {
+   "id": "event:anna-abduction",
+   "label": "Ursula's abduction of Anna",
+   "type": "event",
+   "names": {
+    "en": "Ursula's abduction of Anna"
+   },
+   "confidence": "official",
+   "first_appearance": "set:04-ursulas-return",
+   "path": "kb/events/anna-abduction.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
    "id": "event:d23-2026-lorcana-panel",
    "label": "D23 2026 Disney Lorcana panel",
    "type": "event",
@@ -981,6 +1055,34 @@
     "https://wdwnt.com/2026/01/disney-lorcana-questbook-epcot-festival-of-the-arts-2026/",
     "https://blogmickey.com/2026/11/disney-lorcana-collection-revealed-for-2027-festival-of-the-arts-at-epcot/",
     "https://www.laughingplace.com/disney-parks/disney-lorcana-offerings-festival-of-the-arts-2027/"
+   ]
+  },
+  {
+   "id": "event:jafars-reign",
+   "label": "Jafar's reign as \"high sultan\"",
+   "type": "event",
+   "names": {
+    "en": "Jafar's reign as \"high sultan\""
+   },
+   "confidence": "official",
+   "first_appearance": "set:08-reign-of-jafar",
+   "path": "kb/events/jafars-reign.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
+   "id": "event:missing-mermaid",
+   "label": "The missing mermaid",
+   "type": "event",
+   "names": {
+    "en": "The missing mermaid"
+   },
+   "confidence": "official",
+   "first_appearance": "set:03-into-the-inklands",
+   "path": "kb/events/missing-mermaid.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
   {
@@ -1239,7 +1341,8 @@
     "https://www.gametrader.sg/blog/disney-lorcana-digital-d23-2026-hyperia-city-inkdark/",
     "https://www.disneylorcana.com/en-GB/product/hyperia-city",
     "https://lorcanacollectors.com/lorcana-sets-release-order/",
-    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
   {
@@ -1431,6 +1534,20 @@
    "sources": [
     "https://www.npmjs.com/package/lorcana-oracle",
     "https://github.com/LorcanaJSON/LorcanaJSON"
+   ]
+  },
+  {
+   "id": "location:the-bitterwood",
+   "label": "The Bitterwood",
+   "type": "location",
+   "names": {
+    "en": "The Bitterwood"
+   },
+   "confidence": "official",
+   "first_appearance": "set:10-whispers-in-the-well",
+   "path": "kb/locations/the-bitterwood.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
   {
@@ -1648,7 +1765,8 @@
     "https://mightymeeple.com/products/mickey-mouse-rescued-from-the-entrance-1-37-illumineers-quest-the-great-hunny-rescue",
     "https://mightymeeple.com/products/sulley-rescued-from-the-garden-4-37-illumineers-quest-the-great-hunny-rescue",
     "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
-    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
+    "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json",
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
   {
@@ -2396,6 +2514,13 @@
   },
   {
    "from": "character:jafar",
+   "to": "event:jafars-reign",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "official"
+  },
+  {
+   "from": "character:jafar",
    "to": "set:08-reign-of-jafar",
    "relation": "mentions",
    "source": "kb/characters/jafar.md"
@@ -2439,6 +2564,12 @@
   {
    "from": "character:jafar",
    "to": "location:jafars-palace",
+   "relation": "mentions",
+   "source": "kb/characters/jafar.md"
+  },
+  {
+   "from": "character:jafar",
+   "to": "event:jafars-reign",
    "relation": "mentions",
    "source": "kb/characters/jafar.md"
   },
@@ -3018,6 +3149,20 @@
   },
   {
    "from": "character:ursula",
+   "to": "event:anna-abduction",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
+   "to": "concept:rules-of-villainy",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
    "to": "set:04-ursulas-return",
    "relation": "mentions",
    "source": "kb/characters/ursula.md"
@@ -3049,6 +3194,18 @@
   {
    "from": "character:ursula",
    "to": "character:hades",
+   "relation": "mentions",
+   "source": "kb/characters/ursula.md"
+  },
+  {
+   "from": "character:ursula",
+   "to": "event:anna-abduction",
+   "relation": "mentions",
+   "source": "kb/characters/ursula.md"
+  },
+  {
+   "from": "character:ursula",
+   "to": "concept:rules-of-villainy",
    "relation": "mentions",
    "source": "kb/characters/ursula.md"
   },
@@ -3499,6 +3656,52 @@
    "confidence": "official"
   },
   {
+   "from": "concept:hunnymancy",
+   "to": "set:13-attack-of-the-vine",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:hunnymancy",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:hunnymancy",
+   "to": "character:winnie-the-pooh",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:hunnymancy",
+   "to": "character:piglet",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:hunnymancy",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/concepts/hunnymancy.md"
+  },
+  {
+   "from": "concept:hunnymancy",
+   "to": "character:winnie-the-pooh",
+   "relation": "mentions",
+   "source": "kb/concepts/hunnymancy.md"
+  },
+  {
+   "from": "concept:hunnymancy",
+   "to": "character:piglet",
+   "relation": "mentions",
+   "source": "kb/concepts/hunnymancy.md"
+  },
+  {
    "from": "concept:illumineer",
    "to": "set:01-the-first-chapter",
    "relation": "first_appearance",
@@ -3841,6 +4044,39 @@
    "confidence": "official"
   },
   {
+   "from": "concept:ley-lines",
+   "to": "set:10-whispers-in-the-well",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ley-lines",
+   "to": "concept:lorebook",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ley-lines",
+   "to": "location:great-illuminary",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ley-lines",
+   "to": "concept:lorebook",
+   "relation": "mentions",
+   "source": "kb/concepts/ley-lines.md"
+  },
+  {
+   "from": "concept:ley-lines",
+   "to": "location:great-illuminary",
+   "relation": "mentions",
+   "source": "kb/concepts/ley-lines.md"
+  },
+  {
    "from": "concept:lore",
    "to": "set:01-the-first-chapter",
    "relation": "first_appearance",
@@ -3967,6 +4203,78 @@
    "source": "kb/concepts/reforged-crown.md"
   },
   {
+   "from": "concept:rules-of-villainy",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "concept:villain-council",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "character:shere-khan",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "character:maleficent",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "character:queen-of-hearts",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "concept:villain-council",
+   "relation": "mentions",
+   "source": "kb/concepts/rules-of-villainy.md"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "character:ursula",
+   "relation": "mentions",
+   "source": "kb/concepts/rules-of-villainy.md"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "character:shere-khan",
+   "relation": "mentions",
+   "source": "kb/concepts/rules-of-villainy.md"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "character:maleficent",
+   "relation": "mentions",
+   "source": "kb/concepts/rules-of-villainy.md"
+  },
+  {
+   "from": "concept:rules-of-villainy",
+   "to": "character:queen-of-hearts",
+   "relation": "mentions",
+   "source": "kb/concepts/rules-of-villainy.md"
+  },
+  {
    "from": "concept:sorcerers-spellbook",
    "to": "set:02-rise-of-the-floodborn",
    "relation": "first_appearance",
@@ -4074,6 +4382,26 @@
    "confidence": "official"
   },
   {
+   "from": "concept:villain-council",
+   "to": "set:12-wilds-unknown",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:villain-council",
+   "to": "concept:rules-of-villainy",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:villain-council",
+   "to": "concept:rules-of-villainy",
+   "relation": "mentions",
+   "source": "kb/concepts/villain-council.md"
+  },
+  {
    "from": "concept:vine-replica",
    "to": "set:13-attack-of-the-vine",
    "relation": "first_appearance",
@@ -4095,6 +4423,65 @@
    "confidence": "official"
   },
   {
+   "from": "event:anna-abduction",
+   "to": "set:04-ursulas-return",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:anna-abduction",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:anna-abduction",
+   "to": "character:elsa",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:anna-abduction",
+   "to": "media:iq-deep-trouble",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:anna-abduction",
+   "to": "concept:entangled-glimmer",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:anna-abduction",
+   "to": "character:ursula",
+   "relation": "mentions",
+   "source": "kb/events/anna-abduction.md"
+  },
+  {
+   "from": "event:anna-abduction",
+   "to": "character:elsa",
+   "relation": "mentions",
+   "source": "kb/events/anna-abduction.md"
+  },
+  {
+   "from": "event:anna-abduction",
+   "to": "media:iq-deep-trouble",
+   "relation": "mentions",
+   "source": "kb/events/anna-abduction.md"
+  },
+  {
+   "from": "event:anna-abduction",
+   "to": "concept:entangled-glimmer",
+   "relation": "mentions",
+   "source": "kb/events/anna-abduction.md"
+  },
+  {
    "from": "event:d23-2026-lorcana-panel",
    "to": "media:digital-game",
    "relation": "related",
@@ -4171,6 +4558,85 @@
    "to": "media:quest-of-wonders",
    "relation": "mentions",
    "source": "kb/events/d23-2026-lorcana-panel.md"
+  },
+  {
+   "from": "event:jafars-reign",
+   "to": "set:08-reign-of-jafar",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:jafars-reign",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:jafars-reign",
+   "to": "concept:hexwell-crown",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:jafars-reign",
+   "to": "concept:illusion-glimmer",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:jafars-reign",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/events/jafars-reign.md"
+  },
+  {
+   "from": "event:jafars-reign",
+   "to": "concept:hexwell-crown",
+   "relation": "mentions",
+   "source": "kb/events/jafars-reign.md"
+  },
+  {
+   "from": "event:jafars-reign",
+   "to": "concept:illusion-glimmer",
+   "relation": "mentions",
+   "source": "kb/events/jafars-reign.md"
+  },
+  {
+   "from": "event:missing-mermaid",
+   "to": "set:03-into-the-inklands",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:missing-mermaid",
+   "to": "location:inklands",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:missing-mermaid",
+   "to": "concept:lore",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "event:missing-mermaid",
+   "to": "location:inklands",
+   "relation": "mentions",
+   "source": "kb/events/missing-mermaid.md"
+  },
+  {
+   "from": "event:missing-mermaid",
+   "to": "concept:lore",
+   "relation": "mentions",
+   "source": "kb/events/missing-mermaid.md"
   },
   {
    "from": "event:the-flood",
@@ -5297,6 +5763,13 @@
    "to": "location:jafars-palace",
    "relation": "mentions",
    "source": "kb/locations/royal-armory.md"
+  },
+  {
+   "from": "location:the-bitterwood",
+   "to": "set:10-whispers-in-the-well",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
   },
   {
    "from": "location:vine-chamber",
@@ -7239,5 +7712,5 @@
    "source": "kb/sets/14-hyperia-city.md"
   }
  ],
- "generated_from": "2628301 2026-12-12"
+ "generated_from": "7ff6c02 2026-12-12"
 }

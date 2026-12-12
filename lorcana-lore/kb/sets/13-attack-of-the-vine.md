@@ -17,7 +17,7 @@ coverage: {official_story: none, flavor_text: done, media: partial, ja_names: pa
 conflicts:
   - "解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定"
   - "日本語版発売日: 2026-07-17（複数の二次情報）/ タカラトミーモール一覧の「2026年11月24日から順次お届け」（再販配送日と推定）"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -85,6 +85,12 @@ updated: 2026-12-12
 - [A] **Aladdin – Created by the Vine**（set:13-attack-of-the-vine 177/207 EN 13）
   - 原文: "'Wait, that's not an Aladdin glimmer—that's a vineling replica!'  / —Shanzay, an Illumineer"
   - 要約: シャンゼイ「アラジン・グリマーじゃない、ヴァインリングの複製よ！」
+- [A] **Prophetic Vision**（set:13-attack-of-the-vine 137/207 EN 13）
+  - 原文: "The vision showed the city but not the source of its power."
+  - 要約: （Prophetic Vision）幻視は都市を見せたが、その力の源は見せなかった。set14 ハイペリア・シティへの伏線。
+- [A] **Winnie the Pooh – Hunny Archmage**（set:13-attack-of-the-vine 40/207 EN 13）
+  - 原文: "Hunnymancy is a powerful magic, suitable only for the pure of heart."
+  - 要約: ハニー・アークメイジのプー「ハニーマンシー（Hunnymancy）は心の清い者だけに適した強力な魔法」。Hunny クラスは set13 から（Kanga – Hunny Bard, Lumpy – Hunny Druid, Piglet – Hunny Mage Apprentice）。
 - [B] **Isabela Madrigal – Kind Cultivator**（set:13-attack-of-the-vine 3/207 EN 13）
   - 原文: "She didn’t just clear the vines from her friends’ path—she turned the tendrils into beautiful scenery."
   - 要約: イザベラは仲間の道からヴァインを除くだけでなく、蔓を美しい景色に変えた。
@@ -112,3 +118,12 @@ updated: 2026-12-12
 - [B] **Absorbing Bloom**（set:13-attack-of-the-vine 206/207 EN 13）
   - 原文: "'Oh, this is fascinating! How does it do that?' / —Hana, an Illumineer"
   - 要約: イルミニアのハナ「これは興味深い！どうやってるの？」（Absorbing Bloom）。
+- [B] **Belle – Always Reading**（set:13-attack-of-the-vine 148/207 EN 13）
+  - 原文: "“I just finished the most wonderful story about a beanstalk and an ogre . . .'"
+  - 要約: ベル「豆の木と鬼の素晴らしい物語を読み終えた」。set14 の The Beanstalk への伏線か。
+- [B] **Hera – Created by the Vine**（set:13-attack-of-the-vine 55/207 EN 13）
+  - 原文: "You could do a lot worse than make a copy of a goddess."
+  - 要約: ヘラの複製「女神をコピーするのも悪くない」。Created by the Vine シリーズ（HeiHei, Hera, Mulan も）。
+- [B] **Abu – Wise Sultan**（set:13-attack-of-the-vine 43/207 EN 13）
+  - 原文: "'Well, that's just great. I guess anyone can be sultan now.' / —Iago"
+  - 要約: イアーゴ「アブーがサルタン？誰でもサルタンになれるんだな」。

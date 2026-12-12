@@ -13,11 +13,12 @@ sources:
   - https://mightymeeple.com/products/sulley-rescued-from-the-garden-4-37-illumineers-quest-the-great-hunny-rescue
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts:
   - "発売日: 2026-10-02（多数説、Lorcast の released_at も 10-02）/ 10-03 / 10-13 / 10-23"
   - "r3 は「全 37 枚」を \"Rescued from the X\" 系と読める記述をしたが、r2 によれば該当は 4 枚（37 はセット全体）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -71,6 +72,9 @@ updated: 2026-12-12
 - [A] **Sprouting Seed**（media:iq-great-hunny-rescue #36）
   - 原文: "Filled with an eerie light, the seed is already putting out roots, seeking more mixed ink."
   - 要約: 不気味な光を帯びた種が、さらなるミックスインクを求めて根を伸ばす。ヴァインはミックスインクを糧とする。
+- [A] **Winnie the Pooh – Hunny Archmage**（set:13-attack-of-the-vine 40/207 EN 13）
+  - 原文: "Hunnymancy is a powerful magic, suitable only for the pure of heart."
+  - 要約: ハニー・アークメイジのプー「ハニーマンシー（Hunnymancy）は心の清い者だけに適した強力な魔法」。Hunny クラスは set13 から（Kanga – Hunny Bard, Lumpy – Hunny Druid, Piglet – Hunny Mage Apprentice）。
 - [B] **Vine Sprout – Thrasher / Buzzer / Flicker**（media:iq-great-hunny-rescue #11/18/21）
   - 原文: "'I've never seen a plant do that before!' —Tigger, Hunny Barbarian ほか"
   - 要約: ヴァインの芽（Vine Sprout）の敵。プーの仲間は Hunny Barbarian/Paladin/Rogue/Ranger/Archmage/Scholar という冒険者クラス名で登場。

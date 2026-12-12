@@ -3,7 +3,7 @@ id: character:jafar
 names: {en: "Jafar", ja: "ジャファー"}
 type: character
 first_appearance: set:08-reign-of-jafar
-related: [set:08-reign-of-jafar, media:iq-palace-heist, concept:hexwell-crown, character:basil, concept:entangled-glimmer, concept:illusion-glimmer, concept:reforged-crown, location:jafars-palace]
+related: [set:08-reign-of-jafar, media:iq-palace-heist, concept:hexwell-crown, character:basil, concept:entangled-glimmer, concept:illusion-glimmer, concept:reforged-crown, location:jafars-palace, event:jafars-reign]
 sources:
   - https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion
   - https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative
@@ -12,16 +12,16 @@ sources:
 confidence: official
 motivation: {summary: "Hexwell Crown による絶対的な力（\"no force in Lorcana can stand against me\"）", source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json (set7 Jafar – Newly Crowned)", confidence: "official"}
 flavor:
+  - {card: "Jafar – Double-Crossing Vizier", set: media:iq-deep-trouble, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Sudden Power", set: media:iq-palace-heist, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Treasure Guardian – Illusionary Protector", set: media:iq-palace-heist, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Jasmine – Ephemeral Princess", set: media:iq-palace-heist, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Hypnotic Strength", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Hypnotic Deduction", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Jafar – Tyrannical Hypnotist", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Seeking the Half Crown", set: set:06-azurite-sea, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
-  - {card: "Jafar – Power-Hungry Vizier", set: set:06-azurite-sea, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
-  - {card: "Jafar – Newly Crowned", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
-  - {card: "Basil – Secret Informer", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
@@ -42,6 +42,7 @@ updated: 2026-12-12
 - [[concept:illusion-glimmer]]
 - [[concept:reforged-crown]]
 - [[location:jafars-palace]]
+- [[event:jafars-reign]]
 
 ## 矛盾・未解決
 - なし
@@ -50,9 +51,18 @@ updated: 2026-12-12
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Jafar – Double-Crossing Vizier**（media:iq-deep-trouble 8/31 EN Q1）
+  - 原文: "“With such a strong will, he was difficult to entangle. But I always get my way in the end.' / —Ursula"
+  - 要約: アースラ「意志が強くてエンタングルするのは難しかったけど、最後はいつも私の思い通り」（Jafar – Double-Crossing Vizier）。
 - [A] **Sudden Power**（media:iq-palace-heist 21/35 EN Q2）
   - 原文: "'Yes! I can feel it! All of Lorcana shall tremble before me!'"
   - 要約: 「ついに感じる！ロルカナ全土が我が前に震えるのだ！」（Illumineer's Quest: Palace Heist のジャファー）。
+- [A] **Treasure Guardian – Illusionary Protector**（media:iq-palace-heist 5/35 EN Q2）
+  - 原文: "“Oh dear, have the rules changed? How dreadfully sad . . . for you.” / —Jafar"
+  - 要約: ジャファー「おや、ルールが変わったかね？残念…君にとって」（Palace Heist）。ジャファーの幻影シリーズ（Spectral Sultan, Ephemeral Jasmine, Phantasm Genie/Abu, Misleading Aladdin, Shadow Sleuth Basil, 動く石像）。
+- [A] **Jasmine – Ephemeral Princess**（media:iq-palace-heist 9/35 EN Q2）
+  - 原文: "“This version may be less substantial than the real princess, but you must admit, she'll do.” / —Jafar"
+  - 要約: ジャファー「本物の王女より実体は薄いが、これで十分」（Jasmine – Ephemeral Princess）。幻影の複製。
 - [A] **Hypnotic Strength**（set:05-shimmering-skies 59/204 EN 5）
   - 原文: "Suddenly, Basil felt a strong desire to find the broken crown."
   - 要約: 突然、バジルは壊れた王冠を探したい強い欲求に駆られた（ジャファーの催眠）。
@@ -83,3 +93,21 @@ updated: 2026-12-12
 - [A] **Roquefort – Lock Expert**（set:08-reign-of-jafar 172/204 EN 8）
   - 原文: "“Jafar will never expect us to hide lore from him in his own safe! How exciting!'"
   - 要約: ロックフォール「ジャファーの金庫にロアを隠すなんて、ジャファーは予想しないぞ！」
+- [A] **Gadget Hackwrench – Quirky Scientist**（set:08-reign-of-jafar 99/204 EN 8）
+  - 原文: "'The scarab's power source! I knew that if I dug around I'd find it!'"
+  - 要約: ガジェット「スカラベの動力源！掘ればあると思った！」（set8、ジャファーのスカラベ）。
+- [A] **Friend Owl – Cantankerous Neighbor**（set:08-reign-of-jafar 144/204 EN 8）
+  - 原文: "“Sand? In the forest? I’ll bet some magical miscreant’s up to no good. Well, it’s none of my concern. I’m going back to bed.”"
+  - 要約: フレンド・オウル「森に砂？どこかの魔法の悪党が悪さしてるな」。ジャファーの砂が各地に広がる。
+- [A] **Perdita – On the Lookout**（set:08-reign-of-jafar 14/204 EN 8）
+  - 原文: "“Where did the forest go? Stay close, my darlings. Something's amiss here.' / —Perdita"
+  - 要約: パーディタ「森はどこへ行ったの？何かがおかしい」。
+- [A] **Thumper – Young Bunny**（set:08-reign-of-jafar 134/204 EN 8）
+  - 原文: "'C'mon! Let's show that mean old high sultan what’s what.”"
+  - 要約: とんすけ「あの意地悪な『ハイ・サルタン（high sultan）』に思い知らせよう」。戴冠したジャファー＝ハイ・サルタン。
+- [A] **The Mouse Queen – Ruler of Mousedom**（set:08-reign-of-jafar 153/204 EN 8）
+  - 原文: "'After that dreadful Ratigan business, I know about villains. This Jafar is certainly a villain of the highest order.'"
+  - 要約: ネズミの女王「ラティガンの一件の後なので悪党はわかる。このジャファーは最上級の悪党だ」。
+- [B] **The Dodo – Outlandish Storyteller**（set:08-reign-of-jafar 126/204 EN 8）
+  - 原文: "'And there I was in the cave below the palace when suddenly sand began pouring down. Did I stop? No! What's a little sand?'"
+  - 要約: ドードー「宮殿の下の洞窟で砂が降ってきた」。

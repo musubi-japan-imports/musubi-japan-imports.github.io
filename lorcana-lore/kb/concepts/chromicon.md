@@ -8,7 +8,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -51,6 +51,9 @@ updated: 2026-12-12
 - [A] **Steel Chromicon**（set:05-shimmering-skies 202/204 EN 5）
   - 原文: "'Strong in will, strong in battle.' / —Inscription"
   - 要約: スチール・クロミコンの銘文「意志強き者、戦いに強し」。
+- [A] **Donald Duck – Focused Flatfoot**（set:05-shimmering-skies 155/204 EN 5）
+  - 原文: "'There's just gotta be one of those chromi-thingies around here somewhere!'"
+  - 要約: ドナルド「この辺にクロミ…なんとかがあるはず！」。
 - [B] **Kronk – Unlicensed Investigator**（set:05-shimmering-skies 178/204 EN 5）
   - 原文: "'Maybe this one's a chromicon. Probably not. I really should have paid more attention when that wizard guy was talking . . .'"
   - 要約: クロンク「これがクロミコン？たぶん違う。あの魔法使いの話をもっと聞いておけば…」。

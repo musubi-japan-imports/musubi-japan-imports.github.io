@@ -18,7 +18,7 @@ confidence: official
 conflicts:
   - "プレイ人数: 1–2 人（小売）/ 最大 4 人（wiki）"
   - "争奪対象の名称: カード \"The Reforged Crown\" / 報道 \"Hexwell Crown\""
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -61,3 +61,9 @@ updated: 2026-12-12
 - [A] **Sapphire Coil**（media:iq-palace-heist 179/204 EN 7）
   - 原文: "A single flash of light from the coil on Venturo's leg could blind any foe."
   - 要約: ヴェンチュロの脚のコイルの閃光はどんな敵も眩ませる。
+- [A] **Treasure Guardian – Illusionary Protector**（media:iq-palace-heist 5/35 EN Q2）
+  - 原文: "“Oh dear, have the rules changed? How dreadfully sad . . . for you.” / —Jafar"
+  - 要約: ジャファー「おや、ルールが変わったかね？残念…君にとって」（Palace Heist）。ジャファーの幻影シリーズ（Spectral Sultan, Ephemeral Jasmine, Phantasm Genie/Abu, Misleading Aladdin, Shadow Sleuth Basil, 動く石像）。
+- [A] **Jasmine – Ephemeral Princess**（media:iq-palace-heist 9/35 EN Q2）
+  - 原文: "“This version may be less substantial than the real princess, but you must admit, she'll do.” / —Jafar"
+  - 要約: ジャファー「本物の王女より実体は薄いが、これで十分」（Jasmine – Ephemeral Princess）。幻影の複製。

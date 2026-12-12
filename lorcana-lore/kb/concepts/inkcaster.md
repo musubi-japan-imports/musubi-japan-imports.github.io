@@ -12,7 +12,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -37,6 +37,9 @@ updated: 2026-12-12
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Hidden Inkcaster**（set:04-ursulas-return 36/P1 EN 4）
+  - 原文: "“It looks like it’s been here forever.” / —Flounder"
+  - 要約: フランダー「（隠されたインクキャスターは）ずっと昔からここにあったみたい」。古いインクキャスターの発見（set4 プロモ）。
 - [A] **Enigmatic Inkcaster**（set:10-whispers-in-the-well 100/204 EN 10）
   - 原文: "'Whoever's room this was, I think we just found their inkcaster.' / —Shanzay, an Illumineer"
   - 要約: シャンゼイ「この部屋の主が誰であれ、その人のインクキャスターを見つけたみたい」（謎のインクキャスター）。

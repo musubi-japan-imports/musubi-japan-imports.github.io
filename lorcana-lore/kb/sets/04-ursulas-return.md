@@ -15,7 +15,7 @@ confidence: official
 release: ja: 2025-07-12
 coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-04-ursulas-return.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -79,6 +79,18 @@ updated: 2026-12-12
   - 原文: "“Strange things be at the edge of the map: sea witches, entangled glimmers, and whatnot. I’ll stay with me ship, thank you.”"
   - 日本語公式訳: 「「地図の端にゃあ奇妙なもんがある。海の魔女達、カラミティになっちまったグリマー、その他もろもろな。俺は自分の船に残るさ、ありがとよ」」
   - 要約: ジョン・シルバー「地図の端には奇妙なものがある。海の魔女、絡め取られたグリマー…」。
+- [A] **Hidden Inkcaster**（set:04-ursulas-return 36/P1 EN 4）
+  - 原文: "“It looks like it’s been here forever.” / —Flounder"
+  - 要約: フランダー「（隠されたインクキャスターは）ずっと昔からここにあったみたい」。古いインクキャスターの発見（set4 プロモ）。
+- [A] **Belle – Untrained Mystic**（set:04-ursulas-return 37/204 EN 4）
+  - 原文: "No matter what she tried, Belle couldn’t completely heal Beast’s wound."
+  - 要約: ベルはあらゆる手を試したが、野獣の傷を完全には治せなかった（Belle – Untrained Mystic）。set4 のベル/野獣/薔薇のサブプロットの起点。
+- [A] **Beast – Wounded**（set:04-ursulas-return 103/204 EN 4）
+  - 原文: "It wasn’t the severity of the wounds but the sickly substance that caused such unbearable pain."
+  - 要約: 傷の深さではなく、「病的な物質」が耐え難い痛みをもたらしていた（Beast – Wounded）。アースラのインクによる汚染の示唆。
+- [A] **Benja – Bold Uniter**（set:04-ursulas-return 104/204 EN 4）
+  - 原文: "“We must work together to heal the entangled.”"
+  - 要約: ベンジャ「エンタングルされた者たちを癒すため、協力しなければ」。
 - [B] **Luisa Madrigal – Magically Strong One**（set:04-ursulas-return 47/204 EN 4、日本語名: ルイーサ・マドリガル – 魔法の力持ち）
   - 原文: "“This rock? No problem. Go get that prophecy, hermana!”"
   - 日本語公式訳: 「「こんな岩？楽勝。ほら、予言を取っておいで！」」
@@ -95,3 +107,12 @@ updated: 2026-12-12
   - 原文: "“You guys look busy—I'll just keep an eye on this lore for you.”"
   - 日本語公式訳: 「「みんな忙しそうだな…このロアは俺が見張っとくよ」」
   - 要約: フリン「忙しそうだな、このロアは俺が見張っとくよ」。
+- [B] **Luisa Madrigal – Rock of the Family**（set:04-ursulas-return 184/204 EN 4）
+  - 原文: "There's no way Ursula's creatures are getting to that donkey."
+  - 要約: ルイーサ「アースラの手下たちをあのロバに近づけるものか」。
+- [B] **Triton's Decree**（set:04-ursulas-return 199/204 EN 4）
+  - 原文: "“Ursula's foul creatures are not welcome in my kingdom!”"
+  - 要約: トリトンの布告「アースラの穢れた手下どもは我が王国に歓迎されぬ」。
+- [B] **Diablo – Maleficent's Spy**（set:04-ursulas-return 71/204 EN 4）
+  - 原文: "“Keep an eye on the sea witch, my pet. Tell me everything.” / —Maleficent"
+  - 要約: マレフィセント「海の魔女（アースラ）を見張れ、ペット。すべて報告しろ」。ヴィラン同士の牽制。

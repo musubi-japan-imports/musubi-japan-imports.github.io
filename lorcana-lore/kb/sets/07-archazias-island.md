@@ -13,7 +13,7 @@ confidence: official
 release: ja: 2025-12-27
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-07-archazias-island.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -79,6 +79,15 @@ updated: 2026-12-12
 - [A] **Steel Coil**（set:07-archazias-island 203/204 EN 7）
   - 原文: "As the coil clicked onto Shanzay's arm, she felt a strengthened sense of clarity."
   - 要約: コイルがシャンゼイの腕にはまると、明晰さが増した。
+- [A] **Tanana – Tribal Elder**（set:07-archazias-island 46/204 EN 7）
+  - 原文: "“This is a place of wonder and learning. Pay attention to the Owl and see what she can teach you.”"
+  - 要約: タナナ「ここは驚異と学びの場所。フクロウ（アーケイジア）に注意を払い、教わりなさい」。
+- [A] **Duchess – Elegant Feline**（set:07-archazias-island 112/204 EN 7）
+  - 原文: "“Now darlings, pay close attention to where we are. What can you learn about the Owl from the house?”"
+  - 要約: ダッチェス「子どもたち、どこにいるかよく見て。この家からフクロウについて何がわかる？」。
+- [A] **Milo Thatch – Undaunted Scholar**（set:07-archazias-island 145/204 EN 7）
+  - 原文: "“Okay, we rotated the globe to move the mural into position. We have the coordinates. Let's go!'"
+  - 要約: マイロ「地球儀を回して壁画を所定の位置に動かした。座標がわかった。行こう！」。アーケイジアの島の仕掛け。
 - [B] **Suzy – Master Seamstress**（set:07-archazias-island 8/204 EN 7）
   - 原文: "The devoted mice were excited to surprise Cinderella with a new dress. Smiling, Archazia gave them a spool of magic thread. “This will make it perfect,” she said."
   - 要約: アーケイジアがネズミたちに魔法の糸を渡し、シンデレラのドレス作りを手伝う。
@@ -109,3 +118,12 @@ updated: 2026-12-12
 - [B] **Heihei – Rambling Rooster**（set:07-archazias-island 185/204 EN 7）
   - 原文: "Archazia: “Why is he wearing a coconut?” / Shanzay: “It’s probably better not to ask.”"
   - 要約: アーケイジア「なぜ（ヘイヘイは）ココナッツを被ってるの？」シャンゼイ「聞かない方がいいわ」。
+- [B] **Sir Kay – Unruly Knight**（set:07-archazias-island 144/204 EN 7）
+  - 原文: "'An owl in charge? Pshaw.' He glared at the others. Then his eye fell on the targets set up nearby, and he brightened. 'But as long as I still get to joust . . .'"
+  - 要約: ケイ卿「フクロウが仕切るだと？」…的があると知って機嫌を直す。
+- [B] **Fa Zhou – War Hero**（set:07-archazias-island 188/204 EN 7）
+  - 原文: "“Every trap you disarm, every test you pass, honors us all. Well done.”"
+  - 要約: ファ・ズー「罠を解除し試練を越えるたびに、我ら皆の誉れとなる」。島は罠と試練の場。
+- [B] **Edgar Balthazar – Ambitious Butler**（set:07-archazias-island 146/204 EN 7）
+  - 原文: "“All these traps, all these locks, all these machines . . . If they think that's going to stop me, they’ve sorely underestimated Edgar Balthazar!”"
+  - 要約: エドガー「罠も錠も機械も、私を止められると思うなら大間違い」。

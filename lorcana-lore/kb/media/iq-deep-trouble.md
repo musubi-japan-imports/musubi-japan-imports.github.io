@@ -15,7 +15,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -66,6 +66,24 @@ updated: 2026-12-12
 - [A] **Half Hexwell Crown**（media:iq-deep-trouble 223/204 EN 5）
   - 原文: "Even incomplete, the broken crown holds dark and mysterious powers."
   - 要約: 不完全でも、壊れた王冠（ハーフ・ヘックスウェル・クラウン）は暗く神秘的な力を持つ。
+- [A] **Anna – Ensnared Sister**（media:iq-deep-trouble 1/31 EN Q1）
+  - 原文: "“Ah, royalty! So pretty. So naive. So utterly impressionable.” / —Ursula"
+  - 要約: アースラ「王族ね。とっても純真で影響されやすい」（Anna – Ensnared Sister）。Deep Trouble でアースラに絡め取られたグリマーへのアースラの寸評シリーズ（Anna, Bruno, Hook, Flotsam, Jafar, Mad Hatter, Magica, Shark, Tamatoa, Triton's Daughters）。
+- [A] **Jafar – Double-Crossing Vizier**（media:iq-deep-trouble 8/31 EN Q1）
+  - 原文: "“With such a strong will, he was difficult to entangle. But I always get my way in the end.' / —Ursula"
+  - 要約: アースラ「意志が強くてエンタングルするのは難しかったけど、最後はいつも私の思い通り」（Jafar – Double-Crossing Vizier）。
+- [A] **Entangling Magic**（media:iq-deep-trouble 20/31 EN Q1）
+  - 原文: "“Fascinating, isn’t it? Don’t be shy—take a closer look . . .” / —Ursula"
+  - 要約: アースラ「魅力的でしょう？遠慮しないで、近くで見て…」（Entangling Magic）。
+- [A] **Ursula's Stolen Trident**（media:iq-deep-trouble 31/31 EN Q1）
+  - 原文: "“With my magic, the trident has powers the foolish sea king never imagined!” / —Ursula"
+  - 要約: アースラ「私の魔法で、三叉槍は愚かな海の王が想像もしなかった力を得た！」（Ursula's Stolen Trident）。
+- [A] **Elsa – Storm Chaser**（media:iq-deep-trouble 42/204 EN 4）
+  - 原文: "After Elsa dispersed Ursula's storm, Anna was nowhere to be found."
+  - 要約: エルサがアースラの嵐を散らした後、アナの姿はどこにもなかった（Elsa – Storm Chaser）。Deep Trouble のアナ誘拐。
+- [A] **The Sorcerer's Hat**（media:iq-deep-trouble 65/204 EN 3）
+  - 原文: "Minnie approached it cautiously. Whoever had placed it here might have prepared traps."
+  - 要約: ミニーは慎重に（魔法使いの帽子に）近づいた。置いた者が罠を仕掛けているかもしれない。
 - [B] **Jetsam – Wicked Whisperer**（media:iq-deep-trouble 9/31 EN Q1）
   - 原文: "“My little poopsie can sway even the most stubborn glimmers.” / —Ursula"
   - 要約: アースラ「（ジェットサムは）頑固なグリマーさえ揺さぶれる」。
@@ -76,3 +94,9 @@ updated: 2026-12-12
 - [B] **Piglet – Pooh Pirate Captain**（media:iq-deep-trouble 223/204 EN 3）
   - 原文: "“Ahoy! There’s lore out there, and I’m g-gonna find it!”"
   - 要約: ピグレット「ロアがある、ぼ、僕が見つけるんだ！」
+- [B] **Magic Broom – Illuminary Keeper**（media:iq-deep-trouble 48/204 EN 4）
+  - 原文: "Just a few barnacles away from retirement . . ."
+  - 要約: 「イルミナの番人」の魔法のほうき：引退まであとフジツボ数個。
+- [B] **Bruno's Return**（media:iq-deep-trouble 26/204 EN 4）
+  - 原文: "“I feel like I missed something important.”"
+  - 要約: ブルーノ「何か大事なことを見逃した気がする」（Bruno's Return）。

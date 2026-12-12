@@ -9,12 +9,13 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] ロルカナの果て。謎の建造物（Prince Eric, set3）、Reign of Jafar 期の「暗い虚無」（Ludwig Von Drake, Palace Heist）[official: r2]。
+- Captain Amelia（set3）「水平線に奇妙な建造物を発見」[official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -34,6 +35,9 @@ updated: 2026-12-12
   - 原文: "The storm came out of nowhere, forcing Eric to turn back before he reached the mysterious structure at the edge of Lorcana."
   - 日本語公式訳: 「どこからともなく嵐が巻き起こり、エリックはロルカナの果てにある謎めいた建造物にたどり着く前に引き返さざるを得なくなった。」
   - 要約: 突然の嵐により、エリックは「ロルカナの果てにある謎の建造物」に辿り着く前に引き返した。ロルカナの果て（edge of Lorcana）のミステリー。
+- [A] **Captain Amelia – First in Command**（set:03-into-the-inklands 138/204 EN 3）
+  - 原文: "“I’ve spotted a strange structure on the horizon. Hard to port, helmsman!”"
+  - 要約: キャプテン・アメリア「水平線に奇妙な建造物を発見。取舵いっぱい！」。プリンス・エリック（set3）の「ロルカナの果ての謎の建造物」と対応。
 - [A] **John Silver – Terror of the Realm**（set:04-ursulas-return 148/204 EN 4、日本語名: ジョン・シルバー – 宙域の恐怖）
   - 原文: "“Strange things be at the edge of the map: sea witches, entangled glimmers, and whatnot. I’ll stay with me ship, thank you.”"
   - 日本語公式訳: 「「地図の端にゃあ奇妙なもんがある。海の魔女達、カラミティになっちまったグリマー、その他もろもろな。俺は自分の船に残るさ、ありがとよ」」

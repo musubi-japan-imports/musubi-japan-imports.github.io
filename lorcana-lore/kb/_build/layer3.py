@@ -141,3 +141,47 @@ add("media:official-short-stories","r3-media",R3CG,conflicts=["\"A Fantastic Dis
 add("character:archazia","r3-media",R3QW,["https://wiki.mushureport.com/wiki/Lorcana_Storylore"],
     summary="[secondary, via search summary] Storylore（wiki）: 古代の Illumineer。Jafar が Archazia の島を堕落させ、主人公たちは後に砂時計に閉じ込められた Archazia を発見する（Palace Heist のアイテム Giant Hourglass と符合 [community]）。")
 add("media:quest-of-wonders","r3-media",R3QW,summary="「裏切り」の当事者は公開情報からは不明（公式説明は \"a tragic betrayal\" のみ）[r3]。")
+
+# --- r2 c2ec91e: 全件精読の補遺 ---
+R2SUP = R2 + "/20261212-full-read-supplement.md"
+SECMAP = {"set1":"set:01-the-first-chapter","set2":"set:02-rise-of-the-floodborn","set3":"set:03-into-the-inklands","set4":"set:04-ursulas-return","set5":"set:05-shimmering-skies","set6":"set:06-azurite-sea","set7":"set:07-archazias-island","set8":"set:08-reign-of-jafar","set9":"set:09-fabled","set10":"set:10-whispers-in-the-well","set11":"set:11-winterspell","set12":"set:12-wilds-unknown","set13":"set:13-attack-of-the-vine","quest1":"media:iq-deep-trouble","quest2":"media:iq-palace-heist","gateway1":"set:g1-gateway"}
+_t = open(os.path.join(RAWROOT, "r2-card-flavor", "20261212-full-read-supplement.md")).read()
+_body = _t.split("## カード別", 1)[1].split("\n## 精読の所感", 1)[0]
+for _sec in re.split(r"\n### ", _body)[1:]:
+    _name, _rest = _sec.split("\n", 1); _sid = SECMAP.get(_name.strip())
+    if not _sid: continue
+    for blk in re.split(r"\n(?=- \*\*\[)", _rest):
+        m = re.match(r"- \*\*\[([ABC])\] (.+?)\*\* （([^）]*)）", blk.strip())
+        if not m: continue
+        it = {"rank": m.group(1), "card": m.group(2), "num": m.group(3), "setid": _sid, "src": GH, "raw": R2SUP}
+        for key, lab in (("en", "原文"), ("ja", "日本語公式訳"), ("sum", "要約")):
+            mm = re.search(r"  - " + lab + r": (.*)", blk); it[key] = mm.group(1).strip() if mm else ""
+        mm = re.search(r"  - エンティティ: (.*)", blk)
+        it["ents"] = [canon(x) for x in re.findall(r"\[\[([a-z]+:[^\]]+)\]\]", mm.group(1))] if mm else []
+        items.append(it)
+
+for (id,en,ja,summ,first,rel) in [
+ ("concept:rules-of-villainy","Rules of Villainy","悪役のルール","セットをまたぐ連番フレーバー [official: r2]: 1「悪をやるならスタイルを」(Ursula, set1) / 2「二位に甘んじるな」(Scar, set5) / 4「あらゆる手を尽くし、首の差で勝利せよ」(Queen of Hearts, set2、日本語公式訳あり) / 5 (Syndrome, set12) / 6「知性は常に鋭く、爪はもっと鋭く保つべし」(Shere Khan, set2・set9、日本語公式訳あり) / 8 (John Silver, set9) / 9「万策尽きたらドラゴンになれ」(Maleficent, set1) / 12「玉座がなければ奪え」(Lady Tremaine, set2) / 13 (Sheriff of Nottingham, set3)。3・7・10・11 番はカタログ（〜set14）に見当たらない。対の表現に Darkwing Duck「The first rule of superheroing…」(set11)。","set:01-the-first-chapter",["concept:villain-council","character:ursula","character:shere-khan","character:maleficent","character:queen-of-hearts"]),
+ ("concept:villain-council","The Council (villains)","評議会（r2 訳）","ヴィランの「評議会」。\"With such a gift to further the Council's goals, soon all will tremble before my power.\"（The Queen – Evil Ruler, set12 #75）[official: r2]。関連の可能性: set5 のロケーション Bad-Anon – Villain Support Center。正体は未解決。","set:12-wilds-unknown",["concept:rules-of-villainy"]),
+ ("location:the-bitterwood","The Bitterwood","","地下の森（ロケーション \"The Bitterwood – Underground Forest\", set10）。Akela が飛び込む [official: r2]。","set:10-whispers-in-the-well",[]),
+ ("concept:hunnymancy","Hunnymancy / Hunny classes","","\"Hunnymancy is a powerful magic, suitable only for the pure of heart.\"（Winnie the Pooh – Hunny Archmage, set13）。Hunny クラスは set13 から（Kanga – Hunny Bard, Lumpy – Hunny Druid, Piglet – Hunny Mage Apprentice, Scholar）、Q3 で Barbarian/Paladin/Rogue/Ranger が加わる [official: r2]。","set:13-attack-of-the-vine",["media:iq-great-hunny-rescue","character:winnie-the-pooh","character:piglet"]),
+ ("concept:ley-lines","Ley lines","","大イルミナの書庫と関係する「レイライン」。\"The books on these pages match up with those shelves. And the ley lines . . . The answer's right here!\"（Promising Lead, set10 — Judy Hopps）[official: r2]。","set:10-whispers-in-the-well",["concept:lorebook","location:great-illuminary"]),
+ ("event:anna-abduction","Ursula's abduction of Anna","","Ursula が Anna を攫う事件 [official: r2]: Hans はクリストフの持ち物でアナをおびき寄せ Ursula に届けようとする（Hans – Noble Scoundrel）。Elsa が Ursula の嵐を散らした後、アナの姿はどこにもなかった（Elsa – Storm Chaser）。Deep Trouble では Anna – Ensnared Sister として entangle されている。","set:04-ursulas-return",["character:ursula","character:elsa","media:iq-deep-trouble","concept:entangled-glimmer"]),
+ ("event:missing-mermaid","The missing mermaid","","Into the Inklands のサブプロット [official: r2]: 人魚たちは数日前に流れていった物より、姉妹の一人が行方不明なことを気にしていた（Never Land – Mermaid Lagoon）。ウェンディがティンクの改造した船で空から捜索（Wendy Darling – Talented Sailor）。結末は未確認。","set:03-into-the-inklands",["location:inklands","concept:lore"]),
+ ("event:jafars-reign","Jafar's reign as \"high sultan\"","","Reign of Jafar [official: r2]: 戴冠した Jafar は「high sultan」と呼ばれ（Thumper）、森に砂が広がり森が消える（Friend Owl, Perdita）。スカラベの動力源（Gadget）。ネズミの女王「最上級の悪党」。","set:08-reign-of-jafar",["character:jafar","concept:hexwell-crown","concept:illusion-glimmer"]),
+]:
+    e = get(id, en, ja, "official", "", first)
+    add(id, "r2-card-flavor", R2SUP, [GH], summary=summ, ja=ja, first=first, related=rel)
+    e["summary"]=e["summary"].lstrip("\n- ")
+    e["notes"]=["r2-card-flavor（公式カードカタログ全件精読）由来。"]
+IDX["concept:villain-council"]["conflicts"]=["「the Council」の正体・構成員は未解決"]
+IDX["event:missing-mermaid"]["conflicts"]=["行方不明の人魚の正体・結末は未確認"]
+add("faction:the-vine","r2-card-flavor",R2SUP,[GH],summary="伏線: Beast's Castle – Winter Gardens（set11）\"While the flowers slept, something else began to bloom.\"。Vine の花には戦意を失わせる精神作用（Young MacGuffin, set12）[official: r2]。")
+add("location:hyperia-city","r2-card-flavor",R2SUP,[GH],summary="伏線 [official: r2]: Powerline のコンサート（set9）、Prophetic Vision（set13）\"The vision showed the city but not the source of its power.\"、Sir Ector の「マーヴィン」（set5）。")
+add("concept:whisper","r2-card-flavor",R2SUP,[GH],summary="幽霊に見えるが「本当は幽霊じゃない」（Daisy Duck – Ghost Finder, set10）。破れたページを本に戻す呪文 \"Alakazam, alakazook, send this page back to its book!\"（Begone!）[official: r2]。")
+add("character:belle","r2-card-flavor",R2SUP,[GH],summary="set4: あらゆる手を試しても野獣の傷を完全には治せない。傷そのものより「病的な物質」が痛みを与えていた（Beast – Wounded）[official: r2]。")
+add("character:archazia","r2-card-flavor",R2SUP,[GH],summary="島の住人は彼女を「the Owl」と呼ぶ（\"Pay attention to the Owl and see what she can teach you.\" Tanana, set7）[official: r2]。")
+add("character:ursula","r2-card-flavor",R2SUP,[GH],summary="ヴィランを勧誘していた（Nessus は海の魔女の申し出を追い返した）。Anna 誘拐 [official: r2]。",related=["event:anna-abduction","concept:rules-of-villainy"])
+add("character:jafar","r2-card-flavor",R2SUP,[GH],related=["event:jafars-reign"])
+add("location:edge-of-lorcana","r2-card-flavor",R2SUP,[GH],summary="Captain Amelia（set3）「水平線に奇妙な建造物を発見」[official: r2]。")
+add("location:lorcana","r2-card-flavor",R2SUP,[GH],summary="Lorcana の空の星はすべて違い、古い星図は役に立たない（Dr. Doppler, set6）[official: r2]。")

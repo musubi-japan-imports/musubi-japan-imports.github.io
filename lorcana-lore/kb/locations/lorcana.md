@@ -10,12 +10,13 @@ sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-14-hyperia-city.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-14-hyperia-city.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] 世界の名。"an enchanted realm of imagination in a distant dimension"（Player's Guide）。日本語ルールマニュアル「不思議の世界「ロルカナ」へようこそ。」[official: r4]。Wilds Unknown では Vine に覆われ世界が「大きくなった」[official: r2]。
+- Lorcana の空の星はすべて違い、古い星図は役に立たない（Dr. Doppler, set6）[official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -45,6 +46,9 @@ updated: 2026-12-12
 - [A] **Jafar – Power-Hungry Vizier**（set:06-azurite-sea 193/204 EN 6）
   - 原文: "“The broken crown’s power is formidable, but not enough. With both halves of the Hexwell Crown, I could rule all of Lorcana!”"
   - 要約: ジャファー「ヘックスウェル・クラウンの両半分があればロルカナ全土を支配できる！」
+- [A] **Dr. Delbert Doppler – Fussy Astronomer**（set:06-azurite-sea 152/204 EN 6）
+  - 原文: "“Of course! It all makes perfect sense. That’s why my old star charts are useless. Every star in the sky here is different!'"
+  - 要約: ドップラー博士「だから昔の星図は役に立たないのか。ここでは空のすべての星が違う！」。ロルカナの空は異世界。
 - [A] **Pegasus – Searching High and Low**（set:12-wilds-unknown 106/204 EN 12）
   - 原文: "Lorcana had changed. It felt bigger somehow. But no matter how big it got, he was determined to find his friend."
   - 要約: ロルカナは変わった。なぜか「大きく」なったように感じる。それでもペガサスは友を探し続ける。ロルカナ拡大（Wilds Unknown）の示唆。
@@ -52,6 +56,9 @@ updated: 2026-12-12
   - 原文: "In this new world, the crown could finally be his."
   - 日本語公式訳: 「この新しい世界でなら、ついに王冠が彼のものになるかもしれない。」
   - 要約: 「この新しい世界でなら、王冠はついに自分のものになる」。グリマーにとってロルカナは「新しい世界」。
+- [B] **Virana – Fang Chief**（set:02-rise-of-the-floodborn 95/204 EN 2）
+  - 原文: "“I must make the hard decisions to protect my daughter, especially in this unfamiliar world.”"
+  - 要約: ヴィラーナ（ファングの族長）「この見知らぬ世界で娘を守るため、難しい決断をせねば」。グリマーにとってロルカナは「見知らぬ世界」。
 - [B] **Belle's House – Maurice's Workshop**（set:03-into-the-inklands 168/204 EN 3、日本語名: ベルの家 – モーリスの工房）
   - 原文: "Some of the most important tools in Lorcana are crafted here."
   - 日本語公式訳: 「ロルカナの最も重要な道具の一部が、ここで造られている。」
@@ -60,9 +67,21 @@ updated: 2026-12-12
   - 原文: "'It's only the coolest home in Lorcana!' / —Webby Vanderquack"
   - 日本語公式訳: 「「これこそが、ロルカナで一番クールな家よ！」 / ― ウェビー・ヴァンダークワック」
   - 要約: ウェビー「ロルカナで一番クールな家よ！」（マクダック邸がロルカナに存在）。
+- [B] **Scrooge McDuck – Uncle Moneybags**（set:03-into-the-inklands 39/P1 EN 3）
+  - 原文: "A strange new world is the perfect place to make a strange new fortune!"
+  - 要約: スクルージ「奇妙な新世界は、奇妙な新しい財産を築くのにうってつけ」。
 - [B] **Nala – Mischievous Cub**（set:05-shimmering-skies 3/P2 EN 5）
   - 原文: "The Lorcana Hide-and-Seek Championship was hers for the taking."
   - 要約: 「ロルカナかくれんぼ選手権」はナラのもの。ロルカナ内の祝祭・イベント。
+- [B] **Pleakley – Scientific Expert**（set:06-azurite-sea 144/204 EN 6）
+  - 原文: "'As the duly appointed representative for the Galactic Council, I volunteer for this assignment!'"
+  - 要約: プリークリー「銀河評議会の代表として、この任務に志願する！」。
+- [B] **Elsa – Exploring the Unknown**（set:10-whispers-in-the-well 22/P3 EN 10）
+  - 原文: "“This world still has secrets to uncover.”"
+  - 要約: エルサ（set10 プロモ）「この世界にはまだ明かすべき秘密がある」。
+- [B] **The Twins – Lost Boys**（set:10-whispers-in-the-well 186/204 EN 10）
+  - 原文: "'Hooray! A whole new forest to be lost in!' / 'Yeah, lost in!'"
+  - 要約: 双子「新しい森で迷子になれる！」。
 - [B] **Donald Duck – Distracted Traveler**（set:12-wilds-unknown 84/204 EN 12）
   - 原文: "In the wilderness of Lorcana, a little luck goes a long way."
   - 要約: ロルカナの荒野では、少しの幸運が大いに役立つ。

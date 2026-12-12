@@ -15,7 +15,7 @@ confidence: official
 release: ja: 2025-10-31
 coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-06-azurite-sea.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -56,6 +56,12 @@ updated: 2026-12-12
 - [A] **Jafar – Power-Hungry Vizier**（set:06-azurite-sea 193/204 EN 6）
   - 原文: "“The broken crown’s power is formidable, but not enough. With both halves of the Hexwell Crown, I could rule all of Lorcana!”"
   - 要約: ジャファー「ヘックスウェル・クラウンの両半分があればロルカナ全土を支配できる！」
+- [A] **Daisy Duck – Pirate Captain**（set:06-azurite-sea 16/P3 EN 6）
+  - 原文: "'The answers we’re looking for are on the other side of that maze, I just know it!'"
+  - 要約: デイジー（海賊船長）「探している答えはあの迷路の向こうにある」（set6 プロモ）。Lead the Way「迷路を一緒に抜けよう」と合わせ、アズライト海の迷路（Perilous Maze）。
+- [A] **Dr. Delbert Doppler – Fussy Astronomer**（set:06-azurite-sea 152/204 EN 6）
+  - 原文: "“Of course! It all makes perfect sense. That’s why my old star charts are useless. Every star in the sky here is different!'"
+  - 要約: ドップラー博士「だから昔の星図は役に立たないのか。ここでは空のすべての星が違う！」。ロルカナの空は異世界。
 - [B] **Roo – Littlest Pirate**（set:06-azurite-sea 23/204 EN 6）
   - 原文: "“Look at all my ships, mama! We’re going on the Azurite Sea!”"
   - 要約: ルー「ママ、僕の船を見て！アズライト海に行くんだ！」
@@ -68,3 +74,9 @@ updated: 2026-12-12
 - [B] **Aladdin – Fearless Navigator**（set:06-azurite-sea 112/204 EN 6）
   - 原文: "Finding your way through the Azurite Sea takes a stout heart, plenty of courage, and more than a little luck."
   - 要約: アズライト海を渡るには勇気と幸運が要る。
+- [B] **Lead the Way**（set:06-azurite-sea 129/204 EN 6）
+  - 原文: "“We have what it takes to find our way through this maze, together! Hold on—we’re going in!”"
+  - 要約: 「この迷路を一緒に抜ける力がある。しっかり掴まって、行くぞ！」（Lead the Way）。
+- [B] **Pleakley – Scientific Expert**（set:06-azurite-sea 144/204 EN 6）
+  - 原文: "'As the duly appointed representative for the Galactic Council, I volunteer for this assignment!'"
+  - 要約: プリークリー「銀河評議会の代表として、この任務に志願する！」。

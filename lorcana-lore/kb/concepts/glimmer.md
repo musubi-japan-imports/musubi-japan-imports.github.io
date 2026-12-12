@@ -13,7 +13,7 @@ sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -64,6 +64,9 @@ updated: 2026-12-12
 - [B] **Jetsam – Wicked Whisperer**（media:iq-deep-trouble 9/31 EN Q1）
   - 原文: "“My little poopsie can sway even the most stubborn glimmers.” / —Ursula"
   - 要約: アースラ「（ジェットサムは）頑固なグリマーさえ揺さぶれる」。
+- [B] **Virana – Fang Chief**（set:02-rise-of-the-floodborn 95/204 EN 2）
+  - 原文: "“I must make the hard decisions to protect my daughter, especially in this unfamiliar world.”"
+  - 要約: ヴィラーナ（ファングの族長）「この見知らぬ世界で娘を守るため、難しい決断をせねば」。グリマーにとってロルカナは「見知らぬ世界」。
 - [B] **Maleficent – Imperious Traveler**（set:12-wilds-unknown 44/P3 EN 12）
   - 原文: "“Bind this glimmer, fiendish flowers!'"
   - 要約: マレフィセント「このグリマーを縛れ、邪悪な花々よ！」

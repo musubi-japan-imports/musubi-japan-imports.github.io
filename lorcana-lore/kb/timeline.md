@@ -30,15 +30,15 @@
 | ? | （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を探す旅。陰謀と裏切り | set:07 前日譚的 | character:rayyan, character:archazia, media:quest-of-wonders | r3 | official / secondary |
 | 1 | プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚 | set:01 | concept:illumineer, concept:inkcaster | r3, r4 | official |
 | 2 | Martin が施錠 lorebook を開け、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn 化、ロア（ピーター・パンの短剣、呪文書、三叉槍?）が流出。Venturo が洪水に足をすくわれる | set:02 | event:the-flood, character:martin, concept:floodborn | r2, r3, r4 | official |
-| 3 | 流出ロアを求めグリマーとヴィランがインクランドを探索。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 | set:03 | location:inklands, location:edge-of-lorcana | r2 | official |
-| 4 | Ursula が Hexwell Crown と Triton の三叉槍を手に入れ、グリマー（Minnie、Jafar ほか）を絡め取る。Minnie 囚われ、Belle は癒やしの薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に | set:04 / iq-deep-trouble | character:ursula, concept:hexwell-crown | r2, r3, r4 | official |
+| 3 | 流出ロアを求めグリマーとヴィランがインクランドを探索。人魚の姉妹の一人が行方不明（event:missing-mermaid）。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 | set:03 | location:inklands, location:edge-of-lorcana | r2 | official |
+| 4 | Ursula が Hexwell Crown と Triton の三叉槍を手に入れ、グリマー（Minnie、Jafar ほか）を絡め取る。Minnie 囚われ、Ursula が Hans を使って Anna を攫う（event:anna-abduction）、Belle は野獣の傷（病的な物質）を癒やす薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に | set:04 / iq-deep-trouble | character:ursula, concept:hexwell-crown | r2, r3, r4 | official |
 | 5 | イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chromicons を集めて修復。Jafar が Basil を催眠して王冠を追う。Martin は Chromicons がより大きな謎の一部と気づく | set:05 | concept:chromicon, character:merlin, character:jafar | r2, r4 | official |
 | 6 | アズライト海（Smee の企み）。巨大なフクロウ（Archazia）が王冠片を持って海を越えた痕跡 | set:06 | location:azurite-sea, character:archazia | r2, r4 | official |
 | 7 | Illumineers が大イルミナ復興のため Archazia の島へ。Martin/Shanzay/Venturo が Coils を装着。Hexwell の力で王冠が復元し Jafar が戴冠 | set:07 | location:archazias-island, concept:coil, concept:hexwell | r2, r3 | official |
-| 8 | Jafar の治世。幻影の glimmer（スカラベで対抗）、金庫にロアを隠す。Illumineers が宮殿（Ink Moat〜Crystal Gate）に潜入し The Reforged Crown（= Hexwell Crown と推定）を奪還（Palace Heist）。[secondary] Jafar が Archazia の島を堕落させ、Archazia は砂時計に閉じ込められる | set:08 / iq-palace-heist | character:jafar, media:iq-palace-heist | r2, r3 | official / secondary |
+| 8 | Jafar が「high sultan」として治世、森に砂が広がる（event:jafars-reign）。幻影の glimmer（スカラベで対抗）、金庫にロアを隠す。Illumineers が宮殿（Ink Moat〜Crystal Gate）に潜入し The Reforged Crown（= Hexwell Crown と推定）を奪還（Palace Heist）。[secondary] Jafar が Archazia の島を堕落させ、Archazia は砂時計に閉じ込められる | set:08 / iq-palace-heist | character:jafar, media:iq-palace-heist | r2, r3 | official / secondary |
 | 9 | 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター | set:10 | concept:whisper, character:hana, media:hanas-herborium | r2 | official |
-| 10 | ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） | set:11 | faction:the-vine, character:shanzay, character:elsa | r2, r4 | official / secondary |
-| 11 | Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡 | set:12 | faction:the-vine, character:amazu | r2 | official |
+| 10 | 「花が眠る間に別の何かが芽吹いた」（Beast's Castle）。ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） | set:11 | faction:the-vine, character:shanzay, character:elsa | r2, r4 | official / secondary |
+| 11 | Vine がロルカナを覆い世界が「大きくなった」。Vine の花に戦意を失わせる作用。ヴィランの「評議会（the Council）」が暗躍。Illumineer Amazu、辺境インクランドの砂漠遺跡 | set:12 | faction:the-vine, character:amazu | r2 | official |
 | 12 | Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Illumineers が Vine 内部（入口・暗闇・庭・階段・部屋）を進み、Heart of the Vine で最終ボス The Vine Maw を倒して Piglet 救出、Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） | set:13 / iq-great-hunny-rescue | faction:the-vine, concept:vine-replica | r2, r3 | official / secondary |
 | 13 | Hyperia City（水路のある都市）。新しい Illumineer の一団が Port Authority に到着、Cordelia。Merlin が鍛造し Shere Khan の Khan Industries が流通させるインクドロップ。ジオードの出所が謎 | set:14 | location:hyperia-city, concept:ink-drops, character:cordelia | r2, r3, r4 | official |
 | ? | Shanzay が古い lorebook（Rayyan の日記）を見つけ余白に注を書く（現在時点、時期不明） | — | character:shanzay, media:quest-of-wonders | r3 | official |
@@ -71,4 +71,5 @@
 - conflict: Archazia は公式カードで巨大なフクロウ / 二次情報で第一世代 Illumineer（両立の可能性）。
 - 解決: Martin は Illumineer（set14 "Martin the Illumineer"、r2 が自ら訂正）。
 - 英語版の各セット発売日はほぼ未収集（r1 待ち）。B の順序は暫定。
+- 未解決（r2 補遺）: 悪役のルール 3/7/10/11 番、the Council の正体、set10 のアリエルの異変（Sebastian）、set3 の行方不明の人魚の結末。
 - 未解決の謎（r4 open mysteries）: Curator の正体と失踪理由、lore は何から守られているか、lorebook を封印/破ったのは誰か、Vine の行方・Whispers の発生源、洪水は事故か故意か（公式は "mistakenly flooded"）。

@@ -17,7 +17,7 @@
 | raw ブランチ | 取り込んだコミット | 取り込み日 | 備考 |
 |---|---|---|---|
 | claude/lorcana-raw-r3-media | de83abc（00d2fff → de83abc） | 2026-12-12 | 大半は検索要約経由（[via search summary]）。Illumineer's Quest Q1/Q2 のカード本文のみ npm lorcana-oracle（LorcanaJSON 由来）で本文確認 |
-| claude/lorcana-raw-r2-card-flavor | fd053cb（e840e83 → 3d5fcdb → fd053cb） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
+| claude/lorcana-raw-r2-card-flavor | c2ec91e（e840e83 → 3d5fcdb → fd053cb → c2ec91e） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
 | claude/lorcana-raw-r4-community-ja | 3a4d82a（692c838 → 3a4d82a） | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
 | claude/lorcana-raw-r1-official-story | — | — | 未着 |
 
@@ -34,7 +34,7 @@
 | location:vine-chamber | character:chamber-guardian (r3) | ボスは部屋の番人として部屋エンティティに統合 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（140 件）
+## エンティティ一覧（148 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -119,6 +119,7 @@
 | [`location:remote-inklands`](locations/remote-inklands.md) | Remote Inklands (desert ruins) | — | official |
 | [`location:ring-of-stones`](locations/ring-of-stones.md) | Ring of Stones | — | official |
 | [`location:royal-armory`](locations/royal-armory.md) | Royal Armory (Heavily Guarded) | — | official |
+| [`location:the-bitterwood`](locations/the-bitterwood.md) | The Bitterwood | — | official |
 | [`location:vine-chamber`](locations/vine-chamber.md) | Chamber (inside the Vine) | — | official |
 | [`location:vine-darkness`](locations/vine-darkness.md) | Darkness (inside the Vine) | — | official |
 | [`location:vine-entrance`](locations/vine-entrance.md) | Vine Entrance | — | official |
@@ -136,6 +137,7 @@
 | [`concept:glimmer`](concepts/glimmer.md) | Glimmer | グリマー | official |
 | [`concept:hexwell`](concepts/hexwell.md) | Hexwell | — | official |
 | [`concept:hexwell-crown`](concepts/hexwell-crown.md) | Hexwell Crown | — | secondary |
+| [`concept:hunnymancy`](concepts/hunnymancy.md) | Hunnymancy / Hunny classes | — | official |
 | [`concept:illumineer`](concepts/illumineer.md) | Illumineer | イルミニア | official |
 | [`concept:illusion-glimmer`](concepts/illusion-glimmer.md) | Illusion / phantasm glimmers | — | official |
 | [`concept:ink`](concepts/ink.md) | Ink | インク | official |
@@ -144,17 +146,20 @@
 | [`concept:ink-drops`](concepts/ink-drops.md) | Ink drops | — | official |
 | [`concept:inkcaster`](concepts/inkcaster.md) | Inkcaster | インクキャスター | official |
 | [`concept:inkrunner`](concepts/inkrunner.md) | Inkrunner | — | official |
+| [`concept:ley-lines`](concepts/ley-lines.md) | Ley lines | — | official |
 | [`concept:lore`](concepts/lore.md) | Lore | ロア | official |
 | [`concept:lorebook`](concepts/lorebook.md) | Lorebook | — | official |
 | [`concept:mixed-ink`](concepts/mixed-ink.md) | Mixed ink | — | official |
 | [`concept:prophecy`](concepts/prophecy.md) | Madrigal prophecy | — | official |
 | [`concept:reforged-crown`](concepts/reforged-crown.md) | The Reforged Crown | — | official |
+| [`concept:rules-of-villainy`](concepts/rules-of-villainy.md) | Rules of Villainy | 悪役のルール | official |
 | [`concept:sorcerers-spellbook`](concepts/sorcerers-spellbook.md) | The Sorcerer's Spellbook | — | official |
 | [`concept:story-star`](concepts/story-star.md) | Story Star | ストーリー・スター | official |
 | [`concept:story-star-cage`](concepts/story-star-cage.md) | Story Star Cage | — | official |
 | [`concept:storyborn`](concepts/storyborn.md) | Storyborn | ストーリーボーン | official |
 | [`concept:thought-scrolls`](concepts/thought-scrolls.md) | Thought scrolls | — | official |
 | [`concept:triton-trident`](concepts/triton-trident.md) | Triton's trident | — | official |
+| [`concept:villain-council`](concepts/villain-council.md) | The Council (villains) | 評議会（r2 訳） | official |
 | [`concept:vine-replica`](concepts/vine-replica.md) | Vine replicas ("Created by the Vine") | — | official |
 | [`concept:vineling`](concepts/vineling.md) | Vineling | — | official |
 | [`concept:whisper`](concepts/whisper.md) | Whispers | — | official |
@@ -200,8 +205,11 @@
 ### 出来事 (events)
 | ID | English | 日本語 | 信頼度 |
 |---|---|---|---|
+| [`event:anna-abduction`](events/anna-abduction.md) | Ursula's abduction of Anna | — | official |
 | [`event:d23-2026-lorcana-panel`](events/d23-2026-lorcana-panel.md) | D23 2026 Disney Lorcana panel | — | official |
 | [`event:epcot-festival-of-the-arts`](events/epcot-festival-of-the-arts.md) | EPCOT Festival of the Arts – Disney Lorcana | — | secondary |
+| [`event:jafars-reign`](events/jafars-reign.md) | Jafar's reign as "high sultan" | — | official |
+| [`event:missing-mermaid`](events/missing-mermaid.md) | The missing mermaid | — | official |
 | [`event:the-flood`](events/the-flood.md) | The Flood (ink flood) | （インクの）洪水 / フラッド | official |
 
 ## 表記ゆれ・別名

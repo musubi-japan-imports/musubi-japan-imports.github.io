@@ -17,7 +17,7 @@ release: ja: 2026-05-08（英語版と同時）
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -63,6 +63,21 @@ updated: 2026-12-12
 - [A] **Amazu's Inkcaster**（set:12-wilds-unknown 134/204 EN 12）
   - 原文: "'It always points the way to new adventures.' / —Amazu, an Illumineer"
   - 要約: イルミニアのアマズ「（このインクキャスターは）いつも新しい冒険への道を示す」。
+- [A] **Young MacGuffin – Soft-Spoken Son**（set:12-wilds-unknown 71/204 EN 12）
+  - 原文: "'There's something wrong with these flowers, Da. They make me feel funny, like I dinnae want to fight them.'"
+  - 要約: ヤング・マクガフィン「この花、何かがおかしい。戦いたくない気持ちになる」。ヴァインの花の精神作用。
+- [A] **The Queen – Evil Ruler**（set:12-wilds-unknown 75/204 EN 12）
+  - 原文: "“With such a gift to further the Council’s goals, soon all will tremble before my power.”"
+  - 要約: 女王「この贈り物があれば『評議会（the Council）』の目的も進み、皆が我が力に震える」。ヴィランの「評議会」の存在。
+- [A] **Fat Cat – Felonious Feline**（set:12-wilds-unknown 182/204 EN 12）
+  - 原文: "'I'm afraid your information is out of date, my dear rodent. I know what the glyphs are for, and more importantly . . . how to use them.'"
+  - 要約: ファット・キャット「グリフ（象形文字）が何のためのものか知っている。そして使い方も」。砂漠遺跡の glyphs。
+- [A] **Bruno Madrigal – Seeing the Future**（set:12-wilds-unknown 156/204 EN 12）
+  - 原文: "'It's so hard to make out . . . I think it's something buried deep underground.'"
+  - 要約: ブルーノ「よく見えない…地中深くに埋まった何かだ」。
+- [A] **Kashekim – Wise King**（set:12-wilds-unknown 158/204 EN 12）
+  - 原文: "'The power here is buried deep in the sands.'"
+  - 要約: カシェキム「ここの力は砂の奥深くに埋まっている」。
 - [B] **Maleficent – Imperious Traveler**（set:12-wilds-unknown 44/P3 EN 12）
   - 原文: "“Bind this glimmer, fiendish flowers!'"
   - 要約: マレフィセント「このグリマーを縛れ、邪悪な花々よ！」
@@ -81,3 +96,18 @@ updated: 2026-12-12
 - [B] **Card Advantage**（set:12-wilds-unknown 198/204 EN 12）
   - 原文: "'I didn't plant the vine! It was the Nine, the Nine!' / —Three of Spades"
   - 要約: スペードの3「ヴァインを植えたのは私じゃない！9だ、9だ！」（ジョーク）。
+- [B] **Dr. Sara Bellum – Head of Research**（set:12-wilds-unknown 152/204 EN 12）
+  - 原文: "'Fascinating. What unusual markings! I can't wait to bring my findings back to S.H.U.S.H.'"
+  - 要約: セーラ・ベラム博士「なんて珍しい模様！S.H.U.S.H. に持ち帰らなきゃ」。
+- [B] **Agustin Madrigal – Exceptionally Kind**（set:12-wilds-unknown 6/204 EN 12）
+  - 原文: "'I'm happy to bring these arepas to the oasis, mi vida. Just think how much more I could help if I had a gift.'"
+  - 要約: アグスティン「オアシスにアレパを運ぶよ。ギフトがあればもっと役に立てるのに」（砂漠のオアシス、キャンプ）。
+- [B] **Buzz Lightyear – Space Ranger**（set:12-wilds-unknown 76/204 EN 12）
+  - 原文: "“Environment appears habitable, but the flora seems to have undergone some strange mutations. Could be Zurg's influence.'"
+  - 要約: バズ「環境は居住可能、だが植物は奇妙な変異を遂げている」。
+- [B] **Zeus – Defiant God**（set:12-wilds-unknown 109/204 EN 12）
+  - 原文: "“I am the ruler of Olympus! I refuse to be defeated by a bunch of flowers!”"
+  - 要約: ゼウス「オリンポスの支配者が花ごときに負けるものか！」
+- [B] **Prince Eric – Noble Swordsman**（set:12-wilds-unknown 8/204 EN 12）
+  - 原文: "Of all the items in Ariel's trove, something about this particular sword called to him. He knew it was meant to be his."
+  - 要約: エリック王子はアリエルの宝物の中の一本の剣に呼ばれた。

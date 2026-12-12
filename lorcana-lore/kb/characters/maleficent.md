@@ -11,7 +11,7 @@ motivation: {summary: "", source: "", confidence: ""}
 flavor:
   - {card: "Maleficent – Exultant Spellcaster", set: set:13-attack-of-the-vine, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -32,3 +32,6 @@ updated: 2026-12-12
 - [A] **Maleficent – Exultant Spellcaster**（set:13-attack-of-the-vine 39/207 EN 13）
   - 原文: "'Such destruction! Look around—vines as far as the eye can see. And here we sit, at the heart of it.'"
   - 要約: マレフィセント「この破壊！見渡す限りのヴァイン。そして我らはその中心にいる」。
+- [B] **Diablo – Maleficent's Spy**（set:04-ursulas-return 71/204 EN 4）
+  - 原文: "“Keep an eye on the sea witch, my pet. Tell me everything.” / —Maleficent"
+  - 要約: マレフィセント「海の魔女（アースラ）を見張れ、ペット。すべて報告しろ」。ヴィラン同士の牽制。
