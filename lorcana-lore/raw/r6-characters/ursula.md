@@ -19,7 +19,7 @@ method: 人物中心の再構成（[C][L] 全件抽出 51 件、WP 製品ペー�
 | set1 | 単体のヴィランとして登場（物語上の役割はまだない）。「悪役のルールその1：悪に生きるなら格調高くあるべし」 | official [C] |
 | set3 | 洪水で散ったロアのうち「一番パワフルなロアだけ」を求める。Flotsam と Jetsam にロア探しを命じる。「秘密の契約はすでに結ばれていた」 | official [C]（日本語訳あり） |
 | set4 | Hexwell Crown と Triton の三叉槍をそろえて、ロルカナの支配を狙う。共犯のグリマーに裏切られ（Ursula's Trickery）、王冠を奪い合う（「ヘックスウェルの王冠がなければロルカナを支配できない！」） | official [C]（日本語訳あり） |
-| set4 | グリマーを**絡め取って（entangle）**手下にする。Mulan に使者を退けられる | official [C] |
+| set4 | グリマーを**絡め取って（entangle。日本語版の訳語は「カラミティ」[official, r4]）**手下にする。Mulan に使者を退けられる | official [C] |
 | Q1 Deep Trouble | 王冠をかぶって「より深い魔法」を解き放つ。Minnie・Anna・Jafar（意志が強く、絡め取るのに苦労した）・Captain Hook などを絡め取った軍勢と嵐で Illumineers と戦う。Elsa が嵐を吹き散らすと、Anna が消えていた。Hans が Anna を Ursula に引き渡す | official [C], [WP] https://disneylorcana.com/en/product/deep-trouble/ |
 | set5 | 敗北する。勝利を祝う宴が開かれる（Collector's Guide 5–8「Ursula グリマーに勝った後、宴が開かれる」）。王冠は割れて Half Hexwell Crown になる | official [WP] https://disneylorcana.com/en/product/books/ , [C] |
 | set7 | Archazia が悪用の前例として名前を挙げる（「Ursula グリマーが Hexwell Crown でしたように」） | official [WP] 2025-02 narrative |

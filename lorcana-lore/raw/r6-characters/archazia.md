@@ -9,7 +9,7 @@ method: 人物中心の再構成（[C] 全件抽出、WP narrative 記事全文�
 
 ## 基本
 - 区分: オリジナル人物、**古代の Illumineer**
-- 公式日本語名: **アーケイジア** [official]（日本語版第7弾のセット名「アーケイジアと魔法の島」。r4 の glossary、公式 X https://x.com/DisneyLOR_JP/status/1997939206060912887 ）
+- 公式日本語名: **アーケイジア** [official・セット名由来]（日本語版第7弾のセット名「アーケイジアと魔法の島」。r4 の glossary、公式 X https://x.com/DisneyLOR_JP/status/1997939206060912887 ）
 - 初登場: 痕跡は **set6 Azurite Sea**（Basil – Hypnotized Mouse の「大きなフクロウの足跡」）。本人は **set7 Archazia's Island** [C]
 - 外見: 公式記事は「**エレガントな梟の装束**をまとい、翼を広げ、仮面の奥に秘密を宿す目」[WP]。カードでは "she was a giant owl" [C]（矛盾を参照）
 

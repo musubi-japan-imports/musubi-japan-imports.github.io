@@ -10,7 +10,7 @@ queries: ["\"Rayyan\" Lorcana Illumineer", "Lorcana Quest of Wonders Barnaby arc
 
 ## 基本
 - 区分: オリジナル人物、**過去の Illumineer**
-- 公式日本語名: **未確認**（日本語版の書籍は未確認）。仮表記も保留
+- 公式日本語名: **【日本語版なし（推定）】**（英語の書籍にしか出てこない。r4 `20261212-r6-ja-review.md`）。仮表記も保留
 - 初登場: 書籍 **『Quest of Wonders: An Illumineer's Lorebook』**（2026-09-01。D23 2026 で先行販売）。カードデータ [C][L] には名前が**一度も出ない**（全件確認済み）
 - 公式の記述（名前なし）: 「謎めいた**過去の Illumineer** の旅を追う、作中世界の書物。Illumineer Shanzay の注つきの日記形式」[official, WP] https://disneylorcana.com/en/product/books/ （D23 ページにも同じ文: https://disneylorcana.com/en/d23/ ）
 
