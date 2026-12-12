@@ -10,6 +10,7 @@
 | q04 | Set9 Fabled の物語 | 解決（official） | 大イルミナへの帰還と再録の入門セット。筋は進まず、Set10 から新アーク |
 | q05 | Quest of Wonders | 一部解決 | 作品世界の中の日記に Shanzay の余白注。書き手は失踪した師 Archazia を探す。裏切りの中身は未入手 |
 | q06 | Inkcaster | 解決 | Illumineer がグリマーを呼び出す個人の道具。名前つきの inkcaster が繰り返し出る |
+| q07 | 英語版の発売日（gaps P1 #5） | 解決（official） | Set1〜14 と予定の Set15・Cosmic Quest。archive との食い違い 3 件を記録 |
 
 ## data/
 - `disneylorcana-wp-en-20261212.txt`: disneylorcana.com の WP REST API（posts 176 件、pages 58 件、英語）を本文ごと平文化したもの。2026-12-12 取得。`=== <date> <url>` で区切ってある。
