@@ -3,7 +3,7 @@ id: media:collectors-guide-sets-1-4
 names: {en: "Disney Lorcana TCG – Official Collector's Guide: Sets 1–4", ja: ""}
 type: media
 first_appearance: 
-related: [set:01-the-first-chapter, set:02-rise-of-the-floodborn, set:03-into-the-inklands, set:04-ursulas-return, media:iq-deep-trouble]
+related: [set:01-the-first-chapter, set:02-rise-of-the-floodborn, set:03-into-the-inklands, set:04-ursulas-return, media:iq-deep-trouble, media:short-story-a-fantastic-discovery, media:short-story-adventures-on-the-horizon]
 sources:
   - https://www.disneylorcana.com/en-US/product/books
   - https://www.disneylorcana.com/en-US/news/2025/12/2025-12-december-product-announcement
@@ -28,6 +28,8 @@ updated: 2026-12-12
 - [[set:03-into-the-inklands]]
 - [[set:04-ursulas-return]]
 - [[media:iq-deep-trouble]]
+- [[media:short-story-a-fantastic-discovery]]
+- [[media:short-story-adventures-on-the-horizon]]
 
 ## 矛盾・未解決
 - なし

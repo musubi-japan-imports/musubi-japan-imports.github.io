@@ -82,3 +82,62 @@ for (id,en,ja,summ) in [
     e["notes"] = ["r4-community-ja は検索抜粋経由（ページ本文未確認）。"]
 add("concept:dreamborn","r4-community-ja",R4M,["https://www.thegamer.com/disney-lorcana-narrative-lead-interview-lore-story-reveal/"])
 add("concept:floodborn","r4-community-ja",R4G,related=["concept:storyborn","concept:dreamborn"])
+
+# --- r3 de83abc: Illumineer's Quest カード本文（lorcana-oracle / LorcanaJSON 経由）＋ Collector's Guide 短編 ---
+R3Q = "raw/r3-media/20261212-illumineers-quest-card-text.md"; R3CG = "raw/r3-media/20261212-collectors-guides.md"; R3QW = "raw/r3-media/20261212-quest-of-wonders-lorebook.md"
+ORA = "https://www.npmjs.com/package/lorcana-oracle"; LJ = "https://github.com/LorcanaJSON/LorcanaJSON"
+NOTE_DS = "r3 の Illumineer's Quest カード本文は npm lorcana-oracle（LorcanaJSON 由来）のデータで本文確認済み = official (via dataset)。"
+ALIAS["character:chamber-guardian"] = "location:vine-chamber"
+add("media:iq-deep-trouble","r3-media",R3Q,[ORA,LJ],conf="official",notes=[NOTE_DS],
+    summary="カード本文 [official via dataset]: 31 枚、セット日付 2024-05-31。Ursula が glimmer を entangle して手下にする（Anna, Bruno Madrigal, Captain Hook, Flotsam/Jetsam, Gaston, HeiHei, Hercules, Jafar, Mad Hatter, Magica De Spell, Minnie Mouse, Prince Eric, Shark, Tamatoa, Triton's Daughters）。Hexwell Crown を戴き（\"the crown unlocked a deeper magic\"）、Triton の三叉槍も奪っている。アクションは海の災害（Capsize, Tsunami, Whirlpool 等）と \"Entangling Magic\"。",
+    related=["character:minnie-mouse","character:jafar","concept:hexwell-crown","concept:triton-trident"], tl="- 2024-05-31（dataset のセット日付）")
+add("concept:entangled-glimmer","r3-media",R3Q,[ORA],notes=[NOTE_DS],summary="Minnie Mouse は \"The first—and best—of my entangled glimmers.\"（Ursula）。Jafar も entangle されていた: \"With such a strong will, he was difficult to entangle. But I always get my way in the end.\" [official via dataset: r3]。",related=["character:jafar","character:minnie-mouse"])
+add("character:jafar","r3-media",R3Q,[ORA],notes=[NOTE_DS],summary="Deep Trouble では Ursula に entangle されていた（Jafar - Double-Crossing Vizier）→ Reign of Jafar への伏線。Palace Heist では幻影（illusion）の glimmer を作り（Jasmine/Aladdin/Abu/Genie/Sultan/Basil の Phantasm 版）、宮殿の動く石像を操る（\"Even the stone is mine to command!\"）。\"All of Lorcana shall tremble before me!\"（Sudden Power）[official via dataset: r3]。",related=["concept:entangled-glimmer","concept:illusion-glimmer","concept:reforged-crown","location:jafars-palace"])
+add("character:minnie-mouse","r3-media",R3Q,[ORA],summary="Deep Trouble: Ursula の最初の、そして最良の entangled glimmer（Minnie Mouse - Wild-Eyed Diver）[official via dataset: r3]。",related=["concept:entangled-glimmer"])
+add("concept:hexwell-crown","r3-media",R3Q,[ORA],summary="Deep Trouble のアイテム \"The Hexwell Crown\": \"When she placed it on her head, Ursula felt a rush of power as the crown unlocked a deeper magic.\" [official via dataset: r3]。",related=["concept:reforged-crown"])
+add("concept:triton-trident","r3-media",R3Q,[ORA],summary="Ursula's Stolen Trident: \"With my magic, the trident has powers the foolish sea king never imagined!\" [official via dataset: r3]。")
+for (id,en,summ,first) in [
+ ("concept:reforged-crown","The Reforged Crown","Palace Heist の争奪対象。Jafar 側カードの効果は「Jafar が The Reforged Crown を steal する」[official via dataset: r3]。Hexwell Crown が作り直されたもの（Set7 Restoring the Crown で復元）と推定 [community]。","media:iq-palace-heist"),
+ ("concept:illusion-glimmer","Illusion / phantasm glimmers","Jafar が作る幻影の glimmer（Jasmine - Ephemeral Princess, Aladdin - Misleading Phantom, Abu - Cheeky Phantasm, Genie - Towering Phantasm, The Sultan - Spectral Ruler, Jafar - Spectral Sorcerer, Basil - Shadow Sleuth）[official via dataset: r3]。Set8 で Venturo がスカラベで幻影対策を考える [official: r2]。","media:iq-palace-heist"),
+ ("location:jafars-palace","Jafar's palace","Palace Heist の舞台。動く石像の番人（Metal Scorpion, Monumental Scarab, Gargantuan Cobra, Tiger Behemoth、いずれも type: Lorcana のオリジナル）。内部: Cobra Pit / Endless Staircase / Royal Armory / Crystal Gate / Deepwell Labyrinth / Hall of Illusions / Clockwork Sawblades / Ink Moat [official via dataset: r3]。","media:iq-palace-heist"),
+ ("location:cobra-pit","Cobra Pit (Seething Serpents)","Jafar の宮殿内のロケーション [official via dataset: r3]。","media:iq-palace-heist"),
+ ("location:endless-staircase","Endless Staircase (Perilous Ascent)","Jafar の宮殿内のロケーション [official via dataset: r3]。","media:iq-palace-heist"),
+ ("location:royal-armory","Royal Armory (Heavily Guarded)","Jafar の宮殿内のロケーション [official via dataset: r3]。","media:iq-palace-heist"),
+ ("location:crystal-gate","Crystal Gate (Unbreakable Boundary)","Jafar の宮殿内。\"Magical crystal to secure my most powerful treasures.\" [official via dataset: r3]。","media:iq-palace-heist"),
+ ("location:deepwell-labyrinth","Deepwell Labyrinth (Mystifying Halls)","Jafar の宮殿内のロケーション [official via dataset: r3]。\"Deepwell\" が Whispers in the Well と関連する可能性 [community]。","media:iq-palace-heist"),
+ ("location:hall-of-illusions","Hall of Illusions (Mysterious Chamber)","Jafar の宮殿内のロケーション [official via dataset: r3]。","media:iq-palace-heist"),
+ ("location:clockwork-sawblades","Clockwork Sawblades (Treacherous Trap)","Jafar の宮殿内の罠ロケーション [official via dataset: r3]。","media:iq-palace-heist"),
+ ("location:ink-moat","Ink Moat (First Line of Defense)","Jafar の宮殿の第一防衛線。\"Don't get overconfident. They won't all be this easy.\" [official via dataset: r3]。","media:iq-palace-heist"),
+]:
+    e = get(id, en, "", "official", "", first)
+    add(id, "r3-media", R3Q, [ORA,LJ], summary=summ, first=first, related=["media:iq-palace-heist","character:jafar"] + (["location:jafars-palace"] if id.startswith("location:") and id!="location:jafars-palace" else []))
+    e["summary"] = e["summary"].lstrip("\n- "); e["notes"] = [NOTE_DS]
+IDX["concept:reforged-crown"]["conflicts"]=["名称: カード=\"The Reforged Crown\" / 報道=\"Hexwell Crown\"（Palace Heist の争奪対象）。同一物の再鍛造版と推定（未確認）"]
+add("media:iq-palace-heist","r3-media",R3Q,[ORA,LJ],conf="official",notes=[NOTE_DS],
+    summary="カード本文 [official via dataset]: 35 枚、2025-06-06。争奪対象はカード上 \"The Reforged Crown\"。Jafar の幻影 glimmer、宮殿の動く石像、宮殿内ロケーション 8 か所（Ink Moat → … → Crystal Gate）。アイテム Mechanical Snake, Fiery Basin, Giant Hourglass。プレイヤーは \"Illumineers\" と呼ばれる。",
+    conflicts=["争奪対象の名称: カード \"The Reforged Crown\" / 報道 \"Hexwell Crown\""],
+    related=["concept:reforged-crown","concept:illusion-glimmer","location:jafars-palace"])
+for x in ["location:cobra-pit","location:endless-staircase","location:royal-armory","location:crystal-gate","location:deepwell-labyrinth","location:hall-of-illusions","location:clockwork-sawblades","location:ink-moat"]:
+    add("location:jafars-palace","r3-media",R3Q,related=[x])
+# Collector's Guide 書き下ろし短編
+for (id,en,guide) in [
+ ("media:short-story-a-fantastic-discovery","A Fantastic Discovery","media:collectors-guide-sets-1-4"),
+ ("media:short-story-adventures-on-the-horizon","Adventures on the Horizon","media:collectors-guide-sets-1-4"),
+ ("media:short-story-encountering-archazia","Encountering Archazia","media:collectors-guide-sets-5-8"),
+ ("media:short-story-the-vanishing-act","The Vanishing Act","media:collectors-guide-sets-5-8"),
+ ("media:short-story-the-mole-and-the-street-rat","The Mole and the Street Rat","media:collectors-guide-sets-5-8"),
+]:
+    e = get(id, en, "", "secondary", "", "")
+    add(id,"r3-media",R3CG,["https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_1-4" if "1-4" in guide else "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8"],
+        summary=f"{guide} の書き下ろし短編とされる（wiki のみ、公式・小売で未確認）[secondary, via search summary]。", related=[guide])
+    e["summary"]=e["summary"].lstrip("\n- ")
+    add(guide,"r3-media",R3CG,related=[id])
+for id in ("media:short-story-a-fantastic-discovery","media:short-story-adventures-on-the-horizon"):
+    IDX[id]["conflicts"]=["掲載媒体: 公式サイト掲載の短編（wiki の Storylore 一覧、r3 先行ファイル）か Collector's Guide Sets 1–4 の書き下ろし（wiki の Guide ページ）か不一致"]
+    add("media:official-short-stories","r3-media",R3CG,related=[id])
+IDX["media:short-story-encountering-archazia"]["related"].append("character:archazia")
+add("media:short-story-the-mole-and-the-street-rat","r3-media",R3CG,summary="[community] 題名は Basil 系の \"mole\"（スパイ）と Aladdin（street rat）の組合せを示唆。Palace Heist の Basil - Shadow Sleuth と関連する可能性。")
+add("media:official-short-stories","r3-media",R3CG,conflicts=["\"A Fantastic Discovery\" と \"Adventures on the Horizon\" が公式サイト掲載か Collector's Guide 書き下ろしか不一致"])
+add("character:archazia","r3-media",R3QW,["https://wiki.mushureport.com/wiki/Lorcana_Storylore"],
+    summary="[secondary, via search summary] Storylore（wiki）: 古代の Illumineer。Jafar が Archazia の島を堕落させ、主人公たちは後に砂時計に閉じ込められた Archazia を発見する（Palace Heist のアイテム Giant Hourglass と符合 [community]）。")
+add("media:quest-of-wonders","r3-media",R3QW,summary="「裏切り」の当事者は公開情報からは不明（公式説明は \"a tragic betrayal\" のみ）[r3]。")

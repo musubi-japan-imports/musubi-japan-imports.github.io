@@ -29,6 +29,7 @@ updated: 2026-12-12
   - 原文: "follows its author's daring quest, alongside his glimmer companions Peter Pan and Pegasus, to find a missing mentor, uncovering a conspiracy and a tragic betrayal"
 - 行方不明の師は Archazia [secondary: GameSpot]。日記の著者は過去の Illumineer Rayyan [secondary: wiki]。
 - 全冊にプロモカード付属。D23 2026 で先行販売、ほぼ完売との報道 [secondary]。
+- 「裏切り」の当事者は公開情報からは不明（公式説明は "a tragic betrayal" のみ）[r3]。
 
 ## 時系列での登場
 - 2026-08 D23 2026 で先行販売 [secondary]

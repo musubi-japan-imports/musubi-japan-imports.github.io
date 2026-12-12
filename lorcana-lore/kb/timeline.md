@@ -31,11 +31,11 @@
 | 1 | プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚 | set:01 | concept:illumineer, concept:inkcaster | r3, r4 | official |
 | 2 | Martin が施錠 lorebook を開け、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn 化、ロア（ピーター・パンの短剣、呪文書、三叉槍?）が流出。Venturo が洪水に足をすくわれる | set:02 | event:the-flood, character:martin, concept:floodborn | r2, r3, r4 | official |
 | 3 | 流出ロアを求めグリマーとヴィランがインクランドを探索。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 | set:03 | location:inklands, location:edge-of-lorcana | r2 | official |
-| 4 | Ursula が Hexwell Crown と Triton の三叉槍を狙いグリマーを絡め取る。Minnie 囚われ、Belle は癒やしの薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に | set:04 / iq-deep-trouble | character:ursula, concept:hexwell-crown | r2, r3, r4 | official |
+| 4 | Ursula が Hexwell Crown と Triton の三叉槍を手に入れ、グリマー（Minnie、Jafar ほか）を絡め取る。Minnie 囚われ、Belle は癒やしの薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に | set:04 / iq-deep-trouble | character:ursula, concept:hexwell-crown | r2, r3, r4 | official |
 | 5 | イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chromicons を集めて修復。Jafar が Basil を催眠して王冠を追う。Martin は Chromicons がより大きな謎の一部と気づく | set:05 | concept:chromicon, character:merlin, character:jafar | r2, r4 | official |
 | 6 | アズライト海（Smee の企み）。巨大なフクロウ（Archazia）が王冠片を持って海を越えた痕跡 | set:06 | location:azurite-sea, character:archazia | r2, r4 | official |
 | 7 | Illumineers が大イルミナ復興のため Archazia の島へ。Martin/Shanzay/Venturo が Coils を装着。Hexwell の力で王冠が復元し Jafar が戴冠 | set:07 | location:archazias-island, concept:coil, concept:hexwell | r2, r3 | official |
-| 8 | Jafar の治世。幻影（スカラベで対抗）、金庫にロアを隠す。Illumineers が Hexwell Crown を奪還（Palace Heist） | set:08 / iq-palace-heist | character:jafar, media:iq-palace-heist | r2, r3 | official / secondary |
+| 8 | Jafar の治世。幻影の glimmer（スカラベで対抗）、金庫にロアを隠す。Illumineers が宮殿（Ink Moat〜Crystal Gate）に潜入し The Reforged Crown（= Hexwell Crown と推定）を奪還（Palace Heist）。[secondary] Jafar が Archazia の島を堕落させ、Archazia は砂時計に閉じ込められる | set:08 / iq-palace-heist | character:jafar, media:iq-palace-heist | r2, r3 | official / secondary |
 | 9 | 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター | set:10 | concept:whisper, character:hana, media:hanas-herborium | r2 | official |
 | 10 | ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） | set:11 | faction:the-vine, character:shanzay, character:elsa | r2, r4 | official / secondary |
 | 11 | Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡 | set:12 | faction:the-vine, character:amazu | r2 | official |
@@ -50,7 +50,7 @@
 | 2023-11 | media:video-rotf-lore | Rise of the Floodborn ロア動画 | set:02 | wdwnt | official |
 | 2023-12 | media:video-ink-flood-unleashed | Story Trailer "Ink Flood Unleashed" | set:02 | wdwnt | official |
 | 2024-03-20 | media:lorecast | Lorecast 初回 | — | disneylorcana.com | official |
-| 2024-05 | media:iq-deep-trouble | Illumineer's Quest: Deep Trouble | set:04 | disneylorcana.com | official |
+| 2024-05-31（dataset） | media:iq-deep-trouble | Illumineer's Quest: Deep Trouble | set:04 | disneylorcana.com | official |
 | 2025-01-25 | media:ja-edition | 日本語版 第 1 弾 | set:01 | タカラトミー / dengekionline | official / secondary |
 | 2025-06-06 | media:iq-palace-heist | Illumineer's Quest: Palace Heist | set:08 | ICv2 | secondary |
 | 2026-02-01 | media:collectors-guide-sets-1-4 | Official Collector's Guide: Sets 1–4 | set:01–04 | disneylorcana.com | official |
@@ -66,6 +66,8 @@
 - conflict: Great Hunny Rescue 発売日 2026-10-02（多数説・Lorcast）/ 10-03 / 10-13 / 10-23。
 - conflict: ヴァインズ・アタック! 日本語版発売日 2026-07-17 / モール表示 2026-11-24（再販配送日と推定）。
 - conflict: Vine の初出 — 二次情報は Set10 で露見、カード言及は Set11 から。
+- conflict: Palace Heist の王冠名 — カード "The Reforged Crown" / 報道 "Hexwell Crown"。
+- conflict: "A Fantastic Discovery" / "Adventures on the Horizon" が公式サイト短編か Collector's Guide 書き下ろしか。
 - conflict: Archazia は公式カードで巨大なフクロウ / 二次情報で第一世代 Illumineer（両立の可能性）。
 - 解決: Martin は Illumineer（set14 "Martin the Illumineer"、r2 が自ら訂正）。
 - 英語版の各セット発売日はほぼ未収集（r1 待ち）。B の順序は暫定。

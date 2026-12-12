@@ -9,6 +9,7 @@ sources:
   - https://www.gamespot.com/articles/disney-lorcana-quest-of-wonders-art-book/1100-6539698/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://wiki.mushureport.com/wiki/Archazia
+  - https://wiki.mushureport.com/wiki/Lorcana_Storylore
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
 flavor:
@@ -19,7 +20,7 @@ flavor:
 conflicts:
   - "正体: 公式カード=巨大なフクロウ（she）/ 二次（mushureport）=第一世代 Illumineer。両立する可能性あり（Illumineer がフクロウの姿）だが未確認"
   - "r2 の索引ラベル「巨大フクロウの創造者」は不正確の可能性（カードは Archazia 自身を giant owl と書く）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
 updated: 2026-12-12
 ---
 
@@ -27,6 +28,7 @@ updated: 2026-12-12
 - [official] 賢く強大な存在で、Set7 の島を治める [official、r3 は検索要約経由]。Quest of Wonders で行方不明の「師」とされる [secondary: GameSpot]。
 - カード上の Archazia は**巨大なフクロウ**（"Archazia was fun, even if she was a giant owl." Toulouse, set7）。図書館・思考の巻物・罠・花壇を持ち、魔法の糸や宝石の首輪など多くの驚異を作った。フクロウがアズライト海を越えて王冠の片割れを持ち去った痕跡（set6）[official: r2]。
 - [secondary: r4] Curator の下にいた第一世代の Illumineer。Ursula 敗北後に砕けた Hexwell Crown の片割れを持ち帰った（mushureport wiki）。
+- [secondary, via search summary] Storylore（wiki）: 古代の Illumineer。Jafar が Archazia の島を堕落させ、主人公たちは後に砂時計に閉じ込められた Archazia を発見する（Palace Heist のアイテム Giant Hourglass と符合 [community]）。
 
 ## 時系列での登場
 - （未収集）

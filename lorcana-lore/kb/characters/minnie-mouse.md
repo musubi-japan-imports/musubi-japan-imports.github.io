@@ -3,26 +3,28 @@ id: character:minnie-mouse
 names: {en: "Minnie Mouse", ja: ""}
 type: character
 first_appearance: set:04-ursulas-return
-related: []
+related: [concept:entangled-glimmer]
 sources:
+  - https://www.npmjs.com/package/lorcana-oracle
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
 flavor:
   - {card: "Minnie Mouse – Wild-Eyed Diver", set: media:iq-deep-trouble, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Ursula's Return: 入り江で海藻に絡まれ囚われる [official: タカラトミー story/ursulas-return/storm、r4 検索抜粋経由]。
+- Deep Trouble: Ursula の最初の、そして最良の entangled glimmer（Minnie Mouse - Wild-Eyed Diver）[official via dataset: r3]。
 
 ## 時系列での登場
 - （未収集）
 
 ## 関連
-- なし
+- [[concept:entangled-glimmer]]
 
 ## 矛盾・未解決
 - なし
