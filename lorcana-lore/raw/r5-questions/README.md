@@ -1,0 +1,20 @@
+# r5-questions（Wave 2・問い駆動の検証）
+
+1 問 1 ファイル。各ファイルの中身は「結論・確度・根拠の連鎖・反証・残った謎」。
+
+| # | 問い | 状態 | 一行結論 |
+|---|---|---|---|
+| q01 | Archazia の正体 | 解決（official） | 古代の Illumineer、最初の Illumineers の一人。フクロウは装束と称号（"the Owl"）。"giant owl" は子猫の視点の描写 |
+| q02 | Curator と最初の Illumineers | 一部解決 | 用語と Archazia の生存は official。失踪理由は公式では未公開 |
+| q03 | Vine の初出 | 解決（official） | Set11 Winterspell。Set10 は伏線（地下の森、Hana's Herborium）だけ |
+| q04 | Set9 Fabled の物語 | 解決（official） | 大イルミナへの帰還と再録の入門セット。筋は進まず、Set10 から新アーク |
+| q05 | Quest of Wonders | 一部解決 | 作品世界の中の日記に Shanzay の余白注。書き手は失踪した師 Archazia を探す。裏切りの中身は未入手 |
+| q06 | Inkcaster | 解決 | Illumineer がグリマーを呼び出す個人の道具。名前つきの inkcaster が繰り返し出る |
+
+## data/
+- `disneylorcana-wp-en-20261212.txt`: disneylorcana.com の WP REST API（posts 176 件、pages 58 件、英語）を本文ごと平文化したもの。2026-12-12 取得。`=== <date> <url>` で区切ってある。
+- `kw.py`: 使い方は `python3 -I kw.py data/disneylorcana-wp-en-20261212.txt "<regex>" 300`。キーワードの前後の文脈を表示する。
+
+## 情報源のコツ
+- 一番効いたのは WP API。旧 /en-US/story/* は 404。wiki.mushureport.com と miniaturemarket は proxy 403。web.archive.org は fetch ツールが拒否。
+- 公式記事の Case File #1–4（Set10）には大文字の隠し文字がある（founD / visiOns / mySterious / lore Book）。謎解きの仕掛けとみられるが、未解読。
