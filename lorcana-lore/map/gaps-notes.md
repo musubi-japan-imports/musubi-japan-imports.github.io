@@ -1,4 +1,4 @@
-_Mapper の手書き分析（kb スナップショット: archive 62045a4。r1 Set5–16・r2〜r5（Q18 まで）、r6 の人物相関表を取り込んだ後。エンティティ 176 件）。下の「自動検出」の一覧と合わせて読む。_
+_Mapper の手書き分析（kb スナップショット: archive e5d8fc1。r1 Set5–16・r2〜r5（Q18 まで）、r6 の人物相関表を取り込んだ後。エンティティ 182 件）。下の「自動検出」の一覧と合わせて読む。_
 
 ### 全体の所見
 - **公式ストーリーが大きく進んだ。** official_story が done になったのは Set2・3・4・7・8・9・10・11・13 の 9 セット（r5 Q08 準拠）。partial のまま残るのは **Set1・5・6・12・14・15・16・Gateway**。英語版の発売日は Gateway 以外すべて入った。網羅率は 58% から 63% に上がった。
@@ -34,7 +34,7 @@ _Mapper の手書き分析（kb スナップショット: archive 62045a4。r1 S
 - P1 Martin と lorebook の根拠: 保管によると、公式ロア動画のキャプションが根拠として挙がった。上位 10 の #2 は、動画本文を確認すれば決着できる見込み。
 - P2 Jafar が王冠片を手に入れた順番。Ursula を裏切った女性グリマーは誰か。Khan（Set14）と Hades（Set15）の関係。Basil の催眠が解けた時期。
 - P2 Curator が世界を創造したという記述は日本語ルールマニュアルにしか無い。英語版のルールマニュアルにも同じ記述があるか。
-- 保管向け: 相関表に kb に無い ID が出ている（character:illumineers → concept:illumineer に寄せる？ そのほか milo-thatch、tinker-bell、alan-a-dale、arthur、the-sultan、hans）。
+- 保管向けだった「相関表に kb に無い ID」7 件は e5d8fc1 で対応済み。
 
 ### P2〜P3（そのほか）
 - P2 Archazia に残る謎（翼は本物か装束か、師として失踪した時期）。Quest of Wonders の語り手と陰謀の中身。

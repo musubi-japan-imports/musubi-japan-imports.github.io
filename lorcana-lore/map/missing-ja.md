@@ -1,8 +1,8 @@
 # 日本語名が無いエンティティ（R4 の和名補完用）
 
-_自動生成: `map/build.py` / kb スナップショット 34229e1 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット ff6013a 2026-12-12_
 
-**88 件。** カード列は、kb のフレーバー節で名前が出てくるカード（カード名・セット・番号）。そのエンティティ自身のカードとは限らない。和名を探すときの手がかりとして使う。
+**94 件。** カード列は、kb のフレーバー節で名前が出てくるカード（カード名・セット・番号）。そのエンティティ自身のカードとは限らない。和名を探すときの手がかりとして使う。
 
 | 種別 | ID | 英語名 | 初出セット | 関連カード（最大 3 枚） |
 |---|---|---|---|---|
@@ -14,8 +14,14 @@ _自動生成: `map/build.py` / kb スナップショット 34229e1 2026-12-12_
 | character | `character:violet-parr` | Violet Parr | `media:iq-great-hunny-rescue` | — |
 | character | `character:barnaby` | Barnaby | `media:quest-of-wonders` | — |
 | character | `character:rayyan` | Rayyan | `media:quest-of-wonders` | — |
+| character | `character:arthur` | Arthur (Wart) | `set:01-the-first-chapter` | — |
+| character | `character:hans` | Hans | `set:01-the-first-chapter` | — |
+| character | `character:tinker-bell` | Tinker Bell | `set:01-the-first-chapter` | — |
+| character | `character:milo-thatch` | Milo Thatch | `set:03-into-the-inklands` | — |
+| character | `character:alan-a-dale` | Alan-a-Dale | `set:05-shimmering-skies` | — |
 | character | `character:hana` | Hana | `set:10-whispers-in-the-well` | Webby Vanderquack – Knowledge Seeker（set:10-whispers-in-the-well 9/204） / Emily Quackfaster – Level-Headed Librarian（set:10-whispers-in-the-well 80/204） / Source of the Vine（set:13-attack-of-the-vine 72/207） ほか 1 枚 |
 | character | `character:the-horned-king` | The Horned King | `set:10-whispers-in-the-well` | — |
+| character | `character:the-sultan` | The Sultan | `set:10-whispers-in-the-well` | — |
 | character | `character:cordelia` | Cordelia | `set:14-hyperia-city` | Scuttle – Directing Traffic（set:14-hyperia-city） / Fox Xanatos – Charismatic Outlaw（set:14-hyperia-city） / Creative Inspiration（set:14-hyperia-city） ほか 3 枚 |
 | character | `character:lionheart` | Lionheart | `set:14-hyperia-city` | — |
 | character | `character:ariel` | Ariel | `—` | — |

@@ -1,8 +1,8 @@
 # ロルカナ・ストーリー全体図
 
-_自動生成: `map/build.py` / kb スナップショット 34229e1 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット ff6013a 2026-12-12_
 
-ノード 183・エッジ 1200。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
+ノード 182・エッジ 1242。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 
 ## 1. ストーリー年表
 
@@ -99,22 +99,22 @@ graph LR
     concept_hexwell_crown{{"Hexwell Crown / ヘックスウェルの王冠"}}
     location_great_illuminary[/"Great Illuminary / 大イルミナ"/]
     character_shanzay(["Shanzay / シャンザイ"])
-    concept_entangled_glimmer{{"Entangled glimmers / カラミティ"}}
     concept_illumineer{{"Illumineer / イルミニア"}}
+    character_the_curator(["The Curator / キュレーター"])
+    concept_entangled_glimmer{{"Entangled glimmers / カラミティ"}}
     concept_ink_drops{{"Ink drops / インク・ドロップ"}}
     character_rayyan(["Rayyan"])
-    character_the_curator(["The Curator / キュレーター"])
     concept_floodborn{{"Floodborn / フラッドボーン"}}
     character_merlin(["Merlin / マーリン"])
     concept_lorebook{{"Lorebook / ロアの書"}}
-    character_hades(["Hades / ハデス"])
     concept_illusion_glimmer{{"Illusion / phantasm glimmers / イリュージョン（クラス名）"}}
+    character_hades(["Hades / ハデス"])
     character_venturo(["Venturo / ヴェンチュロ"])
     concept_story_star{{"Story Star / ストーリー・スター"}}
+    location_archazias_island[/"Archazia's Island / アーケイジアの島（地名形は推定）"/]
     concept_inkcaster{{"Inkcaster / インクキャスター"}}
     concept_rules_of_villainy{{"Rules of Villainy / 悪役のルール"}}
     location_archazias_palace[/"Archazia's palace / citadel and forge"/]
-    location_archazias_island[/"Archazia's Island / アーケイジアの島（地名形は推定）"/]
     character_shere_khan(["Shere Khan / シア・カーン"])
     concept_hunnymancy{{"Hunnymancy / Hunny classes"}}
     concept_vine_replica{{"Vine replicas ('Created by the Vine') / ヴァインズの創造物"}}
@@ -130,6 +130,7 @@ graph LR
     character_jafar -->|宮殿と島を奪った| character_archazia
     character_jafar -->|宮殿と島を奪った| location_archazias_island
     character_venturo -->|幻影に対抗した| character_jafar
+    concept_illumineer -->|王冠を盗み返した| character_jafar
     character_martin -->|旧友| character_venturo
     character_martin -->|一行を率いた| faction_the_vine
     character_venturo -->|捜索隊リーダーに任命した| character_merlin

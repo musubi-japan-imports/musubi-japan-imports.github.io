@@ -1,12 +1,12 @@
 # 穴・矛盾・次に調べること
 
-_自動生成: `map/build.py` / kb スナップショット 34229e1 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット ff6013a 2026-12-12_
 
 優先度: **P1** すぐ調べる（骨格・正史・矛盾） / **P2** 次のラウンド / **P3** 余裕があれば
 
 ## 考察と具体的な問い（手書き: map/gaps-notes.md）
 
-_Mapper の手書き分析（kb スナップショット: archive 62045a4。r1 Set5–16・r2〜r5（Q18 まで）、r6 の人物相関表を取り込んだ後。エンティティ 176 件）。下の「自動検出」の一覧と合わせて読む。_
+_Mapper の手書き分析（kb スナップショット: archive e5d8fc1。r1 Set5–16・r2〜r5（Q18 まで）、r6 の人物相関表を取り込んだ後。エンティティ 182 件）。下の「自動検出」の一覧と合わせて読む。_
 
 ### 全体の所見
 - **公式ストーリーが大きく進んだ。** official_story が done になったのは Set2・3・4・7・8・9・10・11・13 の 9 セット（r5 Q08 準拠）。partial のまま残るのは **Set1・5・6・12・14・15・16・Gateway**。英語版の発売日は Gateway 以外すべて入った。網羅率は 58% から 63% に上がった。
@@ -42,7 +42,7 @@ _Mapper の手書き分析（kb スナップショット: archive 62045a4。r1 S
 - P1 Martin と lorebook の根拠: 保管によると、公式ロア動画のキャプションが根拠として挙がった。上位 10 の #2 は、動画本文を確認すれば決着できる見込み。
 - P2 Jafar が王冠片を手に入れた順番。Ursula を裏切った女性グリマーは誰か。Khan（Set14）と Hades（Set15）の関係。Basil の催眠が解けた時期。
 - P2 Curator が世界を創造したという記述は日本語ルールマニュアルにしか無い。英語版のルールマニュアルにも同じ記述があるか。
-- 保管向け: 相関表に kb に無い ID が出ている（character:illumineers → concept:illumineer に寄せる？ そのほか milo-thatch、tinker-bell、alan-a-dale、arthur、the-sultan、hans）。
+- 保管向けだった「相関表に kb に無い ID」7 件は e5d8fc1 で対応済み。
 
 ### P2〜P3（そのほか）
 - P2 Archazia に残る謎（翼は本物か装束か、師として失踪した時期）。Quest of Wonders の語り手と陰謀の中身。
@@ -109,27 +109,20 @@ _Mapper の手書き分析（kb スナップショット: archive 62045a4。r1 S
 52. **P1** [矛盾・未解決] `set:13-attack-of-the-vine`: 日本語版発売日: 2026-07-17（複数の二次情報）/ タカラトミーモール一覧の「2026年11月24日から順次お届け」（再販配送日と推定） ／ Enchanted のアート様式名: "Cinemagic"（Creative Spotlight）/ "Cinemayhem"（What's New 記事）。参考年代も '50s〜'70s / '60s〜'80s で食い違う
 53. **P1** [矛盾・未解決] `set:14-hyperia-city`: 和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」
 54. **P2** [community のみ] `media:illumineer-tales` の根拠が community だけ。公式（disneylorcana.com の story/news、カード本文）で裏取りが必要。
-55. **P2** [日本語名称] 日本語名が未確定: 88 件 — `character:ariel`, `character:barnaby`, `character:boo`, `character:cordelia`, `character:hana`, `character:kanga`, `character:lionheart`, `character:madam-mim`, `character:rayyan`, `character:the-horned-king`, `character:the-queen`, `character:violet-parr`, `concept:hunnymancy`, `concept:ink-amplifier`, `concept:ley-lines` …
-56. **P2** [未作成エンティティ] `character:milo-thatch` が 1 件参照されているが kb にファイルが無い。
-57. **P2** [未作成エンティティ] `character:tinker-bell` が 1 件参照されているが kb にファイルが無い。
-58. **P2** [未作成エンティティ] `character:illumineers` が 1 件参照されているが kb にファイルが無い。
-59. **P2** [未作成エンティティ] `character:alan-a-dale` が 1 件参照されているが kb にファイルが無い。
-60. **P2** [未作成エンティティ] `character:arthur` が 1 件参照されているが kb にファイルが無い。
-61. **P2** [未作成エンティティ] `character:the-sultan` が 1 件参照されているが kb にファイルが無い。
-62. **P2** [未作成エンティティ] `character:hans` が 1 件参照されているが kb にファイルが無い。
-63. **P2** [本文未確認] 1 件のエンティティに注記「注: 和名未確認（日本語版なしと推定）。」 — 一次ページ本文での確認が必要: `character:barnaby`
-64. **P2** [本文未確認] 1 件のエンティティに注記「注: 和名未確認: Hana / Hana's Herborium 関連カードはキュレーターズ・ライブラリー未収録と推定（日本語版に存在しない見込み）[r4]。」 — 一次ページ本文での確認が必要: `character:hana`
-65. **P2** [発売日] 英語版の発売日が無いセット 1/17: `set:g1-gateway`
-66. **P2** [網羅率] フレーバーテキスト が未収集のセット 1/17: `set:16-cosmic-quest`
-67. **P2** [網羅率] 日本語名称 が未収集のセット 1/17: `set:g1-gateway`
-68. **P3** [キャラ動機] 動機の記述が無いキャラ: 31 件 — `character:amazu`, `character:ariel`, `character:barnaby`, `character:basil`, `character:belle`, `character:boo`, `character:cordelia`, `character:elsa`, `character:hana`, `character:judy-hopps`, `character:kanga`, `character:lionheart`, `character:madam-mim`, `character:maleficent`, `character:merlin` …
-69. **P3** [出典の経路] 17 件のエンティティに注記「注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>」 — 一次ページ本文での確認が必要: `character:amazu`, `character:archazia`, `character:barnaby`, `character:basil`, `character:hades`, `character:hana`, `character:jafar`, `character:madam-mim`, `character:martin`, `character:merlin`, `character:rayyan`, `character:shanzay` …
-70. **P3** [出典の経路] 22 件のエンティティに注記「注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。」 — 一次ページ本文での確認が必要: `character:basil`, `character:merlin`, `concept:chromicon`, `concept:mixed-ink`, `concept:vine-replica`, `concept:vineling`, `concept:whisper`, `faction:the-vine`, `location:inkwell-caverns`, `location:jafars-palace`, `media:collectors-guide-sets-5-8`, `media:iq-great-hunny-rescue` …
-71. **P3** [出典の経路] 24 件のエンティティに注記「注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除」 — 一次ページ本文での確認が必要: `character:belle`, `character:martin`, `character:shanzay`, `character:ursula`, `character:venturo`, `concept:dreamborn`, `concept:floodborn`, `concept:hexwell-crown`, `concept:illumineer`, `concept:ink-colors`, `concept:story-star`, `concept:storyborn` …
-72. **P3** [出典の経路] 1 件のエンティティに注記「注: r1: 公式 WP 本文。和名は r4（検索要約）。」 — 一次ページ本文での確認が必要: `concept:the-black-cauldron`
-73. **P3** [出典の経路] 1 件のエンティティに注記「注: r3: 公式製品ページ。r1: 削除済み章の検索要約。」 — 一次ページ本文での確認が必要: `location:ursulas-lair`
-74. **P3** [出典の経路] 1 件のエンティティに注記「注: 和名なし（日本語版未収録と推定）[r4]。」 — 一次ページ本文での確認が必要: `media:hanas-herborium`
-75. **P3** [初登場セット] first_appearance 未設定: 16 件 — `character:ariel`, `character:elsa`, `character:madam-mim`, `character:maleficent`, `character:mickey-mouse`, `character:mulan`, `character:pegasus`, `character:peter-pan`, `character:piglet`, `character:queen-of-hearts`, `character:the-queen`, `character:winnie-the-pooh`, `character:yen-sid`, `concept:glimmer`, `event:d23-2026-lorcana-panel`
-76. **P3** [孤立] どこにもつながっていないエンティティ: `character:mickey-mouse`, `event:epcot-festival-of-the-arts`, `media:companion-app`, `media:illumineer-tales`, `media:lorecast`, `media:quick-start-books`, `set:g1-gateway`
-77. **P3** [網羅率] 関連メディア が未収集のセット 3/17: `set:15-into-the-inkdark`, `set:16-cosmic-quest`, `set:g1-gateway`
-78. **P3** [網羅率] キャラ動機 が未収集のセット 10/17: `set:03-into-the-inklands`, `set:05-shimmering-skies`, `set:06-azurite-sea`, `set:09-fabled`, `set:11-winterspell`, `set:12-wilds-unknown`, `set:13-attack-of-the-vine`, `set:14-hyperia-city`, `set:16-cosmic-quest`, `set:g1-gateway`
+55. **P2** [日本語名称] 日本語名が未確定: 94 件 — `character:alan-a-dale`, `character:ariel`, `character:arthur`, `character:barnaby`, `character:boo`, `character:cordelia`, `character:hana`, `character:hans`, `character:kanga`, `character:lionheart`, `character:madam-mim`, `character:milo-thatch`, `character:rayyan`, `character:the-horned-king`, `character:the-queen` …
+56. **P2** [本文未確認] 1 件のエンティティに注記「注: 和名未確認（日本語版なしと推定）。」 — 一次ページ本文での確認が必要: `character:barnaby`
+57. **P2** [本文未確認] 1 件のエンティティに注記「注: 和名未確認: Hana / Hana's Herborium 関連カードはキュレーターズ・ライブラリー未収録と推定（日本語版に存在しない見込み）[r4]。」 — 一次ページ本文での確認が必要: `character:hana`
+58. **P2** [発売日] 英語版の発売日が無いセット 1/17: `set:g1-gateway`
+59. **P2** [網羅率] フレーバーテキスト が未収集のセット 1/17: `set:16-cosmic-quest`
+60. **P2** [網羅率] 日本語名称 が未収集のセット 1/17: `set:g1-gateway`
+61. **P3** [キャラ動機] 動機の記述が無いキャラ: 37 件 — `character:alan-a-dale`, `character:amazu`, `character:ariel`, `character:arthur`, `character:barnaby`, `character:basil`, `character:belle`, `character:boo`, `character:cordelia`, `character:elsa`, `character:hana`, `character:hans`, `character:judy-hopps`, `character:kanga`, `character:lionheart` …
+62. **P3** [出典の経路] 17 件のエンティティに注記「注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>」 — 一次ページ本文での確認が必要: `character:amazu`, `character:archazia`, `character:barnaby`, `character:basil`, `character:hades`, `character:hana`, `character:jafar`, `character:madam-mim`, `character:martin`, `character:merlin`, `character:rayyan`, `character:shanzay` …
+63. **P3** [出典の経路] 22 件のエンティティに注記「注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。」 — 一次ページ本文での確認が必要: `character:basil`, `character:merlin`, `concept:chromicon`, `concept:mixed-ink`, `concept:vine-replica`, `concept:vineling`, `concept:whisper`, `faction:the-vine`, `location:inkwell-caverns`, `location:jafars-palace`, `media:collectors-guide-sets-5-8`, `media:iq-great-hunny-rescue` …
+64. **P3** [出典の経路] 24 件のエンティティに注記「注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除」 — 一次ページ本文での確認が必要: `character:belle`, `character:martin`, `character:shanzay`, `character:ursula`, `character:venturo`, `concept:dreamborn`, `concept:floodborn`, `concept:hexwell-crown`, `concept:illumineer`, `concept:ink-colors`, `concept:story-star`, `concept:storyborn` …
+65. **P3** [出典の経路] 1 件のエンティティに注記「注: r1: 公式 WP 本文。和名は r4（検索要約）。」 — 一次ページ本文での確認が必要: `concept:the-black-cauldron`
+66. **P3** [出典の経路] 1 件のエンティティに注記「注: r3: 公式製品ページ。r1: 削除済み章の検索要約。」 — 一次ページ本文での確認が必要: `location:ursulas-lair`
+67. **P3** [出典の経路] 1 件のエンティティに注記「注: 和名なし（日本語版未収録と推定）[r4]。」 — 一次ページ本文での確認が必要: `media:hanas-herborium`
+68. **P3** [初登場セット] first_appearance 未設定: 16 件 — `character:ariel`, `character:elsa`, `character:madam-mim`, `character:maleficent`, `character:mickey-mouse`, `character:mulan`, `character:pegasus`, `character:peter-pan`, `character:piglet`, `character:queen-of-hearts`, `character:the-queen`, `character:winnie-the-pooh`, `character:yen-sid`, `concept:glimmer`, `event:d23-2026-lorcana-panel`
+69. **P3** [孤立] どこにもつながっていないエンティティ: `character:mickey-mouse`, `event:epcot-festival-of-the-arts`, `media:companion-app`, `media:illumineer-tales`, `media:lorecast`, `media:quick-start-books`, `set:g1-gateway`
+70. **P3** [網羅率] 関連メディア が未収集のセット 3/17: `set:15-into-the-inkdark`, `set:16-cosmic-quest`, `set:g1-gateway`
+71. **P3** [網羅率] キャラ動機 が未収集のセット 10/17: `set:03-into-the-inklands`, `set:05-shimmering-skies`, `set:06-azurite-sea`, `set:09-fabled`, `set:11-winterspell`, `set:12-wilds-unknown`, `set:13-attack-of-the-vine`, `set:14-hyperia-city`, `set:16-cosmic-quest`, `set:g1-gateway`

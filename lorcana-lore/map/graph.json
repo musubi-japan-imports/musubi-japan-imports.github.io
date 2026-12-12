@@ -1,6 +1,20 @@
 {
  "nodes": [
   {
+   "id": "character:alan-a-dale",
+   "label": "Alan-a-Dale",
+   "type": "character",
+   "names": {
+    "en": "Alan-a-Dale"
+   },
+   "confidence": "official",
+   "first_appearance": "set:05-shimmering-skies",
+   "path": "kb/characters/alan-a-dale.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
    "id": "character:amazu",
    "label": "Amazu / アマズ",
    "type": "character",
@@ -49,6 +63,20 @@
    "first_appearance": null,
    "path": "kb/characters/ariel.md",
    "sources": []
+  },
+  {
+   "id": "character:arthur",
+   "label": "Arthur (Wart)",
+   "type": "character",
+   "names": {
+    "en": "Arthur (Wart)"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/characters/arthur.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
   },
   {
    "id": "character:barnaby",
@@ -169,6 +197,20 @@
    "confidence": "official",
    "first_appearance": "set:10-whispers-in-the-well",
    "path": "kb/characters/hana.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
+   "id": "character:hans",
+   "label": "Hans",
+   "type": "character",
+   "names": {
+    "en": "Hans"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/characters/hans.md",
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
@@ -312,6 +354,20 @@
    "path": "kb/characters/mickey-mouse.md",
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json",
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
+   "id": "character:milo-thatch",
+   "label": "Milo Thatch",
+   "type": "character",
+   "names": {
+    "en": "Milo Thatch"
+   },
+   "confidence": "official",
+   "first_appearance": "set:03-into-the-inklands",
+   "path": "kb/characters/milo-thatch.md",
+   "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
@@ -537,6 +593,34 @@
    "first_appearance": null,
    "path": "kb/characters/the-queen.md",
    "sources": []
+  },
+  {
+   "id": "character:the-sultan",
+   "label": "The Sultan",
+   "type": "character",
+   "names": {
+    "en": "The Sultan"
+   },
+   "confidence": "official",
+   "first_appearance": "set:10-whispers-in-the-well",
+   "path": "kb/characters/the-sultan.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
+   "id": "character:tinker-bell",
+   "label": "Tinker Bell",
+   "type": "character",
+   "names": {
+    "en": "Tinker Bell"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/characters/tinker-bell.md",
+   "sources": [
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
   },
   {
    "id": "character:ursula",
@@ -2959,51 +3043,62 @@
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
    ]
-  },
-  {
-   "id": "character:milo-thatch",
-   "label": "milo thatch",
-   "type": "character",
-   "stub": true
-  },
-  {
-   "id": "character:tinker-bell",
-   "label": "tinker bell",
-   "type": "character",
-   "stub": true
-  },
-  {
-   "id": "character:illumineers",
-   "label": "illumineers",
-   "type": "character",
-   "stub": true
-  },
-  {
-   "id": "character:alan-a-dale",
-   "label": "alan a dale",
-   "type": "character",
-   "stub": true
-  },
-  {
-   "id": "character:arthur",
-   "label": "arthur",
-   "type": "character",
-   "stub": true
-  },
-  {
-   "id": "character:the-sultan",
-   "label": "the sultan",
-   "type": "character",
-   "stub": true
-  },
-  {
-   "id": "character:hans",
-   "label": "hans",
-   "type": "character",
-   "stub": true
   }
  ],
  "edges": [
+  {
+   "from": "character:alan-a-dale",
+   "to": "set:05-shimmering-skies",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:alan-a-dale",
+   "to": "character:martin",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:alan-a-dale",
+   "to": "event:the-flood",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:alan-a-dale",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:alan-a-dale",
+   "to": "character:martin",
+   "relation": "歌に歌う",
+   "source": "kb/characters/alan-a-dale.md（set5, set12, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:alan-a-dale",
+   "to": "character:martin",
+   "relation": "mentions",
+   "source": "kb/characters/alan-a-dale.md"
+  },
+  {
+   "from": "character:alan-a-dale",
+   "to": "event:the-flood",
+   "relation": "mentions",
+   "source": "kb/characters/alan-a-dale.md"
+  },
+  {
+   "from": "character:alan-a-dale",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/characters/alan-a-dale.md"
+  },
   {
    "from": "character:amazu",
    "to": "set:12-wilds-unknown",
@@ -3021,6 +3116,13 @@
   {
    "from": "character:amazu",
    "to": "character:milo-thatch",
+   "relation": "related",
+   "source": "https://dorasuta.jp/disneylorcana/product?pid=686197",
+   "confidence": "official"
+  },
+  {
+   "from": "character:amazu",
+   "to": "character:milo-thatch",
    "relation": "遺跡を一緒に探検した",
    "source": "kb/characters/amazu.md（set12, official）",
    "confidence": "official"
@@ -3028,6 +3130,12 @@
   {
    "from": "character:amazu",
    "to": "location:remote-inklands",
+   "relation": "mentions",
+   "source": "kb/characters/amazu.md"
+  },
+  {
+   "from": "character:amazu",
+   "to": "character:milo-thatch",
    "relation": "mentions",
    "source": "kb/characters/amazu.md"
   },
@@ -3276,6 +3384,46 @@
    "source": "kb/characters/ariel.md"
   },
   {
+   "from": "character:arthur",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:arthur",
+   "to": "character:merlin",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:arthur",
+   "to": "concept:ink-drops",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:arthur",
+   "to": "character:merlin",
+   "relation": "助手",
+   "source": "kb/characters/arthur.md（全セット / set14, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:arthur",
+   "to": "character:merlin",
+   "relation": "mentions",
+   "source": "kb/characters/arthur.md"
+  },
+  {
+   "from": "character:arthur",
+   "to": "concept:ink-drops",
+   "relation": "mentions",
+   "source": "kb/characters/arthur.md"
+  },
+  {
    "from": "character:barnaby",
    "to": "media:quest-of-wonders",
    "relation": "first_appearance",
@@ -3412,9 +3560,22 @@
   {
    "from": "character:cordelia",
    "to": "character:tinker-bell",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
+   "from": "character:cordelia",
+   "to": "character:tinker-bell",
    "relation": "仲間（グリマー）",
    "source": "kb/characters/cordelia.md（set14, official）",
    "confidence": "official"
+  },
+  {
+   "from": "character:cordelia",
+   "to": "character:tinker-bell",
+   "relation": "mentions",
+   "source": "kb/characters/cordelia.md"
   },
   {
    "from": "character:elsa",
@@ -3557,6 +3718,46 @@
    "source": "kb/characters/hana.md"
   },
   {
+   "from": "character:hans",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hans",
+   "to": "event:anna-abduction",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hans",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hans",
+   "to": "character:ursula",
+   "relation": "Anna を連れていった",
+   "source": "kb/characters/hans.md（G1/Q1, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hans",
+   "to": "event:anna-abduction",
+   "relation": "mentions",
+   "source": "kb/characters/hans.md"
+  },
+  {
+   "from": "character:hans",
+   "to": "character:ursula",
+   "relation": "mentions",
+   "source": "kb/characters/hans.md"
+  },
+  {
    "from": "character:jafar",
    "to": "set:02-rise-of-the-floodborn",
    "relation": "first_appearance",
@@ -3655,7 +3856,7 @@
    "confidence": "official"
   },
   {
-   "from": "character:illumineers",
+   "from": "concept:illumineer",
    "to": "character:jafar",
    "relation": "王冠を盗み返した",
    "source": "kb/characters/jafar.md（Q2, official）",
@@ -3900,13 +4101,6 @@
    "confidence": "secondary"
   },
   {
-   "from": "character:alan-a-dale",
-   "to": "character:martin",
-   "relation": "歌に歌う",
-   "source": "kb/characters/martin.md（set5, set12, official）",
-   "confidence": "official"
-  },
-  {
    "from": "character:martin",
    "to": "faction:the-vine",
    "relation": "一行を率いた",
@@ -4037,13 +4231,6 @@
    "confidence": "official"
   },
   {
-   "from": "character:arthur",
-   "to": "character:merlin",
-   "relation": "助手",
-   "source": "kb/characters/merlin.md（全セット / set14, official）",
-   "confidence": "official"
-  },
-  {
    "from": "character:merlin",
    "to": "character:shere-khan",
    "relation": "競合関係（推定）",
@@ -4079,6 +4266,39 @@
    "to": "character:shere-khan",
    "relation": "mentions",
    "source": "kb/characters/merlin.md"
+  },
+  {
+   "from": "character:milo-thatch",
+   "to": "set:03-into-the-inklands",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:milo-thatch",
+   "to": "character:amazu",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:milo-thatch",
+   "to": "location:archazias-island",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:milo-thatch",
+   "to": "character:amazu",
+   "relation": "mentions",
+   "source": "kb/characters/milo-thatch.md"
+  },
+  {
+   "from": "character:milo-thatch",
+   "to": "location:archazias-island",
+   "relation": "mentions",
+   "source": "kb/characters/milo-thatch.md"
   },
   {
    "from": "character:minnie-mouse",
@@ -4566,6 +4786,13 @@
   },
   {
    "from": "character:the-curator",
+   "to": "character:the-sultan",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-curator",
    "to": "location:great-illuminary",
    "relation": "創設した",
    "source": "kb/characters/the-curator.md（太古, secondary）",
@@ -4622,6 +4849,12 @@
    "source": "kb/characters/the-curator.md"
   },
   {
+   "from": "character:the-curator",
+   "to": "character:the-sultan",
+   "relation": "mentions",
+   "source": "kb/characters/the-curator.md"
+  },
+  {
    "from": "character:the-horned-king",
    "to": "set:10-whispers-in-the-well",
    "relation": "first_appearance",
@@ -4653,6 +4886,85 @@
    "to": "concept:villain-council",
    "relation": "mentions",
    "source": "kb/characters/the-queen.md"
+  },
+  {
+   "from": "character:the-sultan",
+   "to": "set:10-whispers-in-the-well",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-sultan",
+   "to": "character:the-curator",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-sultan",
+   "to": "concept:illusion-glimmer",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-sultan",
+   "to": "character:the-curator",
+   "relation": "mentions",
+   "source": "kb/characters/the-sultan.md"
+  },
+  {
+   "from": "character:the-sultan",
+   "to": "concept:illusion-glimmer",
+   "relation": "mentions",
+   "source": "kb/characters/the-sultan.md"
+  },
+  {
+   "from": "character:tinker-bell",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:tinker-bell",
+   "to": "character:venturo",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:tinker-bell",
+   "to": "character:cordelia",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:tinker-bell",
+   "to": "concept:lorebook",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:tinker-bell",
+   "to": "character:venturo",
+   "relation": "mentions",
+   "source": "kb/characters/tinker-bell.md"
+  },
+  {
+   "from": "character:tinker-bell",
+   "to": "character:cordelia",
+   "relation": "mentions",
+   "source": "kb/characters/tinker-bell.md"
+  },
+  {
+   "from": "character:tinker-bell",
+   "to": "concept:lorebook",
+   "relation": "mentions",
+   "source": "kb/characters/tinker-bell.md"
   },
   {
    "from": "character:ursula",
@@ -4736,13 +5048,6 @@
    "to": "concept:triton-trident",
    "relation": "奪った",
    "source": "kb/characters/ursula.md（set4/Q1, official）",
-   "confidence": "official"
-  },
-  {
-   "from": "character:hans",
-   "to": "character:ursula",
-   "relation": "Anna を連れていった",
-   "source": "kb/characters/ursula.md（G1/Q1, official）",
    "confidence": "official"
   },
   {
@@ -5540,6 +5845,13 @@
   },
   {
    "from": "concept:illumineer",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illumineer",
    "to": "character:the-curator",
    "relation": "mentions",
    "source": "kb/concepts/illumineer.md"
@@ -5589,6 +5901,12 @@
   {
    "from": "concept:illumineer",
    "to": "character:cordelia",
+   "relation": "mentions",
+   "source": "kb/concepts/illumineer.md"
+  },
+  {
+   "from": "concept:illumineer",
+   "to": "character:jafar",
    "relation": "mentions",
    "source": "kb/concepts/illumineer.md"
   },
@@ -10890,5 +11208,5 @@
    "source": "kb/sets/16-cosmic-quest.md"
   }
  ],
- "generated_from": "34229e1 2026-12-12"
+ "generated_from": "ff6013a 2026-12-12"
 }

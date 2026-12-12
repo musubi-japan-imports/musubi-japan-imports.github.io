@@ -3,7 +3,7 @@ id: concept:illumineer
 names: {en: "Illumineer", ja: "イルミニア"}
 type: concept
 first_appearance: set:01-the-first-chapter
-related: [character:the-curator, location:great-illuminary, character:venturo, character:martin, character:shanzay, character:hana, character:amazu, concept:story-star, character:cordelia]
+related: [character:the-curator, location:great-illuminary, character:venturo, character:martin, character:shanzay, character:hana, character:amazu, concept:story-star, character:cordelia, character:jafar]
 sources:
   - https://cdn.ravensburger.com/lorcana/s1-playersguide-en
   - https://wiki.mushureport.com/wiki/The_First_Chapter_-_Player's_Guide
@@ -44,6 +44,7 @@ updated: 2026-12-12
 - [[character:amazu]]
 - [[concept:story-star]]
 - [[character:cordelia]]
+- [[character:jafar]]
 
 ## 矛盾・未解決
 - なし
@@ -55,6 +56,7 @@ updated: 2026-12-12
 ## 関係（r6 相関表）
 - character:the-curator — 弟子に名付けた → concept:illumineer（太古, secondary）
 - character:archazia — dual inkcasting を教えた → concept:illumineer（set7, official）
+- concept:illumineer — 王冠を盗み返した → character:jafar（Q2, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **The Sorcerer's Spellbook**（set:02-rise-of-the-floodborn 68/204 EN 2、日本語名: 魔法使いの呪文書）

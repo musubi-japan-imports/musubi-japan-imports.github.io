@@ -3,7 +3,7 @@ id: character:the-curator
 names: {en: "The Curator", ja: "キュレーター"}
 type: character
 first_appearance: set:01-the-first-chapter
-related: [location:great-illuminary, concept:illumineer, concept:lore, media:players-guide, concept:story-star, set:10-whispers-in-the-well]
+related: [location:great-illuminary, concept:illumineer, concept:lore, media:players-guide, concept:story-star, set:10-whispers-in-the-well, character:the-sultan]
 sources:
   - https://cdn.ravensburger.com/lorcana/s1-playersguide-en
   - https://takaratomy.co.jp/products/disneylorcana/common/pdf/rulemanual_ss.pdf
@@ -41,6 +41,7 @@ updated: 2026-12-12
 - [[media:players-guide]]
 - [[concept:story-star]]
 - [[set:10-whispers-in-the-well]]
+- [[character:the-sultan]]
 
 ## 矛盾・未解決
 - conflict: 性格付け: mushureport「物語の断片に最初に手を伸ばした者」/ thegamer「ほとんど何もわかっていない謎の魔術師」
