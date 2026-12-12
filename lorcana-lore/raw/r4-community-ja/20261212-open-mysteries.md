@@ -6,6 +6,8 @@ method: ファン wiki・解説記事が「未解決」と明記している点�
 queries: ["Lorcana lore unanswered questions Curator identity theory Illumineers Lorcana community", "reddit Lorcana lore theory Illumineers mystery who flooded the Great Illuminary"]
 ---
 
+> **注（統制方針 2026-12-12）**: このファイルの表・箇条はすべて WebSearch の要約/抜粋から採録した **[via search summary]**。原ページは本環境から未読（blocked-urls.md 参照）。
+
 ## 未解決の謎（コミュニティが「公式未回答」としているもの）
 | # | 謎 | 状態 | 出典 |
 |---|---|---|---|
@@ -19,11 +21,11 @@ queries: ["Lorcana lore unanswered questions Curator identity theory Illumineers
 | 8 | 洪水は事故か故意か | 公式は "mistakenly flooded" と事故寄りの表現 | [official] https://www.disneylorcana.com/en-US/news/2026/06/flood-ink-evolved |
 
 ## ファン説
-- [community] 失われた弟子（最初の Illumineers）を見つければ Curator も見つかる。— thegamer
-- [community] Storyborn / Dreamborn / Floodborn の分類に関するファン説には「一理ある」とナラティブリードが発言。— https://www.thegamer.com/disney-lorcana-narrative-lead-interview-lore-story-reveal/
-- [community] "Fabled" の意味についての説。— https://www.thegamer.com/ive-got-a-wild-theory-about-what-fabled-means-to-disney-lorcana/（内容未取得）
-- [community] Belle と Maurice が大イルミナの修理装置/代替品を作っている説。
-- [community] Duke of Weselton + Mickey Detective が海藻を追い Ursula の関与を暴いた、という読み（カード間の物語）。
+- [community][via search summary] 失われた弟子（最初の Illumineers）を見つければ Curator も見つかる。— thegamer
+- [community][via search summary] Storyborn / Dreamborn / Floodborn の分類に関するファン説には「一理ある」とナラティブリードが発言。— https://www.thegamer.com/disney-lorcana-narrative-lead-interview-lore-story-reveal/
+- [community][via search summary] "Fabled" の意味についての説。— https://www.thegamer.com/ive-got-a-wild-theory-about-what-fabled-means-to-disney-lorcana/（内容未取得）
+- [community][via search summary] Belle と Maurice が大イルミナの修理装置/代替品を作っている説。
+- [community][via search summary] Duke of Weselton + Mickey Detective が海藻を追い Ursula の関与を暴いた、という読み（カード間の物語）。
 
 ## 未確認・追加調査候補
 - Reddit（r/Lorcana, r/DisneyLorcana）は本環境から取得不可。統制にネットワーク許可（reddit.com, tvtropes.org, wiki.mushureport.com, lorcana.fandom.com）を検討してもらう。
