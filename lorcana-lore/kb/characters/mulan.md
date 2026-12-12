@@ -1,6 +1,6 @@
 ---
 id: character:mulan
-names: {en: "Mulan", ja: ""}
+names: {en: "Mulan", ja: "ムーラン"}
 type: character
 first_appearance: 
 related: [media:iq-deep-trouble]

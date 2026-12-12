@@ -98,7 +98,9 @@ def conflict_lines(fm):
     real, notes = [], []
     for l in sec.splitlines():
         t = l.strip().lstrip("-*").strip()
-        if not t or not filled(t):
+        if not t or not filled(t) or re.match(r"^(解決済み|resolved)", t, re.I):
+            continue
+        if re.match(r"^(注|note)[:：]", t, re.I) and "確認済み" in t:
             continue
         (notes if re.match(r"^(注|note)[:：]", t, re.I) else real).append(t)
     return real, notes
@@ -134,7 +136,7 @@ def meaningful(text: str) -> bool:
 def load_kb():
     ents = {}
     for p in sorted(KB.rglob("*.md")):
-        if p.parent == KB:  # index.md / timeline.md / sources.md はエンティティではない
+        if p.parent == KB or p.stem.upper().startswith("README") or any(x.startswith("_") for x in p.relative_to(KB).parts):  # index/timeline/sources/README はエンティティではない
             continue
         text = p.read_text(encoding="utf-8")
         fm, body = split_frontmatter(text)
@@ -278,11 +280,11 @@ def coverage(ents, graph):
         # 動機
         mot = [c for c in chars if filled(ents[c].get("motivation")) or has_kw(ents[c], "動機", "目的", "motivation")]
         cells["motivations"] = ratio(len(mot), len(chars)) if chars else "none"
-        rank = {"none": 0, "partial": 1, "full": 2}
+        rank = {"none": 0, "partial": 1, "full": 2, "done": 2, "complete": 2}
         for k, _ in COV_KEYS:  # 保管の判定と自動判定の高い方を採る
             ev = str(explicit.get(k) or "")
             if ev in rank and rank[ev] > rank.get(cells[k], 0):
-                cells[k] = ev
+                cells[k] = "full" if rank[ev] == 2 else ev
         rows.append({"set": s, "cells": cells, "n_members": len(mem), "n_chars": len(chars),
                      "counts": {"flavor": (len(fl), len(chars)), "media": len(med),
                                 "ja": (len(withja), tot), "mot": (len(mot), len(chars))}})
@@ -510,7 +512,7 @@ def write_gaps(ents, graph, rows, stamp):
         for n in notes:
             provisional[n].append(eid)
     for n, ids in provisional.items():
-        add(1 if len(ids) >= 5 else 2, "本文未確認",
+        add((1 if len(ids) >= 5 else 2) if ("未確認" in n or "暫定" in n) else 3, "本文未確認" if "未確認" in n else "出典の経路",
             f"{len(ids)} 件のエンティティに注記「{n[:80]}」 — 一次ページ本文での確認が必要: " +
             ", ".join(f"`{x}`" for x in ids[:12]) + (" …" if len(ids) > 12 else ""))
     # community のみ

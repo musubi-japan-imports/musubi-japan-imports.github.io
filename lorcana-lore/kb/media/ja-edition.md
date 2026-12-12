@@ -8,14 +8,17 @@ sources:
   - https://dengekionline.com/article/202504/38812
   - https://gamebiz.jp/news/419663
   - https://takaratomy.co.jp/product_release/pdf/p240829.pdf
+  - https://www.disney.co.jp/shopping/itemnews/20240911_01
+  - https://www.takaratomy.co.jp/products/disneylorcana/news/other/20909/
 confidence: secondary
 conflicts: []
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r3-media/media-catalog.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-glossary-ja-en.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [secondary] タカラトミー発売の日本語版。第 1 弾「THE FIRST CHAPTER 物語のはじまり」2025-01-25、第 6 弾「大いなるアズライト」2025-10-31、「WILDS UNKNOWN 未知なる彼方へ!」2026-05-08（英語版と初の同時発売）。用語: イルミニア、グリマー、ロアのかけら。
+- 2024-08-29 プレスリリースで発表（東京おもちゃショー2024）。公式サイト https://www.takaratomy.co.jp/products/disneylorcana/、公式 X @DisneyLOR_JP。日本語版はローテーションを英語版に追いつくまで実施しない [secondary]。セット別の和名・発売日は各 set エンティティ参照。
 
 ## 時系列での登場
 - 2025-01-25〜

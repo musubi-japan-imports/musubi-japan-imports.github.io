@@ -1,27 +1,28 @@
-_Mapper の手書き分析（kb スナップショット 2026-12-12、r3-media を取り込んだ後。エンティティ 66 件）。下の「自動検出」の一覧と合わせて読む。_
+_Mapper の手書き分析（kb スナップショット: archive bb10f22、r2・r3・r4 を取り込んだ後。エンティティ 109 件）。下の「自動検出」の一覧と合わせて読む。_
 
 ### 全体の所見
-- kb の全 66 件が r3-media 由来で、検索要約経由（ページ本文は未確認）。**official と付いていても、まだ本文で確かめていない。** 最初にやるべきは一次ページの本文を確認すること。
-- 網羅が厚いのは「関連メディア」だけ。公式ストーリー本文・フレーバーテキスト・日本語名称はほぼ空（r1 / r2 / r4 待ち）。
-- 物語の骨格はこう読める: Curator と Great Illuminary（Set1）→ Martin が lorebook を開けてインクの洪水と Floodborn（Set2）→ Ursula と entangled glimmers（Set4、1 年目の山場）→ Archazia の島（Set7）→ Jafar と Hexwell Crown（Set8）→ the Vine のアーク（Attack of the Vine!）→ Hyperia City（Set14）。**Set3・5・6・9・10・11 と Wilds Unknown は、物語上の要点が空。**
-- kb/timeline.md の A 表は、先頭 9 行が B（物語内の出来事順）の列構成になっている（列数が合わない）。保管セッションに整形を依頼する。
+- **前回から解決したこと:** セット番号（Wilds Unknown=12 / Attack of the Vine!=13）。フレーバーテキストが Set1〜13 で揃った（r2、公式カードカタログ由来で本文確認済み）。物語内の出来事順（timeline B 表 0〜13）。
+- **物語の骨格（kb/timeline.md B 表）:** Curator が大イルミナを建てる → Illumineer の召喚（Set1）→ Martin が lorebook を開けて洪水と Floodborn（Set2）→ インクランド探索（Set3）→ Ursula と Hexwell Crown（Set4）→ Chromicons で修復（Set5）→ アズライト海（Set6）→ Archazia の島と Coils（Set7）→ Jafar の治世（Set8）→ Whispers と研究室（Set10）→ Vine と凍結（Set11）→ Vine の拡大と Amazu（Set12）→ Vine アーク完結（Set13）→ Hyperia City（Set14）。
+- **B 表で抜けている所:** Set9（Fabled）の物語上の出来事が無い。Set14 は「新たな謎の開始（予想）」だけで community 扱い。
+- **一番大きな穴は公式ストーリー本文**（r1 がまだ届いていない）。official_story は全セット partial で、full が 1 つも無い。カードの断片はそろったが、公式 story ページ・narrative 記事の本文による骨格の裏付けが無い。
+- **検索要約経由で本文が未確認のもの:** r3 由来 66 件、r4 由来 19 件。
 
 ### 優先度つきの問い（上位 10）
 | # | 優先 | 問い | 当たる情報源 | 検索クエリ案 |
 |---|---|---|---|---|
-| 1 | P1 | Set3・5・6・9・10・11・Wilds Unknown の公式ストーリー（narrative 記事・story 章）は何か | disneylorcana.com/en-US/story の各章、/news の narrative 記事、files.disneylorcana.com の Player's Guide PDF | `site:disneylorcana.com narrative "Into the Inklands"` / `site:disneylorcana.com "Shimmering Skies" story` / `site:disneylorcana.com news "Whispers in the Well"` / `"Fabled" Lorcana narrative` |
-| 2 | P1 | Set9〜14 の正式な番号。Wilds Unknown と Attack of the Vine! はどちらが Set12 でどちらが Set13 か。Set12・13 の kb エントリが無い | 公式のリリース告知、Collector's Guide Sets 9–13 の商品ページ、Ravensburger のプレスリリース | `"Set 12" Lorcana "Wilds Unknown"` / `"Set 13" Lorcana "Attack of the Vine"` / `site:ravensburger.us Lorcana set 12` |
-| 3 | P1 | 英語版の各セットの発売日（kb にはほぼ無い） | 公式 news、Ravensburger のプレスリリース、ICv2 | `site:icv2.com "Disney Lorcana" release date set` / `site:disneylorcana.com "available" "Rise of the Floodborn"` |
-| 4 | P1 | Quest of Wonders の形式（物語本／graphic novel／art book）、語り手（Rayyan か Shanzay か）、「陰謀と裏切り」の中身 | 版元の商品ページ、Amazon の内容紹介、公式 news、レビュー記事 | `"Quest of Wonders" "Illumineer's Lorebook" review` / `"Quest of Wonders" Rayyan Shanzay` / `"Quest of Wonders" Lorcana betrayal` |
-| 5 | P1 | Venturo（根拠は community だけ）と Shanzay／「Shayzan」の表記ゆれの確定 | 公式カード DB、公式 news、Quest of Wonders の公式説明 | `"Venturo" site:disneylorcana.com` / `"Shanzay" OR "Shayzan" Lorcana Illumineer` |
-| 6 | P1 | Inkcaster は何か（kb には名前しかない） | 公式 news、デジタル版／D23 2026 の告知 | `"Inkcaster" Lorcana` / `site:disneylorcana.com Inkcaster` |
-| 7 | P2 | Pegasus のプロモカード名（Searching High and Low か Searching Far and Wide か） | 公式カード DB（カード本体の画像）、Lorcast／dreamborn 等のカード DB | `"Pegasus" "Searching High and Low" Lorcana` / `"Pegasus" "Searching Far and Wide"` |
-| 8 | P2 | 各セットの日本語公式名と主要キャラ・概念の日本語表記（59 件が未確定） | takaratomy.co.jp の公式日本語サイト、日本語版のカードリスト、電撃オンライン | `site:takaratomy.co.jp ロルカナ` / `ロルカナ 日本語版 第2弾 セット名` / `ロルカナ フラッドボーン イルミニア 用語` |
-| 9 | P2 | ストーリー性のあるカードのフレーバーテキスト（全セットで 0 件） | 公式カード DB、dreamborn.ink、lorcana.gg、Mushu Report wiki のカードページ | `site:wiki.mushureport.com flavor text <カード名>` / `Lorcana "flavor text" Rise of the Floodborn lore` |
-| 10 | P2 | Great Hunny Rescue の発売日（10/02・03・13・23 の 4 説）と、Collector's Guide 9–13 が収録する Illumineer's Quest | 公式 news、Ravensburger の商品ページ | `"Great Hunny Rescue" release date site:disneylorcana.com` / `"Collector's Guide" "Sets 9-13" contents` |
+| 1 | P1 | 公式 story 章と narrative 記事の本文で、timeline B 表 0〜13 の骨格を裏付ける。official_story を full にできるセットはどれか | disneylorcana.com/en-US/story（magic / roar / shimmering 等の章）、/news の narrative 記事、Player's Guide PDF（files.disneylorcana.com） | `site:disneylorcana.com/en-US/story` / `site:disneylorcana.com news narrative 2024` / `site:files.disneylorcana.com players guide` |
+| 2 | P1 | Set9 Fabled の物語上の出来事は何か（B 表に行が無く、紐づくエンティティも 1 件） | Fabled の narrative 記事、Fabled カードのフレーバー（r2 の追加抽出） | `site:disneylorcana.com Fabled narrative` / `Lorcana Fabled story Illumineers` |
+| 3 | P1 | Archazia の正体。公式カードでは巨大なフクロウ、wiki では第一世代 Illumineer。両立するのか | Set6・7 のカード本文、Quest of Wonders の公式説明、Set7 の narrative 記事 | `Archazia owl Illumineer Lorcana` / `site:disneylorcana.com Archazia` |
+| 4 | P1 | Curator と最初の Illumineers の正体・過去・失踪理由（r4 open mysteries #1, #2）。建設と失踪は secondary にとどまる | ルールマニュアル（official）、Lorecast の物語回、Set10 の研究室関連カード | `Lorcana Curator disappeared first Illumineers` / `Lorecast Curator story` |
+| 5 | P1 | 英語版の各セット発売日（ほぼ全部が未収集） | 公式 news、Ravensburger のプレスリリース、ICv2 | `site:icv2.com "Disney Lorcana" release date` / `site:ravensburger.us Lorcana release` |
+| 6 | P1 | the Vine の初出は Set10（二次情報）か Set11（カード）か。Whispers in the Well の時点で Vine は示唆されているか | Set10 の narrative 記事・公式動画、Set10 カード全文 | `"Whispers in the Well" Lorcana Vine story` |
+| 7 | P1 | Martin の位置づけ（r2 は Floodborn と分類し、公式資料では lorebook を開けた Illumineer）。Martin・Shanzay・Venturo の 3 人の役割と、Venturo の公式な扱い | 公式 story、Set7 の Coils 関連カード、ルールブック | `Lorcana Martin Shanzay Venturo Illumineers` / `"Venturo" site:disneylorcana.com` |
+| 8 | P2 | 日本語の公式表記を確定する。大イルミナ／グレート・イルミナリー、シャンザイ／シャンサイ、ヴェンチュロ／ヴェンチューロ、Chromicon・Hexwell Crown のカタカナ、Hana・Amazu の和名。日本語名が無いエンティティは約 70 件 | takaratomy.co.jp の公式サイト（disneylorcana.jp は運営者が未確認）、日本語版のカードテキスト | `site:takaratomy.co.jp ロルカナ 大イルミナ` / `ロルカナ クロミコン` / `ロルカナ ヘックスウェル` |
+| 9 | P2 | Quest of Wonders の形式・語り手・陰謀の中身。Inkcaster が物語上で何を指すか | 版元の商品ページ、レビュー、ルールブックの用語集 | `"Quest of Wonders" review Rayyan` / `Lorcana inkcaster lore meaning` |
+| 10 | P2 | Set14 Hyperia City のフレーバーと物語（「新たな謎」は予想の段階）、Gateway（g1）の位置づけ | 公式カードカタログの次のスナップショット、D23 2026 パネルの記事 | `"Hyperia City" Lorcana story` / `Lorcana Gateway set story` |
 
 ### P3（余裕があれば）
-- 「Illumineer Tales」動画シリーズは実在するか（根拠は community だけ）。公式 YouTube の再生リストを確認する。
-- 動機の記述が無いキャラ 11 件（Archazia、Jafar、Martin、Mulan、Pegasus、Peter Pan、Piglet、Shanzay、Venturo、Winnie the Pooh、Yen Sid）。first_appearance が未設定のエンティティ 10 件。
-- 孤立しているエンティティ（Lorecast、Companion App、Quick Start Books、EPCOT Festival of the Arts、Illumineer Tales）が、どのセットやキャラとつながるか。
-- Lorecast（公式ポッドキャスト、shows.acast.com）の物語回の一覧は、ストーリーの一次情報になりうる。
+- 動機の記述があるキャラは Ursula・Jafar・Rayyan・Curator の 4 件だけ。ほかの 24 件は空。
+- 日本語版と英語版でフレーバーが異なる例（Lantern）がある。ほかにも日本語版独自のフレーバーがないか調べる。
+- 孤立しているエンティティ（Elsa、Maleficent、Mickey、Queen of Hearts、Lorecast、Companion App など）がどのセットとつながるか（first_appearance を埋める）。
+- 「Illumineer Tales」動画シリーズは実在するか（根拠は community だけ）。

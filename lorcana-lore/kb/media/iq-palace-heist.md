@@ -9,10 +9,13 @@ sources:
   - https://gamingtrend.com/reviews/lorcana-illumineers-quest-palace-heist-review-lorcana-perfected
   - https://www.goonhammer.com/mikey-mouse-club-62-illumineers-quest-place-heist-reviewed
   - https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative
+  - https://screenrant.com/disney-lorcana-illumineers-quest-palace-heist-jafars-story/
+  - https://www.disneylorcana.com/en-GB/story/missing-piece-an-epilogue
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: secondary
 conflicts:
   - "プレイ人数: 1–2 人（小売）/ 最大 4 人（wiki）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
@@ -20,6 +23,7 @@ updated: 2026-12-12
 - [secondary] Jafar の宮殿に忍び込み Hexwell Crown を奪い返して脱出し、Jafar の力を削ぐ。Jafar の手下や Aladdin 作品の「幻影の heel-turn キャラ」とも戦う。MSRP $59.99。
   - 原文: "It's up to the Illumineers to steal back the Hexwell Crown and escape, thus robbing Jafar of his power."
 - 公式 narrative 記事 "HIS REIGN BEGINS"（2025-05）が物語導入 [official、本文未取得]。
+- 公式エピローグ "Missing Piece: An Epilogue" あり [official: r4、本文未確認]。
 
 ## 時系列での登場
 - 2025-06-06 発売（ICv2）
@@ -33,3 +37,18 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - conflict: プレイ人数: 1–2 人（小売）/ 最大 4 人（wiki）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Sudden Power**（media:iq-palace-heist 21/35 EN Q2）
+  - 原文: "'Yes! I can feel it! All of Lorcana shall tremble before me!'"
+  - 要約: 「ついに感じる！ロルカナ全土が我が前に震えるのだ！」（Illumineer's Quest: Palace Heist のジャファー）。
+- [A] **Amber Chromicon**（media:iq-palace-heist 32/204 EN 5）
+  - 原文: "'Comfort the weak and weary.' / —Inscription"
+  - 要約: アンバー・クロミコンの銘文「弱き者、疲れた者を慰めよ」。
+- [A] **Ludwig von Drake – Self-Proclaimed Genius**（media:iq-palace-heist 151/204 EN 5）
+  - 原文: "'So you see, there’s a dark void at the edge of Lorcana. A complete absence of electromagnetic radiation! What’s it made of? I don’t know! The light’s just gone. Kaput!'"
+  - 要約: ルートヴィッヒ・フォン・ドレイク「ロルカナの果てには暗い虚無がある。電磁放射が完全に欠如している…光がただ消えている」。ロルカナの果ての謎。
+- [A] **Sapphire Coil**（media:iq-palace-heist 179/204 EN 7）
+  - 原文: "A single flash of light from the coil on Venturo's leg could blind any foe."
+  - 要約: ヴェンチュロの脚のコイルの閃光はどんな敵も眩ませる。

@@ -1,0 +1,61 @@
+---
+id: concept:vine-replica
+names: {en: "Vine replicas (\"Created by the Vine\")", ja: ""}
+type: concept
+first_appearance: set:13-attack-of-the-vine
+related: []
+sources:
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+confidence: official
+conflicts: []
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+updated: 2026-12-12
+---
+
+## 概要
+- [official] Vine が生み出すグリマーの複製（Attack of the Vine!）[official: r2]。
+
+## 時系列での登場
+- （未収集）
+
+## 関連
+- なし
+
+## 矛盾・未解決
+- なし
+- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Ursula – Created by the Vine**（set:13-attack-of-the-vine 26/207 EN 13）
+  - 原文: "The vine-created copy of Vanessa was as dangerous as it was beautiful."
+  - 要約: ヴァインが生み出したヴァネッサ（アースラ）の複製は美しくも危険だった。「Created by the Vine」＝ヴァインによる複製グリマー。
+- [A] **Mrs. Incredible – Created by the Vine**（set:13-attack-of-the-vine 51/207 EN 13）
+  - 原文: "The vine's copy took her most valuable possession: her identity."
+  - 要約: ヴァインの複製はミセス・インクレディブルから最も大切なもの＝アイデンティティを奪った。
+- [A] **One and Only**（set:13-attack-of-the-vine 67/207 EN 13）
+  - 原文: "'Is that. . . . me? The vine made a copy of me to defend itself?!'"
+  - 要約: 「あれは…私？ヴァインが自分を守るために私のコピーを作ったの？」
+- [A] **Protective Aura**（set:13-attack-of-the-vine 68/207 EN 13）
+  - 原文: "The glow of the vine-created replicas was beautiful . . . but unsettling."
+  - 要約: ヴァインが生んだ複製たちの輝きは美しいが不穏だった。
+- [A] **Peter Pan – Created by the Vine**（set:13-attack-of-the-vine 89/207 EN 13）
+  - 原文: "The replicas the vine created glowed with an infusion of mixed ink."
+  - 要約: ヴァインの複製はミックスインクの注入で輝いていた。
+- [A] **Robin Hood – Created by the Vine**（set:13-attack-of-the-vine 159/207 EN 13）
+  - 原文: "The vine created defenders to keep silent watch on the surrounding lands."
+  - 要約: ヴァインは周囲の土地を黙って見張る守護者（複製）を生み出した。
+- [A] **Aladdin – Created by the Vine**（set:13-attack-of-the-vine 177/207 EN 13）
+  - 原文: "'Wait, that's not an Aladdin glimmer—that's a vineling replica!'  / —Shanzay, an Illumineer"
+  - 要約: シャンゼイ「アラジン・グリマーじゃない、ヴァインリングの複製よ！」
+- [B] **Pete – Created by the Vine**（set:13-attack-of-the-vine 52/207 EN 13）
+  - 原文: "Compared to actual Pete glimmers, this vine's copy was almost more pleasant to deal with."
+  - 要約: 本物のピート・グリマーより、ヴァインのコピーの方がまだ付き合いやすい。
+- [B] **Gaston – Created by the Vine**（set:13-attack-of-the-vine 115/207 EN 13）
+  - 原文: "'Of course the vine would copy me. Look at him! He's almost as handsome as I am.' / —Gaston"
+  - 要約: ガストン「ヴァインが俺をコピーするのは当然だ」。
+- [B] **Startle**（set:13-attack-of-the-vine 169/207 EN 13）
+  - 原文: "“Hey, careful, buddy! That’s not me. That's a vine copy of me!' / —Aladdin"
+  - 要約: アラジン「そいつは俺じゃない、ヴァインのコピーだ！」
+- [B] **Willie the Giant – Created by the Vine**（set:13-attack-of-the-vine 178/207 EN 13）
+  - 原文: "The vine's embrace helped shield its replicas from harm."
+  - 要約: ヴァインの抱擁が複製たちを害から守った。

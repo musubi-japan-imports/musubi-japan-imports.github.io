@@ -1,6 +1,6 @@
 ---
 id: character:winnie-the-pooh
-names: {en: "Winnie the Pooh", ja: ""}
+names: {en: "Winnie the Pooh", ja: "くまのプーさん"}
 type: character
 first_appearance: 
 related: [media:iq-great-hunny-rescue, character:piglet]

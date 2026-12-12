@@ -1,67 +1,76 @@
 # ロルカナ・ストーリー全体図
 
-_自動生成: `map/build.py` / kb スナップショット dda47bd 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット 71fc046 2026-12-12_
 
-ノード 66・エッジ 372。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
+ノード 109・エッジ 500。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 
 ## 1. ストーリー年表
 
 ```mermaid
 timeline
     title セット順のストーリー（kb/timeline.md の要点＋event エンティティ）
-    The First Chapter / THE FIRST CHAPTER 物語のはじまり : Curator が Great Illuminary でロアを収集・保存してきた。新たな Illumineer がその仕 : Great Illuminary、Curator の仕事を継ぐ Illumineer
-    Rise of the Floodborn : Martin が施錠 lorebook を開け、インクの洪水 → Floodborn 誕生。Illumineer は複数 : Martin が lorebook を開けインクの洪水 → Floodborn
-    Into the Inklands : （出来事未収集）
-    Ursula's Return : Ursula が Lorcana 支配を狙い entangled glimmers を率いる（第 1 年目の山場） : Ursula の台頭、第 1 年目のクライマックス
-    Shimmering Skies : （出来事未収集）
-    Azurite Sea / 大いなるアズライト : （出来事未収集）
-    Archazia's Island : （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を : Illumineers が Great Illuminary 復興のため Archazia の島へ出航 : Great Illuminary 復興のため Archazia の島へ
-    Reign of Jafar : Jafar が Hexwell Crown で力を得る → Illumineers が奪還 : Jafar の治世、Hexwell Crown
-    Fabled : （出来事未収集）
-    Whispers in the Well : （出来事未収集）
-    Winterspell : （出来事未収集）
-    Hyperia City : Hyperia City（metro meets fantasy の街）が舞台に : metro meets fantasy の街、Coco 初登場 : D23 2026 Disney Lorcana panel
-    Attack of the Vine! : the Vine が Piglet を攫う → プーさん一行が救出、Vine アーク完結 : Vine アーク
-    Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ! : （出来事未収集）
+    The First Chapter / THE FIRST CHAPTER 物語のはじまり : 大イルミナ、Curator の仕事を継ぐ Illumineer、インクキャスターでグリマー召喚 : プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚
+    Rise of the Floodborn / フラッドボーンの渾沌 : Martin が lorebook を開け洪水 → Floodborn、ロア流出 : Martin が施錠 lorebook を開け、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn  : The Flood (ink flood) / （インクの）洪水 / フラッド
+    Into the Inklands / インクランド探訪 : 流出ロアを求めインクランド探索、Venturo カード初出 : 流出ロアを求めグリマーとヴィランがインクランドを探索。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての
+    Ursula's Return / 逆襲のアースラ : Ursula が Hexwell Crown・三叉槍を狙う、Minnie 囚われ、Belle の薔薇 : Ursula が Hexwell Crown と Triton の三叉槍を狙いグリマーを絡め取る。Minnie 囚われ、
+    Shimmering Skies / 星々の輝き : 大イルミナ崩壊、Merlin の幻視、6 Chromicons : イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chrom
+    Azurite Sea / 大いなるアズライト : 海賊の章（Smee）、フクロウが王冠片を持ち去る : アズライト海（Smee の企み）。巨大なフクロウ（Archazia）が王冠片を持って海を越えた痕跡
+    Archazia's Island / アーケイジアと魔法の島 : Archazia の島、Coils、王冠復元・Jafar 戴冠 : （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を : Illumineers が大イルミナ復興のため Archazia の島へ。Martin/Shanzay/Venturo 
+    Reign of Jafar / ジャファーの王権 : Jafar の治世と幻影、王冠奪還 : Jafar の治世。幻影（スカラベで対抗）、金庫にロアを隠す。Illumineers が Hexwell Crown を
+    Fabled / FABLED 物語のおもいで : FABLED 物語のおもいで（特別プロモパック）
+    Whispers in the Well : 破れたロアブック、Whispers、Hana's Herborium、Curator の小物 : 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herbo
+    Winterspell : Vine 出現（カード上）、凍結呪文が裏目
+    Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ！ : Vine がロルカナを覆う、Illumineer Amazu : Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡
+    Attack of the Vine! / ヴァインズ・アタック! : Vine がインクを吸い尽くす、複製グリマー・vineling : Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーン
+    Hyperia City / ハイペリアシティ : metro meets fantasy の街、Coco 初登場 : Hyperia City（metro meets fantasy の街）。新たな謎の開始（予想） : D23 2026 Disney Lorcana panel
+    Gateway : （出来事未収集）
 ```
 
 ### kb/timeline.md の項目
 
-- ［A. セット発売順（現実世界の時系列）］ 1 / — / Curator が Great Illuminary でロアを収集・保存してきた。新たな Illumineer がその仕事を継ぐ / set:01 / character:the-curator, location:great-illuminary / media:players-guide / official
-- ［A. セット発売順（現実世界の時系列）］ ? / — / （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を探す旅。陰謀と裏切り / set:07 前日譚的 / character:rayyan, character:archazia / media:quest-of-wonders / official / secondary（時期不明）
-- ［A. セット発売順（現実世界の時系列）］ 2 / — / Martin が施錠 lorebook を開け、インクの洪水 → Floodborn 誕生。Illumineer は複数召喚されている / set:02 / character:martin, concept:floodborn / media:video-rotf-lore / official
-- ［A. セット発売順（現実世界の時系列）］ 3 / — / Ursula が Lorcana 支配を狙い entangled glimmers を率いる（第 1 年目の山場） / set:04 / character:ursula / media:iq-deep-trouble / official
-- ［A. セット発売順（現実世界の時系列）］ 4 / — / Illumineers が Great Illuminary 復興のため Archazia の島へ出航 / set:07 / character:archazia / media:lore-cards-set7 / official
-- ［A. セット発売順（現実世界の時系列）］ 5 / — / Jafar が Hexwell Crown で力を得る → Illumineers が奪還 / set:08 / character:jafar, concept:hexwell-crown / media:iq-palace-heist / secondary
-- ［A. セット発売順（現実世界の時系列）］ 6 / — / the Vine が Piglet を攫う → プーさん一行が救出、Vine アーク完結 / set:attack-of-the-vine / faction:the-vine, character:piglet / media:iq-great-hunny-rescue / secondary
-- ［A. セット発売順（現実世界の時系列）］ 7 / — / Hyperia City（metro meets fantasy の街）が舞台に / set:14 / location:hyperia-city / event:d23-2026-lorcana-panel / official
-- ［A. セット発売順（現実世界の時系列）］ ? / — / Shanzay が古い lorebook（Rayyan の日記）を見つけ余白に注を書く（現在時点、時期不明） / — / character:shanzay / media:quest-of-wonders / official
-- ［A. セット発売順（現実世界の時系列）］ 1 / set:01-the-first-chapter / The First Chapter / THE FIRST CHAPTER 物語のはじまり / 2023-08 頃（トレーラー公開時期。発売日は未収集） / 2025-01-25 / Great Illuminary、Curator の仕事を継ぐ Illumineer / media:players-guide, media:ja-edition / official / secondary
-- ［A. セット発売順（現実世界の時系列）］ 2 / set:02-rise-of-the-floodborn / Rise of the Floodborn / 未収集（ロア動画 2023-11） / Martin が lorebook を開けインクの洪水 → Floodborn / media:video-rotf-lore / official
-- ［A. セット発売順（現実世界の時系列）］ 3 / set:03-into-the-inklands / Into the Inklands / 未収集
-- ［A. セット発売順（現実世界の時系列）］ 4 / set:04-ursulas-return / Ursula's Return / 2024-05 頃（Deep Trouble と同時） / Ursula の台頭、第 1 年目のクライマックス / media:iq-deep-trouble / official / secondary
-- ［A. セット発売順（現実世界の時系列）］ 5 / set:05-shimmering-skies / Shimmering Skies / 未収集
-- ［A. セット発売順（現実世界の時系列）］ 6 / set:06-azurite-sea / Azurite Sea / 大いなるアズライト / 未収集 / 2025-10-31 / media:ja-edition / secondary
-- ［A. セット発売順（現実世界の時系列）］ 7 / set:07-archazias-island / Archazia's Island / 2025（Lore カード記事 2025-02） / Great Illuminary 復興のため Archazia の島へ / media:lore-cards-set7 / official
-- ［A. セット発売順（現実世界の時系列）］ 8 / set:08-reign-of-jafar / Reign of Jafar / 2025（narrative 記事 2025-05） / Jafar の治世、Hexwell Crown / media:iq-palace-heist / official / secondary
-- ［A. セット発売順（現実世界の時系列）］ 9? / set:09-fabled / Fabled / 未収集
-- ［A. セット発売順（現実世界の時系列）］ 10? / set:10-whispers-in-the-well / Whispers in the Well / 未収集
-- ［A. セット発売順（現実世界の時系列）］ 11? / set:11-winterspell / Winterspell / 未収集
-- ［A. セット発売順（現実世界の時系列）］ 12/13? / set:wilds-unknown / Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ! / 2026-05-08（日英同時） / 2026-05-08 / media:ja-edition / secondary
-- ［A. セット発売順（現実世界の時系列）］ 12/13? / set:attack-of-the-vine / Attack of the Vine! / 未収集 / Vine アーク / media:iq-great-hunny-rescue / secondary
-- ［A. セット発売順（現実世界の時系列）］ 14 / set:14-hyperia-city / Hyperia City / プレリリース 2026-10-16 / metro meets fantasy の街、Coco 初登場 / event:d23-2026-lorcana-panel / official
+- ［A. セット発売順（現実世界の時系列）］ 1 / set:01-the-first-chapter / The First Chapter / THE FIRST CHAPTER 物語のはじまり / 未収集（トレーラー 2023-08） / 2025-01-25 / 大イルミナ、Curator の仕事を継ぐ Illumineer、インクキャスターでグリマー召喚 / r3, r4 / official / secondary(JA 日付)
+- ［A. セット発売順（現実世界の時系列）］ 2 / set:02-rise-of-the-floodborn / Rise of the Floodborn / フラッドボーンの渾沌 / 未収集（ロア動画 2023-11） / 2025-03-22 / Martin が lorebook を開け洪水 → Floodborn、ロア流出 / r2, r3, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 3 / set:03-into-the-inklands / Into the Inklands / インクランド探訪 / 未収集 / 2025-05-17 / 流出ロアを求めインクランド探索、Venturo カード初出 / r2, r4 / official / secondary
+- ［A. セット発売順（現実世界の時系列）］ 4 / set:04-ursulas-return / Ursula's Return / 逆襲のアースラ / 2024-05 頃（Deep Trouble と同時） / 2025-07-12 / Ursula が Hexwell Crown・三叉槍を狙う、Minnie 囚われ、Belle の薔薇 / r2, r3, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 5 / set:05-shimmering-skies / Shimmering Skies / 星々の輝き / 未収集 / 2025-09-06 / 大イルミナ崩壊、Merlin の幻視、6 Chromicons / r2, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 6 / set:06-azurite-sea / Azurite Sea / 大いなるアズライト / 未収集 / 2025-10-31 / 海賊の章（Smee）、フクロウが王冠片を持ち去る / r2, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 7 / set:07-archazias-island / Archazia's Island / アーケイジアと魔法の島 / 2025（Lore カード記事 2025-02） / 2025-12-27 / Archazia の島、Coils、王冠復元・Jafar 戴冠 / r2, r3 / official
+- ［A. セット発売順（現実世界の時系列）］ 8 / set:08-reign-of-jafar / Reign of Jafar / ジャファーの王権 / 2025（narrative 記事 2025-05） / 2026-02-21 / Jafar の治世と幻影、王冠奪還 / r2, r3 / official
+- ［A. セット発売順（現実世界の時系列）］ 9 / set:09-fabled / Fabled / FABLED 物語のおもいで（特別プロモパック） / 未収集 / 2025-12-27〜（第7弾 BOX 同梱） / （再録中心） / r2, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 10 / set:10-whispers-in-the-well / Whispers in the Well / （単独発売なし） / 未収集 / — / 破れたロアブック、Whispers、Hana's Herborium、Curator の小物 / r2, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 11 / set:11-winterspell / Winterspell / （単独発売なし） / 未収集 / — / Vine 出現（カード上）、凍結呪文が裏目 / r2, r4 / official / secondary
+- ［A. セット発売順（現実世界の時系列）］ 12 / set:12-wilds-unknown / Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ！ / 2026-05-08 / 2026-05-08（日英同時） / Vine がロルカナを覆う、Illumineer Amazu / r2, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 13 / set:13-attack-of-the-vine / Attack of the Vine! / ヴァインズ・アタック! / 未収集 / 2026-07-17（conflict あり） / Vine がインクを吸い尽くす、複製グリマー・vineling / r2, r4 / official / secondary
+- ［A. セット発売順（現実世界の時系列）］ 14 / set:14-hyperia-city / Hyperia City / ハイペリアシティ / プレリリース 2026-10-16 / 2026-10-16 / metro meets fantasy の街、Coco 初登場 / r3, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ — / set:g1-gateway / Gateway / — / 未収集 / — / 入門製品 / r2 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 0 / Curator が大イルミナを建て、ストーリー・スターの力で物語を集め再構築しようとした。弟子＝最初の Illumineers。何時代も後に Curator と最初の Illumineers が失踪 / — / character:the-curator, concept:story-star / r4（ルールマニュアル=official、建設・失踪=secondary） / official / secondary
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ ? / （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を探す旅。陰謀と裏切り / set:07 前日譚的 / character:rayyan, character:archazia, media:quest-of-wonders / r3 / official / secondary
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 1 / プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚 / set:01 / concept:illumineer, concept:inkcaster / r3, r4 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 2 / Martin が施錠 lorebook を開け、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn 化、ロア（ピーター・パンの短剣、呪文書、三叉槍?）が流出。Venturo が洪水に足をすくわれる / set:02 / event:the-flood, character:martin, concept:floodborn / r2, r3, r4 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 3 / 流出ロアを求めグリマーとヴィランがインクランドを探索。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 / set:03 / location:inklands, location:edge-of-lorcana / r2 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 4 / Ursula が Hexwell Crown と Triton の三叉槍を狙いグリマーを絡め取る。Minnie 囚われ、Belle は癒やしの薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に / set:04 / iq-deep-trouble / character:ursula, concept:hexwell-crown / r2, r3, r4 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 5 / イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chromicons を集めて修復。Jafar が Basil を催眠して王冠を追う。Martin は Chromicons がより大きな謎の一部と気づく / set:05 / concept:chromicon, character:merlin, character:jafar / r2, r4 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 6 / アズライト海（Smee の企み）。巨大なフクロウ（Archazia）が王冠片を持って海を越えた痕跡 / set:06 / location:azurite-sea, character:archazia / r2, r4 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 7 / Illumineers が大イルミナ復興のため Archazia の島へ。Martin/Shanzay/Venturo が Coils を装着。Hexwell の力で王冠が復元し Jafar が戴冠 / set:07 / location:archazias-island, concept:coil, concept:hexwell / r2, r3 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 8 / Jafar の治世。幻影（スカラベで対抗）、金庫にロアを隠す。Illumineers が Hexwell Crown を奪還（Palace Heist） / set:08 / iq-palace-heist / character:jafar, media:iq-palace-heist / r2, r3 / official / secondary
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 9 / 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター / set:10 / concept:whisper, character:hana, media:hanas-herborium / r2 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 10 / ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） / set:11 / faction:the-vine, character:shanzay, character:elsa / r2, r4 / official / secondary
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 11 / Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡 / set:12 / faction:the-vine, character:amazu / r2 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 12 / Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Piglet 救出で Vine アーク完結 / set:13 / iq-great-hunny-rescue / faction:the-vine, concept:vine-replica / r2, r3 / official / secondary
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 13 / Hyperia City（metro meets fantasy の街）。新たな謎の開始（予想） / set:14 / location:hyperia-city / r3, r4 / official / community
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ ? / Shanzay が古い lorebook（Rayyan の日記）を見つけ余白に注を書く（現在時点、時期不明） / — / character:shanzay, media:quest-of-wonders / r3 / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2023-08 / media:video-teaser-2023 / media:video-story-trailer-launch / 物語ティーザー / 発売ストーリートレーラー / set:01 / wdwnt / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2023-11 / media:video-rotf-lore / Rise of the Floodborn ロア動画 / set:02 / wdwnt / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2023-12 / media:video-ink-flood-unleashed / Story Trailer "Ink Flood Unleashed" / set:02 / wdwnt / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2024-03-20 / media:lorecast / Lorecast 初回 / — / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2024-05 / media:iq-deep-trouble / Illumineer's Quest: Deep Trouble / set:04 / disneylorcana.com / official
-- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2025-01-25 / media:ja-edition / 日本語版 第 1 弾 / set:01 / dengekionline / secondary
+- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2025-01-25 / media:ja-edition / 日本語版 第 1 弾 / set:01 / タカラトミー / dengekionline / official / secondary
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2025-06-06 / media:iq-palace-heist / Illumineer's Quest: Palace Heist / set:08 / ICv2 / secondary
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-02-01 / media:collectors-guide-sets-1-4 / Official Collector's Guide: Sets 1–4 / set:01–04 / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-02 頃 / media:collectors-guide-sets-5-8 / Official Collector's Guide: Sets 5–8 / set:05–08 / 小売 / official
-- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-08 / event:d23-2026-lorcana-panel / D23 2026 パネル（デジタル版・Hyperia City・Visual Guide 発表） / set:14 / disneylorcana.com / official
+- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-08 / event:d23-2026-lorcana-panel / D23 2026 パネル / set:14 / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-09-01 / media:quest-of-wonders / Quest of Wonders: An Illumineer's Lorebook / set:07 / Amazon / disneylorcana.com / official
-- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-10 初旬 / media:iq-great-hunny-rescue / Illumineer's Quest: The Great Hunny Rescue / set:attack-of-the-vine / 小売 / ScreenRant / secondary
+- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-10 初旬 / media:iq-great-hunny-rescue / Illumineer's Quest: The Great Hunny Rescue / set:13 / 小売 / ScreenRant / secondary
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-11-01 / media:collectors-guide-sets-9-13 / Official Collector's Guide: Sets 9–13 / set:09–13 / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2027（見込み） / media:visual-guide / media:digital-game / Visual Guide / デジタル版 / — / 報道 / secondary
 
@@ -69,45 +78,56 @@ timeline
 
 ```mermaid
 graph LR
-    character_martin(["Martin"])
-    location_great_illuminary[/"Great Illuminary"/]
-    character_archazia(["Archazia"])
-    character_rayyan(["Rayyan"])
-    character_the_curator(["The Curator"])
-    concept_lorebook{{"Lorebook"}}
-    concept_floodborn{{"Floodborn"}}
-    character_jafar(["Jafar"])
-    character_ursula(["Ursula"])
-    concept_entangled_glimmer{{"Entangled glimmers"}}
-    concept_hexwell_crown{{"Hexwell Crown"}}
+    character_martin(["Martin / マーティン"])
+    character_archazia(["Archazia / アーケイジア"])
+    location_great_illuminary[/"Great Illuminary / 大イルミナ"/]
     faction_the_vine[["The Vine"]]
+    concept_hexwell_crown{{"Hexwell Crown"}}
     concept_illumineer{{"Illumineer / イルミニア"}}
+    character_the_curator(["The Curator / キュレーター"])
+    character_ursula(["Ursula / アースラ"])
+    concept_lorebook{{"Lorebook"}}
+    character_rayyan(["Rayyan"])
+    character_shanzay(["Shanzay / シャンザイ"])
+    concept_floodborn{{"Floodborn / フラッドボーン"}}
+    character_jafar(["Jafar / ジャファー"])
+    character_venturo(["Venturo / ヴェンチュロ"])
+    concept_entangled_glimmer{{"Entangled glimmers"}}
     location_archazias_island[/"Archazia's Island"/]
-    character_piglet(["Piglet"])
+    character_piglet(["Piglet / ピグレット"])
+    concept_inkcaster{{"Inkcaster / インクキャスター"}}
     concept_lore{{"Lore / ロア"}}
     character_pegasus(["Pegasus"])
-    character_peter_pan(["Peter Pan"])
-    character_shanzay(["Shanzay"])
+    character_peter_pan(["Peter Pan / ピーター・パン"])
+    concept_coil{{"Coils"}}
     concept_ink_drops{{"Ink drops"}}
-    location_hyperia_city[/"Hyperia City"/]
-    character_winnie_the_pooh(["Winnie the Pooh"])
+    concept_story_star{{"Story Star / ストーリー・スター"}}
+    location_hyperia_city[/"Hyperia City / ハイペリアシティ"/]
+    character_winnie_the_pooh(["Winnie the Pooh / くまのプーさん"])
     concept_glimmer{{"Glimmer / グリマー"}}
-    character_mulan(["Mulan"])
-    character_yen_sid(["Yen Sid"])
-    concept_inkcaster{{"Inkcaster"}}
-    character_venturo(["Venturo"])
+    character_amazu(["Amazu"])
+    character_basil(["Basil"])
+    character_hana(["Hana"])
     character_archazia -->|related| location_archazias_island
     character_archazia -->|related| character_rayyan
+    character_archazia -->|related| concept_hexwell_crown
     character_archazia -->|mentions| location_archazias_island
     character_archazia -->|mentions| character_rayyan
+    character_archazia -->|mentions| concept_hexwell_crown
     character_jafar -->|related| concept_hexwell_crown
+    character_jafar -->|related| character_basil
     character_jafar -->|mentions| concept_hexwell_crown
+    character_jafar -->|mentions| character_basil
     character_martin -->|related| concept_lorebook
     character_martin -->|related| concept_floodborn
     character_martin -->|related| location_great_illuminary
+    character_martin -->|related| concept_coil
+    character_martin -->|related| character_venturo
     character_martin -->|mentions| concept_lorebook
     character_martin -->|mentions| concept_floodborn
     character_martin -->|mentions| location_great_illuminary
+    character_martin -->|mentions| concept_coil
+    character_martin -->|mentions| character_venturo
     character_pegasus -->|related| character_rayyan
     character_pegasus -->|mentions| character_rayyan
     character_peter_pan -->|related| character_rayyan
@@ -121,17 +141,33 @@ graph LR
     character_rayyan -->|mentions| character_peter_pan
     character_rayyan -->|mentions| character_pegasus
     character_shanzay -->|related| character_rayyan
+    character_shanzay -->|related| character_martin
+    character_shanzay -->|related| character_venturo
+    character_shanzay -->|related| character_archazia
+    character_shanzay -->|related| concept_coil
     character_shanzay -->|mentions| character_rayyan
+    character_shanzay -->|mentions| character_martin
+    character_shanzay -->|mentions| character_venturo
+    character_shanzay -->|mentions| character_archazia
+    character_shanzay -->|mentions| concept_coil
     character_the_curator -->|related| location_great_illuminary
     character_the_curator -->|related| concept_illumineer
     character_the_curator -->|related| concept_lore
+    character_the_curator -->|related| concept_story_star
     character_the_curator -->|mentions| location_great_illuminary
     character_the_curator -->|mentions| concept_illumineer
     character_the_curator -->|mentions| concept_lore
+    character_the_curator -->|mentions| concept_story_star
     character_ursula -->|related| concept_entangled_glimmer
+    character_ursula -->|related| concept_hexwell_crown
     character_ursula -->|mentions| concept_entangled_glimmer
-    character_venturo -.->|related| character_martin
+    character_ursula -->|mentions| concept_hexwell_crown
+    character_venturo -->|related| character_martin
+    character_venturo -->|related| concept_coil
+    character_venturo -->|related| concept_lorebook
     character_venturo -->|mentions| character_martin
+    character_venturo -->|mentions| concept_coil
+    character_venturo -->|mentions| concept_lorebook
     character_winnie_the_pooh -->|related| character_piglet
     character_winnie_the_pooh -->|mentions| character_piglet
     concept_entangled_glimmer -->|related| character_ursula
@@ -145,11 +181,35 @@ graph LR
     concept_glimmer -->|related| concept_entangled_glimmer
     concept_glimmer -->|mentions| concept_entangled_glimmer
     concept_hexwell_crown -->|related| character_jafar
+    concept_hexwell_crown -->|related| character_ursula
+    concept_hexwell_crown -->|related| character_archazia
+    concept_hexwell_crown -->|related| character_basil
     concept_hexwell_crown -->|mentions| character_jafar
+    concept_hexwell_crown -->|mentions| character_ursula
+    concept_hexwell_crown -->|mentions| character_archazia
+    concept_hexwell_crown -->|mentions| character_basil
     concept_illumineer -->|related| character_the_curator
     concept_illumineer -->|related| location_great_illuminary
+    concept_illumineer -->|related| character_venturo
+    concept_illumineer -->|related| character_martin
+    concept_illumineer -->|related| character_shanzay
+    concept_illumineer -->|related| character_hana
+    concept_illumineer -->|related| character_amazu
+    concept_illumineer -->|related| concept_story_star
     concept_illumineer -->|mentions| character_the_curator
     concept_illumineer -->|mentions| location_great_illuminary
+    concept_illumineer -->|mentions| character_venturo
+    concept_illumineer -->|mentions| character_martin
+    concept_illumineer -->|mentions| character_shanzay
+    concept_illumineer -->|mentions| character_hana
+    concept_illumineer -->|mentions| character_amazu
+    concept_illumineer -->|mentions| concept_story_star
+    concept_inkcaster -->|related| concept_story_star
+    concept_inkcaster -->|related| concept_lorebook
+    concept_inkcaster -->|related| character_amazu
+    concept_inkcaster -->|mentions| concept_story_star
+    concept_inkcaster -->|mentions| concept_lorebook
+    concept_inkcaster -->|mentions| character_amazu
     concept_lore -->|related| concept_illumineer
     concept_lore -->|related| character_the_curator
     concept_lore -->|mentions| concept_illumineer
@@ -159,15 +219,15 @@ graph LR
     concept_lorebook -->|mentions| character_martin
     concept_lorebook -->|mentions| concept_floodborn
     faction_the_vine -->|related| character_piglet
+    faction_the_vine -->|related| character_hana
     faction_the_vine -->|mentions| character_piglet
+    faction_the_vine -->|mentions| character_hana
     location_archazias_island -->|related| character_archazia
     location_archazias_island -->|mentions| character_archazia
     location_great_illuminary -->|related| character_the_curator
     location_great_illuminary -->|related| character_martin
     location_great_illuminary -->|related| concept_lorebook
     location_great_illuminary -->|mentions| character_the_curator
-    location_great_illuminary -->|mentions| character_martin
-    location_great_illuminary -->|mentions| concept_lorebook
 ```
 
 形: (キャラ) /場所/ {{概念}} [[勢力]]。点線 = community 出典のみ。
@@ -177,19 +237,20 @@ graph LR
 ```mermaid
 graph LR
     set_01_the_first_chapter["The First Chapter / THE FIRST CHAPTER 物語のはじまり"]
-    set_02_rise_of_the_floodborn["Rise of the Floodborn"]
-    set_03_into_the_inklands["Into the Inklands"]
-    set_04_ursulas_return["Ursula's Return"]
-    set_05_shimmering_skies["Shimmering Skies"]
+    set_02_rise_of_the_floodborn["Rise of the Floodborn / フラッドボーンの渾沌"]
+    set_03_into_the_inklands["Into the Inklands / インクランド探訪"]
+    set_04_ursulas_return["Ursula's Return / 逆襲のアースラ"]
+    set_05_shimmering_skies["Shimmering Skies / 星々の輝き"]
     set_06_azurite_sea["Azurite Sea / 大いなるアズライト"]
-    set_07_archazias_island["Archazia's Island"]
-    set_08_reign_of_jafar["Reign of Jafar"]
-    set_09_fabled["Fabled"]
+    set_07_archazias_island["Archazia's Island / アーケイジアと魔法の島"]
+    set_08_reign_of_jafar["Reign of Jafar / ジャファーの王権"]
+    set_09_fabled["Fabled / FABLED 物語のおもいで"]
     set_10_whispers_in_the_well["Whispers in the Well"]
     set_11_winterspell["Winterspell"]
-    set_14_hyperia_city["Hyperia City"]
-    set_attack_of_the_vine["Attack of the Vine!"]
-    set_wilds_unknown["Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ!"]
+    set_12_wilds_unknown["Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ！"]
+    set_13_attack_of_the_vine["Attack of the Vine! / ヴァインズ・アタック!"]
+    set_14_hyperia_city["Hyperia City / ハイペリアシティ"]
+    set_g1_gateway["Gateway"]
     set_01_the_first_chapter --> set_02_rise_of_the_floodborn
     set_02_rise_of_the_floodborn --> set_03_into_the_inklands
     set_03_into_the_inklands --> set_04_ursulas_return
@@ -200,14 +261,16 @@ graph LR
     set_08_reign_of_jafar --> set_09_fabled
     set_09_fabled --> set_10_whispers_in_the_well
     set_10_whispers_in_the_well --> set_11_winterspell
-    set_11_winterspell --> set_14_hyperia_city
-    set_14_hyperia_city --> set_attack_of_the_vine
-    set_attack_of_the_vine --> set_wilds_unknown
+    set_11_winterspell --> set_12_wilds_unknown
+    set_12_wilds_unknown --> set_13_attack_of_the_vine
+    set_13_attack_of_the_vine --> set_14_hyperia_city
+    set_14_hyperia_city --> set_g1_gateway
     set_01_the_first_chapter -.-|1 共有| set_02_rise_of_the_floodborn
     set_01_the_first_chapter -.-|2 共有| set_03_into_the_inklands
     set_01_the_first_chapter -.-|1 共有| set_04_ursulas_return
     set_01_the_first_chapter -.-|1 共有| set_07_archazias_island
-    set_01_the_first_chapter -.-|1 共有| set_wilds_unknown
+    set_01_the_first_chapter -.-|1 共有| set_10_whispers_in_the_well
+    set_01_the_first_chapter -.-|1 共有| set_12_wilds_unknown
     set_02_rise_of_the_floodborn -.-|1 共有| set_03_into_the_inklands
     set_02_rise_of_the_floodborn -.-|1 共有| set_04_ursulas_return
     set_03_into_the_inklands -.-|1 共有| set_04_ursulas_return
@@ -219,14 +282,14 @@ graph LR
     set_07_archazias_island -.-|1 共有| set_08_reign_of_jafar
     set_09_fabled -.-|1 共有| set_10_whispers_in_the_well
     set_09_fabled -.-|1 共有| set_11_winterspell
-    set_09_fabled -.-|1 共有| set_attack_of_the_vine
-    set_09_fabled -.-|1 共有| set_wilds_unknown
+    set_09_fabled -.-|1 共有| set_12_wilds_unknown
+    set_09_fabled -.-|1 共有| set_13_attack_of_the_vine
     set_10_whispers_in_the_well -.-|1 共有| set_11_winterspell
-    set_10_whispers_in_the_well -.-|1 共有| set_attack_of_the_vine
-    set_10_whispers_in_the_well -.-|1 共有| set_wilds_unknown
-    set_11_winterspell -.-|1 共有| set_attack_of_the_vine
-    set_11_winterspell -.-|1 共有| set_wilds_unknown
-    set_attack_of_the_vine -.-|1 共有| set_wilds_unknown
+    set_10_whispers_in_the_well -.-|1 共有| set_12_wilds_unknown
+    set_10_whispers_in_the_well -.-|1 共有| set_13_attack_of_the_vine
+    set_11_winterspell -.-|2 共有| set_12_wilds_unknown
+    set_11_winterspell -.-|2 共有| set_13_attack_of_the_vine
+    set_12_wilds_unknown -.-|2 共有| set_13_attack_of_the_vine
 ```
 
 実線 = 発売順、点線 = 同じエンティティ（キャラ・場所・概念）が両方のセットに紐づく数。
@@ -234,10 +297,14 @@ graph LR
 | セット A | セット B | 共有エンティティ |
 |---|---|---|
 | `set:01-the-first-chapter` | `set:03-into-the-inklands` | `media:collectors-guide-sets-1-4`, `media:official-short-stories` |
+| `set:11-winterspell` | `set:12-wilds-unknown` | `faction:the-vine`, `media:collectors-guide-sets-9-13` |
+| `set:11-winterspell` | `set:13-attack-of-the-vine` | `faction:the-vine`, `media:collectors-guide-sets-9-13` |
+| `set:12-wilds-unknown` | `set:13-attack-of-the-vine` | `faction:the-vine`, `media:collectors-guide-sets-9-13` |
 | `set:01-the-first-chapter` | `set:02-rise-of-the-floodborn` | `media:collectors-guide-sets-1-4` |
 | `set:01-the-first-chapter` | `set:04-ursulas-return` | `media:collectors-guide-sets-1-4` |
 | `set:01-the-first-chapter` | `set:07-archazias-island` | `location:great-illuminary` |
-| `set:01-the-first-chapter` | `set:wilds-unknown` | `media:ja-edition` |
+| `set:01-the-first-chapter` | `set:10-whispers-in-the-well` | `character:the-curator` |
+| `set:01-the-first-chapter` | `set:12-wilds-unknown` | `media:ja-edition` |
 | `set:02-rise-of-the-floodborn` | `set:03-into-the-inklands` | `media:collectors-guide-sets-1-4` |
 | `set:02-rise-of-the-floodborn` | `set:04-ursulas-return` | `media:collectors-guide-sets-1-4` |
 | `set:03-into-the-inklands` | `set:04-ursulas-return` | `media:collectors-guide-sets-1-4` |
@@ -249,12 +316,9 @@ graph LR
 | `set:07-archazias-island` | `set:08-reign-of-jafar` | `media:collectors-guide-sets-5-8` |
 | `set:09-fabled` | `set:10-whispers-in-the-well` | `media:collectors-guide-sets-9-13` |
 | `set:09-fabled` | `set:11-winterspell` | `media:collectors-guide-sets-9-13` |
-| `set:09-fabled` | `set:attack-of-the-vine` | `media:collectors-guide-sets-9-13` |
-| `set:09-fabled` | `set:wilds-unknown` | `media:collectors-guide-sets-9-13` |
+| `set:09-fabled` | `set:12-wilds-unknown` | `media:collectors-guide-sets-9-13` |
+| `set:09-fabled` | `set:13-attack-of-the-vine` | `media:collectors-guide-sets-9-13` |
 | `set:10-whispers-in-the-well` | `set:11-winterspell` | `media:collectors-guide-sets-9-13` |
-| `set:10-whispers-in-the-well` | `set:attack-of-the-vine` | `media:collectors-guide-sets-9-13` |
-| `set:10-whispers-in-the-well` | `set:wilds-unknown` | `media:collectors-guide-sets-9-13` |
-| `set:11-winterspell` | `set:attack-of-the-vine` | `media:collectors-guide-sets-9-13` |
-| `set:11-winterspell` | `set:wilds-unknown` | `media:collectors-guide-sets-9-13` |
-| `set:attack-of-the-vine` | `set:wilds-unknown` | `media:collectors-guide-sets-9-13` |
+| `set:10-whispers-in-the-well` | `set:12-wilds-unknown` | `media:collectors-guide-sets-9-13` |
+| `set:10-whispers-in-the-well` | `set:13-attack-of-the-vine` | `media:collectors-guide-sets-9-13` |
 

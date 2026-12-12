@@ -1,6 +1,6 @@
 ---
 id: character:peter-pan
-names: {en: "Peter Pan", ja: ""}
+names: {en: "Peter Pan", ja: "ピーター・パン"}
 type: character
 first_appearance: 
 related: [media:quest-of-wonders, character:rayyan]

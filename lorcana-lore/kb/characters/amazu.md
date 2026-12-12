@@ -1,0 +1,42 @@
+---
+id: character:amazu
+names: {en: "Amazu", ja: ""}
+type: character
+first_appearance: set:12-wilds-unknown
+related: []
+sources:
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+confidence: official
+motivation: {summary: "", source: "", confidence: ""}
+flavor:
+  - {card: "Dolores Madrigal – Hears Everything", set: set:12-wilds-unknown, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Milo Thatch – Courageous Explorer", set: set:12-wilds-unknown, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Amazu's Inkcaster", set: set:12-wilds-unknown, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+conflicts: []
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+updated: 2026-12-12
+---
+
+## 概要
+- [official] Illumineer（Wilds Unknown のカードで登場）。砂漠・遺跡、『Amazu's Inkcaster』[official: r2 カード]。
+
+## 時系列での登場
+- （未収集）
+
+## 関連
+- なし
+
+## 矛盾・未解決
+- なし
+- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Dolores Madrigal – Hears Everything**（set:12-wilds-unknown 9/204 EN 12）
+  - 原文: "'Amazu says he'll be back this way in a few weeks. He's stuck in the desert right now.'"
+  - 要約: ドロレス「アマズは数週間後に戻ると言ってる。今は砂漠で足止め」。オリジナルキャラ Amazu の言及。
+- [A] **Milo Thatch – Courageous Explorer**（set:12-wilds-unknown 108/204 EN 12）
+  - 原文: "“Just think, Amazu—without the vine, we might never have discovered these ruins!'"
+  - 要約: マイロ「アマズ、ヴァインがなければこの遺跡は発見できなかった！」
+- [A] **Amazu's Inkcaster**（set:12-wilds-unknown 134/204 EN 12）
+  - 原文: "'It always points the way to new adventures.' / —Amazu, an Illumineer"
+  - 要約: イルミニアのアマズ「（このインクキャスターは）いつも新しい冒険への道を示す」。

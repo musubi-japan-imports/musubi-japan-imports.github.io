@@ -2,8 +2,8 @@
 id: media:iq-great-hunny-rescue
 names: {en: "Illumineer's Quest: The Great Hunny Rescue", ja: ""}
 type: media
-first_appearance: set:attack-of-the-vine
-related: [set:attack-of-the-vine, faction:the-vine, character:piglet, character:winnie-the-pooh, media:collectors-guide-sets-9-13]
+first_appearance: set:13-attack-of-the-vine
+related: [set:13-attack-of-the-vine, faction:the-vine, character:piglet, character:winnie-the-pooh, media:collectors-guide-sets-9-13]
 sources:
   - https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/
   - https://geekydomain.com/blogs/guides/lorcana-great-hunny-rescue-preview-preorder-guide
@@ -27,7 +27,7 @@ updated: 2026-12-12
 - 2026-10 初旬発売（日付に諸説）
 
 ## 関連
-- [[set:attack-of-the-vine]]
+- [[set:13-attack-of-the-vine]]
 - [[faction:the-vine]]
 - [[character:piglet]]
 - [[character:winnie-the-pooh]]
