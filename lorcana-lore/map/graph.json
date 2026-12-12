@@ -1,5 +1,3450 @@
 {
- "nodes": [],
- "edges": [],
- "generated_from": "dcc382b 2026-12-12"
+ "nodes": [
+  {
+   "id": "character:archazia",
+   "label": "Archazia",
+   "type": "character",
+   "names": {
+    "en": "Archazia"
+   },
+   "confidence": "official",
+   "first_appearance": "set:07-archazias-island",
+   "path": "kb/characters/archazia.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+    "https://www.gamespot.com/articles/disney-lorcana-quest-of-wonders-art-book/1100-6539698/"
+   ]
+  },
+  {
+   "id": "character:jafar",
+   "label": "Jafar",
+   "type": "character",
+   "names": {
+    "en": "Jafar"
+   },
+   "confidence": "secondary",
+   "first_appearance": "set:08-reign-of-jafar",
+   "path": "kb/characters/jafar.md",
+   "sources": [
+    "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+    "https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative"
+   ]
+  },
+  {
+   "id": "character:martin",
+   "label": "Martin",
+   "type": "character",
+   "names": {
+    "en": "Martin"
+   },
+   "confidence": "official",
+   "first_appearance": "set:02-rise-of-the-floodborn",
+   "path": "kb/characters/martin.md",
+   "sources": [
+    "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+    "https://wdwnt.com/2023/12/story-trailer-disney-lorcana-ink-flood-unleashed",
+    "https://geekydomain.com/blogs/guides/lorcana-lore-story-so-far"
+   ]
+  },
+  {
+   "id": "character:mulan",
+   "label": "Mulan",
+   "type": "character",
+   "names": {
+    "en": "Mulan"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/characters/mulan.md",
+   "sources": [
+    "https://www.goonhammer.com/mikey-mouse-club-25-illumineers-quest-deep-trouble-review"
+   ]
+  },
+  {
+   "id": "character:pegasus",
+   "label": "Pegasus",
+   "type": "character",
+   "names": {
+    "en": "Pegasus"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/characters/pegasus.md",
+   "sources": [
+    "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+    "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook"
+   ]
+  },
+  {
+   "id": "character:peter-pan",
+   "label": "Peter Pan",
+   "type": "character",
+   "names": {
+    "en": "Peter Pan"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/characters/peter-pan.md",
+   "sources": [
+    "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027"
+   ]
+  },
+  {
+   "id": "character:piglet",
+   "label": "Piglet",
+   "type": "character",
+   "names": {
+    "en": "Piglet"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/characters/piglet.md",
+   "sources": [
+    "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue"
+   ]
+  },
+  {
+   "id": "character:rayyan",
+   "label": "Rayyan",
+   "type": "character",
+   "names": {
+    "en": "Rayyan"
+   },
+   "confidence": "secondary",
+   "first_appearance": "media:quest-of-wonders",
+   "path": "kb/characters/rayyan.md",
+   "sources": [
+    "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook",
+    "https://lorcana.fandom.com/wiki/Quest_Of_Wonders:_An_Illumineer's_Lorebook"
+   ]
+  },
+  {
+   "id": "character:shanzay",
+   "label": "Shanzay",
+   "type": "character",
+   "names": {
+    "en": "Shanzay"
+   },
+   "confidence": "official",
+   "first_appearance": "media:quest-of-wonders",
+   "path": "kb/characters/shanzay.md",
+   "sources": [
+    "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027"
+   ]
+  },
+  {
+   "id": "character:the-curator",
+   "label": "The Curator",
+   "type": "character",
+   "names": {
+    "en": "The Curator"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/characters/the-curator.md",
+   "sources": [
+    "https://cdn.ravensburger.com/lorcana/s1-playersguide-en"
+   ]
+  },
+  {
+   "id": "character:ursula",
+   "label": "Ursula",
+   "type": "character",
+   "names": {
+    "en": "Ursula"
+   },
+   "confidence": "official",
+   "first_appearance": "set:04-ursulas-return",
+   "path": "kb/characters/ursula.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/product/deep-trouble"
+   ]
+  },
+  {
+   "id": "character:venturo",
+   "label": "Venturo",
+   "type": "character",
+   "names": {
+    "en": "Venturo"
+   },
+   "confidence": "community",
+   "first_appearance": null,
+   "path": "kb/characters/venturo.md",
+   "sources": [
+    "https://geekydomain.com/blogs/guides/lorcana-lore-story-so-far"
+   ]
+  },
+  {
+   "id": "character:winnie-the-pooh",
+   "label": "Winnie the Pooh",
+   "type": "character",
+   "names": {
+    "en": "Winnie the Pooh"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/characters/winnie-the-pooh.md",
+   "sources": [
+    "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue",
+    "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/"
+   ]
+  },
+  {
+   "id": "character:yen-sid",
+   "label": "Yen Sid",
+   "type": "character",
+   "names": {
+    "en": "Yen Sid"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/characters/yen-sid.md",
+   "sources": [
+    "https://www.goonhammer.com/mikey-mouse-club-25-illumineers-quest-deep-trouble-review"
+   ]
+  },
+  {
+   "id": "concept:entangled-glimmer",
+   "label": "Entangled glimmers",
+   "type": "concept",
+   "names": {
+    "en": "Entangled glimmers"
+   },
+   "confidence": "official",
+   "first_appearance": "set:04-ursulas-return",
+   "path": "kb/concepts/entangled-glimmer.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/product/deep-trouble"
+   ]
+  },
+  {
+   "id": "concept:floodborn",
+   "label": "Floodborn",
+   "type": "concept",
+   "names": {
+    "en": "Floodborn"
+   },
+   "confidence": "official",
+   "first_appearance": "set:02-rise-of-the-floodborn",
+   "path": "kb/concepts/floodborn.md",
+   "sources": [
+    "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn"
+   ]
+  },
+  {
+   "id": "concept:glimmer",
+   "label": "Glimmer / グリマー",
+   "type": "concept",
+   "names": {
+    "en": "Glimmer",
+    "ja": "グリマー"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/concepts/glimmer.md",
+   "sources": [
+    "https://dengekionline.com/article/202504/38812",
+    "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027"
+   ]
+  },
+  {
+   "id": "concept:hexwell-crown",
+   "label": "Hexwell Crown",
+   "type": "concept",
+   "names": {
+    "en": "Hexwell Crown"
+   },
+   "confidence": "secondary",
+   "first_appearance": "set:08-reign-of-jafar",
+   "path": "kb/concepts/hexwell-crown.md",
+   "sources": [
+    "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion"
+   ]
+  },
+  {
+   "id": "concept:illumineer",
+   "label": "Illumineer / イルミニア",
+   "type": "concept",
+   "names": {
+    "en": "Illumineer",
+    "ja": "イルミニア"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/concepts/illumineer.md",
+   "sources": [
+    "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+    "https://wiki.mushureport.com/wiki/The_First_Chapter_-_Player's_Guide",
+    "https://dengekionline.com/article/202504/38812"
+   ]
+  },
+  {
+   "id": "concept:ink-drops",
+   "label": "Ink drops",
+   "type": "concept",
+   "names": {
+    "en": "Ink drops"
+   },
+   "confidence": "official",
+   "first_appearance": "set:14-hyperia-city",
+   "path": "kb/concepts/ink-drops.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements"
+   ]
+  },
+  {
+   "id": "concept:inkcaster",
+   "label": "Inkcaster",
+   "type": "concept",
+   "names": {
+    "en": "Inkcaster"
+   },
+   "confidence": "official",
+   "first_appearance": "set:07-archazias-island",
+   "path": "kb/concepts/inkcaster.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative"
+   ]
+  },
+  {
+   "id": "concept:lore",
+   "label": "Lore / ロア",
+   "type": "concept",
+   "names": {
+    "en": "Lore",
+    "ja": "ロア"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/concepts/lore.md",
+   "sources": [
+    "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+    "https://dengekionline.com/article/202504/38812"
+   ]
+  },
+  {
+   "id": "concept:lorebook",
+   "label": "Lorebook",
+   "type": "concept",
+   "names": {
+    "en": "Lorebook"
+   },
+   "confidence": "official",
+   "first_appearance": "set:02-rise-of-the-floodborn",
+   "path": "kb/concepts/lorebook.md",
+   "sources": [
+    "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+    "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027"
+   ]
+  },
+  {
+   "id": "event:d23-2026-lorcana-panel",
+   "label": "D23 2026 Disney Lorcana panel",
+   "type": "event",
+   "names": {
+    "en": "D23 2026 Disney Lorcana panel"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/events/d23-2026-lorcana-panel.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+    "https://disneyparksblog.com/products/reveals-and-announcements-from-the-disney-lorcana-panel-at-d23-2026/",
+    "https://www.fantasylandnews.com/2026/08/17/every-disney-lorcana-tcg-reveal-from-the-d23-2026-panel/",
+    "https://www.laughingplace.com/disney-merchandise/ryan-miller-disney-lorcana-d23-interview-figment-digital/"
+   ]
+  },
+  {
+   "id": "event:epcot-festival-of-the-arts",
+   "label": "EPCOT Festival of the Arts – Disney Lorcana",
+   "type": "event",
+   "names": {
+    "en": "EPCOT Festival of the Arts – Disney Lorcana"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/events/epcot-festival-of-the-arts.md",
+   "sources": [
+    "https://wdwnt.com/2026/01/disney-lorcana-questbook-epcot-festival-of-the-arts-2026/",
+    "https://blogmickey.com/2026/11/disney-lorcana-collection-revealed-for-2027-festival-of-the-arts-at-epcot/",
+    "https://www.laughingplace.com/disney-parks/disney-lorcana-offerings-festival-of-the-arts-2027/"
+   ]
+  },
+  {
+   "id": "faction:the-vine",
+   "label": "The Vine",
+   "type": "faction",
+   "names": {
+    "en": "The Vine"
+   },
+   "confidence": "secondary",
+   "first_appearance": "set:attack-of-the-vine",
+   "path": "kb/factions/the-vine.md",
+   "sources": [
+    "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+    "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue"
+   ]
+  },
+  {
+   "id": "location:archazias-island",
+   "label": "Archazia's Island",
+   "type": "location",
+   "names": {
+    "en": "Archazia's Island"
+   },
+   "confidence": "official",
+   "first_appearance": "set:07-archazias-island",
+   "path": "kb/locations/archazias-island.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative"
+   ]
+  },
+  {
+   "id": "location:great-illuminary",
+   "label": "Great Illuminary",
+   "type": "location",
+   "names": {
+    "en": "Great Illuminary"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/locations/great-illuminary.md",
+   "sources": [
+    "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+    "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+    "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative"
+   ]
+  },
+  {
+   "id": "location:hyperia-city",
+   "label": "Hyperia City",
+   "type": "location",
+   "names": {
+    "en": "Hyperia City"
+   },
+   "confidence": "official",
+   "first_appearance": "set:14-hyperia-city",
+   "path": "kb/locations/hyperia-city.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+    "https://www.gametrader.sg/blog/disney-lorcana-digital-d23-2026-hyperia-city-inkdark/"
+   ]
+  },
+  {
+   "id": "media:collectors-guide-sets-1-4",
+   "label": "Disney Lorcana TCG – Official Collector's Guide: Sets 1–4",
+   "type": "media",
+   "names": {
+    "en": "Disney Lorcana TCG – Official Collector's Guide: Sets 1–4"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/media/collectors-guide-sets-1-4.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/product/books",
+    "https://www.disneylorcana.com/en-US/news/2025/12/2025-12-december-product-announcement",
+    "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-14-13000005",
+    "https://shows.acast.com/theinktable/episodes/6820bcdc182b2144affe519f"
+   ]
+  },
+  {
+   "id": "media:collectors-guide-sets-5-8",
+   "label": "Official Collector's Guide: Sets 5–8",
+   "type": "media",
+   "names": {
+    "en": "Official Collector's Guide: Sets 5–8"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/media/collectors-guide-sets-5-8.md",
+   "sources": [
+    "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+    "https://www.entertainmentearth.com/product/disney-lorcana-tcg-official-collectors-guide-sets-58/ra0008",
+    "https://boardgames.ca/products/disney-lorcana-tcg-official-collectors-guide-sets-5-8"
+   ]
+  },
+  {
+   "id": "media:collectors-guide-sets-9-13",
+   "label": "Official Collector's Guide: Sets 9–13",
+   "type": "media",
+   "names": {
+    "en": "Official Collector's Guide: Sets 9–13"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/media/collectors-guide-sets-9-13.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+    "https://shop.asmodee.ca/en/rav13000011",
+    "https://www.miniaturemarket.com/Lorcana-TCG-Official-Collector-s-Guide-Sets-9-13-New-Arrival/RVN13000011"
+   ]
+  },
+  {
+   "id": "media:companion-app",
+   "label": "Official companion app",
+   "type": "media",
+   "names": {
+    "en": "Official companion app"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/media/companion-app.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/app"
+   ]
+  },
+  {
+   "id": "media:digital-game",
+   "label": "Disney Lorcana digital game",
+   "type": "media",
+   "names": {
+    "en": "Disney Lorcana digital game"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/media/digital-game.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+    "https://bleedingcool.com/games/disney-lorcana-announces-new-digital-game-during-d23-2026/"
+   ]
+  },
+  {
+   "id": "media:illumineer-tales",
+   "label": "\"Illumineer Tales\" (video series)",
+   "type": "media",
+   "names": {
+    "en": "\"Illumineer Tales\" (video series)"
+   },
+   "confidence": "community",
+   "first_appearance": null,
+   "path": "kb/media/illumineer-tales.md",
+   "sources": [
+    "https://geekydomain.com/blogs/guides/lorcana-lore-story-so-far"
+   ]
+  },
+  {
+   "id": "media:iq-deep-trouble",
+   "label": "Illumineer's Quest: Deep Trouble",
+   "type": "media",
+   "names": {
+    "en": "Illumineer's Quest: Deep Trouble"
+   },
+   "confidence": "official",
+   "first_appearance": "set:04-ursulas-return",
+   "path": "kb/media/iq-deep-trouble.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/product/deep-trouble",
+    "https://dicetower.com/board-game/421547",
+    "https://www.goonhammer.com/mikey-mouse-club-25-illumineers-quest-deep-trouble-review",
+    "https://www.laughingplace.com/w/disney-merchandise/disney-lorcana-illumineers-quest-deep-trouble-review/"
+   ]
+  },
+  {
+   "id": "media:iq-great-hunny-rescue",
+   "label": "Illumineer's Quest: The Great Hunny Rescue",
+   "type": "media",
+   "names": {
+    "en": "Illumineer's Quest: The Great Hunny Rescue"
+   },
+   "confidence": "secondary",
+   "first_appearance": "set:attack-of-the-vine",
+   "path": "kb/media/iq-great-hunny-rescue.md",
+   "sources": [
+    "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+    "https://geekydomain.com/blogs/guides/lorcana-great-hunny-rescue-preview-preorder-guide",
+    "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+    "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue",
+    "https://mightymeeple.com/products/mickey-mouse-rescued-from-the-entrance-1-37-illumineers-quest-the-great-hunny-rescue",
+    "https://mightymeeple.com/products/sulley-rescued-from-the-garden-4-37-illumineers-quest-the-great-hunny-rescue"
+   ]
+  },
+  {
+   "id": "media:iq-palace-heist",
+   "label": "Illumineer's Quest: Palace Heist",
+   "type": "media",
+   "names": {
+    "en": "Illumineer's Quest: Palace Heist"
+   },
+   "confidence": "secondary",
+   "first_appearance": "set:08-reign-of-jafar",
+   "path": "kb/media/iq-palace-heist.md",
+   "sources": [
+    "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+    "https://gamingtrend.com/reviews/lorcana-illumineers-quest-palace-heist-review-lorcana-perfected",
+    "https://www.goonhammer.com/mikey-mouse-club-62-illumineers-quest-place-heist-reviewed",
+    "https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative"
+   ]
+  },
+  {
+   "id": "media:ja-edition",
+   "label": "Japanese edition (Takara Tomy) / 日本語版（タカラトミー）",
+   "type": "media",
+   "names": {
+    "en": "Japanese edition (Takara Tomy)",
+    "ja": "日本語版（タカラトミー）"
+   },
+   "confidence": "secondary",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/media/ja-edition.md",
+   "sources": [
+    "https://dengekionline.com/article/202504/38812",
+    "https://gamebiz.jp/news/419663",
+    "https://takaratomy.co.jp/product_release/pdf/p240829.pdf"
+   ]
+  },
+  {
+   "id": "media:lore-cards-set7",
+   "label": "Archazia's Island Lore cards",
+   "type": "media",
+   "names": {
+    "en": "Archazia's Island Lore cards"
+   },
+   "confidence": "official",
+   "first_appearance": "set:07-archazias-island",
+   "path": "kb/media/lore-cards-set7.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative"
+   ]
+  },
+  {
+   "id": "media:lorecast",
+   "label": "Lorecast",
+   "type": "media",
+   "names": {
+    "en": "Lorecast"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/media/lorecast.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/lorcast-march202024"
+   ]
+  },
+  {
+   "id": "media:official-short-stories",
+   "label": "Official website short stories",
+   "type": "media",
+   "names": {
+    "en": "Official website short stories"
+   },
+   "confidence": "secondary",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/media/official-short-stories.md",
+   "sources": [
+    "https://wiki.mushureport.com/wiki/Rise_of_the_Floodborn:_The_Roar_of_Rushing_Ink",
+    "https://wiki.mushureport.com/wiki/Hana",
+    "https://disneylorcana.com/en-US/story/magic"
+   ]
+  },
+  {
+   "id": "media:players-guide",
+   "label": "Player's Guide (Illumineer's Trove 同梱)",
+   "type": "media",
+   "names": {
+    "en": "Player's Guide (Illumineer's Trove 同梱)"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/media/players-guide.md",
+   "sources": [
+    "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+    "https://wiki.mushureport.com/wiki/The_First_Chapter_-_Player's_Guide"
+   ]
+  },
+  {
+   "id": "media:quest-of-wonders",
+   "label": "Disney Lorcana Quest of Wonders: An Illumineer's Lorebook",
+   "type": "media",
+   "names": {
+    "en": "Disney Lorcana Quest of Wonders: An Illumineer's Lorebook"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/media/quest-of-wonders.md",
+   "sources": [
+    "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+    "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+    "https://lorcanaplayer.com/product/quest-of-wonders-an-illumineers-lorebook/",
+    "https://www.gamespot.com/articles/disney-lorcana-quest-of-wonders-art-book/1100-6539698/",
+    "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook",
+    "https://lorcana.fandom.com/wiki/Quest_Of_Wonders:_An_Illumineer's_Lorebook",
+    "https://disneyparksblog.com/products/reveals-and-announcements-from-the-disney-lorcana-panel-at-d23-2026/",
+    "https://screenrant.com/disney-lorcana-quest-of-wonders-illumineers-lorebook-book/"
+   ]
+  },
+  {
+   "id": "media:quick-start-books",
+   "label": "Quick Start Books",
+   "type": "media",
+   "names": {
+    "en": "Quick Start Books"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/media/quick-start-books.md",
+   "sources": [
+    "https://files.disneylorcana.com/S3_Quick_Start_Book_EN.pdf",
+    "https://files.disneylorcana.com/Shimmering-Skies_Quick_Start_Book_EN.pdf"
+   ]
+  },
+  {
+   "id": "media:story-page-video",
+   "label": "\"The Story Begins\" video (official story page)",
+   "type": "media",
+   "names": {
+    "en": "\"The Story Begins\" video (official story page)"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/media/story-page-video.md",
+   "sources": [
+    "https://disneylorcana.com/en-US/story"
+   ]
+  },
+  {
+   "id": "media:video-ink-flood-unleashed",
+   "label": "Story Trailer \"Ink Flood Unleashed\"",
+   "type": "media",
+   "names": {
+    "en": "Story Trailer \"Ink Flood Unleashed\""
+   },
+   "confidence": "official",
+   "first_appearance": "set:02-rise-of-the-floodborn",
+   "path": "kb/media/video-ink-flood-unleashed.md",
+   "sources": [
+    "https://wdwnt.com/2023/12/story-trailer-disney-lorcana-ink-flood-unleashed"
+   ]
+  },
+  {
+   "id": "media:video-rotf-lore",
+   "label": "Rise of the Floodborn lore video",
+   "type": "media",
+   "names": {
+    "en": "Rise of the Floodborn lore video"
+   },
+   "confidence": "official",
+   "first_appearance": "set:02-rise-of-the-floodborn",
+   "path": "kb/media/video-rotf-lore.md",
+   "sources": [
+    "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+    "https://wdwnt.com/2023/11/new-interview-lorcanas-floodborn-glimmers",
+    "https://mushureport.com/disney-lorcana-narrative-lead-interview/"
+   ]
+  },
+  {
+   "id": "media:video-story-trailer-launch",
+   "label": "Launch story trailer",
+   "type": "media",
+   "names": {
+    "en": "Launch story trailer"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/media/video-story-trailer-launch.md",
+   "sources": [
+    "https://wdwnt.com/2023/08/disney-lorcana-story-trailer-game-released/"
+   ]
+  },
+  {
+   "id": "media:video-teaser-2023",
+   "label": "Narrative teaser (\"The First Chapter\")",
+   "type": "media",
+   "names": {
+    "en": "Narrative teaser (\"The First Chapter\")"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/media/video-teaser-2023.md",
+   "sources": [
+    "https://wdwnt.com/2023/08/video-new-teaser-for-narrative-of-disney-lorcana"
+   ]
+  },
+  {
+   "id": "media:visual-guide",
+   "label": "Disney Lorcana: A Visual Guide Through the Magical Realm",
+   "type": "media",
+   "names": {
+    "en": "Disney Lorcana: A Visual Guide Through the Magical Realm"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/media/visual-guide.md",
+   "sources": [
+    "https://www.laughingplace.com/disney-merchandise/disney-lorcana-visual-guide-book-coming-next-year/",
+    "https://disneyparksblog.com/products/reveals-and-announcements-from-the-disney-lorcana-panel-at-d23-2026/"
+   ]
+  },
+  {
+   "id": "media:we-are-royale-trailers",
+   "label": "Animated trailers by We Are Royale",
+   "type": "media",
+   "names": {
+    "en": "Animated trailers by We Are Royale"
+   },
+   "confidence": "secondary",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/media/we-are-royale-trailers.md",
+   "sources": [
+    "https://shots.net/news/view/disney-lorcana-awakens-with-animated-trailers-by-we-are-royale",
+    "https://gema.org/brief/we-are-royale-livens-up-disney-lorcana"
+   ]
+  },
+  {
+   "id": "set:01-the-first-chapter",
+   "label": "The First Chapter / THE FIRST CHAPTER 物語のはじまり",
+   "type": "set",
+   "names": {
+    "en": "The First Chapter",
+    "ja": "THE FIRST CHAPTER 物語のはじまり"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/sets/01-the-first-chapter.md",
+   "sources": [
+    "https://wdwnt.com/2023/08/video-new-teaser-for-narrative-of-disney-lorcana",
+    "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+    "https://dengekionline.com/article/202504/38812"
+   ],
+   "order": 1
+  },
+  {
+   "id": "set:02-rise-of-the-floodborn",
+   "label": "Rise of the Floodborn",
+   "type": "set",
+   "names": {
+    "en": "Rise of the Floodborn"
+   },
+   "confidence": "official",
+   "first_appearance": "set:02-rise-of-the-floodborn",
+   "path": "kb/sets/02-rise-of-the-floodborn.md",
+   "sources": [
+    "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+    "https://wdwnt.com/2023/12/story-trailer-disney-lorcana-ink-flood-unleashed"
+   ],
+   "order": 2
+  },
+  {
+   "id": "set:03-into-the-inklands",
+   "label": "Into the Inklands",
+   "type": "set",
+   "names": {
+    "en": "Into the Inklands"
+   },
+   "confidence": "official",
+   "first_appearance": "set:03-into-the-inklands",
+   "path": "kb/sets/03-into-the-inklands.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/product/books"
+   ],
+   "order": 3
+  },
+  {
+   "id": "set:04-ursulas-return",
+   "label": "Ursula's Return",
+   "type": "set",
+   "names": {
+    "en": "Ursula's Return"
+   },
+   "confidence": "official",
+   "first_appearance": "set:04-ursulas-return",
+   "path": "kb/sets/04-ursulas-return.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/product/deep-trouble",
+    "https://www.disneylorcana.com/en-US/product/books"
+   ],
+   "order": 4
+  },
+  {
+   "id": "set:05-shimmering-skies",
+   "label": "Shimmering Skies",
+   "type": "set",
+   "names": {
+    "en": "Shimmering Skies"
+   },
+   "confidence": "official",
+   "first_appearance": "set:05-shimmering-skies",
+   "path": "kb/sets/05-shimmering-skies.md",
+   "sources": [
+    "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008"
+   ],
+   "order": 5
+  },
+  {
+   "id": "set:06-azurite-sea",
+   "label": "Azurite Sea / 大いなるアズライト",
+   "type": "set",
+   "names": {
+    "en": "Azurite Sea",
+    "ja": "大いなるアズライト"
+   },
+   "confidence": "official",
+   "first_appearance": "set:06-azurite-sea",
+   "path": "kb/sets/06-azurite-sea.md",
+   "sources": [
+    "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+    "https://gamebiz.jp/news/419663"
+   ],
+   "order": 6
+  },
+  {
+   "id": "set:07-archazias-island",
+   "label": "Archazia's Island",
+   "type": "set",
+   "names": {
+    "en": "Archazia's Island"
+   },
+   "confidence": "official",
+   "first_appearance": "set:07-archazias-island",
+   "path": "kb/sets/07-archazias-island.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative"
+   ],
+   "order": 7
+  },
+  {
+   "id": "set:08-reign-of-jafar",
+   "label": "Reign of Jafar",
+   "type": "set",
+   "names": {
+    "en": "Reign of Jafar"
+   },
+   "confidence": "official",
+   "first_appearance": "set:08-reign-of-jafar",
+   "path": "kb/sets/08-reign-of-jafar.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative"
+   ],
+   "order": 8
+  },
+  {
+   "id": "set:09-fabled",
+   "label": "Fabled",
+   "type": "set",
+   "names": {
+    "en": "Fabled"
+   },
+   "confidence": "official",
+   "first_appearance": "set:09-fabled",
+   "path": "kb/sets/09-fabled.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement"
+   ],
+   "order": 9
+  },
+  {
+   "id": "set:10-whispers-in-the-well",
+   "label": "Whispers in the Well",
+   "type": "set",
+   "names": {
+    "en": "Whispers in the Well"
+   },
+   "confidence": "official",
+   "first_appearance": "set:10-whispers-in-the-well",
+   "path": "kb/sets/10-whispers-in-the-well.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement"
+   ],
+   "order": 10
+  },
+  {
+   "id": "set:11-winterspell",
+   "label": "Winterspell",
+   "type": "set",
+   "names": {
+    "en": "Winterspell"
+   },
+   "confidence": "official",
+   "first_appearance": "set:11-winterspell",
+   "path": "kb/sets/11-winterspell.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement"
+   ],
+   "order": 11
+  },
+  {
+   "id": "set:14-hyperia-city",
+   "label": "Hyperia City",
+   "type": "set",
+   "names": {
+    "en": "Hyperia City"
+   },
+   "confidence": "official",
+   "first_appearance": "set:14-hyperia-city",
+   "path": "kb/sets/14-hyperia-city.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+    "https://www.gametrader.sg/blog/disney-lorcana-digital-d23-2026-hyperia-city-inkdark/",
+    "https://articles.starcitygames.com/lorcana/disney-lorcana-reveals-next-set-details-introduces-collector-boosters-and-official-digital-client/"
+   ],
+   "order": 14
+  },
+  {
+   "id": "set:attack-of-the-vine",
+   "label": "Attack of the Vine!",
+   "type": "set",
+   "names": {
+    "en": "Attack of the Vine!"
+   },
+   "confidence": "official",
+   "first_appearance": "set:attack-of-the-vine",
+   "path": "kb/sets/attack-of-the-vine.md",
+   "sources": [
+    "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+    "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/"
+   ]
+  },
+  {
+   "id": "set:wilds-unknown",
+   "label": "Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ!",
+   "type": "set",
+   "names": {
+    "en": "Wilds Unknown",
+    "ja": "WILDS UNKNOWN 未知なる彼方へ!"
+   },
+   "confidence": "secondary",
+   "first_appearance": "set:wilds-unknown",
+   "path": "kb/sets/wilds-unknown.md",
+   "sources": [
+    "https://gamebiz.jp/news/419663",
+    "https://www.miniaturemarket.com/Lorcana-TCG-Official-Collector-s-Guide-Sets-9-13-New-Arrival/RVN13000011"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "character:archazia",
+   "to": "set:07-archazias-island",
+   "relation": "first_appearance",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "set:07-archazias-island",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "location:archazias-island",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "character:rayyan",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "set:07-archazias-island",
+   "relation": "mentions",
+   "source": "kb/characters/archazia.md"
+  },
+  {
+   "from": "character:archazia",
+   "to": "location:archazias-island",
+   "relation": "mentions",
+   "source": "kb/characters/archazia.md"
+  },
+  {
+   "from": "character:archazia",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/characters/archazia.md"
+  },
+  {
+   "from": "character:archazia",
+   "to": "character:rayyan",
+   "relation": "mentions",
+   "source": "kb/characters/archazia.md"
+  },
+  {
+   "from": "character:jafar",
+   "to": "set:08-reign-of-jafar",
+   "relation": "first_appearance",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:jafar",
+   "to": "set:08-reign-of-jafar",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:jafar",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:jafar",
+   "to": "concept:hexwell-crown",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:jafar",
+   "to": "set:08-reign-of-jafar",
+   "relation": "mentions",
+   "source": "kb/characters/jafar.md"
+  },
+  {
+   "from": "character:jafar",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/characters/jafar.md"
+  },
+  {
+   "from": "character:jafar",
+   "to": "concept:hexwell-crown",
+   "relation": "mentions",
+   "source": "kb/characters/jafar.md"
+  },
+  {
+   "from": "character:martin",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "first_appearance",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "media:video-rotf-lore",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "concept:lorebook",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "concept:floodborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "location:great-illuminary",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "media:video-rotf-lore",
+   "relation": "mentions",
+   "source": "kb/characters/martin.md"
+  },
+  {
+   "from": "character:martin",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "mentions",
+   "source": "kb/characters/martin.md"
+  },
+  {
+   "from": "character:martin",
+   "to": "concept:lorebook",
+   "relation": "mentions",
+   "source": "kb/characters/martin.md"
+  },
+  {
+   "from": "character:martin",
+   "to": "concept:floodborn",
+   "relation": "mentions",
+   "source": "kb/characters/martin.md"
+  },
+  {
+   "from": "character:martin",
+   "to": "location:great-illuminary",
+   "relation": "mentions",
+   "source": "kb/characters/martin.md"
+  },
+  {
+   "from": "character:mulan",
+   "to": "media:iq-deep-trouble",
+   "relation": "related",
+   "source": "https://www.goonhammer.com/mikey-mouse-club-25-illumineers-quest-deep-trouble-review",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:mulan",
+   "to": "media:iq-deep-trouble",
+   "relation": "mentions",
+   "source": "kb/characters/mulan.md"
+  },
+  {
+   "from": "character:pegasus",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:pegasus",
+   "to": "character:rayyan",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:pegasus",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/characters/pegasus.md"
+  },
+  {
+   "from": "character:pegasus",
+   "to": "character:rayyan",
+   "relation": "mentions",
+   "source": "kb/characters/pegasus.md"
+  },
+  {
+   "from": "character:peter-pan",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:peter-pan",
+   "to": "character:rayyan",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:peter-pan",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/characters/peter-pan.md"
+  },
+  {
+   "from": "character:peter-pan",
+   "to": "character:rayyan",
+   "relation": "mentions",
+   "source": "kb/characters/peter-pan.md"
+  },
+  {
+   "from": "character:piglet",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:piglet",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:piglet",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/characters/piglet.md"
+  },
+  {
+   "from": "character:piglet",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/characters/piglet.md"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "media:quest-of-wonders",
+   "relation": "first_appearance",
+   "source": "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "character:archazia",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "character:peter-pan",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "character:pegasus",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/characters/rayyan.md"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "character:archazia",
+   "relation": "mentions",
+   "source": "kb/characters/rayyan.md"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "character:peter-pan",
+   "relation": "mentions",
+   "source": "kb/characters/rayyan.md"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "character:pegasus",
+   "relation": "mentions",
+   "source": "kb/characters/rayyan.md"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "media:quest-of-wonders",
+   "relation": "first_appearance",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "character:rayyan",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/characters/shanzay.md"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "character:rayyan",
+   "relation": "mentions",
+   "source": "kb/characters/shanzay.md"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "location:great-illuminary",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "concept:illumineer",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "concept:lore",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "media:players-guide",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "location:great-illuminary",
+   "relation": "mentions",
+   "source": "kb/characters/the-curator.md"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "concept:illumineer",
+   "relation": "mentions",
+   "source": "kb/characters/the-curator.md"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "concept:lore",
+   "relation": "mentions",
+   "source": "kb/characters/the-curator.md"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "media:players-guide",
+   "relation": "mentions",
+   "source": "kb/characters/the-curator.md"
+  },
+  {
+   "from": "character:ursula",
+   "to": "set:04-ursulas-return",
+   "relation": "first_appearance",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
+   "to": "set:04-ursulas-return",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
+   "to": "media:iq-deep-trouble",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
+   "to": "concept:entangled-glimmer",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
+   "to": "set:04-ursulas-return",
+   "relation": "mentions",
+   "source": "kb/characters/ursula.md"
+  },
+  {
+   "from": "character:ursula",
+   "to": "media:iq-deep-trouble",
+   "relation": "mentions",
+   "source": "kb/characters/ursula.md"
+  },
+  {
+   "from": "character:ursula",
+   "to": "concept:entangled-glimmer",
+   "relation": "mentions",
+   "source": "kb/characters/ursula.md"
+  },
+  {
+   "from": "character:venturo",
+   "to": "character:martin",
+   "relation": "related",
+   "source": "https://geekydomain.com/blogs/guides/lorcana-lore-story-so-far",
+   "confidence": "community"
+  },
+  {
+   "from": "character:venturo",
+   "to": "character:martin",
+   "relation": "mentions",
+   "source": "kb/characters/venturo.md"
+  },
+  {
+   "from": "character:winnie-the-pooh",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:winnie-the-pooh",
+   "to": "character:piglet",
+   "relation": "related",
+   "source": "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:winnie-the-pooh",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/characters/winnie-the-pooh.md"
+  },
+  {
+   "from": "character:winnie-the-pooh",
+   "to": "character:piglet",
+   "relation": "mentions",
+   "source": "kb/characters/winnie-the-pooh.md"
+  },
+  {
+   "from": "character:yen-sid",
+   "to": "media:iq-deep-trouble",
+   "relation": "related",
+   "source": "https://www.goonhammer.com/mikey-mouse-club-25-illumineers-quest-deep-trouble-review",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:yen-sid",
+   "to": "media:iq-deep-trouble",
+   "relation": "mentions",
+   "source": "kb/characters/yen-sid.md"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "set:04-ursulas-return",
+   "relation": "first_appearance",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "media:iq-deep-trouble",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "concept:glimmer",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "character:ursula",
+   "relation": "mentions",
+   "source": "kb/concepts/entangled-glimmer.md"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "media:iq-deep-trouble",
+   "relation": "mentions",
+   "source": "kb/concepts/entangled-glimmer.md"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "concept:glimmer",
+   "relation": "mentions",
+   "source": "kb/concepts/entangled-glimmer.md"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "first_appearance",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "character:martin",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "concept:lorebook",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "character:martin",
+   "relation": "mentions",
+   "source": "kb/concepts/floodborn.md"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "concept:lorebook",
+   "relation": "mentions",
+   "source": "kb/concepts/floodborn.md"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "mentions",
+   "source": "kb/concepts/floodborn.md"
+  },
+  {
+   "from": "concept:glimmer",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://dengekionline.com/article/202504/38812",
+   "confidence": "secondary"
+  },
+  {
+   "from": "concept:glimmer",
+   "to": "concept:entangled-glimmer",
+   "relation": "related",
+   "source": "https://dengekionline.com/article/202504/38812",
+   "confidence": "secondary"
+  },
+  {
+   "from": "concept:glimmer",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/concepts/glimmer.md"
+  },
+  {
+   "from": "concept:glimmer",
+   "to": "concept:entangled-glimmer",
+   "relation": "mentions",
+   "source": "kb/concepts/glimmer.md"
+  },
+  {
+   "from": "concept:hexwell-crown",
+   "to": "set:08-reign-of-jafar",
+   "relation": "first_appearance",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "concept:hexwell-crown",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "concept:hexwell-crown",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "concept:hexwell-crown",
+   "to": "set:08-reign-of-jafar",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "concept:hexwell-crown",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/concepts/hexwell-crown.md"
+  },
+  {
+   "from": "concept:hexwell-crown",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/concepts/hexwell-crown.md"
+  },
+  {
+   "from": "concept:hexwell-crown",
+   "to": "set:08-reign-of-jafar",
+   "relation": "mentions",
+   "source": "kb/concepts/hexwell-crown.md"
+  },
+  {
+   "from": "concept:illumineer",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illumineer",
+   "to": "character:the-curator",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illumineer",
+   "to": "location:great-illuminary",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illumineer",
+   "to": "character:the-curator",
+   "relation": "mentions",
+   "source": "kb/concepts/illumineer.md"
+  },
+  {
+   "from": "concept:illumineer",
+   "to": "location:great-illuminary",
+   "relation": "mentions",
+   "source": "kb/concepts/illumineer.md"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "set:14-hyperia-city",
+   "relation": "first_appearance",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "set:14-hyperia-city",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "set:14-hyperia-city",
+   "relation": "mentions",
+   "source": "kb/concepts/ink-drops.md"
+  },
+  {
+   "from": "concept:inkcaster",
+   "to": "set:07-archazias-island",
+   "relation": "first_appearance",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:inkcaster",
+   "to": "set:07-archazias-island",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:inkcaster",
+   "to": "set:07-archazias-island",
+   "relation": "mentions",
+   "source": "kb/concepts/inkcaster.md"
+  },
+  {
+   "from": "concept:lore",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:lore",
+   "to": "concept:illumineer",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:lore",
+   "to": "character:the-curator",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:lore",
+   "to": "concept:illumineer",
+   "relation": "mentions",
+   "source": "kb/concepts/lore.md"
+  },
+  {
+   "from": "concept:lore",
+   "to": "character:the-curator",
+   "relation": "mentions",
+   "source": "kb/concepts/lore.md"
+  },
+  {
+   "from": "concept:lorebook",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "first_appearance",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:lorebook",
+   "to": "character:martin",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:lorebook",
+   "to": "concept:floodborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:lorebook",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:lorebook",
+   "to": "character:martin",
+   "relation": "mentions",
+   "source": "kb/concepts/lorebook.md"
+  },
+  {
+   "from": "concept:lorebook",
+   "to": "concept:floodborn",
+   "relation": "mentions",
+   "source": "kb/concepts/lorebook.md"
+  },
+  {
+   "from": "concept:lorebook",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/concepts/lorebook.md"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "media:digital-game",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "set:14-hyperia-city",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "location:hyperia-city",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "concept:ink-drops",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "media:visual-guide",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "media:digital-game",
+   "relation": "mentions",
+   "source": "kb/events/d23-2026-lorcana-panel.md"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "set:14-hyperia-city",
+   "relation": "mentions",
+   "source": "kb/events/d23-2026-lorcana-panel.md"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "location:hyperia-city",
+   "relation": "mentions",
+   "source": "kb/events/d23-2026-lorcana-panel.md"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "concept:ink-drops",
+   "relation": "mentions",
+   "source": "kb/events/d23-2026-lorcana-panel.md"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "media:visual-guide",
+   "relation": "mentions",
+   "source": "kb/events/d23-2026-lorcana-panel.md"
+  },
+  {
+   "from": "event:d23-2026-lorcana-panel",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/events/d23-2026-lorcana-panel.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "set:attack-of-the-vine",
+   "relation": "first_appearance",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "set:attack-of-the-vine",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "character:piglet",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "set:attack-of-the-vine",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "character:piglet",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "location:archazias-island",
+   "to": "set:07-archazias-island",
+   "relation": "first_appearance",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "location:archazias-island",
+   "to": "character:archazia",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "location:archazias-island",
+   "to": "set:07-archazias-island",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "location:archazias-island",
+   "to": "character:archazia",
+   "relation": "mentions",
+   "source": "kb/locations/archazias-island.md"
+  },
+  {
+   "from": "location:archazias-island",
+   "to": "set:07-archazias-island",
+   "relation": "mentions",
+   "source": "kb/locations/archazias-island.md"
+  },
+  {
+   "from": "location:great-illuminary",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "location:great-illuminary",
+   "to": "character:the-curator",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "location:great-illuminary",
+   "to": "character:martin",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "location:great-illuminary",
+   "to": "concept:lorebook",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "location:great-illuminary",
+   "to": "set:07-archazias-island",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "location:great-illuminary",
+   "to": "character:the-curator",
+   "relation": "mentions",
+   "source": "kb/locations/great-illuminary.md"
+  },
+  {
+   "from": "location:great-illuminary",
+   "to": "character:martin",
+   "relation": "mentions",
+   "source": "kb/locations/great-illuminary.md"
+  },
+  {
+   "from": "location:great-illuminary",
+   "to": "concept:lorebook",
+   "relation": "mentions",
+   "source": "kb/locations/great-illuminary.md"
+  },
+  {
+   "from": "location:great-illuminary",
+   "to": "set:07-archazias-island",
+   "relation": "mentions",
+   "source": "kb/locations/great-illuminary.md"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "set:14-hyperia-city",
+   "relation": "first_appearance",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "set:14-hyperia-city",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "set:14-hyperia-city",
+   "relation": "mentions",
+   "source": "kb/locations/hyperia-city.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "set:01-the-first-chapter",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/books",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/books",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "set:03-into-the-inklands",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/books",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "set:04-ursulas-return",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/books",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "media:iq-deep-trouble",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/books",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "set:01-the-first-chapter",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-1-4.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-1-4.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "set:03-into-the-inklands",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-1-4.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "set:04-ursulas-return",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-1-4.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "media:iq-deep-trouble",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-1-4.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "set:05-shimmering-skies",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "set:06-azurite-sea",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "set:07-archazias-island",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "set:08-reign-of-jafar",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "set:05-shimmering-skies",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-5-8.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "set:06-azurite-sea",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-5-8.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "set:07-archazias-island",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-5-8.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "set:08-reign-of-jafar",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-5-8.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-5-8.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:09-fabled",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:10-whispers-in-the-well",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:11-winterspell",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:attack-of-the-vine",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:wilds-unknown",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:09-fabled",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-9-13.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:10-whispers-in-the-well",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-9-13.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:11-winterspell",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-9-13.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:attack-of-the-vine",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-9-13.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "set:wilds-unknown",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-9-13.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-9-13",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-9-13.md"
+  },
+  {
+   "from": "media:digital-game",
+   "to": "event:d23-2026-lorcana-panel",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "media:digital-game",
+   "to": "event:d23-2026-lorcana-panel",
+   "relation": "mentions",
+   "source": "kb/media/digital-game.md"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "set:04-ursulas-return",
+   "relation": "first_appearance",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "set:04-ursulas-return",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "character:yen-sid",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "character:mulan",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "concept:entangled-glimmer",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "set:04-ursulas-return",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "character:ursula",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "character:yen-sid",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "character:mulan",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "concept:entangled-glimmer",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "set:attack-of-the-vine",
+   "relation": "first_appearance",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "set:attack-of-the-vine",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "character:piglet",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "character:winnie-the-pooh",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "set:attack-of-the-vine",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "character:piglet",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "character:winnie-the-pooh",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "set:08-reign-of-jafar",
+   "relation": "first_appearance",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "set:08-reign-of-jafar",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "concept:hexwell-crown",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "set:08-reign-of-jafar",
+   "relation": "mentions",
+   "source": "kb/media/iq-palace-heist.md"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/media/iq-palace-heist.md"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "concept:hexwell-crown",
+   "relation": "mentions",
+   "source": "kb/media/iq-palace-heist.md"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "mentions",
+   "source": "kb/media/iq-palace-heist.md"
+  },
+  {
+   "from": "media:ja-edition",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://dengekionline.com/article/202504/38812",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:ja-edition",
+   "to": "set:01-the-first-chapter",
+   "relation": "related",
+   "source": "https://dengekionline.com/article/202504/38812",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:ja-edition",
+   "to": "set:01-the-first-chapter",
+   "relation": "mentions",
+   "source": "kb/media/ja-edition.md"
+  },
+  {
+   "from": "media:lore-cards-set7",
+   "to": "set:07-archazias-island",
+   "relation": "first_appearance",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "media:lore-cards-set7",
+   "to": "set:07-archazias-island",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "media:lore-cards-set7",
+   "to": "character:archazia",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "media:lore-cards-set7",
+   "to": "location:archazias-island",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "media:lore-cards-set7",
+   "to": "location:great-illuminary",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "media:lore-cards-set7",
+   "to": "set:07-archazias-island",
+   "relation": "mentions",
+   "source": "kb/media/lore-cards-set7.md"
+  },
+  {
+   "from": "media:lore-cards-set7",
+   "to": "character:archazia",
+   "relation": "mentions",
+   "source": "kb/media/lore-cards-set7.md"
+  },
+  {
+   "from": "media:lore-cards-set7",
+   "to": "location:archazias-island",
+   "relation": "mentions",
+   "source": "kb/media/lore-cards-set7.md"
+  },
+  {
+   "from": "media:lore-cards-set7",
+   "to": "location:great-illuminary",
+   "relation": "mentions",
+   "source": "kb/media/lore-cards-set7.md"
+  },
+  {
+   "from": "media:official-short-stories",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://wiki.mushureport.com/wiki/Rise_of_the_Floodborn:_The_Roar_of_Rushing_Ink",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:official-short-stories",
+   "to": "set:01-the-first-chapter",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Rise_of_the_Floodborn:_The_Roar_of_Rushing_Ink",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:official-short-stories",
+   "to": "set:01-the-first-chapter",
+   "relation": "mentions",
+   "source": "kb/media/official-short-stories.md"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "set:01-the-first-chapter",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "character:the-curator",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "location:great-illuminary",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "concept:illumineer",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "concept:lore",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "set:01-the-first-chapter",
+   "relation": "mentions",
+   "source": "kb/media/players-guide.md"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "character:the-curator",
+   "relation": "mentions",
+   "source": "kb/media/players-guide.md"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "location:great-illuminary",
+   "relation": "mentions",
+   "source": "kb/media/players-guide.md"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "concept:illumineer",
+   "relation": "mentions",
+   "source": "kb/media/players-guide.md"
+  },
+  {
+   "from": "media:players-guide",
+   "to": "concept:lore",
+   "relation": "mentions",
+   "source": "kb/media/players-guide.md"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:shanzay",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:rayyan",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:peter-pan",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:pegasus",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:archazia",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "concept:lorebook",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "set:07-archazias-island",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "event:d23-2026-lorcana-panel",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:shanzay",
+   "relation": "mentions",
+   "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:rayyan",
+   "relation": "mentions",
+   "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:peter-pan",
+   "relation": "mentions",
+   "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:pegasus",
+   "relation": "mentions",
+   "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:archazia",
+   "relation": "mentions",
+   "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "concept:lorebook",
+   "relation": "mentions",
+   "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "set:07-archazias-island",
+   "relation": "mentions",
+   "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "event:d23-2026-lorcana-panel",
+   "relation": "mentions",
+   "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:story-page-video",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://disneylorcana.com/en-US/story",
+   "confidence": "official"
+  },
+  {
+   "from": "media:story-page-video",
+   "to": "set:01-the-first-chapter",
+   "relation": "related",
+   "source": "https://disneylorcana.com/en-US/story",
+   "confidence": "official"
+  },
+  {
+   "from": "media:story-page-video",
+   "to": "set:01-the-first-chapter",
+   "relation": "mentions",
+   "source": "kb/media/story-page-video.md"
+  },
+  {
+   "from": "media:video-ink-flood-unleashed",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "first_appearance",
+   "source": "https://wdwnt.com/2023/12/story-trailer-disney-lorcana-ink-flood-unleashed",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-ink-flood-unleashed",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/12/story-trailer-disney-lorcana-ink-flood-unleashed",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-ink-flood-unleashed",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "mentions",
+   "source": "kb/media/video-ink-flood-unleashed.md"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "first_appearance",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "character:martin",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "location:great-illuminary",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "concept:floodborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "concept:lorebook",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "set:02-rise-of-the-floodborn",
+   "relation": "mentions",
+   "source": "kb/media/video-rotf-lore.md"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "character:martin",
+   "relation": "mentions",
+   "source": "kb/media/video-rotf-lore.md"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "location:great-illuminary",
+   "relation": "mentions",
+   "source": "kb/media/video-rotf-lore.md"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "concept:floodborn",
+   "relation": "mentions",
+   "source": "kb/media/video-rotf-lore.md"
+  },
+  {
+   "from": "media:video-rotf-lore",
+   "to": "concept:lorebook",
+   "relation": "mentions",
+   "source": "kb/media/video-rotf-lore.md"
+  },
+  {
+   "from": "media:video-story-trailer-launch",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://wdwnt.com/2023/08/disney-lorcana-story-trailer-game-released/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-story-trailer-launch",
+   "to": "set:01-the-first-chapter",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/08/disney-lorcana-story-trailer-game-released/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-story-trailer-launch",
+   "to": "set:01-the-first-chapter",
+   "relation": "mentions",
+   "source": "kb/media/video-story-trailer-launch.md"
+  },
+  {
+   "from": "media:video-teaser-2023",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://wdwnt.com/2023/08/video-new-teaser-for-narrative-of-disney-lorcana",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-teaser-2023",
+   "to": "set:01-the-first-chapter",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/08/video-new-teaser-for-narrative-of-disney-lorcana",
+   "confidence": "official"
+  },
+  {
+   "from": "media:video-teaser-2023",
+   "to": "set:01-the-first-chapter",
+   "relation": "mentions",
+   "source": "kb/media/video-teaser-2023.md"
+  },
+  {
+   "from": "media:visual-guide",
+   "to": "event:d23-2026-lorcana-panel",
+   "relation": "related",
+   "source": "https://www.laughingplace.com/disney-merchandise/disney-lorcana-visual-guide-book-coming-next-year/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:visual-guide",
+   "to": "event:d23-2026-lorcana-panel",
+   "relation": "mentions",
+   "source": "kb/media/visual-guide.md"
+  },
+  {
+   "from": "media:we-are-royale-trailers",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://shots.net/news/view/disney-lorcana-awakens-with-animated-trailers-by-we-are-royale",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:we-are-royale-trailers",
+   "to": "set:01-the-first-chapter",
+   "relation": "related",
+   "source": "https://shots.net/news/view/disney-lorcana-awakens-with-animated-trailers-by-we-are-royale",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:we-are-royale-trailers",
+   "to": "set:01-the-first-chapter",
+   "relation": "mentions",
+   "source": "kb/media/we-are-royale-trailers.md"
+  },
+  {
+   "from": "set:01-the-first-chapter",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/08/video-new-teaser-for-narrative-of-disney-lorcana",
+   "confidence": "official"
+  },
+  {
+   "from": "set:01-the-first-chapter",
+   "to": "media:video-teaser-2023",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/08/video-new-teaser-for-narrative-of-disney-lorcana",
+   "confidence": "official"
+  },
+  {
+   "from": "set:01-the-first-chapter",
+   "to": "media:video-story-trailer-launch",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/08/video-new-teaser-for-narrative-of-disney-lorcana",
+   "confidence": "official"
+  },
+  {
+   "from": "set:01-the-first-chapter",
+   "to": "media:players-guide",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/08/video-new-teaser-for-narrative-of-disney-lorcana",
+   "confidence": "official"
+  },
+  {
+   "from": "set:01-the-first-chapter",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "mentions",
+   "source": "kb/sets/01-the-first-chapter.md"
+  },
+  {
+   "from": "set:01-the-first-chapter",
+   "to": "media:video-teaser-2023",
+   "relation": "mentions",
+   "source": "kb/sets/01-the-first-chapter.md"
+  },
+  {
+   "from": "set:01-the-first-chapter",
+   "to": "media:video-story-trailer-launch",
+   "relation": "mentions",
+   "source": "kb/sets/01-the-first-chapter.md"
+  },
+  {
+   "from": "set:01-the-first-chapter",
+   "to": "media:players-guide",
+   "relation": "mentions",
+   "source": "kb/sets/01-the-first-chapter.md"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "media:video-rotf-lore",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "media:video-ink-flood-unleashed",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "concept:floodborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "character:martin",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "media:video-rotf-lore",
+   "relation": "mentions",
+   "source": "kb/sets/02-rise-of-the-floodborn.md"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "media:video-ink-flood-unleashed",
+   "relation": "mentions",
+   "source": "kb/sets/02-rise-of-the-floodborn.md"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "concept:floodborn",
+   "relation": "mentions",
+   "source": "kb/sets/02-rise-of-the-floodborn.md"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "character:martin",
+   "relation": "mentions",
+   "source": "kb/sets/02-rise-of-the-floodborn.md"
+  },
+  {
+   "from": "set:02-rise-of-the-floodborn",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "mentions",
+   "source": "kb/sets/02-rise-of-the-floodborn.md"
+  },
+  {
+   "from": "set:03-into-the-inklands",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/books",
+   "confidence": "official"
+  },
+  {
+   "from": "set:03-into-the-inklands",
+   "to": "media:official-short-stories",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/books",
+   "confidence": "official"
+  },
+  {
+   "from": "set:03-into-the-inklands",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "mentions",
+   "source": "kb/sets/03-into-the-inklands.md"
+  },
+  {
+   "from": "set:03-into-the-inklands",
+   "to": "media:official-short-stories",
+   "relation": "mentions",
+   "source": "kb/sets/03-into-the-inklands.md"
+  },
+  {
+   "from": "set:04-ursulas-return",
+   "to": "media:iq-deep-trouble",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "set:04-ursulas-return",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "set:04-ursulas-return",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "set:04-ursulas-return",
+   "to": "media:iq-deep-trouble",
+   "relation": "mentions",
+   "source": "kb/sets/04-ursulas-return.md"
+  },
+  {
+   "from": "set:04-ursulas-return",
+   "to": "character:ursula",
+   "relation": "mentions",
+   "source": "kb/sets/04-ursulas-return.md"
+  },
+  {
+   "from": "set:04-ursulas-return",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "mentions",
+   "source": "kb/sets/04-ursulas-return.md"
+  },
+  {
+   "from": "set:05-shimmering-skies",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "set:05-shimmering-skies",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "mentions",
+   "source": "kb/sets/05-shimmering-skies.md"
+  },
+  {
+   "from": "set:06-azurite-sea",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "set:06-azurite-sea",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "mentions",
+   "source": "kb/sets/06-azurite-sea.md"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "media:lore-cards-set7",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "character:archazia",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "location:archazias-island",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "media:lore-cards-set7",
+   "relation": "mentions",
+   "source": "kb/sets/07-archazias-island.md"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "character:archazia",
+   "relation": "mentions",
+   "source": "kb/sets/07-archazias-island.md"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "location:archazias-island",
+   "relation": "mentions",
+   "source": "kb/sets/07-archazias-island.md"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/sets/07-archazias-island.md"
+  },
+  {
+   "from": "set:07-archazias-island",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "mentions",
+   "source": "kb/sets/07-archazias-island.md"
+  },
+  {
+   "from": "set:08-reign-of-jafar",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "set:08-reign-of-jafar",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "set:08-reign-of-jafar",
+   "to": "concept:hexwell-crown",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "set:08-reign-of-jafar",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "set:08-reign-of-jafar",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/sets/08-reign-of-jafar.md"
+  },
+  {
+   "from": "set:08-reign-of-jafar",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/sets/08-reign-of-jafar.md"
+  },
+  {
+   "from": "set:08-reign-of-jafar",
+   "to": "concept:hexwell-crown",
+   "relation": "mentions",
+   "source": "kb/sets/08-reign-of-jafar.md"
+  },
+  {
+   "from": "set:08-reign-of-jafar",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "mentions",
+   "source": "kb/sets/08-reign-of-jafar.md"
+  },
+  {
+   "from": "set:09-fabled",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "set:09-fabled",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "mentions",
+   "source": "kb/sets/09-fabled.md"
+  },
+  {
+   "from": "set:10-whispers-in-the-well",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "set:10-whispers-in-the-well",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "mentions",
+   "source": "kb/sets/10-whispers-in-the-well.md"
+  },
+  {
+   "from": "set:11-winterspell",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "set:11-winterspell",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "mentions",
+   "source": "kb/sets/11-winterspell.md"
+  },
+  {
+   "from": "set:14-hyperia-city",
+   "to": "location:hyperia-city",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "set:14-hyperia-city",
+   "to": "concept:ink-drops",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "set:14-hyperia-city",
+   "to": "event:d23-2026-lorcana-panel",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "set:14-hyperia-city",
+   "to": "location:hyperia-city",
+   "relation": "mentions",
+   "source": "kb/sets/14-hyperia-city.md"
+  },
+  {
+   "from": "set:14-hyperia-city",
+   "to": "concept:ink-drops",
+   "relation": "mentions",
+   "source": "kb/sets/14-hyperia-city.md"
+  },
+  {
+   "from": "set:14-hyperia-city",
+   "to": "event:d23-2026-lorcana-panel",
+   "relation": "mentions",
+   "source": "kb/sets/14-hyperia-city.md"
+  },
+  {
+   "from": "set:attack-of-the-vine",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "set:attack-of-the-vine",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "set:attack-of-the-vine",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/04/books-announcement",
+   "confidence": "official"
+  },
+  {
+   "from": "set:attack-of-the-vine",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/sets/attack-of-the-vine.md"
+  },
+  {
+   "from": "set:attack-of-the-vine",
+   "to": "media:iq-great-hunny-rescue",
+   "relation": "mentions",
+   "source": "kb/sets/attack-of-the-vine.md"
+  },
+  {
+   "from": "set:attack-of-the-vine",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "mentions",
+   "source": "kb/sets/attack-of-the-vine.md"
+  },
+  {
+   "from": "set:wilds-unknown",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "related",
+   "source": "https://gamebiz.jp/news/419663",
+   "confidence": "secondary"
+  },
+  {
+   "from": "set:wilds-unknown",
+   "to": "media:ja-edition",
+   "relation": "related",
+   "source": "https://gamebiz.jp/news/419663",
+   "confidence": "secondary"
+  },
+  {
+   "from": "set:wilds-unknown",
+   "to": "media:collectors-guide-sets-9-13",
+   "relation": "mentions",
+   "source": "kb/sets/wilds-unknown.md"
+  },
+  {
+   "from": "set:wilds-unknown",
+   "to": "media:ja-edition",
+   "relation": "mentions",
+   "source": "kb/sets/wilds-unknown.md"
+  }
+ ],
+ "generated_from": "dda47bd 2026-12-12"
 }

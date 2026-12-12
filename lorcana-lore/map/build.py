@@ -33,7 +33,7 @@ MAP = ROOT / "map"
 
 LINK_RE = re.compile(r"\[\[([a-z]+):([A-Za-z0-9_\-]+)\]\]")
 ID_RE = re.compile(r"^(set|character|location|concept|faction|media|event):[A-Za-z0-9_\-]+$")
-CONF_RE = re.compile(r"\[(official|secondary|community)\]")
+CONF_RE = re.compile(r"\[(official|secondary|community)(?:\]|:)")
 URL_RE = re.compile(r"https?://[^\s)\]>\"']+")
 CONF_RANK = {"official": 3, "secondary": 2, "community": 1, None: 0}
 TYPES = ["set", "character", "location", "concept", "faction", "media", "event"]
@@ -81,6 +81,27 @@ def parse_yaml(head: str) -> dict:
         else:
             out[k] = v.strip("'\"")
     return out
+
+
+def filled(v) -> bool:
+    """空文字・空リスト・中身が全部空の dict を「未記入」とみなす。"""
+    if isinstance(v, dict):
+        return any(filled(x) for k, x in v.items() if k in ("summary", "text", "quote", "ja", "en") or k not in ("source", "confidence"))
+    if isinstance(v, (list, tuple)):
+        return any(filled(x) for x in v)
+    return v is not None and str(v).strip() not in ("", "なし", "（なし）", "未収集", "（未収集）")
+
+
+def conflict_lines(fm):
+    """矛盾セクションから「なし」と「注:」を除いた本物の矛盾行。注は別に返す。"""
+    sec = next((v for h, v in fm["_sections"].items() if "矛盾" in h or "未解決" in h), "")
+    real, notes = [], []
+    for l in sec.splitlines():
+        t = l.strip().lstrip("-*").strip()
+        if not t or not filled(t):
+            continue
+        (notes if re.match(r"^(注|note)[:：]", t, re.I) else real).append(t)
+    return real, notes
 
 
 def as_list(v):
@@ -242,9 +263,10 @@ def coverage(ents, graph):
         # 公式ストーリー
         story_ok = fm and fm.get("confidence") == "official" and (
             has_kw(fm, "概要", "ストーリー", "物語", "あらすじ") or meaningful(fm["_sections"].get("_", "")))
-        cells["official_story"] = ("full" if story_ok else ("partial" if fm and has_kw(fm, "概要", "ストーリー", "物語") else "none"))
+        # 自動判定は最大 partial（kb の概要があるだけ）。full は保管が coverage で付ける
+        cells["official_story"] = ("partial" if story_ok else ("partial" if fm and has_kw(fm, "概要", "ストーリー", "物語") else "none"))
         # フレーバー
-        fl = [c for c in chars if ents[c].get("flavor") or has_kw(ents[c], "フレーバー", "flavor", "Flavor")]
+        fl = [c for c in chars if filled(ents[c].get("flavor")) or has_kw(ents[c], "フレーバー", "flavor", "Flavor")]
         cells["flavor_text"] = ratio(len(fl), len(chars)) if chars else ("partial" if fm and has_kw(fm, "フレーバー", "flavor") else "none")
         # 関連メディア
         med = [m for m in mem if m.startswith("media:")]
@@ -254,11 +276,13 @@ def coverage(ents, graph):
         tot = len([m for m in mem + [sid] if m in ents])
         cells["ja_names"] = ratio(len(withja), tot) if tot else "none"
         # 動機
-        mot = [c for c in chars if ents[c].get("motivation") or has_kw(ents[c], "動機", "目的", "motivation")]
+        mot = [c for c in chars if filled(ents[c].get("motivation")) or has_kw(ents[c], "動機", "目的", "motivation")]
         cells["motivations"] = ratio(len(mot), len(chars)) if chars else "none"
-        for k, _ in COV_KEYS:
-            if explicit.get(k):
-                cells[k] = str(explicit[k])
+        rank = {"none": 0, "partial": 1, "full": 2}
+        for k, _ in COV_KEYS:  # 保管の判定と自動判定の高い方を採る
+            ev = str(explicit.get(k) or "")
+            if ev in rank and rank[ev] > rank.get(cells[k], 0):
+                cells[k] = ev
         rows.append({"set": s, "cells": cells, "n_members": len(mem), "n_chars": len(chars),
                      "counts": {"flavor": (len(fl), len(chars)), "media": len(med),
                                 "ja": (len(withja), tot), "mot": (len(mot), len(chars))}})
@@ -340,6 +364,35 @@ def read_timeline():
     return items
 
 
+def timeline_points(set_ids, names):
+    """kb/timeline.md の表から セット ID → 物語上の要点 を拾う（kb の記述そのまま）。"""
+    p = KB / "timeline.md"
+    out = defaultdict(list)
+    if not p.exists():
+        return out
+    sec = ""
+    for line in p.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            sec = line
+        if sec.startswith("## C") or not line.strip().startswith("|") or "---" in line:
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        refs = re.findall(r"set:[A-Za-z0-9_\-]+", line)
+        hits = {sid for r in refs for sid in set_ids if sid == r or sid.startswith(r + "-")}
+        if len(hits) != 1:
+            continue
+        sid = hits.pop()
+        cand = [c for c in cells if c and not re.search(r"[a-z]+:[A-Za-z0-9]", c)
+                and not re.fullmatch(r"[\d?/\-— 頃（）().]+|official|secondary|community|.*(official|secondary).*", c)
+                and c not in names.get(sid, ()) and "未収集" not in c and len(c) > 6
+                and not re.match(r"^(\d{4}|\?)", c) and re.search(r"[ぁ-んァ-ン一-龥]", c)]
+        if cand:
+            t = max(cand, key=len)
+            if t not in out[sid]:
+                out[sid].append(t)
+    return out
+
+
 def write_overview(ents, graph, rows, stamp):
     nodes = {n["id"]: n for n in graph["nodes"]}
     deg = defaultdict(int)
@@ -355,14 +408,17 @@ def write_overview(ents, graph, rows, stamp):
     sets = [r["set"] for r in rows]
     tl = read_timeline()
     if sets:
-        L += ["```mermaid", "timeline", "    title セット順のストーリー"]
+        L += ["```mermaid", "timeline", "    title セット順のストーリー（kb/timeline.md の要点＋event エンティティ）"]
+        names = {x["id"]: set((x.get("names") or {}).values()) for x in sets}
+        pts = timeline_points([x["id"] for x in sets], names)
         for s in sets:
             evs = sorted({e["from"] for e in graph["edges"] if e["to"] == s["id"] and e["from"].startswith("event:")} |
                          {e["to"] for e in graph["edges"] if e["from"] == s["id"] and e["to"].startswith("event:")})
             tl_lab = lambda x: mlabel(x).replace(":", "：")
             line = f"    {tl_lab(s['label'])}"
-            if evs:
-                line += " : " + " : ".join(tl_lab(nodes[x]["label"]) for x in evs[:6])
+            parts = [tl_lab(x)[:60] for x in pts.get(s["id"], [])[:4]] + [tl_lab(nodes[x]["label"]) for x in evs[:4]]
+            if parts:
+                line += " : " + " : ".join(parts)
             else:
                 line += " : （出来事未収集）"
             L.append(line)
@@ -425,6 +481,7 @@ def write_overview(ents, graph, rows, stamp):
 def write_gaps(ents, graph, rows, stamp):
     nodes = {n["id"]: n for n in graph["nodes"]}
     items = []  # (priority, category, text)
+    provisional = defaultdict(list)
 
     def add(p, cat, txt):
         items.append((p, cat, txt))
@@ -439,12 +496,23 @@ def write_gaps(ents, graph, rows, stamp):
             add(p, "未作成エンティティ", f"`{n['id']}` が {refcount[n['id']]} 件参照されているが kb にファイルが無い。")
     # 矛盾
     for eid, fm in ents.items():
-        for c in as_list(fm.get("conflicts")) + as_list(fm.get("conflict")):
-            add(1, "矛盾", f"`{eid}`: {c}")
-        sec = next((v for h, v in fm["_sections"].items() if "矛盾" in h or "未解決" in h), "")
-        if meaningful(sec):
-            first = " / ".join(l.strip("-* ").strip() for l in sec.splitlines() if l.strip())[:200]
-            add(1, "矛盾・未解決", f"`{eid}`: {first}")
+        cs = []
+        for c in as_list(fm.get("conflicts")) + as_list(fm.get("conflict")) + conflict_lines(fm)[0]:
+            if not filled(c):
+                continue
+            c = c if not isinstance(c, dict) else json.dumps(c, ensure_ascii=False)
+            c = re.sub(r"^conflict[:：]\s*", "", str(c).strip())
+            if c not in cs:
+                cs.append(c)
+        if cs:
+            add(1, "矛盾・未解決", f"`{eid}`: " + " ／ ".join(cs)[:400])
+        notes = conflict_lines(fm)[1]
+        for n in notes:
+            provisional[n].append(eid)
+    for n, ids in provisional.items():
+        add(1 if len(ids) >= 5 else 2, "本文未確認",
+            f"{len(ids)} 件のエンティティに注記「{n[:80]}」 — 一次ページ本文での確認が必要: " +
+            ", ".join(f"`{x}`" for x in ids[:12]) + (" …" if len(ids) > 12 else ""))
     # community のみ
     for eid, fm in ents.items():
         conf = fm.get("confidence")
@@ -461,7 +529,7 @@ def write_gaps(ents, graph, rows, stamp):
     if noja:
         add(2, "日本語名称", f"日本語名が未確定: {len(noja)} 件 — " + ", ".join(f"`{x}`" for x in noja[:15]) + (" …" if len(noja) > 15 else ""))
     # 動機なし
-    nomot = [eid for eid, fm in ents.items() if eid.startswith("character:") and not (fm.get("motivation") or has_kw(fm, "動機", "目的", "motivation"))]
+    nomot = [eid for eid, fm in ents.items() if eid.startswith("character:") and not (filled(fm.get("motivation")) or has_kw(fm, "動機", "目的", "motivation"))]
     if nomot:
         add(3, "キャラ動機", f"動機の記述が無いキャラ: {len(nomot)} 件 — " + ", ".join(f"`{x}`" for x in nomot[:15]) + (" …" if len(nomot) > 15 else ""))
     # 孤立ノード
@@ -474,10 +542,11 @@ def write_gaps(ents, graph, rows, stamp):
     if nofa:
         add(3, "初登場セット", f"first_appearance 未設定: {len(nofa)} 件 — " + ", ".join(f"`{x}`" for x in nofa[:15]))
     # 網羅率の穴
-    for r in rows:
-        miss = [h for k, h in COV_KEYS if r["cells"][k] == "none"]
+    for k, h in COV_KEYS:
+        miss = [r["set"]["id"] for r in rows if r["cells"][k] == "none"]
         if miss:
-            add(1 if "公式ストーリー" in miss else 2, "網羅率", f"`{r['set']['id']}`: 未収集 → " + "、".join(miss))
+            p = 1 if k == "official_story" else (2 if k in ("flavor_text", "ja_names") else 3)
+            add(p, "網羅率", f"{h} が未収集のセット {len(miss)}/{len(rows)}: " + ", ".join(f"`{x}`" for x in miss))
     if not ents:
         add(1, "kb 空", "kb にエンティティがまだ無い。保管セッションの初回取り込み待ち。")
 

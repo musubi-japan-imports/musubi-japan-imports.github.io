@@ -13,6 +13,7 @@ html,body{margin:0;height:100%;}body{display:flex;flex-direction:column;backgrou
 header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
 header h1{font-size:16px;margin:0 12px 0 0}
 input[type=search]{padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);min-width:180px}
+button{padding:5px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);cursor:pointer}
 label.t{display:inline-flex;align-items:center;gap:4px;font-size:12px;cursor:pointer}
 label.t i{width:10px;height:10px;border-radius:50%;display:inline-block}
 #stat{color:var(--muted);font-size:12px;margin-left:auto}
@@ -40,6 +41,7 @@ aside a{color:var(--accent);word-break:break-all}
  <h1>ロルカナ関係図</h1>
  <input type="search" id="q" placeholder="検索（名前・ID）">
  <span id="types"></span>
+ <button id="fit" type="button">全体表示</button>
  <span id="stat"></span>
 </header>
 <main>
@@ -66,7 +68,7 @@ function load(g){
  const W=svg.clientWidth||800,H=svg.clientHeight||600,sets=nodes.filter(n=>n.type==="set").sort((a,b)=>(a.order??999)-(b.order??999));
  sets.forEach((n,i)=>{n.x=W*.1+W*.8*(i+.5)/sets.length;n.y=H*.12;n.fixedY=true});
  nodes.forEach((n,i)=>{if(n.x==null){const a=i*2.399,r=40+8*Math.sqrt(i);n.x=W/2+r*Math.cos(a);n.y=H/2+r*Math.sin(a)}});
- layout(300);draw();
+ layout(300);fit();draw();
  document.getElementById("stat").textContent=`ノード ${nodes.length} / エッジ ${edges.length}`+(g.generated_from?` / kb ${g.generated_from}`:"");
  if(!nodes.length)document.getElementById("info").innerHTML='<p class="meta">graph.json は空です（kb 取り込み待ち）。</p>';
 }
@@ -85,6 +87,13 @@ function layout(iter){
    const m=Math.min(10,Math.hypot(n.vx,n.vy))/(Math.hypot(n.vx,n.vy)||1);
    n.x+=n.vx*m*(T+.1);if(!n.fixedY)n.y+=n.vy*m*(T+.1)}
  }
+}
+function fit(){
+ const vis=nodes.filter(n=>active.has(n.type));if(!vis.length)return;
+ const W=svg.clientWidth||800,H=svg.clientHeight||600,pad=40;
+ let x0=Math.min(...vis.map(n=>n.x)),x1=Math.max(...vis.map(n=>n.x)),y0=Math.min(...vis.map(n=>n.y)),y1=Math.max(...vis.map(n=>n.y));
+ const k=Math.min(2,(W-2*pad)/Math.max(1,x1-x0),(H-2*pad)/Math.max(1,y1-y0));
+ view={k,x:pad+(W-2*pad-(x1-x0)*k)/2-x0*k,y:pad+(H-2*pad-(y1-y0)*k)/2-y0*k};
 }
 function draw(){
  EG.innerHTML="";NG.innerHTML="";
@@ -122,6 +131,7 @@ const ty=document.getElementById("types");
 TYPES.forEach(t=>{const l=document.createElement("label");l.className="t";l.innerHTML=`<input type="checkbox" checked><i style="background:var(--${t})"></i>${t}`;
  l.querySelector("input").onchange=e=>{e.target.checked?active.add(t):active.delete(t);draw()};ty.appendChild(l)});
 document.getElementById("q").oninput=draw;
+document.getElementById("fit").onclick=()=>{fit();draw()};
 // pan / zoom / drag
 let drag=null;
 const pt=ev=>({x:(ev.offsetX-view.x)/view.k,y:(ev.offsetY-view.y)/view.k});
