@@ -39,6 +39,21 @@
    ]
   },
   {
+   "id": "character:barnaby",
+   "label": "Barnaby",
+   "type": "character",
+   "names": {
+    "en": "Barnaby"
+   },
+   "confidence": "secondary",
+   "first_appearance": "media:quest-of-wonders",
+   "path": "kb/characters/barnaby.md",
+   "sources": [
+    "https://lorcana.fandom.com/wiki/Quest_Of_Wonders:_An_Illumineer's_Lorebook",
+    "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook"
+   ]
+  },
+  {
    "id": "character:basil",
    "label": "Basil / バジル",
    "type": "character",
@@ -124,7 +139,7 @@
     "ja": "ハデス"
    },
    "confidence": "official",
-   "first_appearance": null,
+   "first_appearance": "set:01-the-first-chapter",
    "path": "kb/characters/hades.md",
    "sources": [
     "https://disneylorcana.com/en/product/into-the-inkdark/",
@@ -155,7 +170,7 @@
     "ja": "ジャファー"
    },
    "confidence": "official",
-   "first_appearance": "set:08-reign-of-jafar",
+   "first_appearance": "set:02-rise-of-the-floodborn",
    "path": "kb/characters/jafar.md",
    "sources": [
     "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
@@ -204,6 +219,18 @@
    "confidence": "official",
    "first_appearance": "set:14-hyperia-city",
    "path": "kb/characters/lionheart.md",
+   "sources": []
+  },
+  {
+   "id": "character:madam-mim",
+   "label": "Madam Mim",
+   "type": "character",
+   "names": {
+    "en": "Madam Mim"
+   },
+   "confidence": "official",
+   "first_appearance": null,
+   "path": "kb/characters/madam-mim.md",
    "sources": []
   },
   {
@@ -445,7 +472,7 @@
     "ja": "シア・カーン"
    },
    "confidence": "official",
-   "first_appearance": "set:14-hyperia-city",
+   "first_appearance": "set:02-rise-of-the-floodborn",
    "path": "kb/characters/shere-khan.md",
    "sources": [
     "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
@@ -496,7 +523,7 @@
     "ja": "アースラ"
    },
    "confidence": "official",
-   "first_appearance": "set:04-ursulas-return",
+   "first_appearance": "set:01-the-first-chapter",
    "path": "kb/characters/ursula.md",
    "sources": [
     "https://www.disneylorcana.com/en-US/product/deep-trouble",
@@ -2893,6 +2920,48 @@
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
    ]
+  },
+  {
+   "id": "character:milo-thatch",
+   "label": "milo thatch",
+   "type": "character",
+   "stub": true
+  },
+  {
+   "id": "character:tinker-bell",
+   "label": "tinker bell",
+   "type": "character",
+   "stub": true
+  },
+  {
+   "id": "character:illumineers",
+   "label": "illumineers",
+   "type": "character",
+   "stub": true
+  },
+  {
+   "id": "character:alan-a-dale",
+   "label": "alan a dale",
+   "type": "character",
+   "stub": true
+  },
+  {
+   "id": "character:arthur",
+   "label": "arthur",
+   "type": "character",
+   "stub": true
+  },
+  {
+   "id": "character:the-sultan",
+   "label": "the sultan",
+   "type": "character",
+   "stub": true
+  },
+  {
+   "id": "character:hans",
+   "label": "hans",
+   "type": "character",
+   "stub": true
   }
  ],
  "edges": [
@@ -2904,6 +2973,26 @@
    "confidence": "official"
   },
   {
+   "from": "character:amazu",
+   "to": "location:remote-inklands",
+   "relation": "related",
+   "source": "https://dorasuta.jp/disneylorcana/product?pid=686197",
+   "confidence": "official"
+  },
+  {
+   "from": "character:amazu",
+   "to": "character:milo-thatch",
+   "relation": "遺跡を一緒に探検した",
+   "source": "kb/characters/amazu.md（set12, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:amazu",
+   "to": "location:remote-inklands",
+   "relation": "mentions",
+   "source": "kb/characters/amazu.md"
+  },
+  {
    "from": "character:archazia",
    "to": "set:07-archazias-island",
    "relation": "first_appearance",
@@ -2975,6 +3064,69 @@
   },
   {
    "from": "character:archazia",
+   "to": "character:the-curator",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "concept:illumineer",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "character:shanzay",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "character:the-curator",
+   "relation": "弟子だった（可能性）",
+   "source": "kb/characters/archazia.md（太古, secondary）",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "character:archazia",
+   "relation": "師として捜索した",
+   "source": "kb/characters/archazia.md（過去（Quest of Wonders）, official（師）/ secondary（名前））",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "concept:hexwell-crown",
+   "relation": "割れた王冠の片割れを持ち去った",
+   "source": "kb/characters/archazia.md（set5〜6, official（足跡）/ secondary）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:basil",
+   "to": "character:archazia",
+   "relation": "足跡を追った",
+   "source": "kb/characters/archazia.md（set6, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "concept:illumineer",
+   "relation": "dual inkcasting を教えた",
+   "source": "kb/characters/archazia.md（set7, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
+   "to": "character:shanzay",
+   "relation": "会話した",
+   "source": "kb/characters/archazia.md（set7, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:archazia",
    "to": "set:07-archazias-island",
    "relation": "mentions",
    "source": "kb/characters/archazia.md"
@@ -3026,6 +3178,84 @@
    "to": "concept:inkcaster",
    "relation": "mentions",
    "source": "kb/characters/archazia.md"
+  },
+  {
+   "from": "character:archazia",
+   "to": "character:the-curator",
+   "relation": "mentions",
+   "source": "kb/characters/archazia.md"
+  },
+  {
+   "from": "character:archazia",
+   "to": "concept:illumineer",
+   "relation": "mentions",
+   "source": "kb/characters/archazia.md"
+  },
+  {
+   "from": "character:archazia",
+   "to": "character:shanzay",
+   "relation": "mentions",
+   "source": "kb/characters/archazia.md"
+  },
+  {
+   "from": "character:barnaby",
+   "to": "media:quest-of-wonders",
+   "relation": "first_appearance",
+   "source": "https://lorcana.fandom.com/wiki/Quest_Of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:barnaby",
+   "to": "character:rayyan",
+   "relation": "related",
+   "source": "https://lorcana.fandom.com/wiki/Quest_Of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:barnaby",
+   "to": "character:shanzay",
+   "relation": "related",
+   "source": "https://lorcana.fandom.com/wiki/Quest_Of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:barnaby",
+   "to": "media:quest-of-wonders",
+   "relation": "related",
+   "source": "https://lorcana.fandom.com/wiki/Quest_Of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "character:barnaby",
+   "relation": "不信の後に和解し、称号を譲った",
+   "source": "kb/characters/barnaby.md（過去, secondary）",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:barnaby",
+   "to": "character:shanzay",
+   "relation": "失われたページ探しを手伝う",
+   "source": "kb/characters/barnaby.md（現在, secondary）",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:barnaby",
+   "to": "character:rayyan",
+   "relation": "mentions",
+   "source": "kb/characters/barnaby.md"
+  },
+  {
+   "from": "character:barnaby",
+   "to": "character:shanzay",
+   "relation": "mentions",
+   "source": "kb/characters/barnaby.md"
+  },
+  {
+   "from": "character:barnaby",
+   "to": "media:quest-of-wonders",
+   "relation": "mentions",
+   "source": "kb/characters/barnaby.md"
   },
   {
    "from": "character:basil",
@@ -3033,6 +3263,26 @@
    "relation": "first_appearance",
    "source": "https://disneylorcana.com/en/news/2025/05/2025-5_narrative/",
    "confidence": "official"
+  },
+  {
+   "from": "character:basil",
+   "to": "character:archazia",
+   "relation": "related",
+   "source": "https://disneylorcana.com/en/news/2025/05/2025-5_narrative/",
+   "confidence": "official"
+  },
+  {
+   "from": "character:jafar",
+   "to": "character:basil",
+   "relation": "催眠して操った",
+   "source": "kb/characters/basil.md（set5〜7, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:basil",
+   "to": "character:archazia",
+   "relation": "mentions",
+   "source": "kb/characters/basil.md"
   },
   {
    "from": "character:belle",
@@ -3082,6 +3332,13 @@
    "confidence": "official"
   },
   {
+   "from": "character:cordelia",
+   "to": "character:tinker-bell",
+   "relation": "仲間（グリマー）",
+   "source": "kb/characters/cordelia.md（set14, official）",
+   "confidence": "official"
+  },
+  {
    "from": "character:elsa",
    "to": "event:endless-winter",
    "relation": "related",
@@ -3090,9 +3347,36 @@
   },
   {
    "from": "character:elsa",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:elsa",
+   "to": "faction:the-vine",
+   "relation": "凍結に失敗した",
+   "source": "kb/characters/elsa.md（set11, official（conflict あり））",
+   "confidence": "official"
+  },
+  {
+   "from": "character:elsa",
    "to": "event:endless-winter",
    "relation": "mentions",
    "source": "kb/characters/elsa.md"
+  },
+  {
+   "from": "character:elsa",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/characters/elsa.md"
+  },
+  {
+   "from": "character:hades",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://disneylorcana.com/en/product/into-the-inkdark/",
+   "confidence": "official"
   },
   {
    "from": "character:hades",
@@ -3103,7 +3387,67 @@
   },
   {
    "from": "character:hades",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://disneylorcana.com/en/product/into-the-inkdark/",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hades",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://disneylorcana.com/en/product/into-the-inkdark/",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hades",
+   "to": "location:inkdark",
+   "relation": "related",
+   "source": "https://disneylorcana.com/en/product/into-the-inkdark/",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hades",
+   "to": "character:ursula",
+   "relation": "囮として利用した",
+   "source": "kb/characters/hades.md（set4, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hades",
+   "to": "faction:the-vine",
+   "relation": "利用しようとした",
+   "source": "kb/characters/hades.md（set13, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hades",
+   "to": "location:inkdark",
+   "relation": "地下で陰謀を進める",
+   "source": "kb/characters/hades.md（2027, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hades",
    "to": "set:15-into-the-inkdark",
+   "relation": "mentions",
+   "source": "kb/characters/hades.md"
+  },
+  {
+   "from": "character:hades",
+   "to": "character:ursula",
+   "relation": "mentions",
+   "source": "kb/characters/hades.md"
+  },
+  {
+   "from": "character:hades",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/characters/hades.md"
+  },
+  {
+   "from": "character:hades",
+   "to": "location:inkdark",
    "relation": "mentions",
    "source": "kb/characters/hades.md"
   },
@@ -3115,8 +3459,28 @@
    "confidence": "official"
   },
   {
+   "from": "character:hana",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hana",
+   "to": "faction:the-vine",
+   "relation": "研究し、警告した",
+   "source": "kb/characters/hana.md（set13, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hana",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/characters/hana.md"
+  },
+  {
    "from": "character:jafar",
-   "to": "set:08-reign-of-jafar",
+   "to": "set:02-rise-of-the-floodborn",
    "relation": "first_appearance",
    "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
    "confidence": "official"
@@ -3182,6 +3546,41 @@
    "to": "event:jafars-reign",
    "relation": "related",
    "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
+   "to": "character:jafar",
+   "relation": "絡め取った",
+   "source": "kb/characters/jafar.md（set4/Q1, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:jafar",
+   "to": "character:archazia",
+   "relation": "宮殿と島を奪った",
+   "source": "kb/characters/jafar.md（set7〜8, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:jafar",
+   "to": "location:archazias-island",
+   "relation": "宮殿と島を奪った",
+   "source": "kb/characters/jafar.md（set7〜8, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:venturo",
+   "to": "character:jafar",
+   "relation": "幻影に対抗した",
+   "source": "kb/characters/jafar.md（set8, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:illumineers",
+   "to": "character:jafar",
+   "relation": "王冠を盗み返した",
+   "source": "kb/characters/jafar.md（Q2, official）",
    "confidence": "official"
   },
   {
@@ -3299,6 +3698,39 @@
    "source": "kb/characters/lionheart.md"
   },
   {
+   "from": "character:madam-mim",
+   "to": "character:merlin",
+   "relation": "related",
+   "source": "kb/characters/madam-mim.md",
+   "confidence": "official"
+  },
+  {
+   "from": "character:madam-mim",
+   "to": "concept:ink-drops",
+   "relation": "related",
+   "source": "kb/characters/madam-mim.md",
+   "confidence": "official"
+  },
+  {
+   "from": "character:madam-mim",
+   "to": "character:merlin",
+   "relation": "インクドロップを狙った",
+   "source": "kb/characters/madam-mim.md（set14, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:madam-mim",
+   "to": "character:merlin",
+   "relation": "mentions",
+   "source": "kb/characters/madam-mim.md"
+  },
+  {
+   "from": "character:madam-mim",
+   "to": "concept:ink-drops",
+   "relation": "mentions",
+   "source": "kb/characters/madam-mim.md"
+  },
+  {
    "from": "character:martin",
    "to": "set:02-rise-of-the-floodborn",
    "relation": "first_appearance",
@@ -3363,6 +3795,48 @@
   },
   {
    "from": "character:martin",
+   "to": "event:the-flood",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "event:the-flood",
+   "relation": "lorebook を開いて洪水を起こした",
+   "source": "kb/characters/martin.md（set2, official（動画））",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "character:venturo",
+   "relation": "旧友",
+   "source": "kb/characters/martin.md（—, secondary）",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:alan-a-dale",
+   "to": "character:martin",
+   "relation": "歌に歌う",
+   "source": "kb/characters/martin.md（set5, set12, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
+   "to": "faction:the-vine",
+   "relation": "一行を率いた",
+   "source": "kb/characters/martin.md（set12, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:martin",
    "to": "media:video-rotf-lore",
    "relation": "mentions",
    "source": "kb/characters/martin.md"
@@ -3406,6 +3880,18 @@
   {
    "from": "character:martin",
    "to": "concept:chromicon",
+   "relation": "mentions",
+   "source": "kb/characters/martin.md"
+  },
+  {
+   "from": "character:martin",
+   "to": "event:the-flood",
+   "relation": "mentions",
+   "source": "kb/characters/martin.md"
+  },
+  {
+   "from": "character:martin",
+   "to": "faction:the-vine",
    "relation": "mentions",
    "source": "kb/characters/martin.md"
   },
@@ -3432,6 +3918,62 @@
   },
   {
    "from": "character:merlin",
+   "to": "character:madam-mim",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
+   "from": "character:merlin",
+   "to": "concept:chromicon",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
+   "from": "character:merlin",
+   "to": "character:shere-khan",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
+   "from": "character:venturo",
+   "to": "character:merlin",
+   "relation": "捜索隊リーダーに任命した",
+   "source": "kb/characters/merlin.md（set5, official via search）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:merlin",
+   "to": "concept:chromicon",
+   "relation": "幻視でクロミコンを見つけた",
+   "source": "kb/characters/merlin.md（set5, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:merlin",
+   "to": "concept:ink-drops",
+   "relation": "インクドロップを鍛造した",
+   "source": "kb/characters/merlin.md（set14, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:arthur",
+   "to": "character:merlin",
+   "relation": "助手",
+   "source": "kb/characters/merlin.md（全セット / set14, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:merlin",
+   "to": "character:shere-khan",
+   "relation": "競合関係（推定）",
+   "source": "kb/characters/merlin.md（set14, community）",
+   "confidence": "community"
+  },
+  {
+   "from": "character:merlin",
    "to": "concept:ink-drops",
    "relation": "mentions",
    "source": "kb/characters/merlin.md"
@@ -3439,6 +3981,24 @@
   {
    "from": "character:merlin",
    "to": "location:merlins-shop-and-smithy",
+   "relation": "mentions",
+   "source": "kb/characters/merlin.md"
+  },
+  {
+   "from": "character:merlin",
+   "to": "character:madam-mim",
+   "relation": "mentions",
+   "source": "kb/characters/merlin.md"
+  },
+  {
+   "from": "character:merlin",
+   "to": "concept:chromicon",
+   "relation": "mentions",
+   "source": "kb/characters/merlin.md"
+  },
+  {
+   "from": "character:merlin",
+   "to": "character:shere-khan",
    "relation": "mentions",
    "source": "kb/characters/merlin.md"
   },
@@ -3511,6 +4071,13 @@
    "confidence": "official"
   },
   {
+   "from": "character:rayyan",
+   "to": "character:pegasus",
+   "relation": "仲間",
+   "source": "kb/characters/pegasus.md（過去, official（小売の説明））",
+   "confidence": "official"
+  },
+  {
    "from": "character:pegasus",
    "to": "media:quest-of-wonders",
    "relation": "mentions",
@@ -3547,6 +4114,13 @@
    "to": "set:12-wilds-unknown",
    "relation": "related",
    "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:rayyan",
+   "to": "character:peter-pan",
+   "relation": "仲間",
+   "source": "kb/characters/peter-pan.md（過去, official（小売の説明））",
    "confidence": "official"
   },
   {
@@ -3630,6 +4204,20 @@
   },
   {
    "from": "character:rayyan",
+   "to": "character:barnaby",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Quest_of_Wonders:_An_Illumineer's_Lorebook",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "character:rayyan",
+   "relation": "日記を読み、注を付けた",
+   "source": "kb/characters/rayyan.md（2026 書籍, official（注釈者）/ secondary）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:rayyan",
    "to": "media:quest-of-wonders",
    "relation": "mentions",
    "source": "kb/characters/rayyan.md"
@@ -3653,6 +4241,12 @@
    "source": "kb/characters/rayyan.md"
   },
   {
+   "from": "character:rayyan",
+   "to": "character:barnaby",
+   "relation": "mentions",
+   "source": "kb/characters/rayyan.md"
+  },
+  {
    "from": "character:shanzay",
    "to": "media:quest-of-wonders",
    "relation": "first_appearance",
@@ -3717,6 +4311,34 @@
   },
   {
    "from": "character:shanzay",
+   "to": "location:great-illuminary",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "faction:the-vine",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "location:great-illuminary",
+   "relation": "持ち主不明のインクキャスターを発見した",
+   "source": "kb/characters/shanzay.md（set10, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "faction:the-vine",
+   "relation": "凍結に失敗した",
+   "source": "kb/characters/shanzay.md（set11, official（conflict あり））",
+   "confidence": "official"
+  },
+  {
+   "from": "character:shanzay",
    "to": "media:quest-of-wonders",
    "relation": "mentions",
    "source": "kb/characters/shanzay.md"
@@ -3764,8 +4386,20 @@
    "source": "kb/characters/shanzay.md"
   },
   {
+   "from": "character:shanzay",
+   "to": "location:great-illuminary",
+   "relation": "mentions",
+   "source": "kb/characters/shanzay.md"
+  },
+  {
+   "from": "character:shanzay",
+   "to": "faction:the-vine",
+   "relation": "mentions",
+   "source": "kb/characters/shanzay.md"
+  },
+  {
    "from": "character:shere-khan",
-   "to": "set:14-hyperia-city",
+   "to": "set:02-rise-of-the-floodborn",
    "relation": "first_appearance",
    "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
    "confidence": "official"
@@ -3779,7 +4413,27 @@
   },
   {
    "from": "character:shere-khan",
+   "to": "concept:ink-drops",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
+   "from": "character:shere-khan",
+   "to": "concept:ink-drops",
+   "relation": "インクドロップを流通・独占した",
+   "source": "kb/characters/shere-khan.md（set14, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:shere-khan",
    "to": "concept:rules-of-villainy",
+   "relation": "mentions",
+   "source": "kb/characters/shere-khan.md"
+  },
+  {
+   "from": "character:shere-khan",
+   "to": "concept:ink-drops",
    "relation": "mentions",
    "source": "kb/characters/shere-khan.md"
   },
@@ -3830,6 +4484,27 @@
    "to": "set:10-whispers-in-the-well",
    "relation": "related",
    "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "location:great-illuminary",
+   "relation": "創設した",
+   "source": "kb/characters/the-curator.md（太古, secondary）",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "concept:illumineer",
+   "relation": "弟子に名付けた",
+   "source": "kb/characters/the-curator.md（太古, secondary）",
+   "confidence": "secondary"
+  },
+  {
+   "from": "character:the-curator",
+   "to": "character:the-sultan",
+   "relation": "小物の作り手",
+   "source": "kb/characters/the-curator.md（set10, official）",
    "confidence": "official"
   },
   {
@@ -3890,7 +4565,7 @@
   },
   {
    "from": "character:ursula",
-   "to": "set:04-ursulas-return",
+   "to": "set:01-the-first-chapter",
    "relation": "first_appearance",
    "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
    "confidence": "official"
@@ -3953,6 +4628,41 @@
   },
   {
    "from": "character:ursula",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
+   "to": "concept:hexwell-crown",
+   "relation": "奪った",
+   "source": "kb/characters/ursula.md（set4/Q1, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
+   "to": "concept:triton-trident",
+   "relation": "奪った",
+   "source": "kb/characters/ursula.md（set4/Q1, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:hans",
+   "to": "character:ursula",
+   "relation": "Anna を連れていった",
+   "source": "kb/characters/ursula.md（G1/Q1, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "character:ursula",
+   "relation": "複製した",
+   "source": "kb/characters/ursula.md（set13, official）",
+   "confidence": "official"
+  },
+  {
+   "from": "character:ursula",
    "to": "set:04-ursulas-return",
    "relation": "mentions",
    "source": "kb/characters/ursula.md"
@@ -3996,6 +4706,12 @@
   {
    "from": "character:ursula",
    "to": "concept:rules-of-villainy",
+   "relation": "mentions",
+   "source": "kb/characters/ursula.md"
+  },
+  {
+   "from": "character:ursula",
+   "to": "character:jafar",
    "relation": "mentions",
    "source": "kb/characters/ursula.md"
   },
@@ -4036,6 +4752,13 @@
   },
   {
    "from": "character:venturo",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://geekydomain.com/blogs/guides/lorcana-lore-story-so-far",
+   "confidence": "official"
+  },
+  {
+   "from": "character:venturo",
    "to": "character:martin",
    "relation": "mentions",
    "source": "kb/characters/venturo.md"
@@ -4055,6 +4778,12 @@
   {
    "from": "character:venturo",
    "to": "concept:lorebook",
+   "relation": "mentions",
+   "source": "kb/characters/venturo.md"
+  },
+  {
+   "from": "character:venturo",
+   "to": "character:jafar",
    "relation": "mentions",
    "source": "kb/characters/venturo.md"
   },
@@ -6029,6 +6758,13 @@
   },
   {
    "from": "faction:the-vine",
+   "to": "character:ursula",
+   "relation": "related",
+   "source": "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
+   "confidence": "secondary"
+  },
+  {
+   "from": "faction:the-vine",
    "to": "set:13-attack-of-the-vine",
    "relation": "mentions",
    "source": "kb/factions/the-vine.md"
@@ -6138,6 +6874,12 @@
   {
    "from": "faction:the-vine",
    "to": "event:endless-winter",
+   "relation": "mentions",
+   "source": "kb/factions/the-vine.md"
+  },
+  {
+   "from": "faction:the-vine",
+   "to": "character:ursula",
    "relation": "mentions",
    "source": "kb/factions/the-vine.md"
   },
@@ -8772,6 +9514,13 @@
   },
   {
    "from": "media:quest-of-wonders",
+   "to": "character:barnaby",
+   "relation": "related",
+   "source": "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
+   "confidence": "official"
+  },
+  {
+   "from": "media:quest-of-wonders",
    "to": "character:shanzay",
    "relation": "mentions",
    "source": "kb/media/quest-of-wonders.md"
@@ -8815,6 +9564,12 @@
   {
    "from": "media:quest-of-wonders",
    "to": "event:d23-2026-lorcana-panel",
+   "relation": "mentions",
+   "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:quest-of-wonders",
+   "to": "character:barnaby",
    "relation": "mentions",
    "source": "kb/media/quest-of-wonders.md"
   },
@@ -9849,5 +10604,5 @@
    "source": "kb/sets/16-cosmic-quest.md"
   }
  ],
- "generated_from": "544e30d 2026-12-12"
+ "generated_from": "33e3f62 2026-12-12"
 }

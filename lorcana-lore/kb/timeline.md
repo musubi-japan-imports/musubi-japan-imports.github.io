@@ -83,7 +83,9 @@
 - 解決: Vine の初出は Set11 Winterspell（公式 2026-01-20、それ以前の公式本文に "vine" 0 件。Set10 は伏線のみ）。
 - 解決: Palace Heist の Reforged Crown = 再鍛造された Hexwell Crown（公式製品ページ）。
 - 解決: Pegasus = Searching High and Low（Set12 #106）、Peter Pan = Searching Far and Wide（Set12 #81）。
-- 解決: Set15 の悪役は Hades（公式）。Cosmic Quest は Set16。
+- 解決: Set15 の悪役は Hades（公式）。
+- conflict: Winterspell の凍結呪文 — 公式記事は Elsa / カードは Shanzay の関与（"Well, that backfired."）。
+- conflict: Jafar が王冠片を得た順序（公式記事 vs カード）。Cosmic Quest は Set16。
 - 解決: 公式和名 大イルミナ / ヴェンチュロ（非公式サイトの表記は誤り）。
 - conflict: 「Martin が lorebook を開けた」は公式本文に無い（公式は "one of them accidentally"）。Martin＝洪水の当人はカードの歌の題名で裏付け。
 - conflict: Sulley のデビュー（Wilds Unknown の検索要約 / 公式は Attack of the Vine!）、Winterspell の発売時期 Q1/Q2 表記、Set13 の Enchanted 様式名 Cinemagic/Cinemayhem。

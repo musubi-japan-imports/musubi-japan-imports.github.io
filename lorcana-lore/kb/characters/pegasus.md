@@ -12,7 +12,7 @@ confidence: official
 motivation: {summary: "", source: "", confidence: ""}
 flavor: []
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q09-pegasus-promo-name.md, raw/r4-community-ja/20261212-missing-ja-fill.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q09-pegasus-promo-name.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md]
 updated: 2026-12-12
 ---
 
@@ -33,3 +33,6 @@ updated: 2026-12-12
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: 解決: Quest of Wonders のプロモは "Pegasus - Searching High and Low"（Promo #15）。
 - 注: 解決: Pegasus = Searching High and Low（Set12 #106）、Peter Pan = Searching Far and Wide（Set12 #81）。wiki は版名を入れ替えていた。
+
+## 関係（r6 相関表）
+- character:rayyan — 仲間 → character:pegasus（過去, official（小売の説明））

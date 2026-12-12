@@ -3,7 +3,7 @@ id: character:shanzay
 names: {en: "Shanzay", ja: "シャンザイ"}
 type: character
 first_appearance: media:quest-of-wonders
-related: [media:quest-of-wonders, character:rayyan, character:martin, character:venturo, character:archazia, concept:coil, set:11-winterspell, event:endless-winter]
+related: [media:quest-of-wonders, character:rayyan, character:martin, character:venturo, character:archazia, concept:coil, set:11-winterspell, event:endless-winter, location:great-illuminary, faction:the-vine]
 sources:
   - https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027
   - https://www.takaratomy.co.jp/products/disneylorcana/story/
@@ -22,7 +22,7 @@ flavor:
 conflicts:
   - "日本語表記: タカラトミー「シャンザイ」/ disneylorcana.jp「シャンサイ」/ r2 の独自音写「シャンゼイ」（公式訳ではない）"
   - "英語綴り: Shanzay / Shayzan（community 報告）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r6-characters/shanzay.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
@@ -46,13 +46,24 @@ updated: 2026-12-12
 - [[concept:coil]]
 - [[set:11-winterspell]]
 - [[event:endless-winter]]
+- [[location:great-illuminary]]
+- [[faction:the-vine]]
 
 ## 矛盾・未解決
 - conflict: 日本語表記: タカラトミー「シャンザイ」/ disneylorcana.jp「シャンサイ」/ r2 の独自音写「シャンゼイ」（公式訳ではない）
 - conflict: 英語綴り: Shanzay / Shayzan（community 報告）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:shanzay — 日記を読み、注を付けた → character:rayyan（2026 書籍, official（注釈者）/ secondary）
+- character:barnaby — 失われたページ探しを手伝う → character:shanzay（現在, secondary）
+- character:shanzay — 初代組の仲間 → （相互）（set2〜, official（WP））
+- character:archazia — 会話した → character:shanzay（set7, official）
+- character:shanzay — 持ち主不明のインクキャスターを発見した → location:great-illuminary（set10, official）
+- character:shanzay — 凍結に失敗した → faction:the-vine（set11, official（conflict あり））
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Amethyst Coil**（set:07-archazias-island 84/204 EN 7）

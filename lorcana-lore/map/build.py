@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 KB = ROOT / "kb"
 MAP = ROOT / "map"
 
+REL_RE = re.compile(r"^\s*[-*]\s*([a-z]+:[A-Za-z0-9_\-]+)\s+—\s+(.+?)\s+→\s+(.+?)\s*[（(](.*?)[）)]\s*$")
 LINK_RE = re.compile(r"\[\[([a-z]+):([A-Za-z0-9_\-]+)\]\]")
 ID_RE = re.compile(r"^(set|character|location|concept|faction|media|event):[A-Za-z0-9_\-]+$")
 CONF_RE = re.compile(r"\[(official|secondary|community)(?:\]|:)")
@@ -224,6 +225,18 @@ def build_graph(ents):
                          str(r.get("source") or fsrc), r.get("confidence") or conf)
             else:
                 add_edge(eid, str(r), "related", str(fsrc), conf)
+        # 相関表の行「A — 関係 → B（時期, 信頼度）」を名前つきエッジにする
+        for line in fm["_body"].splitlines():
+            m = REL_RE.match(line)
+            if not m:
+                continue
+            a, rel, tgts, meta = m.groups()
+            cm = re.search(r"official|secondary|community", meta)
+            for t in re.findall(r"[a-z]+:[A-Za-z0-9_\-]+", tgts):
+                if ID_RE.match(a):
+                    if a not in nodes and a not in ents:
+                        add_node(a, stub=True)
+                    add_edge(a, t, rel.strip(), f"{fm['_path']}（{meta.strip()}）", cm.group(0) if cm else None)
         # 本文の [[type:slug]] — その行の URL と信頼度を出典として使う
         for line in fm["_body"].splitlines():
             for m in LINK_RE.finditer(line):
@@ -438,7 +451,21 @@ def write_overview(ents, graph, rows, stamp):
     core = [n for n in graph["nodes"] if n["type"] in ("character", "location", "concept", "faction")]
     core = sorted(core, key=lambda n: -deg[n["id"]])[:30]
     cs = {n["id"] for n in core}
+    GENERIC = ("related", "mentions", "first_appearance", "appears_in")
     ce = [e for e in graph["edges"] if e["from"] in cs and e["to"] in cs]
+    # 名前つきの関係（相関表）を優先し、同じペアの汎用エッジは省く
+    named = {(e["from"], e["to"]) for e in ce if e["relation"] not in GENERIC}
+    ce = sorted([e for e in ce if e["relation"] not in GENERIC or ((e["from"], e["to"]) not in named and (e["to"], e["from"]) not in named)],
+                key=lambda e: e["relation"] in GENERIC)
+    seenpair = set()
+    ce2 = []
+    for e in ce:
+        k = (e["from"], e["to"], e["relation"] in GENERIC)
+        if e["relation"] in GENERIC and (k in seenpair or (e["to"], e["from"], True) in seenpair):
+            continue
+        seenpair.add(k)
+        ce2.append(e)
+    ce = ce2
     if core:
         L += ["```mermaid", "graph LR"]
         shape = {"character": ('(["', '"])'), "location": ('[/"', '"/]'), "concept": ('{{"', '"}}'), "faction": ('[["', '"]]')}
@@ -495,6 +522,7 @@ def write_gaps(ents, graph, rows, stamp):
     refcount = defaultdict(int)
     for e in graph["edges"]:
         refcount[e["to"]] += 1
+        refcount[e["from"]] += 1
     for n in graph["nodes"]:
         if n.get("stub"):
             p = 1 if n["type"] == "set" or refcount[n["id"]] >= 3 else 2

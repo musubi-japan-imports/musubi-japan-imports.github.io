@@ -1,8 +1,8 @@
 # ロルカナ・ストーリー全体図
 
-_自動生成: `map/build.py` / kb スナップショット 544e30d 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット 33e3f62 2026-12-12_
 
-ノード 171・エッジ 1060。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
+ノード 180・エッジ 1162。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 
 ## 1. ストーリー年表
 
@@ -91,154 +91,94 @@ timeline
 graph LR
     faction_the_vine[["The Vine / ヴァインズ"]]
     character_jafar(["Jafar / ジャファー"])
+    character_archazia(["Archazia / アーケイジア"])
     location_hyperia_city[/"Hyperia City / ハイペリアシティ"/]
     location_jafars_palace[/"Jafar's palace"/]
-    character_archazia(["Archazia / アーケイジア"])
-    concept_hexwell_crown{{"Hexwell Crown / ヘックスウェルの王冠"}}
-    character_martin(["Martin / マーティン"])
-    location_great_illuminary[/"Great Illuminary / 大イルミナ"/]
     character_ursula(["Ursula / アースラ"])
+    character_martin(["Martin / マーティン"])
+    concept_hexwell_crown{{"Hexwell Crown / ヘックスウェルの王冠"}}
+    location_great_illuminary[/"Great Illuminary / 大イルミナ"/]
+    character_shanzay(["Shanzay / シャンザイ"])
+    concept_illumineer{{"Illumineer / イルミニア"}}
+    concept_ink_drops{{"Ink drops / インク・ドロップ"}}
+    character_rayyan(["Rayyan"])
+    character_the_curator(["The Curator / キュレーター"])
     concept_floodborn{{"Floodborn / フラッドボーン"}}
     concept_entangled_glimmer{{"Entangled glimmers / カラミティ"}}
-    concept_illumineer{{"Illumineer / イルミニア"}}
-    character_shanzay(["Shanzay / シャンザイ"])
-    concept_ink_drops{{"Ink drops / インク・ドロップ"}}
+    character_merlin(["Merlin / マーリン"])
     concept_lorebook{{"Lorebook / ロアの書"}}
-    character_the_curator(["The Curator / キュレーター"])
-    character_rayyan(["Rayyan"])
+    character_hades(["Hades / ハデス"])
+    character_venturo(["Venturo / ヴェンチュロ"])
     concept_story_star{{"Story Star / ストーリー・スター"}}
     concept_inkcaster{{"Inkcaster / インクキャスター"}}
     concept_rules_of_villainy{{"Rules of Villainy / 悪役のルール"}}
     location_archazias_palace[/"Archazia's palace / citadel and forge"/]
-    character_venturo(["Venturo / ヴェンチュロ"])
-    concept_hunnymancy{{"Hunnymancy / Hunny classes"}}
     location_archazias_island[/"Archazia's Island / アーケイジアの島（地名形は推定）"/]
+    character_shere_khan(["Shere Khan / シア・カーン"])
+    concept_hunnymancy{{"Hunnymancy / Hunny classes"}}
+    character_barnaby(["Barnaby"])
     concept_illusion_glimmer{{"Illusion / phantasm glimmers / イリュージョン（クラス名）"}}
     concept_reforged_crown{{"The Reforged Crown"}}
-    character_piglet(["Piglet / ピグレット"])
-    concept_lore{{"Lore / ロア"}}
-    concept_story_star_cage{{"Story Star Cage"}}
-    concept_supreme_sorcerer_of_lorcana{{"Supreme Sorcerer of Lorcana"}}
+    character_archazia -->|弟子だった（可能性）| character_the_curator
+    character_rayyan -->|師として捜索した| character_archazia
+    character_archazia -->|割れた王冠の片割れを持ち去った| concept_hexwell_crown
+    character_archazia -->|dual inkcasting を教えた| concept_illumineer
+    character_archazia -->|会話した| character_shanzay
+    character_rayyan -->|不信の後に和解し、称号を譲った| character_barnaby
+    character_barnaby -->|失われたページ探しを手伝う| character_shanzay
+    character_hades -->|囮として利用した| character_ursula
+    character_hades -->|利用しようとした| faction_the_vine
+    character_ursula -->|絡め取った| character_jafar
+    character_jafar -->|宮殿と島を奪った| character_archazia
+    character_jafar -->|宮殿と島を奪った| location_archazias_island
+    character_venturo -->|幻影に対抗した| character_jafar
+    character_martin -->|旧友| character_venturo
+    character_martin -->|一行を率いた| faction_the_vine
+    character_venturo -->|捜索隊リーダーに任命した| character_merlin
+    character_merlin -->|インクドロップを鍛造した| concept_ink_drops
+    character_merlin -.->|競合関係（推定）| character_shere_khan
+    character_shanzay -->|日記を読み、注を付けた| character_rayyan
+    character_shanzay -->|持ち主不明のインクキャスターを発見した| location_great_illuminary
+    character_shanzay -->|凍結に失敗した| faction_the_vine
+    character_shere_khan -->|インクドロップを流通・独占した| concept_ink_drops
+    character_the_curator -->|創設した| location_great_illuminary
+    character_the_curator -->|弟子に名付けた| concept_illumineer
+    character_ursula -->|奪った| concept_hexwell_crown
+    faction_the_vine -->|複製した| character_ursula
     character_archazia -->|related| location_archazias_island
-    character_archazia -->|related| character_rayyan
-    character_archazia -->|related| concept_hexwell_crown
     character_archazia -->|related| concept_inkcaster
-    character_archazia -->|mentions| location_archazias_island
-    character_archazia -->|mentions| character_rayyan
-    character_archazia -->|mentions| concept_hexwell_crown
-    character_archazia -->|mentions| concept_inkcaster
     character_jafar -->|related| concept_hexwell_crown
     character_jafar -->|related| concept_entangled_glimmer
     character_jafar -->|related| concept_illusion_glimmer
     character_jafar -->|related| concept_reforged_crown
     character_jafar -->|related| location_jafars_palace
-    character_jafar -->|mentions| concept_hexwell_crown
-    character_jafar -->|mentions| concept_entangled_glimmer
-    character_jafar -->|mentions| concept_illusion_glimmer
-    character_jafar -->|mentions| concept_reforged_crown
-    character_jafar -->|mentions| location_jafars_palace
     character_martin -->|related| concept_lorebook
     character_martin -->|related| concept_floodborn
     character_martin -->|related| location_great_illuminary
-    character_martin -->|related| character_venturo
-    character_martin -->|mentions| concept_lorebook
-    character_martin -->|mentions| concept_floodborn
-    character_martin -->|mentions| location_great_illuminary
-    character_martin -->|mentions| character_venturo
-    character_piglet -->|related| faction_the_vine
-    character_piglet -->|mentions| faction_the_vine
-    character_rayyan -->|related| character_archazia
-    character_rayyan -->|mentions| character_archazia
-    character_shanzay -->|related| character_rayyan
     character_shanzay -->|related| character_martin
     character_shanzay -->|related| character_venturo
-    character_shanzay -->|related| character_archazia
-    character_shanzay -->|mentions| character_rayyan
-    character_shanzay -->|mentions| character_martin
-    character_shanzay -->|mentions| character_venturo
-    character_shanzay -->|mentions| character_archazia
-    character_the_curator -->|related| location_great_illuminary
-    character_the_curator -->|related| concept_illumineer
-    character_the_curator -->|related| concept_lore
+    character_shere_khan -->|related| concept_rules_of_villainy
     character_the_curator -->|related| concept_story_star
-    character_the_curator -->|mentions| location_great_illuminary
-    character_the_curator -->|mentions| concept_illumineer
-    character_the_curator -->|mentions| concept_lore
-    character_the_curator -->|mentions| concept_story_star
     character_ursula -->|related| concept_entangled_glimmer
-    character_ursula -->|related| concept_hexwell_crown
     character_ursula -->|related| concept_rules_of_villainy
-    character_ursula -->|mentions| concept_entangled_glimmer
-    character_ursula -->|mentions| concept_hexwell_crown
-    character_ursula -->|mentions| concept_rules_of_villainy
-    character_venturo -->|related| character_martin
     character_venturo -->|related| concept_lorebook
-    character_venturo -->|mentions| character_martin
-    character_venturo -->|mentions| concept_lorebook
-    concept_entangled_glimmer -->|related| character_ursula
-    concept_entangled_glimmer -->|related| character_jafar
-    concept_entangled_glimmer -->|mentions| character_ursula
-    concept_entangled_glimmer -->|mentions| character_jafar
-    concept_floodborn -->|related| character_martin
     concept_floodborn -->|related| concept_lorebook
-    concept_floodborn -->|mentions| character_martin
-    concept_floodborn -->|mentions| concept_lorebook
-    concept_hexwell_crown -->|related| character_jafar
-    concept_hexwell_crown -->|related| character_ursula
-    concept_hexwell_crown -->|related| character_archazia
     concept_hexwell_crown -->|related| concept_reforged_crown
-    concept_hexwell_crown -->|mentions| character_jafar
-    concept_hexwell_crown -->|mentions| character_ursula
-    concept_hexwell_crown -->|mentions| character_archazia
-    concept_hexwell_crown -->|mentions| concept_reforged_crown
-    concept_hunnymancy -->|related| character_piglet
-    concept_hunnymancy -->|mentions| character_piglet
-    concept_illumineer -->|related| character_the_curator
     concept_illumineer -->|related| location_great_illuminary
     concept_illumineer -->|related| character_venturo
     concept_illumineer -->|related| character_martin
     concept_illumineer -->|related| character_shanzay
     concept_illumineer -->|related| concept_story_star
-    concept_illumineer -->|mentions| character_the_curator
-    concept_illumineer -->|mentions| location_great_illuminary
-    concept_illumineer -->|mentions| character_venturo
-    concept_illumineer -->|mentions| character_martin
-    concept_illumineer -->|mentions| character_shanzay
-    concept_illumineer -->|mentions| concept_story_star
-    concept_illusion_glimmer -->|related| character_jafar
-    concept_illusion_glimmer -->|mentions| character_jafar
     concept_ink_drops -->|related| concept_inkcaster
-    concept_ink_drops -->|mentions| concept_inkcaster
     concept_inkcaster -->|related| concept_story_star
     concept_inkcaster -->|related| concept_lorebook
-    concept_inkcaster -->|mentions| concept_story_star
-    concept_inkcaster -->|mentions| concept_lorebook
-    concept_lore -->|related| concept_illumineer
-    concept_lore -->|related| character_the_curator
-    concept_lore -->|mentions| concept_illumineer
-    concept_lore -->|mentions| character_the_curator
-    concept_lorebook -->|related| character_martin
-    concept_lorebook -->|related| concept_floodborn
-    concept_lorebook -->|mentions| character_martin
-    concept_lorebook -->|mentions| concept_floodborn
-    concept_reforged_crown -->|related| character_jafar
-    concept_reforged_crown -->|mentions| character_jafar
-    concept_rules_of_villainy -->|related| character_ursula
-    concept_rules_of_villainy -->|mentions| character_ursula
-    concept_story_star_cage -->|related| faction_the_vine
-    concept_story_star_cage -->|mentions| faction_the_vine
-    concept_story_star -->|related| concept_story_star_cage
-    concept_story_star -->|mentions| concept_story_star_cage
-    concept_supreme_sorcerer_of_lorcana -->|related| character_jafar
-    concept_supreme_sorcerer_of_lorcana -->|related| concept_reforged_crown
-    concept_supreme_sorcerer_of_lorcana -->|related| concept_hexwell_crown
-    concept_supreme_sorcerer_of_lorcana -->|mentions| character_jafar
-    concept_supreme_sorcerer_of_lorcana -->|mentions| concept_reforged_crown
-    concept_supreme_sorcerer_of_lorcana -->|mentions| concept_hexwell_crown
-    faction_the_vine -->|related| character_piglet
-    faction_the_vine -->|related| concept_story_star_cage
-    faction_the_vine -->|mentions| character_piglet
-    faction_the_vine -->|mentions| concept_story_star_cage
+    location_archazias_palace -->|related| character_archazia
+    location_archazias_palace -->|related| location_archazias_island
+    location_archazias_palace -->|related| concept_hexwell_crown
+    location_archazias_palace -->|related| location_jafars_palace
+    location_great_illuminary -->|related| concept_lorebook
+    location_hyperia_city -->|related| character_shere_khan
+    location_hyperia_city -->|related| concept_ink_drops
 ```
 
 形: (キャラ) /場所/ {{概念}} [[勢力]]。点線 = community 出典のみ。
@@ -282,14 +222,15 @@ graph LR
     set_16_cosmic_quest --> set_g1_gateway
     set_01_the_first_chapter -.-|1 共有| set_02_rise_of_the_floodborn
     set_01_the_first_chapter -.-|2 共有| set_03_into_the_inklands
-    set_01_the_first_chapter -.-|1 共有| set_04_ursulas_return
+    set_01_the_first_chapter -.-|2 共有| set_04_ursulas_return
     set_01_the_first_chapter -.-|1 共有| set_07_archazias_island
     set_01_the_first_chapter -.-|1 共有| set_10_whispers_in_the_well
     set_01_the_first_chapter -.-|1 共有| set_12_wilds_unknown
-    set_01_the_first_chapter -.-|1 共有| set_15_into_the_inkdark
+    set_01_the_first_chapter -.-|2 共有| set_15_into_the_inkdark
     set_01_the_first_chapter -.-|1 共有| set_16_cosmic_quest
     set_02_rise_of_the_floodborn -.-|1 共有| set_03_into_the_inklands
     set_02_rise_of_the_floodborn -.-|1 共有| set_04_ursulas_return
+    set_02_rise_of_the_floodborn -.-|1 共有| set_08_reign_of_jafar
     set_03_into_the_inklands -.-|1 共有| set_04_ursulas_return
     set_05_shimmering_skies -.-|2 共有| set_06_azurite_sea
     set_05_shimmering_skies -.-|1 共有| set_07_archazias_island
@@ -317,19 +258,20 @@ graph LR
 | セット A | セット B | 共有エンティティ |
 |---|---|---|
 | `set:01-the-first-chapter` | `set:03-into-the-inklands` | `media:collectors-guide-sets-1-4`, `media:official-short-stories` |
+| `set:01-the-first-chapter` | `set:04-ursulas-return` | `character:ursula`, `media:collectors-guide-sets-1-4` |
+| `set:01-the-first-chapter` | `set:15-into-the-inkdark` | `character:hades`, `location:inklands` |
 | `set:05-shimmering-skies` | `set:06-azurite-sea` | `event:festival-and-cryptic-map`, `media:collectors-guide-sets-5-8` |
 | `set:11-winterspell` | `set:12-wilds-unknown` | `faction:the-vine`, `media:collectors-guide-sets-9-13` |
 | `set:11-winterspell` | `set:13-attack-of-the-vine` | `faction:the-vine`, `media:collectors-guide-sets-9-13` |
 | `set:12-wilds-unknown` | `set:13-attack-of-the-vine` | `faction:the-vine`, `media:collectors-guide-sets-9-13` |
 | `set:01-the-first-chapter` | `set:02-rise-of-the-floodborn` | `media:collectors-guide-sets-1-4` |
-| `set:01-the-first-chapter` | `set:04-ursulas-return` | `media:collectors-guide-sets-1-4` |
 | `set:01-the-first-chapter` | `set:07-archazias-island` | `location:great-illuminary` |
 | `set:01-the-first-chapter` | `set:10-whispers-in-the-well` | `character:the-curator` |
 | `set:01-the-first-chapter` | `set:12-wilds-unknown` | `media:ja-edition` |
-| `set:01-the-first-chapter` | `set:15-into-the-inkdark` | `location:inklands` |
 | `set:01-the-first-chapter` | `set:16-cosmic-quest` | `concept:story-star` |
 | `set:02-rise-of-the-floodborn` | `set:03-into-the-inklands` | `media:collectors-guide-sets-1-4` |
 | `set:02-rise-of-the-floodborn` | `set:04-ursulas-return` | `media:collectors-guide-sets-1-4` |
+| `set:02-rise-of-the-floodborn` | `set:08-reign-of-jafar` | `character:jafar` |
 | `set:03-into-the-inklands` | `set:04-ursulas-return` | `media:collectors-guide-sets-1-4` |
 | `set:05-shimmering-skies` | `set:07-archazias-island` | `media:collectors-guide-sets-5-8` |
 | `set:05-shimmering-skies` | `set:08-reign-of-jafar` | `media:collectors-guide-sets-5-8` |

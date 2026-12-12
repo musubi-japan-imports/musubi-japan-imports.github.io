@@ -10,7 +10,7 @@ confidence: official
 motivation: {summary: "", source: "", confidence: ""}
 flavor: []
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r5-questions/q09-pegasus-promo-name.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r5-questions/q09-pegasus-promo-name.md, raw/r6-characters/relationships.md]
 updated: 2026-12-12
 ---
 
@@ -29,3 +29,6 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+
+## 関係（r6 相関表）
+- character:rayyan — 仲間 → character:peter-pan（過去, official（小売の説明））

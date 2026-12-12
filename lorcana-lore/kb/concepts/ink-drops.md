@@ -14,7 +14,7 @@ confidence: official
 conflicts:
   - "ジオード＝インクドロップの原料は r2 の推定（カードは両者を並べて語るのみ）"
   - "ink drops の出所（Merlin が作る / Inkdark で採れる / Vine 後のインクの行方と関係?）は未解決"
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -39,6 +39,10 @@ updated: 2026-12-12
 - conflict: ink drops の出所（Merlin が作る / Inkdark で採れる / Vine 後のインクの行方と関係?）は未解決
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:merlin — インクドロップを鍛造した → concept:ink-drops（set14, official）
+- character:shere-khan — インクドロップを流通・独占した → concept:ink-drops（set14, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Prophetic Vision**（set:13-attack-of-the-vine 137/207 EN 13）

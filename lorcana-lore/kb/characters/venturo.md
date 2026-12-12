@@ -3,7 +3,7 @@ id: character:venturo
 names: {en: "Venturo", ja: "ヴェンチュロ"}
 type: character
 first_appearance: set:02-rise-of-the-floodborn
-related: [character:martin, character:merlin, concept:coil, concept:lorebook]
+related: [character:martin, character:merlin, concept:coil, concept:lorebook, character:jafar]
 sources:
   - https://geekydomain.com/blogs/guides/lorcana-lore-story-so-far
   - https://www.takaratomy.co.jp/products/disneylorcana/story/rise-of-the-floodborn/
@@ -23,7 +23,7 @@ flavor:
   - {card: "Tinker Bell – Fancy Footwork", set: set:10-whispers-in-the-well, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Broken Pod", set: set:13-attack-of-the-vine, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/venturo.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
@@ -43,13 +43,22 @@ updated: 2026-12-12
 - [[character:merlin]]
 - [[concept:coil]]
 - [[concept:lorebook]]
+- [[character:jafar]]
 
 ## 矛盾・未解決
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: 解決: 公式和名は「ヴェンチュロ」（ja カタログ 3-163）。「ヴェンチューロ」は非公式。
+- 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
+- 注: first_appearance は公式記事の到着（set:02）。カード上の初出は set3（Aurelian Gyrosensor）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## 関係（r6 相関表）
+- character:martin — 旧友 → character:venturo（—, secondary）
+- character:venturo — 初代組の仲間 → （相互）（set2〜, official（WP））
+- character:venturo — 捜索隊リーダーに任命した → character:merlin（set5, official via search）
+- character:venturo — 幻影に対抗した → character:jafar（set8, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Sapphire Coil**（media:iq-palace-heist 179/204 EN 7）
