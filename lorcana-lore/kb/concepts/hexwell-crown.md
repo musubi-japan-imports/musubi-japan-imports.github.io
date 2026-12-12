@@ -3,14 +3,15 @@ id: concept:hexwell-crown
 names: {en: "Hexwell Crown", ja: ""}
 type: concept
 first_appearance: set:08-reign-of-jafar
-related: [character:jafar, media:iq-palace-heist, set:08-reign-of-jafar, character:ursula, character:archazia, character:basil, concept:hexwell]
+related: [character:jafar, media:iq-palace-heist, set:08-reign-of-jafar, character:ursula, character:archazia, character:basil, concept:hexwell, concept:reforged-crown]
 sources:
   - https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://www.npmjs.com/package/lorcana-oracle
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: secondary
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -18,6 +19,7 @@ updated: 2026-12-12
 - [secondary] Jafar の力の源となっている王冠。Palace Heist で Illumineers が奪還する。
 - カードの流れ [official: r2]: Ursula が狙う（set4）→ 割れて Half Hexwell Crown に → Jafar が Basil を催眠して追う（set5）→ フクロウ（Archazia）がアズライト海を越えて片割れを持ち去る（set6）→ Hexwell の力で復元、Jafar 戴冠「ヘックスウェル・クラウンがついに我が物に」（set7）。
 - [secondary: r4] Ursula 敗北後に砕け、Archazia が片割れを持ち帰った。宴の後に半分が盗まれ、Jafar は Archazia の宮殿で王冠を再鍛造した（mushureport / tvtropes、公式未確認）。
+- Deep Trouble のアイテム "The Hexwell Crown": "When she placed it on her head, Ursula felt a rush of power as the crown unlocked a deeper magic." [official via dataset: r3]。
 
 ## 時系列での登場
 - （未収集）
@@ -30,6 +32,7 @@ updated: 2026-12-12
 - [[character:archazia]]
 - [[character:basil]]
 - [[concept:hexwell]]
+- [[concept:reforged-crown]]
 
 ## 矛盾・未解決
 - なし

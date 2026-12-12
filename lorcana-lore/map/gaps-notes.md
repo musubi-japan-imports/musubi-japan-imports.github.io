@@ -1,4 +1,4 @@
-_Mapper の手書き分析（kb スナップショット: archive b10f69a、r2（set14・Q3・Vine の場所を追加）・r3・r4（Storyborn・Dreamborn を追加）を取り込んだ後。エンティティ 124 件）。下の「自動検出」の一覧と合わせて読む。_
+_Mapper の手書き分析（kb スナップショット: archive 946a5dc、r2・r3（Jafar の宮殿・短編 5 本を追加）・r4 を取り込んだ後。エンティティ 140 件）。下の「自動検出」の一覧と合わせて読む。_
 
 ### 全体の所見
 - **前回から解決したこと:** セット番号（Wilds Unknown=12 / Attack of the Vine!=13）。フレーバーテキストが Set1〜14 で揃った（r2、公式カードカタログ由来で本文確認済み）。物語内の出来事順（timeline B 表 0〜13）。Martin は Illumineer で確定（r2 が自ら訂正）。Set14 は Port Authority・Cordelia・Khan Industries などで物語の要点が入った。
@@ -12,7 +12,7 @@ _Mapper の手書き分析（kb スナップショット: archive b10f69a、r2�
 |---|---|---|---|---|
 | 1 | P1 | 公式 story 章と narrative 記事の本文で、timeline B 表 0〜13 の骨格を裏付ける。official_story を full にできるセットはどれか | disneylorcana.com/en-US/story（magic / roar / shimmering 等の章）、/news の narrative 記事、Player's Guide PDF（files.disneylorcana.com） | `site:disneylorcana.com/en-US/story` / `site:disneylorcana.com news narrative 2024` / `site:files.disneylorcana.com players guide` |
 | 2 | P1 | Set9 Fabled の物語上の出来事は何か（B 表に行が無く、紐づくエンティティも 1 件） | Fabled の narrative 記事、Fabled カードのフレーバー（r2 の追加抽出） | `site:disneylorcana.com Fabled narrative` / `Lorcana Fabled story Illumineers` |
-| 3 | P1 | Archazia の正体。公式カードでは巨大なフクロウ、wiki では第一世代 Illumineer。両立するのか | Set6・7 のカード本文、Quest of Wonders の公式説明、Set7 の narrative 記事 | `Archazia owl Illumineer Lorcana` / `site:disneylorcana.com Archazia` |
+| 3 | P1 | Archazia の正体。公式カードでは巨大なフクロウ、wiki では第一世代 Illumineer で「砂時計に閉じ込められる」（secondary）。両立するのか。短編「Encountering Archazia」に答えがあるか | Set6・7 のカード本文、Quest of Wonders の公式説明、Set7 の narrative 記事 | `Archazia owl Illumineer Lorcana` / `site:disneylorcana.com Archazia` |
 | 4 | P1 | Curator と最初の Illumineers の正体・過去・失踪理由（r4 open mysteries #1, #2）。建設と失踪は secondary にとどまる | ルールマニュアル（official）、Lorecast の物語回、Set10 の研究室関連カード | `Lorcana Curator disappeared first Illumineers` / `Lorecast Curator story` |
 | 5 | P1 | 英語版の各セット発売日（ほぼ全部が未収集） | 公式 news、Ravensburger のプレスリリース、ICv2 | `site:icv2.com "Disney Lorcana" release date` / `site:ravensburger.us Lorcana release` |
 | 6 | P1 | the Vine の初出は Set10（二次情報）か Set11（カード）か。Whispers in the Well の時点で Vine は示唆されているか | Set10 の narrative 記事・公式動画、Set10 カード全文 | `"Whispers in the Well" Lorcana Vine story` |
@@ -20,6 +20,10 @@ _Mapper の手書き分析（kb スナップショット: archive b10f69a、r2�
 | 8 | P2 | 日本語の公式表記を確定する。大イルミナ／グレート・イルミナリー、シャンザイ／シャンサイ、ヴェンチュロ／ヴェンチューロ、Chromicon・Hexwell Crown のカタカナ、Hana・Amazu の和名。日本語名が無いエンティティは約 70 件 | takaratomy.co.jp の公式サイト（disneylorcana.jp は運営者が未確認）、日本語版のカードテキスト | `site:takaratomy.co.jp ロルカナ 大イルミナ` / `ロルカナ クロミコン` / `ロルカナ ヘックスウェル` |
 | 9 | P2 | Quest of Wonders の形式・語り手・陰謀の中身。Inkcaster が物語上で何を指すか | 版元の商品ページ、レビュー、ルールブックの用語集 | `"Quest of Wonders" review Rayyan` / `Lorcana inkcaster lore meaning` |
 | 10 | P2 | Set14 Hyperia City の公式ストーリー本文（カード断片だけで、関連メディアは 0 件）、Gateway（g1）の位置づけ | Set14 の narrative 記事、D23 2026 パネルの記事 | `"Hyperia City" Lorcana narrative Port Authority` / `Lorcana Gateway set story` |
+
+### 新しく入った問い（archive 946a5dc）
+- P2 Collector's Guide の短編 5 本（A Fantastic Discovery、Adventures on the Horizon、Encountering Archazia、The Mole and the Street Rat、The Vanishing Act）のあらすじと、どのセットの物語に当たるか。2 本は掲載媒体（公式サイトか Collector's Guide か）が矛盾している。クエリ案: `site:disneylorcana.com "The Vanishing Act"` / `Lorcana short story "A Fantastic Discovery"`
+- P2 Palace Heist の王冠は Reforged Crown か Hexwell Crown か（同じ物の別名か、Set7 で復元された王冠か）。
 
 ### P3（余裕があれば）
 - 動機の記述があるキャラは Ursula・Jafar・Rayyan・Curator の 4 件だけ。ほかの 24 件は空。

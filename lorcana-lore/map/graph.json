@@ -29,7 +29,8 @@
     "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
     "https://www.gamespot.com/articles/disney-lorcana-quest-of-wonders-art-book/1100-6539698/",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
-    "https://wiki.mushureport.com/wiki/Archazia"
+    "https://wiki.mushureport.com/wiki/Archazia",
+    "https://wiki.mushureport.com/wiki/Lorcana_Storylore"
    ]
   },
   {
@@ -133,7 +134,8 @@
    "sources": [
     "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
     "https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative",
-    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+    "https://www.npmjs.com/package/lorcana-oracle"
    ]
   },
   {
@@ -225,6 +227,7 @@
    "first_appearance": "set:04-ursulas-return",
    "path": "kb/characters/minnie-mouse.md",
    "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
@@ -522,6 +525,7 @@
    "sources": [
     "https://www.disneylorcana.com/en-US/product/deep-trouble",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+    "https://www.npmjs.com/package/lorcana-oracle",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
    ]
   },
@@ -578,6 +582,7 @@
    "sources": [
     "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+    "https://www.npmjs.com/package/lorcana-oracle",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
    ]
   },
@@ -616,6 +621,21 @@
     "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
+   ]
+  },
+  {
+   "id": "concept:illusion-glimmer",
+   "label": "Illusion / phantasm glimmers",
+   "type": "concept",
+   "names": {
+    "en": "Illusion / phantasm glimmers"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/concepts/illusion-glimmer.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
    ]
   },
   {
@@ -780,6 +800,21 @@
    ]
   },
   {
+   "id": "concept:reforged-crown",
+   "label": "The Reforged Crown",
+   "type": "concept",
+   "names": {
+    "en": "The Reforged Crown"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/concepts/reforged-crown.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
+   ]
+  },
+  {
    "id": "concept:sorcerers-spellbook",
    "label": "The Sorcerer's Spellbook",
    "type": "concept",
@@ -864,6 +899,7 @@
    "first_appearance": "set:04-ursulas-return",
    "path": "kb/concepts/triton-trident.md",
    "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
    ]
@@ -1030,6 +1066,66 @@
    ]
   },
   {
+   "id": "location:clockwork-sawblades",
+   "label": "Clockwork Sawblades (Treacherous Trap)",
+   "type": "location",
+   "names": {
+    "en": "Clockwork Sawblades (Treacherous Trap)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/locations/clockwork-sawblades.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
+   ]
+  },
+  {
+   "id": "location:cobra-pit",
+   "label": "Cobra Pit (Seething Serpents)",
+   "type": "location",
+   "names": {
+    "en": "Cobra Pit (Seething Serpents)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/locations/cobra-pit.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
+   ]
+  },
+  {
+   "id": "location:crystal-gate",
+   "label": "Crystal Gate (Unbreakable Boundary)",
+   "type": "location",
+   "names": {
+    "en": "Crystal Gate (Unbreakable Boundary)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/locations/crystal-gate.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
+   ]
+  },
+  {
+   "id": "location:deepwell-labyrinth",
+   "label": "Deepwell Labyrinth (Mystifying Halls)",
+   "type": "location",
+   "names": {
+    "en": "Deepwell Labyrinth (Mystifying Halls)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/locations/deepwell-labyrinth.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
+   ]
+  },
+  {
    "id": "location:edge-of-lorcana",
    "label": "Edge of Lorcana",
    "type": "location",
@@ -1042,6 +1138,21 @@
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
+   ]
+  },
+  {
+   "id": "location:endless-staircase",
+   "label": "Endless Staircase (Perilous Ascent)",
+   "type": "location",
+   "names": {
+    "en": "Endless Staircase (Perilous Ascent)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/locations/endless-staircase.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
    ]
   },
   {
@@ -1066,6 +1177,21 @@
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
+   ]
+  },
+  {
+   "id": "location:hall-of-illusions",
+   "label": "Hall of Illusions (Mysterious Chamber)",
+   "type": "location",
+   "names": {
+    "en": "Hall of Illusions (Mysterious Chamber)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/locations/hall-of-illusions.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
    ]
   },
   {
@@ -1117,6 +1243,21 @@
    ]
   },
   {
+   "id": "location:ink-moat",
+   "label": "Ink Moat (First Line of Defense)",
+   "type": "location",
+   "names": {
+    "en": "Ink Moat (First Line of Defense)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/locations/ink-moat.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
+   ]
+  },
+  {
    "id": "location:inklands",
    "label": "Inklands / インクランド",
    "type": "location",
@@ -1145,6 +1286,21 @@
    "path": "kb/locations/inkwell-caverns.md",
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
+   "id": "location:jafars-palace",
+   "label": "Jafar's palace",
+   "type": "location",
+   "names": {
+    "en": "Jafar's palace"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/locations/jafars-palace.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
    ]
   },
   {
@@ -1260,6 +1416,21 @@
    "path": "kb/locations/ring-of-stones.md",
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
+   "id": "location:royal-armory",
+   "label": "Royal Armory (Heavily Guarded)",
+   "type": "location",
+   "names": {
+    "en": "Royal Armory (Heavily Guarded)"
+   },
+   "confidence": "official",
+   "first_appearance": "media:iq-palace-heist",
+   "path": "kb/locations/royal-armory.md",
+   "sources": [
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON"
    ]
   },
   {
@@ -1453,6 +1624,8 @@
     "https://dicetower.com/board-game/421547",
     "https://www.goonhammer.com/mikey-mouse-club-25-illumineers-quest-deep-trouble-review",
     "https://www.laughingplace.com/w/disney-merchandise/disney-lorcana-illumineers-quest-deep-trouble-review/",
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
    ]
@@ -1485,7 +1658,7 @@
    "names": {
     "en": "Illumineer's Quest: Palace Heist"
    },
-   "confidence": "secondary",
+   "confidence": "official",
    "first_appearance": "set:08-reign-of-jafar",
    "path": "kb/media/iq-palace-heist.md",
    "sources": [
@@ -1495,6 +1668,8 @@
     "https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative",
     "https://screenrant.com/disney-lorcana-illumineers-quest-palace-heist-jafars-story/",
     "https://www.disneylorcana.com/en-GB/story/missing-piece-an-epilogue",
+    "https://www.npmjs.com/package/lorcana-oracle",
+    "https://github.com/LorcanaJSON/LorcanaJSON",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
@@ -1610,6 +1785,76 @@
    "sources": [
     "https://files.disneylorcana.com/S3_Quick_Start_Book_EN.pdf",
     "https://files.disneylorcana.com/Shimmering-Skies_Quick_Start_Book_EN.pdf"
+   ]
+  },
+  {
+   "id": "media:short-story-a-fantastic-discovery",
+   "label": "A Fantastic Discovery",
+   "type": "media",
+   "names": {
+    "en": "A Fantastic Discovery"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/media/short-story-a-fantastic-discovery.md",
+   "sources": [
+    "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_1-4"
+   ]
+  },
+  {
+   "id": "media:short-story-adventures-on-the-horizon",
+   "label": "Adventures on the Horizon",
+   "type": "media",
+   "names": {
+    "en": "Adventures on the Horizon"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/media/short-story-adventures-on-the-horizon.md",
+   "sources": [
+    "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_1-4"
+   ]
+  },
+  {
+   "id": "media:short-story-encountering-archazia",
+   "label": "Encountering Archazia",
+   "type": "media",
+   "names": {
+    "en": "Encountering Archazia"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/media/short-story-encountering-archazia.md",
+   "sources": [
+    "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8"
+   ]
+  },
+  {
+   "id": "media:short-story-the-mole-and-the-street-rat",
+   "label": "The Mole and the Street Rat",
+   "type": "media",
+   "names": {
+    "en": "The Mole and the Street Rat"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/media/short-story-the-mole-and-the-street-rat.md",
+   "sources": [
+    "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8"
+   ]
+  },
+  {
+   "id": "media:short-story-the-vanishing-act",
+   "label": "The Vanishing Act",
+   "type": "media",
+   "names": {
+    "en": "The Vanishing Act"
+   },
+   "confidence": "secondary",
+   "first_appearance": null,
+   "path": "kb/media/short-story-the-vanishing-act.md",
+   "sources": [
+    "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8"
    ]
   },
   {
@@ -2123,6 +2368,34 @@
   },
   {
    "from": "character:jafar",
+   "to": "concept:entangled-glimmer",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "official"
+  },
+  {
+   "from": "character:jafar",
+   "to": "concept:illusion-glimmer",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "official"
+  },
+  {
+   "from": "character:jafar",
+   "to": "concept:reforged-crown",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "official"
+  },
+  {
+   "from": "character:jafar",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "official"
+  },
+  {
+   "from": "character:jafar",
    "to": "set:08-reign-of-jafar",
    "relation": "mentions",
    "source": "kb/characters/jafar.md"
@@ -2142,6 +2415,30 @@
   {
    "from": "character:jafar",
    "to": "character:basil",
+   "relation": "mentions",
+   "source": "kb/characters/jafar.md"
+  },
+  {
+   "from": "character:jafar",
+   "to": "concept:entangled-glimmer",
+   "relation": "mentions",
+   "source": "kb/characters/jafar.md"
+  },
+  {
+   "from": "character:jafar",
+   "to": "concept:illusion-glimmer",
+   "relation": "mentions",
+   "source": "kb/characters/jafar.md"
+  },
+  {
+   "from": "character:jafar",
+   "to": "concept:reforged-crown",
+   "relation": "mentions",
+   "source": "kb/characters/jafar.md"
+  },
+  {
+   "from": "character:jafar",
+   "to": "location:jafars-palace",
    "relation": "mentions",
    "source": "kb/characters/jafar.md"
   },
@@ -2300,8 +2597,21 @@
    "from": "character:minnie-mouse",
    "to": "set:04-ursulas-return",
    "relation": "first_appearance",
-   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
    "confidence": "official"
+  },
+  {
+   "from": "character:minnie-mouse",
+   "to": "concept:entangled-glimmer",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "character:minnie-mouse",
+   "to": "concept:entangled-glimmer",
+   "relation": "mentions",
+   "source": "kb/characters/minnie-mouse.md"
   },
   {
    "from": "character:mirabel-madrigal",
@@ -2917,6 +3227,20 @@
   },
   {
    "from": "concept:entangled-glimmer",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "character:minnie-mouse",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:entangled-glimmer",
    "to": "character:ursula",
    "relation": "mentions",
    "source": "kb/concepts/entangled-glimmer.md"
@@ -2934,6 +3258,18 @@
    "source": "kb/concepts/entangled-glimmer.md"
   },
   {
+   "from": "concept:entangled-glimmer",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/concepts/entangled-glimmer.md"
+  },
+  {
+   "from": "concept:entangled-glimmer",
+   "to": "character:minnie-mouse",
+   "relation": "mentions",
+   "source": "kb/concepts/entangled-glimmer.md"
+  },
+  {
    "from": "concept:floodborn",
    "to": "set:02-rise-of-the-floodborn",
    "relation": "first_appearance",
@@ -3102,6 +3438,13 @@
   },
   {
    "from": "concept:hexwell-crown",
+   "to": "concept:reforged-crown",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "secondary"
+  },
+  {
+   "from": "concept:hexwell-crown",
    "to": "character:jafar",
    "relation": "mentions",
    "source": "kb/concepts/hexwell-crown.md"
@@ -3139,6 +3482,12 @@
   {
    "from": "concept:hexwell-crown",
    "to": "concept:hexwell",
+   "relation": "mentions",
+   "source": "kb/concepts/hexwell-crown.md"
+  },
+  {
+   "from": "concept:hexwell-crown",
+   "to": "concept:reforged-crown",
    "relation": "mentions",
    "source": "kb/concepts/hexwell-crown.md"
   },
@@ -3272,6 +3621,39 @@
    "to": "character:cordelia",
    "relation": "mentions",
    "source": "kb/concepts/illumineer.md"
+  },
+  {
+   "from": "concept:illusion-glimmer",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illusion-glimmer",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illusion-glimmer",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illusion-glimmer",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/concepts/illusion-glimmer.md"
+  },
+  {
+   "from": "concept:illusion-glimmer",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/concepts/illusion-glimmer.md"
   },
   {
    "from": "concept:ink-amplifier",
@@ -3552,6 +3934,39 @@
    "confidence": "official"
   },
   {
+   "from": "concept:reforged-crown",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:reforged-crown",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:reforged-crown",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:reforged-crown",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/concepts/reforged-crown.md"
+  },
+  {
+   "from": "concept:reforged-crown",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/concepts/reforged-crown.md"
+  },
+  {
    "from": "concept:sorcerers-spellbook",
    "to": "set:02-rise-of-the-floodborn",
    "relation": "first_appearance",
@@ -3655,7 +4070,7 @@
    "from": "concept:triton-trident",
    "to": "set:04-ursulas-return",
    "relation": "first_appearance",
-   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
    "confidence": "official"
   },
   {
@@ -4040,11 +4455,241 @@
    "confidence": "official"
   },
   {
+   "from": "location:clockwork-sawblades",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:clockwork-sawblades",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:clockwork-sawblades",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:clockwork-sawblades",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:clockwork-sawblades",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/locations/clockwork-sawblades.md"
+  },
+  {
+   "from": "location:clockwork-sawblades",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/locations/clockwork-sawblades.md"
+  },
+  {
+   "from": "location:clockwork-sawblades",
+   "to": "location:jafars-palace",
+   "relation": "mentions",
+   "source": "kb/locations/clockwork-sawblades.md"
+  },
+  {
+   "from": "location:cobra-pit",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:cobra-pit",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:cobra-pit",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:cobra-pit",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:cobra-pit",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/locations/cobra-pit.md"
+  },
+  {
+   "from": "location:cobra-pit",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/locations/cobra-pit.md"
+  },
+  {
+   "from": "location:cobra-pit",
+   "to": "location:jafars-palace",
+   "relation": "mentions",
+   "source": "kb/locations/cobra-pit.md"
+  },
+  {
+   "from": "location:crystal-gate",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:crystal-gate",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:crystal-gate",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:crystal-gate",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:crystal-gate",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/locations/crystal-gate.md"
+  },
+  {
+   "from": "location:crystal-gate",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/locations/crystal-gate.md"
+  },
+  {
+   "from": "location:crystal-gate",
+   "to": "location:jafars-palace",
+   "relation": "mentions",
+   "source": "kb/locations/crystal-gate.md"
+  },
+  {
+   "from": "location:deepwell-labyrinth",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:deepwell-labyrinth",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:deepwell-labyrinth",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:deepwell-labyrinth",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:deepwell-labyrinth",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/locations/deepwell-labyrinth.md"
+  },
+  {
+   "from": "location:deepwell-labyrinth",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/locations/deepwell-labyrinth.md"
+  },
+  {
+   "from": "location:deepwell-labyrinth",
+   "to": "location:jafars-palace",
+   "relation": "mentions",
+   "source": "kb/locations/deepwell-labyrinth.md"
+  },
+  {
    "from": "location:edge-of-lorcana",
    "to": "set:03-into-the-inklands",
    "relation": "first_appearance",
    "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
    "confidence": "official"
+  },
+  {
+   "from": "location:endless-staircase",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:endless-staircase",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:endless-staircase",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:endless-staircase",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:endless-staircase",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/locations/endless-staircase.md"
+  },
+  {
+   "from": "location:endless-staircase",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/locations/endless-staircase.md"
+  },
+  {
+   "from": "location:endless-staircase",
+   "to": "location:jafars-palace",
+   "relation": "mentions",
+   "source": "kb/locations/endless-staircase.md"
   },
   {
    "from": "location:great-illuminary",
@@ -4156,6 +4801,52 @@
    "to": "location:inklands",
    "relation": "mentions",
    "source": "kb/locations/great-illuminary.md"
+  },
+  {
+   "from": "location:hall-of-illusions",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hall-of-illusions",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hall-of-illusions",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hall-of-illusions",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hall-of-illusions",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/locations/hall-of-illusions.md"
+  },
+  {
+   "from": "location:hall-of-illusions",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/locations/hall-of-illusions.md"
+  },
+  {
+   "from": "location:hall-of-illusions",
+   "to": "location:jafars-palace",
+   "relation": "mentions",
+   "source": "kb/locations/hall-of-illusions.md"
   },
   {
    "from": "location:hall-of-lorcana",
@@ -4309,6 +5000,52 @@
    "source": "kb/locations/hyperia-city.md"
   },
   {
+   "from": "location:ink-moat",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:ink-moat",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:ink-moat",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:ink-moat",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:ink-moat",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/locations/ink-moat.md"
+  },
+  {
+   "from": "location:ink-moat",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/locations/ink-moat.md"
+  },
+  {
+   "from": "location:ink-moat",
+   "to": "location:jafars-palace",
+   "relation": "mentions",
+   "source": "kb/locations/ink-moat.md"
+  },
+  {
    "from": "location:inklands",
    "to": "set:01-the-first-chapter",
    "relation": "first_appearance",
@@ -4321,6 +5058,143 @@
    "relation": "first_appearance",
    "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
    "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:cobra-pit",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:endless-staircase",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:royal-armory",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:crystal-gate",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:deepwell-labyrinth",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:hall-of-illusions",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:clockwork-sawblades",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:ink-moat",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:cobra-pit",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:endless-staircase",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:royal-armory",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:crystal-gate",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:deepwell-labyrinth",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:hall-of-illusions",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:clockwork-sawblades",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
+  },
+  {
+   "from": "location:jafars-palace",
+   "to": "location:ink-moat",
+   "relation": "mentions",
+   "source": "kb/locations/jafars-palace.md"
   },
   {
    "from": "location:khan-industries",
@@ -4379,6 +5253,52 @@
    "confidence": "official"
   },
   {
+   "from": "location:royal-armory",
+   "to": "media:iq-palace-heist",
+   "relation": "first_appearance",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:royal-armory",
+   "to": "media:iq-palace-heist",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:royal-armory",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:royal-armory",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://www.npmjs.com/package/lorcana-oracle",
+   "confidence": "official"
+  },
+  {
+   "from": "location:royal-armory",
+   "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/locations/royal-armory.md"
+  },
+  {
+   "from": "location:royal-armory",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/locations/royal-armory.md"
+  },
+  {
+   "from": "location:royal-armory",
+   "to": "location:jafars-palace",
+   "relation": "mentions",
+   "source": "kb/locations/royal-armory.md"
+  },
+  {
    "from": "location:vine-chamber",
    "to": "media:iq-great-hunny-rescue",
    "relation": "first_appearance",
@@ -4580,6 +5500,20 @@
   },
   {
    "from": "media:collectors-guide-sets-1-4",
+   "to": "media:short-story-a-fantastic-discovery",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/books",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "media:short-story-adventures-on-the-horizon",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/books",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
    "to": "set:01-the-first-chapter",
    "relation": "mentions",
    "source": "kb/media/collectors-guide-sets-1-4.md"
@@ -4609,6 +5543,18 @@
    "source": "kb/media/collectors-guide-sets-1-4.md"
   },
   {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "media:short-story-a-fantastic-discovery",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-1-4.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-1-4",
+   "to": "media:short-story-adventures-on-the-horizon",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-1-4.md"
+  },
+  {
    "from": "media:collectors-guide-sets-5-8",
    "to": "set:05-shimmering-skies",
    "relation": "related",
@@ -4645,6 +5591,27 @@
   },
   {
    "from": "media:collectors-guide-sets-5-8",
+   "to": "media:short-story-encountering-archazia",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "media:short-story-the-vanishing-act",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "media:short-story-the-mole-and-the-street-rat",
+   "relation": "related",
+   "source": "https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008",
+   "confidence": "official"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
    "to": "set:05-shimmering-skies",
    "relation": "mentions",
    "source": "kb/media/collectors-guide-sets-5-8.md"
@@ -4670,6 +5637,24 @@
   {
    "from": "media:collectors-guide-sets-5-8",
    "to": "media:iq-palace-heist",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-5-8.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "media:short-story-encountering-archazia",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-5-8.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "media:short-story-the-vanishing-act",
+   "relation": "mentions",
+   "source": "kb/media/collectors-guide-sets-5-8.md"
+  },
+  {
+   "from": "media:collectors-guide-sets-5-8",
+   "to": "media:short-story-the-mole-and-the-street-rat",
    "relation": "mentions",
    "source": "kb/media/collectors-guide-sets-5-8.md"
   },
@@ -4822,6 +5807,34 @@
   },
   {
    "from": "media:iq-deep-trouble",
+   "to": "character:minnie-mouse",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "character:jafar",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "concept:hexwell-crown",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "concept:triton-trident",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/product/deep-trouble",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-deep-trouble",
    "to": "set:04-ursulas-return",
    "relation": "mentions",
    "source": "kb/media/iq-deep-trouble.md"
@@ -4857,6 +5870,30 @@
    "source": "kb/media/iq-deep-trouble.md"
   },
   {
+   "from": "media:iq-deep-trouble",
+   "to": "character:minnie-mouse",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "character:jafar",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "concept:hexwell-crown",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
+   "from": "media:iq-deep-trouble",
+   "to": "concept:triton-trident",
+   "relation": "mentions",
+   "source": "kb/media/iq-deep-trouble.md"
+  },
+  {
    "from": "media:iq-great-hunny-rescue",
    "to": "set:13-attack-of-the-vine",
    "relation": "first_appearance",
@@ -5076,35 +6113,56 @@
    "to": "set:08-reign-of-jafar",
    "relation": "first_appearance",
    "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
-   "confidence": "secondary"
+   "confidence": "official"
   },
   {
    "from": "media:iq-palace-heist",
    "to": "set:08-reign-of-jafar",
    "relation": "related",
    "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
-   "confidence": "secondary"
+   "confidence": "official"
   },
   {
    "from": "media:iq-palace-heist",
    "to": "character:jafar",
    "relation": "related",
    "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
-   "confidence": "secondary"
+   "confidence": "official"
   },
   {
    "from": "media:iq-palace-heist",
    "to": "concept:hexwell-crown",
    "relation": "related",
    "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
-   "confidence": "secondary"
+   "confidence": "official"
   },
   {
    "from": "media:iq-palace-heist",
    "to": "media:collectors-guide-sets-5-8",
    "relation": "related",
    "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
-   "confidence": "secondary"
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "concept:reforged-crown",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "concept:illusion-glimmer",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "location:jafars-palace",
+   "relation": "related",
+   "source": "https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion",
+   "confidence": "official"
   },
   {
    "from": "media:iq-palace-heist",
@@ -5127,6 +6185,24 @@
   {
    "from": "media:iq-palace-heist",
    "to": "media:collectors-guide-sets-5-8",
+   "relation": "mentions",
+   "source": "kb/media/iq-palace-heist.md"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "concept:reforged-crown",
+   "relation": "mentions",
+   "source": "kb/media/iq-palace-heist.md"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "concept:illusion-glimmer",
+   "relation": "mentions",
+   "source": "kb/media/iq-palace-heist.md"
+  },
+  {
+   "from": "media:iq-palace-heist",
+   "to": "location:jafars-palace",
    "relation": "mentions",
    "source": "kb/media/iq-palace-heist.md"
   },
@@ -5225,7 +6301,33 @@
   },
   {
    "from": "media:official-short-stories",
+   "to": "media:short-story-a-fantastic-discovery",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Rise_of_the_Floodborn:_The_Roar_of_Rushing_Ink",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:official-short-stories",
+   "to": "media:short-story-adventures-on-the-horizon",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Rise_of_the_Floodborn:_The_Roar_of_Rushing_Ink",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:official-short-stories",
    "to": "set:01-the-first-chapter",
+   "relation": "mentions",
+   "source": "kb/media/official-short-stories.md"
+  },
+  {
+   "from": "media:official-short-stories",
+   "to": "media:short-story-a-fantastic-discovery",
+   "relation": "mentions",
+   "source": "kb/media/official-short-stories.md"
+  },
+  {
+   "from": "media:official-short-stories",
+   "to": "media:short-story-adventures-on-the-horizon",
    "relation": "mentions",
    "source": "kb/media/official-short-stories.md"
   },
@@ -5404,6 +6506,84 @@
    "to": "event:d23-2026-lorcana-panel",
    "relation": "mentions",
    "source": "kb/media/quest-of-wonders.md"
+  },
+  {
+   "from": "media:short-story-a-fantastic-discovery",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_1-4",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:short-story-a-fantastic-discovery",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "mentions",
+   "source": "kb/media/short-story-a-fantastic-discovery.md"
+  },
+  {
+   "from": "media:short-story-adventures-on-the-horizon",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_1-4",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:short-story-adventures-on-the-horizon",
+   "to": "media:collectors-guide-sets-1-4",
+   "relation": "mentions",
+   "source": "kb/media/short-story-adventures-on-the-horizon.md"
+  },
+  {
+   "from": "media:short-story-encountering-archazia",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:short-story-encountering-archazia",
+   "to": "character:archazia",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:short-story-encountering-archazia",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "mentions",
+   "source": "kb/media/short-story-encountering-archazia.md"
+  },
+  {
+   "from": "media:short-story-encountering-archazia",
+   "to": "character:archazia",
+   "relation": "mentions",
+   "source": "kb/media/short-story-encountering-archazia.md"
+  },
+  {
+   "from": "media:short-story-the-mole-and-the-street-rat",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:short-story-the-mole-and-the-street-rat",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "mentions",
+   "source": "kb/media/short-story-the-mole-and-the-street-rat.md"
+  },
+  {
+   "from": "media:short-story-the-vanishing-act",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "related",
+   "source": "https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8",
+   "confidence": "secondary"
+  },
+  {
+   "from": "media:short-story-the-vanishing-act",
+   "to": "media:collectors-guide-sets-5-8",
+   "relation": "mentions",
+   "source": "kb/media/short-story-the-vanishing-act.md"
   },
   {
    "from": "media:story-page-video",
@@ -6059,5 +7239,5 @@
    "source": "kb/sets/14-hyperia-city.md"
   }
  ],
- "generated_from": "b3baf38 2026-12-12"
+ "generated_from": "2628301 2026-12-12"
 }

@@ -3,17 +3,19 @@ id: media:iq-deep-trouble
 names: {en: "Illumineer's Quest: Deep Trouble", ja: ""}
 type: media
 first_appearance: set:04-ursulas-return
-related: [set:04-ursulas-return, character:ursula, character:yen-sid, character:mulan, concept:entangled-glimmer, media:collectors-guide-sets-1-4]
+related: [set:04-ursulas-return, character:ursula, character:yen-sid, character:mulan, concept:entangled-glimmer, media:collectors-guide-sets-1-4, character:minnie-mouse, character:jafar, concept:hexwell-crown, concept:triton-trident]
 sources:
   - https://www.disneylorcana.com/en-US/product/deep-trouble
   - https://dicetower.com/board-game/421547
   - https://www.goonhammer.com/mikey-mouse-club-25-illumineers-quest-deep-trouble-review
   - https://www.laughingplace.com/w/disney-merchandise/disney-lorcana-illumineers-quest-deep-trouble-review/
+  - https://www.npmjs.com/package/lorcana-oracle
+  - https://github.com/LorcanaJSON/LorcanaJSON
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -22,9 +24,11 @@ updated: 2026-12-12
   - 原文: "Stand against her and her horde of entangled glimmers to save the realm."
 - 構築済みデッキは Yen Sid と Mulan。勝利条件は各プレイヤー 20 lore、Ursula 40 lore [secondary]。
 - 第 1 年目ストーリーのクライマックスと評される [secondary]。
+- カード本文 [official via dataset]: 31 枚、セット日付 2024-05-31。Ursula が glimmer を entangle して手下にする（Anna, Bruno Madrigal, Captain Hook, Flotsam/Jetsam, Gaston, HeiHei, Hercules, Jafar, Mad Hatter, Magica De Spell, Minnie Mouse, Prince Eric, Shark, Tamatoa, Triton's Daughters）。Hexwell Crown を戴き（"the crown unlocked a deeper magic"）、Triton の三叉槍も奪っている。アクションは海の災害（Capsize, Tsunami, Whirlpool 等）と "Entangling Magic"。
 
 ## 時系列での登場
 - 2024-05（Set4 Ursula's Return と同時）
+- 2024-05-31（dataset のセット日付）
 
 ## 関連
 - [[set:04-ursulas-return]]
@@ -33,10 +37,15 @@ updated: 2026-12-12
 - [[character:mulan]]
 - [[concept:entangled-glimmer]]
 - [[media:collectors-guide-sets-1-4]]
+- [[character:minnie-mouse]]
+- [[character:jafar]]
+- [[concept:hexwell-crown]]
+- [[concept:triton-trident]]
 
 ## 矛盾・未解決
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r3 の Illumineer's Quest カード本文は npm lorcana-oracle（LorcanaJSON 由来）のデータで本文確認済み = official (via dataset)。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

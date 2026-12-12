@@ -16,7 +16,7 @@
 ## 取り込み状況
 | raw ブランチ | 取り込んだコミット | 取り込み日 | 備考 |
 |---|---|---|---|
-| claude/lorcana-raw-r3-media | 00d2fff | 2026-12-12 | 全記述が検索要約経由（本文未確認） |
+| claude/lorcana-raw-r3-media | de83abc（00d2fff → de83abc） | 2026-12-12 | 大半は検索要約経由（[via search summary]）。Illumineer's Quest Q1/Q2 のカード本文のみ npm lorcana-oracle（LorcanaJSON 由来）で本文確認 |
 | claude/lorcana-raw-r2-card-flavor | fd053cb（e840e83 → 3d5fcdb → fd053cb） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
 | claude/lorcana-raw-r4-community-ja | 3a4d82a（692c838 → 3a4d82a） | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
 | claude/lorcana-raw-r1-official-story | — | — | 未着 |
@@ -31,9 +31,10 @@
 | media:iq-deep-trouble | media:illumineers-quest-deep-trouble, set:q1-deep-trouble (r2) | r3 の ID を正とする |
 | media:iq-palace-heist | media:illumineers-quest-palace-heist, set:q2-palace-heist (r2) | 同上 |
 | media:iq-great-hunny-rescue | media:illumineers-quest-hunny-rescue, set:q3-hunny-rescue (r2) | 同上 |
+| location:vine-chamber | character:chamber-guardian (r3) | ボスは部屋の番人として部屋エンティティに統合 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（124 件）
+## エンティティ一覧（140 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -94,13 +95,21 @@
 | [`location:archazias-island`](locations/archazias-island.md) | Archazia's Island | — | official |
 | [`location:azurite-sea`](locations/azurite-sea.md) | Azurite Sea | アズライト海（r2 訳、公式訳未確認） | official |
 | [`location:beasts-castle`](locations/beasts-castle.md) | Beast's Castle | — | official |
+| [`location:clockwork-sawblades`](locations/clockwork-sawblades.md) | Clockwork Sawblades (Treacherous Trap) | — | official |
+| [`location:cobra-pit`](locations/cobra-pit.md) | Cobra Pit (Seething Serpents) | — | official |
+| [`location:crystal-gate`](locations/crystal-gate.md) | Crystal Gate (Unbreakable Boundary) | — | official |
+| [`location:deepwell-labyrinth`](locations/deepwell-labyrinth.md) | Deepwell Labyrinth (Mystifying Halls) | — | official |
 | [`location:edge-of-lorcana`](locations/edge-of-lorcana.md) | Edge of Lorcana | — | official |
+| [`location:endless-staircase`](locations/endless-staircase.md) | Endless Staircase (Perilous Ascent) | — | official |
 | [`location:great-illuminary`](locations/great-illuminary.md) | Great Illuminary | 大イルミナ | official |
+| [`location:hall-of-illusions`](locations/hall-of-illusions.md) | Hall of Illusions (Mysterious Chamber) | — | official |
 | [`location:hall-of-lorcana`](locations/hall-of-lorcana.md) | Hall of Lorcana | — | official |
 | [`location:heart-of-the-vine`](locations/heart-of-the-vine.md) | Heart of the Vine | — | official |
 | [`location:hyperia-city`](locations/hyperia-city.md) | Hyperia City | ハイペリアシティ | official |
+| [`location:ink-moat`](locations/ink-moat.md) | Ink Moat (First Line of Defense) | — | official |
 | [`location:inklands`](locations/inklands.md) | Inklands | インクランド | official |
 | [`location:inkwell-caverns`](locations/inkwell-caverns.md) | Inkwell Caverns | — | official |
+| [`location:jafars-palace`](locations/jafars-palace.md) | Jafar's palace | — | official |
 | [`location:khan-industries`](locations/khan-industries.md) | Khan Industries (Greenway Landmark) | — | official |
 | [`location:khan-stadium`](locations/khan-stadium.md) | Khan Stadium | — | official |
 | [`location:lorcana`](locations/lorcana.md) | Lorcana | ロルカナ | official |
@@ -109,6 +118,7 @@
 | [`location:port-authority`](locations/port-authority.md) | Port Authority (Center Hub) | — | official |
 | [`location:remote-inklands`](locations/remote-inklands.md) | Remote Inklands (desert ruins) | — | official |
 | [`location:ring-of-stones`](locations/ring-of-stones.md) | Ring of Stones | — | official |
+| [`location:royal-armory`](locations/royal-armory.md) | Royal Armory (Heavily Guarded) | — | official |
 | [`location:vine-chamber`](locations/vine-chamber.md) | Chamber (inside the Vine) | — | official |
 | [`location:vine-darkness`](locations/vine-darkness.md) | Darkness (inside the Vine) | — | official |
 | [`location:vine-entrance`](locations/vine-entrance.md) | Vine Entrance | — | official |
@@ -127,6 +137,7 @@
 | [`concept:hexwell`](concepts/hexwell.md) | Hexwell | — | official |
 | [`concept:hexwell-crown`](concepts/hexwell-crown.md) | Hexwell Crown | — | secondary |
 | [`concept:illumineer`](concepts/illumineer.md) | Illumineer | イルミニア | official |
+| [`concept:illusion-glimmer`](concepts/illusion-glimmer.md) | Illusion / phantasm glimmers | — | official |
 | [`concept:ink`](concepts/ink.md) | Ink | インク | official |
 | [`concept:ink-amplifier`](concepts/ink-amplifier.md) | Ink Amplifier | — | official |
 | [`concept:ink-colors`](concepts/ink-colors.md) | Ink colors (six) | アンバー / アメジスト / エメラルド / ルビー / サファイア / スティール | official |
@@ -137,6 +148,7 @@
 | [`concept:lorebook`](concepts/lorebook.md) | Lorebook | — | official |
 | [`concept:mixed-ink`](concepts/mixed-ink.md) | Mixed ink | — | official |
 | [`concept:prophecy`](concepts/prophecy.md) | Madrigal prophecy | — | official |
+| [`concept:reforged-crown`](concepts/reforged-crown.md) | The Reforged Crown | — | official |
 | [`concept:sorcerers-spellbook`](concepts/sorcerers-spellbook.md) | The Sorcerer's Spellbook | — | official |
 | [`concept:story-star`](concepts/story-star.md) | Story Star | ストーリー・スター | official |
 | [`concept:story-star-cage`](concepts/story-star-cage.md) | Story Star Cage | — | official |
@@ -164,7 +176,7 @@
 | [`media:illumineer-tales`](media/illumineer-tales.md) | "Illumineer Tales" (video series) | — | community |
 | [`media:iq-deep-trouble`](media/iq-deep-trouble.md) | Illumineer's Quest: Deep Trouble | — | official |
 | [`media:iq-great-hunny-rescue`](media/iq-great-hunny-rescue.md) | Illumineer's Quest: The Great Hunny Rescue | — | official |
-| [`media:iq-palace-heist`](media/iq-palace-heist.md) | Illumineer's Quest: Palace Heist | — | secondary |
+| [`media:iq-palace-heist`](media/iq-palace-heist.md) | Illumineer's Quest: Palace Heist | — | official |
 | [`media:ja-edition`](media/ja-edition.md) | Japanese edition (Takara Tomy) | 日本語版（タカラトミー） | secondary |
 | [`media:lore-cards-set7`](media/lore-cards-set7.md) | Archazia's Island Lore cards | — | official |
 | [`media:lorecast`](media/lorecast.md) | Lorecast | — | official |
@@ -172,6 +184,11 @@
 | [`media:players-guide`](media/players-guide.md) | Player's Guide (Illumineer's Trove 同梱) | — | official |
 | [`media:quest-of-wonders`](media/quest-of-wonders.md) | Disney Lorcana Quest of Wonders: An Illumineer's Lorebook | — | official |
 | [`media:quick-start-books`](media/quick-start-books.md) | Quick Start Books | — | official |
+| [`media:short-story-a-fantastic-discovery`](media/short-story-a-fantastic-discovery.md) | A Fantastic Discovery | — | secondary |
+| [`media:short-story-adventures-on-the-horizon`](media/short-story-adventures-on-the-horizon.md) | Adventures on the Horizon | — | secondary |
+| [`media:short-story-encountering-archazia`](media/short-story-encountering-archazia.md) | Encountering Archazia | — | secondary |
+| [`media:short-story-the-mole-and-the-street-rat`](media/short-story-the-mole-and-the-street-rat.md) | The Mole and the Street Rat | — | secondary |
+| [`media:short-story-the-vanishing-act`](media/short-story-the-vanishing-act.md) | The Vanishing Act | — | secondary |
 | [`media:story-page-video`](media/story-page-video.md) | "The Story Begins" video (official story page) | — | official |
 | [`media:video-ink-flood-unleashed`](media/video-ink-flood-unleashed.md) | Story Trailer "Ink Flood Unleashed" | — | official |
 | [`media:video-rotf-lore`](media/video-rotf-lore.md) | Rise of the Floodborn lore video | — | official |
@@ -196,6 +213,7 @@
 | set:14-hyperia-city | ハイベリアシティ | 販売ページの誤記 |
 | set:12-wilds-unknown | Wilds Kingdom | Miniature Market の誤記と推定 |
 | media:official-short-stories | "The Roar of Rushing Ink" = "The Hall of Lorcana" | wiki による別名 |
+| concept:reforged-crown | Hexwell Crown（報道） | Palace Heist の争奪対象。同一物かは未確認 |
 | media:lorecast | Lorcast | 公式 URL のスラッグ |
 | concept:ink-colors | Steel=スティール（スチールではない） | 公式日本語 |
 

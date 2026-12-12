@@ -3,7 +3,7 @@ id: media:collectors-guide-sets-5-8
 names: {en: "Official Collector's Guide: Sets 5–8", ja: ""}
 type: media
 first_appearance: 
-related: [set:05-shimmering-skies, set:06-azurite-sea, set:07-archazias-island, set:08-reign-of-jafar, media:iq-palace-heist]
+related: [set:05-shimmering-skies, set:06-azurite-sea, set:07-archazias-island, set:08-reign-of-jafar, media:iq-palace-heist, media:short-story-encountering-archazia, media:short-story-the-vanishing-act, media:short-story-the-mole-and-the-street-rat]
 sources:
   - https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008
   - https://www.entertainmentearth.com/product/disney-lorcana-tcg-official-collectors-guide-sets-58/ra0008
@@ -27,6 +27,9 @@ updated: 2026-12-12
 - [[set:07-archazias-island]]
 - [[set:08-reign-of-jafar]]
 - [[media:iq-palace-heist]]
+- [[media:short-story-encountering-archazia]]
+- [[media:short-story-the-vanishing-act]]
+- [[media:short-story-the-mole-and-the-street-rat]]
 
 ## 矛盾・未解決
 - conflict: 発売日: 正確な日付未確認（小売の 2026-02 表記のみ）

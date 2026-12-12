@@ -1,8 +1,8 @@
 # ロルカナ・ストーリー全体図
 
-_自動生成: `map/build.py` / kb スナップショット b3baf38 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット 2628301 2026-12-12_
 
-ノード 124・エッジ 625。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
+ノード 140・エッジ 768。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 
 ## 1. ストーリー年表
 
@@ -12,11 +12,11 @@ timeline
     The First Chapter / THE FIRST CHAPTER 物語のはじまり : 大イルミナ、Curator の仕事を継ぐ Illumineer、インクキャスターでグリマー召喚 : プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚
     Rise of the Floodborn / フラッドボーンの渾沌 : Martin が lorebook を開け洪水 → Floodborn、ロア流出 : Martin が施錠 lorebook を開け、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn  : The Flood (ink flood) / （インクの）洪水 / フラッド
     Into the Inklands / インクランド探訪 : 流出ロアを求めインクランド探索、Venturo カード初出 : 流出ロアを求めグリマーとヴィランがインクランドを探索。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての
-    Ursula's Return / 逆襲のアースラ : Ursula が Hexwell Crown・三叉槍を狙う、Minnie 囚われ、Belle の薔薇 : Ursula が Hexwell Crown と Triton の三叉槍を狙いグリマーを絡め取る。Minnie 囚われ、
+    Ursula's Return / 逆襲のアースラ : Ursula が Hexwell Crown・三叉槍を狙う、Minnie 囚われ、Belle の薔薇 : Ursula が Hexwell Crown と Triton の三叉槍を手に入れ、グリマー（Minnie、Jafar 
     Shimmering Skies / 星々の輝き : 大イルミナ崩壊、Merlin の幻視、6 Chromicons : イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chrom
     Azurite Sea / 大いなるアズライト : 海賊の章（Smee）、フクロウが王冠片を持ち去る : アズライト海（Smee の企み）。巨大なフクロウ（Archazia）が王冠片を持って海を越えた痕跡
     Archazia's Island / アーケイジアと魔法の島 : Archazia の島、Coils、王冠復元・Jafar 戴冠 : （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を : Illumineers が大イルミナ復興のため Archazia の島へ。Martin/Shanzay/Venturo 
-    Reign of Jafar / ジャファーの王権 : Jafar の治世と幻影、王冠奪還 : Jafar の治世。幻影（スカラベで対抗）、金庫にロアを隠す。Illumineers が Hexwell Crown を
+    Reign of Jafar / ジャファーの王権 : Jafar の治世と幻影、王冠奪還
     Fabled / FABLED 物語のおもいで : FABLED 物語のおもいで（特別プロモパック）
     Whispers in the Well : 破れたロアブック、Whispers、Hana's Herborium、Curator の小物 : 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herbo
     Winterspell : Vine 出現（カード上）、凍結呪文が裏目
@@ -48,11 +48,11 @@ timeline
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 1 / プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚 / set:01 / concept:illumineer, concept:inkcaster / r3, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 2 / Martin が施錠 lorebook を開け、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn 化、ロア（ピーター・パンの短剣、呪文書、三叉槍?）が流出。Venturo が洪水に足をすくわれる / set:02 / event:the-flood, character:martin, concept:floodborn / r2, r3, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 3 / 流出ロアを求めグリマーとヴィランがインクランドを探索。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 / set:03 / location:inklands, location:edge-of-lorcana / r2 / official
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 4 / Ursula が Hexwell Crown と Triton の三叉槍を狙いグリマーを絡め取る。Minnie 囚われ、Belle は癒やしの薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に / set:04 / iq-deep-trouble / character:ursula, concept:hexwell-crown / r2, r3, r4 / official
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 4 / Ursula が Hexwell Crown と Triton の三叉槍を手に入れ、グリマー（Minnie、Jafar ほか）を絡め取る。Minnie 囚われ、Belle は癒やしの薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に / set:04 / iq-deep-trouble / character:ursula, concept:hexwell-crown / r2, r3, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 5 / イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chromicons を集めて修復。Jafar が Basil を催眠して王冠を追う。Martin は Chromicons がより大きな謎の一部と気づく / set:05 / concept:chromicon, character:merlin, character:jafar / r2, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 6 / アズライト海（Smee の企み）。巨大なフクロウ（Archazia）が王冠片を持って海を越えた痕跡 / set:06 / location:azurite-sea, character:archazia / r2, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 7 / Illumineers が大イルミナ復興のため Archazia の島へ。Martin/Shanzay/Venturo が Coils を装着。Hexwell の力で王冠が復元し Jafar が戴冠 / set:07 / location:archazias-island, concept:coil, concept:hexwell / r2, r3 / official
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 8 / Jafar の治世。幻影（スカラベで対抗）、金庫にロアを隠す。Illumineers が Hexwell Crown を奪還（Palace Heist） / set:08 / iq-palace-heist / character:jafar, media:iq-palace-heist / r2, r3 / official / secondary
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 8 / Jafar の治世。幻影の glimmer（スカラベで対抗）、金庫にロアを隠す。Illumineers が宮殿（Ink Moat〜Crystal Gate）に潜入し The Reforged Crown（= Hexwell Crown と推定）を奪還（Palace Heist）。[secondary] Jafar が Archazia の島を堕落させ、Archazia は砂時計に閉じ込められる / set:08 / iq-palace-heist / character:jafar, media:iq-palace-heist / r2, r3 / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 9 / 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター / set:10 / concept:whisper, character:hana, media:hanas-herborium / r2 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 10 / ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） / set:11 / faction:the-vine, character:shanzay, character:elsa / r2, r4 / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 11 / Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡 / set:12 / faction:the-vine, character:amazu / r2 / official
@@ -63,7 +63,7 @@ timeline
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2023-11 / media:video-rotf-lore / Rise of the Floodborn ロア動画 / set:02 / wdwnt / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2023-12 / media:video-ink-flood-unleashed / Story Trailer "Ink Flood Unleashed" / set:02 / wdwnt / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2024-03-20 / media:lorecast / Lorecast 初回 / — / disneylorcana.com / official
-- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2024-05 / media:iq-deep-trouble / Illumineer's Quest: Deep Trouble / set:04 / disneylorcana.com / official
+- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2024-05-31（dataset） / media:iq-deep-trouble / Illumineer's Quest: Deep Trouble / set:04 / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2025-01-25 / media:ja-edition / 日本語版 第 1 弾 / set:01 / タカラトミー / dengekionline / official / secondary
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2025-06-06 / media:iq-palace-heist / Illumineer's Quest: Palace Heist / set:08 / ICv2 / secondary
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-02-01 / media:collectors-guide-sets-1-4 / Official Collector's Guide: Sets 1–4 / set:01–04 / disneylorcana.com / official
@@ -79,35 +79,35 @@ timeline
 ```mermaid
 graph LR
     faction_the_vine[["The Vine"]]
+    character_jafar(["Jafar / ジャファー"])
+    location_jafars_palace[/"Jafar's palace"/]
     character_martin(["Martin / マーティン"])
     character_archazia(["Archazia / アーケイジア"])
+    concept_hexwell_crown{{"Hexwell Crown"}}
     location_great_illuminary[/"Great Illuminary / 大イルミナ"/]
     concept_floodborn{{"Floodborn / フラッドボーン"}}
-    concept_hexwell_crown{{"Hexwell Crown"}}
     concept_illumineer{{"Illumineer / イルミニア"}}
     character_the_curator(["The Curator / キュレーター"])
     character_ursula(["Ursula / アースラ"])
+    concept_entangled_glimmer{{"Entangled glimmers"}}
     concept_ink_drops{{"Ink drops"}}
     concept_lorebook{{"Lorebook"}}
     location_hyperia_city[/"Hyperia City / ハイペリアシティ"/]
     character_rayyan(["Rayyan"])
     character_shanzay(["Shanzay / シャンザイ"])
-    character_jafar(["Jafar / ジャファー"])
     character_venturo(["Venturo / ヴェンチュロ"])
-    concept_entangled_glimmer{{"Entangled glimmers"}}
     concept_inkcaster{{"Inkcaster / インクキャスター"}}
+    concept_reforged_crown{{"The Reforged Crown"}}
     concept_story_star_cage{{"Story Star Cage"}}
     concept_story_star{{"Story Star / ストーリー・スター"}}
     location_archazias_island[/"Archazia's Island"/]
     character_piglet(["Piglet / ピグレット"])
     concept_glimmer{{"Glimmer / グリマー"}}
     character_merlin(["Merlin"])
+    concept_illusion_glimmer{{"Illusion / phantasm glimmers"}}
     concept_lore{{"Lore / ロア"}}
-    location_heart_of_the_vine[/"Heart of the Vine"/]
-    location_vine_chamber[/"Chamber (inside the Vine)"/]
-    location_vine_darkness[/"Darkness (inside the Vine)"/]
-    location_vine_entrance[/"Vine Entrance"/]
-    location_vine_garden[/"Garden (inside the Vine)"/]
+    location_clockwork_sawblades[/"Clockwork Sawblades (Treacherous Trap)"/]
+    location_cobra_pit[/"Cobra Pit (Seething Serpents)"/]
     character_archazia -->|related| location_archazias_island
     character_archazia -->|related| character_rayyan
     character_archazia -->|related| concept_hexwell_crown
@@ -115,7 +115,15 @@ graph LR
     character_archazia -->|mentions| character_rayyan
     character_archazia -->|mentions| concept_hexwell_crown
     character_jafar -->|related| concept_hexwell_crown
+    character_jafar -->|related| concept_entangled_glimmer
+    character_jafar -->|related| concept_illusion_glimmer
+    character_jafar -->|related| concept_reforged_crown
+    character_jafar -->|related| location_jafars_palace
     character_jafar -->|mentions| concept_hexwell_crown
+    character_jafar -->|mentions| concept_entangled_glimmer
+    character_jafar -->|mentions| concept_illusion_glimmer
+    character_jafar -->|mentions| concept_reforged_crown
+    character_jafar -->|mentions| location_jafars_palace
     character_martin -->|related| concept_lorebook
     character_martin -->|related| concept_floodborn
     character_martin -->|related| location_great_illuminary
@@ -158,8 +166,10 @@ graph LR
     character_venturo -->|mentions| concept_lorebook
     concept_entangled_glimmer -->|related| character_ursula
     concept_entangled_glimmer -->|related| concept_glimmer
+    concept_entangled_glimmer -->|related| character_jafar
     concept_entangled_glimmer -->|mentions| character_ursula
     concept_entangled_glimmer -->|mentions| concept_glimmer
+    concept_entangled_glimmer -->|mentions| character_jafar
     concept_floodborn -->|related| character_martin
     concept_floodborn -->|related| concept_lorebook
     concept_floodborn -->|mentions| character_martin
@@ -169,9 +179,11 @@ graph LR
     concept_hexwell_crown -->|related| character_jafar
     concept_hexwell_crown -->|related| character_ursula
     concept_hexwell_crown -->|related| character_archazia
+    concept_hexwell_crown -->|related| concept_reforged_crown
     concept_hexwell_crown -->|mentions| character_jafar
     concept_hexwell_crown -->|mentions| character_ursula
     concept_hexwell_crown -->|mentions| character_archazia
+    concept_hexwell_crown -->|mentions| concept_reforged_crown
     concept_illumineer -->|related| character_the_curator
     concept_illumineer -->|related| location_great_illuminary
     concept_illumineer -->|related| character_venturo
@@ -184,6 +196,8 @@ graph LR
     concept_illumineer -->|mentions| character_martin
     concept_illumineer -->|mentions| character_shanzay
     concept_illumineer -->|mentions| concept_story_star
+    concept_illusion_glimmer -->|related| character_jafar
+    concept_illusion_glimmer -->|mentions| character_jafar
     concept_ink_drops -->|related| character_merlin
     concept_ink_drops -->|related| concept_inkcaster
     concept_ink_drops -->|mentions| character_merlin
@@ -200,34 +214,20 @@ graph LR
     concept_lorebook -->|related| concept_floodborn
     concept_lorebook -->|mentions| character_martin
     concept_lorebook -->|mentions| concept_floodborn
+    concept_reforged_crown -->|related| character_jafar
+    concept_reforged_crown -->|mentions| character_jafar
     concept_story_star_cage -->|related| faction_the_vine
     concept_story_star_cage -->|mentions| faction_the_vine
     concept_story_star -->|related| concept_story_star_cage
     concept_story_star -->|mentions| concept_story_star_cage
     faction_the_vine -->|related| character_piglet
-    faction_the_vine -->|related| location_vine_entrance
-    faction_the_vine -->|related| location_vine_darkness
-    faction_the_vine -->|related| location_vine_garden
-    faction_the_vine -->|related| location_vine_chamber
-    faction_the_vine -->|related| location_heart_of_the_vine
     faction_the_vine -->|related| concept_story_star_cage
     faction_the_vine -->|mentions| character_piglet
-    faction_the_vine -->|mentions| location_vine_entrance
-    faction_the_vine -->|mentions| location_vine_darkness
-    faction_the_vine -->|mentions| location_vine_garden
-    faction_the_vine -->|mentions| location_vine_chamber
-    faction_the_vine -->|mentions| location_heart_of_the_vine
     faction_the_vine -->|mentions| concept_story_star_cage
     location_archazias_island -->|related| character_archazia
     location_archazias_island -->|mentions| character_archazia
-    location_great_illuminary -->|related| character_the_curator
-    location_great_illuminary -->|related| character_martin
-    location_great_illuminary -->|related| concept_lorebook
-    location_great_illuminary -->|mentions| character_the_curator
-    location_great_illuminary -->|mentions| character_martin
-    location_great_illuminary -->|mentions| concept_lorebook
-    location_heart_of_the_vine -->|related| faction_the_vine
-    location_heart_of_the_vine -->|mentions| faction_the_vine
+    location_clockwork_sawblades -->|related| character_jafar
+    location_clockwork_sawblades -->|related| location_jafars_palace
 ```
 
 形: (キャラ) /場所/ {{概念}} [[勢力]]。点線 = community 出典のみ。

@@ -3,11 +3,12 @@ id: character:jafar
 names: {en: "Jafar", ja: "ジャファー"}
 type: character
 first_appearance: set:08-reign-of-jafar
-related: [set:08-reign-of-jafar, media:iq-palace-heist, concept:hexwell-crown, character:basil]
+related: [set:08-reign-of-jafar, media:iq-palace-heist, concept:hexwell-crown, character:basil, concept:entangled-glimmer, concept:illusion-glimmer, concept:reforged-crown, location:jafars-palace]
 sources:
   - https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion
   - https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://www.npmjs.com/package/lorcana-oracle
 confidence: official
 motivation: {summary: "Hexwell Crown による絶対的な力（\"no force in Lorcana can stand against me\"）", source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json (set7 Jafar – Newly Crowned)", confidence: "official"}
 flavor:
@@ -20,13 +21,14 @@ flavor:
   - {card: "Jafar – Newly Crowned", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Basil – Secret Informer", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Reign of Jafar の中心。Hexwell Crown によって力を得ており、Palace Heist で Illumineers が奪還を図る。
 - Basil を催眠し壊れた王冠を追う（set5）→ 片割れを追う（set6）→ 戴冠「ロルカナのいかなる力も我に抗えぬ！」（set7）→ 幻影・金庫にロアを隠す（set8）[official: r2]。
+- Deep Trouble では Ursula に entangle されていた（Jafar - Double-Crossing Vizier）→ Reign of Jafar への伏線。Palace Heist では幻影（illusion）の glimmer を作り（Jasmine/Aladdin/Abu/Genie/Sultan/Basil の Phantasm 版）、宮殿の動く石像を操る（"Even the stone is mine to command!"）。"All of Lorcana shall tremble before me!"（Sudden Power）[official via dataset: r3]。
 
 ## 時系列での登場
 - （未収集）
@@ -36,10 +38,15 @@ updated: 2026-12-12
 - [[media:iq-palace-heist]]
 - [[concept:hexwell-crown]]
 - [[character:basil]]
+- [[concept:entangled-glimmer]]
+- [[concept:illusion-glimmer]]
+- [[concept:reforged-crown]]
+- [[location:jafars-palace]]
 
 ## 矛盾・未解決
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r3 の Illumineer's Quest カード本文は npm lorcana-oracle（LorcanaJSON 由来）のデータで本文確認済み = official (via dataset)。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

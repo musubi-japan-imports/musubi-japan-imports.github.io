@@ -5,16 +5,18 @@ type: concept
 first_appearance: set:04-ursulas-return
 related: []
 sources:
+  - https://www.npmjs.com/package/lorcana-oracle
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-04-ursulas-return.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-04-ursulas-return.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Ursula が Hexwell Crown とともに狙う（set4 Flotsam/Jetsam/Ursula's Plan）[official: r2]。洪水で流された大事なロアの一つ [r4、要原文確認]。
+- Ursula's Stolen Trident: "With my magic, the trident has powers the foolish sea king never imagined!" [official via dataset: r3]。
 
 ## 時系列での登場
 - （未収集）
