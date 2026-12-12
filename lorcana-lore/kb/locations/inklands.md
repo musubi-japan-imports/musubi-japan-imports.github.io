@@ -7,9 +7,10 @@ related: []
 sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-06-azurite-sea.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-14-hyperia-city.md]
 updated: 2026-12-12
 ---
 
@@ -43,6 +44,9 @@ updated: 2026-12-12
 - [A] **Seeking the Half Crown**（set:06-azurite-sea 64/204 EN 6）
   - 原文: "“I see the other half, in the Inklands. Quick, my tiny companion! Fetch me that crown!” / —Jafar"
   - 要約: ジャファー「もう半分はインクランドにある。小さな相棒よ、王冠を取ってこい！」
+- [A] **Abigail Callaghan – Seasoned Test Pilot**（set:14-hyperia-city #108）
+  - 原文: "'Ever wonder what's out in the Inklands? My Illumineer and I have seen so many things you wouldn't believe.'"
+  - 要約: アビゲイル「インクランドの外に何があるか？私と私のイルミニアは信じられないものを見てきた」。グリマーは特定のイルミニアと組む。
 - [B] **Mickey Mouse – Steamboat Pilot**（set:01-the-first-chapter 89/204 EN 1、日本語名: ミッキーマウス – 蒸気船の操舵手）
   - 原文: "On rivers throughout the Inklands, the little steamboat's whistle answers the cheery tunes of its pilot."
   - 日本語公式訳: 「インクランド各地の川で、小さな蒸気船の汽笛が、操舵手の陽気な口笛に合いの手を入れる。」

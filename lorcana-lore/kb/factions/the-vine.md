@@ -12,10 +12,11 @@ sources:
   - https://www.gamesradar.com/tabletop-gaming/everything-you-need-to-know-about-disney-lorcana-winterspell/
   - https://thecardtable.gg/lore/
   - https://tvtropes.org/pmwiki/pmwiki.php/TabletopGame/DisneyLorcana
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: secondary
 conflicts:
   - "初出: r4 の二次情報は Whispers in the Well（Set10）で露見とするが、r2 のカード言及は Set11 から（Set10 カードには vine 語なし）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
@@ -23,6 +24,7 @@ updated: 2026-12-12
 - [secondary] 棘のある蔓の敵。Piglet を攫い、内部に複数の部屋（chambers）を持つとされる。Vine アークは Great Hunny Rescue で完結。
 - カード上の出現は Winterspell から（vine 言及: set11:8, set12:15, set13:45）[official: r2]。ミックスインクに満ちた巨大な蔓。凍結呪文が裏目に出る（set11）→ ロルカナを覆う（set12）→ 洪水のインクを吸い、ロルカナのインクを吸い尽くす脅威（Hana）、グリマーの複製・vineling を生み、城やストーンサークルを奪う（set13）[official: r2]。
 - [secondary: r4] Whispers in the Well で侵略的なインクウェル植物として露見。Winterspell で Elsa が凍らせようとして魔法が衝突、終わらない吹雪が起きたが Vine は霜の下で繁茂。The Card Table は Set10–13 を "Arc III: Whispers and the Vine" とまとめる。
+- Great Hunny Rescue のカード: Vine はミックスインクを糧にし、種がさらなるミックスインクを求めて根を伸ばす。囁くような笑い声＝意志の示唆 [official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -45,6 +47,18 @@ updated: 2026-12-12
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Yzma / Isabela Madrigal / Sulley / 4*Town – Made by the Vine**（media:iq-great-hunny-rescue #7/12/13/22）
+  - 原文: "Every bit as intimidating as the original. / A bloom as flawless as any other the vine has created. / 'Yikes! That vine-created copy could be Top Scarer!'"
+  - 要約: ヴァインが作った複製グリマー（Made by the Vine）。セット13の 'Created by the Vine' の続き。
+- [A] **Bramble Bully – Protecting the Stalk**（media:iq-great-hunny-rescue #10）
+  - 原文: "A dry, whispering laugh fills the air. This is no mere vine sprout."
+  - 要約: 乾いた囁くような笑い声。ただの蔓の芽ではない（ヴァイン側の意志の示唆）。
+- [A] **Catastrophic Rupture**（media:iq-great-hunny-rescue #26）
+  - 原文: "Colorful energy overwhelms you as mixed ink bursts from the vine."
+  - 要約: ヴァインから**ミックスインク**が噴き出す。
+- [A] **Sprouting Seed**（media:iq-great-hunny-rescue #36）
+  - 原文: "Filled with an eerie light, the seed is already putting out roots, seeking more mixed ink."
+  - 要約: 不気味な光を帯びた種が、さらなるミックスインクを求めて根を伸ばす。ヴァインはミックスインクを糧とする。
 - [A] **John Smith – Snow Tracker**（set:11-winterspell 15/204 EN 11）
   - 原文: "'Interesting. These animal tracks lead away from the vine. But toward what?'"
   - 要約: ジョン・スミス「動物の足跡はヴァイン（巨大蔓）から離れていく。でも何へ向かって？」セット11でヴァイン初出。
@@ -90,6 +104,12 @@ updated: 2026-12-12
 - [A] **Hades – Meticulous Schemer**（set:13-attack-of-the-vine 156/207 EN 13）
   - 原文: "'This little guy is so hideous! I love it! And the way it sucks up flood ink? Even I couldn't have planned it any better.'"
   - 要約: ハデス「この小さいの醜くて最高！フラッドのインクを吸い上げるとは、俺でも計画できなかった」。
+- [B] **Vine Sprout – Thrasher / Buzzer / Flicker**（media:iq-great-hunny-rescue #11/18/21）
+  - 原文: "'I've never seen a plant do that before!' —Tigger, Hunny Barbarian ほか"
+  - 要約: ヴァインの芽（Vine Sprout）の敵。プーの仲間は Hunny Barbarian/Paladin/Rogue/Ranger/Archmage/Scholar という冒険者クラス名で登場。
+- [B] **Overprune**（media:iq-great-hunny-rescue #33）
+  - 原文: "The vine pulls back its tendrils, and you breathe a sigh of relief. Then the true scale of the plant becomes clear . . ."
+  - 要約: 蔓が退くと、植物の本当の規模が明らかになる。
 - [B] **Merida – Defiant Daughter**（set:12-wilds-unknown 69/204 EN 12）
   - 原文: "''Stay in camp, Merida.' 'Be an example, Merida.' What could it hurt to go out and explore? I'll stay on the vine and they'll never even know.'"
   - 要約: メリダ「キャンプにいろ、手本になれ…ヴァインの上にいればバレない」。

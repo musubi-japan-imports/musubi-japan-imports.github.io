@@ -6,9 +6,10 @@ first_appearance: set:04-ursulas-return
 related: []
 sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md]
 updated: 2026-12-12
 ---
 
@@ -27,6 +28,12 @@ updated: 2026-12-12
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Catastrophic Rupture**（media:iq-great-hunny-rescue #26）
+  - 原文: "Colorful energy overwhelms you as mixed ink bursts from the vine."
+  - 要約: ヴァインから**ミックスインク**が噴き出す。
+- [A] **Sprouting Seed**（media:iq-great-hunny-rescue #36）
+  - 原文: "Filled with an eerie light, the seed is already putting out roots, seeking more mixed ink."
+  - 要約: 不気味な光を帯びた種が、さらなるミックスインクを求めて根を伸ばす。ヴァインはミックスインクを糧とする。
 - [A] **Belle – Accomplished Mystic**（set:04-ursulas-return 41/P3 EN 4）
   - 原文: "The mixed ink had changed more than just the rose."
   - 要約: 混ざり合ったインク（mixed ink）は薔薇以外のものも変えた。ミックスインク概念の初出級。

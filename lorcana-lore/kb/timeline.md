@@ -18,7 +18,7 @@
 | 11 | set:11-winterspell | Winterspell | （単独発売なし） | 未収集 | — | Vine 出現（カード上）、凍結呪文が裏目 | r2, r4 | official / secondary |
 | 12 | set:12-wilds-unknown | Wilds Unknown | WILDS UNKNOWN 未知なる彼方へ！ | 2026-05-08 | 2026-05-08（日英同時） | Vine がロルカナを覆う、Illumineer Amazu | r2, r4 | official |
 | 13 | set:13-attack-of-the-vine | Attack of the Vine! | ヴァインズ・アタック! | 未収集 | 2026-07-17（conflict あり） | Vine がインクを吸い尽くす、複製グリマー・vineling | r2, r4 | official / secondary |
-| 14 | set:14-hyperia-city | Hyperia City | ハイペリアシティ | プレリリース 2026-10-16 | 2026-10-16 | metro meets fantasy の街、Coco 初登場 | r3, r4 | official |
+| 14 | set:14-hyperia-city | Hyperia City | ハイペリアシティ | プレリリース 2026-10-16 | 2026-10-16 | metro meets fantasy の街、Coco 初登場、インクドロップ、新 Illumineer Cordelia | r2, r3, r4 | official |
 | — | set:g1-gateway | Gateway | — | 未収集 | — | 入門製品 | r2 | official |
 
 ## B. 物語内の出来事順（イルミニア世界の時系列・暫定）
@@ -39,8 +39,8 @@
 | 9 | 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター | set:10 | concept:whisper, character:hana, media:hanas-herborium | r2 | official |
 | 10 | ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） | set:11 | faction:the-vine, character:shanzay, character:elsa | r2, r4 | official / secondary |
 | 11 | Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡 | set:12 | faction:the-vine, character:amazu | r2 | official |
-| 12 | Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Piglet 救出で Vine アーク完結 | set:13 / iq-great-hunny-rescue | faction:the-vine, concept:vine-replica | r2, r3 | official / secondary |
-| 13 | Hyperia City（metro meets fantasy の街）。新たな謎の開始（予想） | set:14 | location:hyperia-city | r3, r4 | official / community |
+| 12 | Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Piglet 救出で Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） | set:13 / iq-great-hunny-rescue | faction:the-vine, concept:vine-replica | r2, r3 | official / secondary |
+| 13 | Hyperia City（水路のある都市）。新しい Illumineer の一団が Port Authority に到着、Cordelia。Merlin が鍛造し Shere Khan の Khan Industries が流通させるインクドロップ。ジオードの出所が謎 | set:14 | location:hyperia-city, concept:ink-drops, character:cordelia | r2, r3, r4 | official |
 | ? | Shanzay が古い lorebook（Rayyan の日記）を見つけ余白に注を書く（現在時点、時期不明） | — | character:shanzay, media:quest-of-wonders | r3 | official |
 
 ## C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）
@@ -57,16 +57,16 @@
 | 2026-02 頃 | media:collectors-guide-sets-5-8 | Official Collector's Guide: Sets 5–8 | set:05–08 | 小売 | official |
 | 2026-08 | event:d23-2026-lorcana-panel | D23 2026 パネル | set:14 | disneylorcana.com | official |
 | 2026-09-01 | media:quest-of-wonders | Quest of Wonders: An Illumineer's Lorebook | set:07 | Amazon / disneylorcana.com | official |
-| 2026-10 初旬 | media:iq-great-hunny-rescue | Illumineer's Quest: The Great Hunny Rescue | set:13 | 小売 / ScreenRant | secondary |
+| 2026-10-02（Lorcast） | media:iq-great-hunny-rescue | Illumineer's Quest: The Great Hunny Rescue | set:13 | 小売 / ScreenRant | secondary |
 | 2026-11-01 | media:collectors-guide-sets-9-13 | Official Collector's Guide: Sets 9–13 | set:09–13 | disneylorcana.com | official |
 | 2027（見込み） | media:visual-guide / media:digital-game | Visual Guide / デジタル版 | — | 報道 | secondary |
 
 ## 矛盾・未解決
 - 解決: Set12 = Wilds Unknown、Set13 = Attack of the Vine!（r2 公式カタログ・r4 日本語版番号）。Set9–11 の番号も r2 で確認。
-- conflict: Great Hunny Rescue 発売日 2026-10-02 / 10-03 / 10-13 / 10-23。
+- conflict: Great Hunny Rescue 発売日 2026-10-02（多数説・Lorcast）/ 10-03 / 10-13 / 10-23。
 - conflict: ヴァインズ・アタック! 日本語版発売日 2026-07-17 / モール表示 2026-11-24（再販配送日と推定）。
 - conflict: Vine の初出 — 二次情報は Set10 で露見、カード言及は Set11 から。
 - conflict: Archazia は公式カードで巨大なフクロウ / 二次情報で第一世代 Illumineer（両立の可能性）。
-- conflict: Martin を r2 は Floodborn と分類（根拠薄）/ 公式資料では Illumineer。
+- 解決: Martin は Illumineer（set14 "Martin the Illumineer"、r2 が自ら訂正）。
 - 英語版の各セット発売日はほぼ未収集（r1 待ち）。B の順序は暫定。
 - 未解決の謎（r4 open mysteries）: Curator の正体と失踪理由、lore は何から守られているか、lorebook を封印/破ったのは誰か、Vine の行方・Whispers の発生源、洪水は事故か故意か（公式は "mistakenly flooded"）。

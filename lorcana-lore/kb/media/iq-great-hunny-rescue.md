@@ -3,7 +3,7 @@ id: media:iq-great-hunny-rescue
 names: {en: "Illumineer's Quest: The Great Hunny Rescue", ja: ""}
 type: media
 first_appearance: set:13-attack-of-the-vine
-related: [set:13-attack-of-the-vine, faction:the-vine, character:piglet, character:winnie-the-pooh, media:collectors-guide-sets-9-13]
+related: [set:13-attack-of-the-vine, faction:the-vine, character:piglet, character:winnie-the-pooh, media:collectors-guide-sets-9-13, concept:vine-replica, concept:vineling, concept:mixed-ink, concept:story-star]
 sources:
   - https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/
   - https://geekydomain.com/blogs/guides/lorcana-great-hunny-rescue-preview-preorder-guide
@@ -11,16 +11,18 @@ sources:
   - https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue
   - https://mightymeeple.com/products/mickey-mouse-rescued-from-the-entrance-1-37-illumineers-quest-the-great-hunny-rescue
   - https://mightymeeple.com/products/sulley-rescued-from-the-garden-4-37-illumineers-quest-the-great-hunny-rescue
-confidence: secondary
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+confidence: official
 conflicts:
-  - "発売日: 2026-10-02（多数説）/ 10-03 / 10-13 / 10-23"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md]
+  - "発売日: 2026-10-02（多数説、Lorcast の released_at も 10-02）/ 10-03 / 10-13 / 10-23"
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md]
 updated: 2026-12-12
 ---
 
 ## 概要
-- [secondary] Piglet が the Vine の蔓に「pignapped」され、プーさんの仲間たちが冒険パーティを組んで Vine 内部の部屋を進み、力の源を探して Piglet を救い Vine を倒す。Vine アークの完結編。全 37 枚（例: "Mickey Mouse - Rescued from the Entrance", "Sulley - Rescued from the Garden"）。60 枚構築済み×2、50 枚シナリオデッキ、ボード、4 難易度、MSRP $59.99。Gen Con で先行。
+- [official] Piglet が the Vine の蔓に「pignapped」され、プーさんの仲間たちが冒険パーティを組んで Vine 内部の部屋を進み、力の源を探して Piglet を救い Vine を倒す。Vine アークの完結編。全 37 枚（例: "Mickey Mouse - Rescued from the Entrance", "Sulley - Rescued from the Garden"）。60 枚構築済み×2、50 枚シナリオデッキ、ボード、4 難易度、MSRP $59.99。Gen Con で先行。
 - [community] 「Entrance」「Garden」は Vine 内部の部屋（chambers）名と推定。
+- カード [official: r2, Lorcast]: 37 枚（フレーバーあり 20）。Vine が作った複製グリマー "Made by the Vine"（Set13 の "Created by the Vine" の続き）。Vine からミックスインクが噴き出し、種は「さらなるミックスインクを求めて根を伸ばす」＝ Vine はミックスインクを糧にする。乾いた囁くような笑い声（Bramble Bully）が Vine 側の意志を示唆。プーの仲間は Hunny Barbarian / Paladin / Rogue / Ranger / Archmage / Scholar という冒険者クラス名で登場。カード名に "Story Star Cage"。
 
 ## 時系列での登場
 - 2026-08 Gen Con で先行
@@ -32,7 +34,35 @@ updated: 2026-12-12
 - [[character:piglet]]
 - [[character:winnie-the-pooh]]
 - [[media:collectors-guide-sets-9-13]]
+- [[concept:vine-replica]]
+- [[concept:vineling]]
+- [[concept:mixed-ink]]
+- [[concept:story-star]]
 
 ## 矛盾・未解決
-- conflict: 発売日: 2026-10-02（多数説）/ 10-03 / 10-13 / 10-23
+- conflict: 発売日: 2026-10-02（多数説、Lorcast の released_at も 10-02）/ 10-03 / 10-13 / 10-23
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Yzma / Isabela Madrigal / Sulley / 4*Town – Made by the Vine**（media:iq-great-hunny-rescue #7/12/13/22）
+  - 原文: "Every bit as intimidating as the original. / A bloom as flawless as any other the vine has created. / 'Yikes! That vine-created copy could be Top Scarer!'"
+  - 要約: ヴァインが作った複製グリマー（Made by the Vine）。セット13の 'Created by the Vine' の続き。
+- [A] **Bramble Bully – Protecting the Stalk**（media:iq-great-hunny-rescue #10）
+  - 原文: "A dry, whispering laugh fills the air. This is no mere vine sprout."
+  - 要約: 乾いた囁くような笑い声。ただの蔓の芽ではない（ヴァイン側の意志の示唆）。
+- [A] **Catastrophic Rupture**（media:iq-great-hunny-rescue #26）
+  - 原文: "Colorful energy overwhelms you as mixed ink bursts from the vine."
+  - 要約: ヴァインから**ミックスインク**が噴き出す。
+- [A] **Wild Growth**（media:iq-great-hunny-rescue #27）
+  - 原文: "A skittering noise fills the air as vinelings and a thicket of thorns surround you."
+  - 要約: ヴァインリングと茨に囲まれる。
+- [A] **Sprouting Seed**（media:iq-great-hunny-rescue #36）
+  - 原文: "Filled with an eerie light, the seed is already putting out roots, seeking more mixed ink."
+  - 要約: 不気味な光を帯びた種が、さらなるミックスインクを求めて根を伸ばす。ヴァインはミックスインクを糧とする。
+- [B] **Vine Sprout – Thrasher / Buzzer / Flicker**（media:iq-great-hunny-rescue #11/18/21）
+  - 原文: "'I've never seen a plant do that before!' —Tigger, Hunny Barbarian ほか"
+  - 要約: ヴァインの芽（Vine Sprout）の敵。プーの仲間は Hunny Barbarian/Paladin/Rogue/Ranger/Archmage/Scholar という冒険者クラス名で登場。
+- [B] **Overprune**（media:iq-great-hunny-rescue #33）
+  - 原文: "The vine pulls back its tendrils, and you breathe a sigh of relief. Then the true scale of the plant becomes clear . . ."
+  - 要約: 蔓が退くと、植物の本当の規模が明らかになる。

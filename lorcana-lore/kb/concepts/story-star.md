@@ -5,14 +5,16 @@ type: concept
 first_appearance: set:01-the-first-chapter
 related: []
 sources:
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r4-community-ja/20261212-community-claims.md]
+raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] ディズニーの物語の断片（日本語ルールマニュアル）。Curator はストーリー・スターの力で物語を集め再構築しようとした。グリマー召喚は本（lorebook）の上にインクキャスターを掲げ、インクとストーリー・スターの光で行う [official: r4]。
+- Great Hunny Rescue にカード名 "Story Star Cage"（意味は未確認）[official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -23,3 +25,4 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - なし
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
