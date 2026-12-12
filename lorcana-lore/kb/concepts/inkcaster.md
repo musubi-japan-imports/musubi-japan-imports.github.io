@@ -1,27 +1,49 @@
 ---
 id: concept:inkcaster
-names: {en: "Inkcaster", ja: ""}
+names: {en: "Inkcaster", ja: "インクキャスター"}
 type: concept
 first_appearance: set:07-archazias-island
-related: [set:07-archazias-island]
+related: [set:07-archazias-island, concept:story-star, concept:lorebook, character:amazu]
 sources:
   - https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative
+  - https://www.takaratomy.co.jp/products/disneylorcana/story/the-first-chapter/
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
-conflicts:
-  - "内容未収集（名称のみ）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md]
+conflicts: []
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] r3-media が Set7 Lore カード記事の関連エンティティとして挙げた語。内容は raw に記述なし。
+- グリマー召喚の道具。本（lorebook）の上に掲げ、インクとストーリー・スターの光でキャラが飛び出す。タカラトミー story「それはインクキャスターだ。」[official: r4]。カード: Enigmatic Inkcaster（主のいない部屋の、set10）、Mystical Inkcaster（set11）、Amazu's Inkcaster（set12）[official: r2]。
 
 ## 時系列での登場
 - （未収集）
 
 ## 関連
 - [[set:07-archazias-island]]
+- [[concept:story-star]]
+- [[concept:lorebook]]
+- [[character:amazu]]
 
 ## 矛盾・未解決
-- conflict: 内容未収集（名称のみ）
+- なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Enigmatic Inkcaster**（set:10-whispers-in-the-well 100/204 EN 10）
+  - 原文: "'Whoever's room this was, I think we just found their inkcaster.' / —Shanzay, an Illumineer"
+  - 要約: シャンゼイ「この部屋の主が誰であれ、その人のインクキャスターを見つけたみたい」（謎のインクキャスター）。
+- [A] **Mystical Inkcaster**（set:11-winterspell 66/204 EN 11）
+  - 原文: "'We need your help. Show us what you've got.' / —Shanzay, an Illumineer"
+  - 要約: シャンゼイ「あなたの助けが必要。実力を見せて」。
+- [A] **Amazu's Inkcaster**（set:12-wilds-unknown 134/204 EN 12）
+  - 原文: "'It always points the way to new adventures.' / —Amazu, an Illumineer"
+  - 要約: イルミニアのアマズ「（このインクキャスターは）いつも新しい冒険への道を示す」。
+- [B] **Eli La Bouff – Big Daddy**（set:02-rise-of-the-floodborn 179/204 EN 2、日本語名: イーライ・ラバフ – ビッグ・ダディ）
+  - 原文: "“I don’t suppose y’all could whip up some more magical beignets with them inkcasters?”"
+  - 日本語公式訳: 「「諸君のそのインクキャスターとやらで、もっとたくさん魔法のベニエをこさえたりできないものかね？」」
+  - 要約: イーライ・ラ・ブッフ「そのインクキャスターで魔法のベニエをもっと作れないか？」。インクキャスター（イルミニアの道具）の初出級。

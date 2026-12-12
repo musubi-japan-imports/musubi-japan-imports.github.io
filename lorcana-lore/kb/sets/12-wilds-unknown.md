@@ -1,0 +1,83 @@
+---
+id: set:12-wilds-unknown
+names: {en: "Wilds Unknown", ja: "WILDS UNKNOWN 未知なる彼方へ！"}
+type: set
+first_appearance: set:12-wilds-unknown
+related: [media:collectors-guide-sets-9-13, media:ja-edition]
+sources:
+  - https://gamebiz.jp/news/419663
+  - https://www.miniaturemarket.com/Lorcana-TCG-Official-Collector-s-Guide-Sets-9-13-New-Arrival/RVN13000011
+  - https://takaratomymall.jp/shop/g/g8202610207543/
+  - https://x.com/DisneyLOR_JP/status/2046514287456436327
+  - https://www.gamer.ne.jp/news/202604160017/
+  - https://www.takaratomy.co.jp/products/disneylorcana/news/other/66614/
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+confidence: secondary
+release: ja: 2026-05-08（英語版と同時）
+coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
+conflicts:
+  - "解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定"
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+updated: 2026-12-12
+---
+
+## 概要
+- [secondary] 日本語版が英語版と初の同時発売（2026-05-08）[secondary]。Collector's Guide Sets 9–13 収録の可能性（Miniature Market の「Wilds Kingdom」表記）。
+- 日本語版（タカラトミー）: 「WILDS UNKNOWN 未知なる彼方へ！」 発売 2026-05-08（英語版と同時） [r4]。
+- 日本限定「ここからはじまる！スタートデッキ 家族のきずな / 氷上の大冒険！」も同日発売 [official X]。
+
+## 時系列での登場
+- （未収集）
+
+## 関連
+- [[media:collectors-guide-sets-9-13]]
+- [[media:ja-edition]]
+
+## 矛盾・未解決
+- conflict: 解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定
+- 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Woody – Waiting for a Friend**（set:12-wilds-unknown 3/204 EN 12）
+  - 原文: "'Starin’ over the jungle from this huge vine / I think back to when I was laughin’ and feelin’ fine / My friends were all around to welcome me back home / But now I’m lost in Lorcana and oh so alone'"
+  - 要約: ウッディ（歌）「巨大なヴァインからジャングルを見下ろし…今はロルカナで迷子でひとりぼっち」。
+- [A] **Alan-a-Dale – Loyal Bard**（set:12-wilds-unknown 7/204 EN 12）
+  - 原文: "'When the vine was loomin' large / And had us all feelin' down / Ol' Martin stood up, took charge / And now we're Illuminary bound'"
+  - 要約: アラン・ア・デイル（歌）「ヴァインがのしかかり皆落ち込んだ時、マーティンが立ち上がり、今やイルミナへ向かう」。
+- [A] **Dolores Madrigal – Hears Everything**（set:12-wilds-unknown 9/204 EN 12）
+  - 原文: "'Amazu says he'll be back this way in a few weeks. He's stuck in the desert right now.'"
+  - 要約: ドロレス「アマズは数週間後に戻ると言ってる。今は砂漠で足止め」。オリジナルキャラ Amazu の言及。
+- [A] **Metamorphosis**（set:12-wilds-unknown 31/204 EN 12）
+  - 原文: "'The vine is full of flood ink. You won't believe what it can do with a little encouragement!' / —Isabela Madrigal"
+  - 要約: イザベラ「ヴァインはフラッドのインクに満ちている。ちょっと後押しすると驚くことができる」。
+- [A] **Lord MacGuffin – Clever Swordsman**（set:12-wilds-unknown 78/204 EN 12）
+  - 原文: "'We'll find our way back to the Illuminary if we have to fight through every plant in Lorcana.'"
+  - 要約: マクガフィン卿「ロルカナ中の植物と戦ってでもイルミナへの帰り道を見つける」。
+- [A] **Pegasus – Searching High and Low**（set:12-wilds-unknown 106/204 EN 12）
+  - 原文: "Lorcana had changed. It felt bigger somehow. But no matter how big it got, he was determined to find his friend."
+  - 要約: ロルカナは変わった。なぜか「大きく」なったように感じる。それでもペガサスは友を探し続ける。ロルカナ拡大（Wilds Unknown）の示唆。
+- [A] **Milo Thatch – Courageous Explorer**（set:12-wilds-unknown 108/204 EN 12）
+  - 原文: "“Just think, Amazu—without the vine, we might never have discovered these ruins!'"
+  - 要約: マイロ「アマズ、ヴァインがなければこの遺跡は発見できなかった！」
+- [A] **Amazu's Inkcaster**（set:12-wilds-unknown 134/204 EN 12）
+  - 原文: "'It always points the way to new adventures.' / —Amazu, an Illumineer"
+  - 要約: イルミニアのアマズ「（このインクキャスターは）いつも新しい冒険への道を示す」。
+- [B] **Maleficent – Imperious Traveler**（set:12-wilds-unknown 44/P3 EN 12）
+  - 原文: "“Bind this glimmer, fiendish flowers!'"
+  - 要約: マレフィセント「このグリマーを縛れ、邪悪な花々よ！」
+- [B] **Merida – Defiant Daughter**（set:12-wilds-unknown 69/204 EN 12）
+  - 原文: "''Stay in camp, Merida.' 'Be an example, Merida.' What could it hurt to go out and explore? I'll stay on the vine and they'll never even know.'"
+  - 要約: メリダ「キャンプにいろ、手本になれ…ヴァインの上にいればバレない」。
+- [B] **Donald Duck – Distracted Traveler**（set:12-wilds-unknown 84/204 EN 12）
+  - 原文: "In the wilderness of Lorcana, a little luck goes a long way."
+  - 要約: ロルカナの荒野では、少しの幸運が大いに役立つ。
+- [B] **Lyle Tiberius Rourke – Looking for His Moment**（set:12-wilds-unknown 105/204 EN 12）
+  - 原文: "'You have to be ready to take advantage of any opportunity. And this vine? Looks like a pretty big opportunity.'"
+  - 要約: ロークス「機会を逃すな。このヴァイン？大きなチャンスに見える」。
+- [B] **Robin Hood – Desert Wanderer**（set:12-wilds-unknown 137/204 EN 12）
+  - 原文: "'I say, those glowing symbols look interesting. I think it's time to go in for a closer look!'"
+  - 要約: ロビン・フッド「あの光る記号は面白そうだ」（砂漠の遺跡）。
+- [B] **Card Advantage**（set:12-wilds-unknown 198/204 EN 12）
+  - 原文: "'I didn't plant the vine! It was the Nine, the Nine!' / —Three of Spades"
+  - 要約: スペードの3「ヴァインを植えたのは私じゃない！9だ、9だ！」（ジョーク）。

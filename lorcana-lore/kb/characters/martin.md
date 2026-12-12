@@ -1,23 +1,32 @@
 ---
 id: character:martin
-names: {en: "Martin", ja: ""}
+names: {en: "Martin", ja: "マーティン"}
 type: character
 first_appearance: set:02-rise-of-the-floodborn
-related: [media:video-rotf-lore, set:02-rise-of-the-floodborn, concept:lorebook, concept:floodborn, location:great-illuminary]
+related: [media:video-rotf-lore, set:02-rise-of-the-floodborn, concept:lorebook, concept:floodborn, location:great-illuminary, concept:coil, character:venturo, concept:chromicon]
 sources:
   - https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn
   - https://wdwnt.com/2023/12/story-trailer-disney-lorcana-ink-flood-unleashed
   - https://geekydomain.com/blogs/guides/lorcana-lore-story-so-far
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://www.takaratomy.co.jp/products/disneylorcana/story/shimmering-skies/chromicons/
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
-flavor: []
-conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md]
+flavor:
+  - {card: "Alan-a-Dale – Rockin' Rooster", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Amber Coil", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Emerald Coil", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Alan-a-Dale – Loyal Bard", set: set:12-wilds-unknown, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+conflicts:
+  - "r2 は Martin を「フラッドボーン」と分類したが、根拠は Alan-a-Dale のフレーバー（Floodborn の友に贈る歌の題名）のみ。r3/r4 の公式資料では Martin は lorebook を開けた Illumineer。保管側は Illumineer として扱い、r2 の分類は解釈ゆれとして記録"
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] 吟遊詩人風の Illumineer（緑と黄の服）。Great Illuminary で施錠 lorebook を見つけて開け、インクの洪水を招く（2023-11 ロア動画）[official]。第 2 ティーザーにも登場。ファン記事は主要 Illumineer 3 人（Martin, Shayzan, Venturo）の 1 人とする [community]。
+- Archazia's Island で Amber/Emerald の Coil を装着（癒しのエネルギー）[official: r2]。Shimmering Skies で Chromicons がより大きな謎の一部にすぎないと気づく [official: r4]。Venturo とは以前からの友人とされる [secondary: r4]。
+- Alan-a-Dale（set5）が "our floodborn friends" へ歌う「Martin and the Flood」に登場 [official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -28,7 +37,25 @@ updated: 2026-12-12
 - [[concept:lorebook]]
 - [[concept:floodborn]]
 - [[location:great-illuminary]]
+- [[concept:coil]]
+- [[character:venturo]]
+- [[concept:chromicon]]
 
 ## 矛盾・未解決
-- なし
+- conflict: r2 は Martin を「フラッドボーン」と分類したが、根拠は Alan-a-Dale のフレーバー（Floodborn の友に贈る歌の題名）のみ。r3/r4 の公式資料では Martin は lorebook を開けた Illumineer。保管側は Illumineer として扱い、r2 の分類は解釈ゆれとして記録
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Alan-a-Dale – Rockin' Rooster**（set:05-shimmering-skies 20/204 EN 5）
+  - 原文: "'Thank you! Now here's a little ditty for our floodborn friends that we call 'Martin and the Flood.''"
+  - 要約: アラン・ア・デイル「フラッドボーンの友へ贈る歌、『マーティンとフラッド』」。オリジナル・フラッドボーン「マーティン」の言及。
+- [A] **Amber Coil**（set:07-archazias-island 41/204 EN 7）
+  - 原文: "Martin smiled as the coil snapped into place and he felt a surge of healing energy."
+  - 要約: マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とオリジナルキャラ・マーティン。
+- [A] **Emerald Coil**（set:07-archazias-island 120/204 EN 7）
+  - 原文: "The coil Martin wore lifted his spirits as well as his body."
+  - 要約: マーティンのコイルは体だけでなく心も軽くした。
+- [A] **Alan-a-Dale – Loyal Bard**（set:12-wilds-unknown 7/204 EN 12）
+  - 原文: "'When the vine was loomin' large / And had us all feelin' down / Ol' Martin stood up, took charge / And now we're Illuminary bound'"
+  - 要約: アラン・ア・デイル（歌）「ヴァインがのしかかり皆落ち込んだ時、マーティンが立ち上がり、今やイルミナへ向かう」。

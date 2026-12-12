@@ -1,6 +1,6 @@
 ---
 id: character:piglet
-names: {en: "Piglet", ja: ""}
+names: {en: "Piglet", ja: "ピグレット"}
 type: character
 first_appearance: 
 related: [media:iq-great-hunny-rescue, faction:the-vine]

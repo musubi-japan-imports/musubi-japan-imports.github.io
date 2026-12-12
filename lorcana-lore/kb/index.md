@@ -1,82 +1,135 @@
 # KB 目次（全エンティティ・日英名称対応）
 
-保管セッション (Archivist) が保守。raw の取り込みごとに更新する。
+保管セッション (Archivist) が保守。raw の取り込みごとに更新する。雛形は [TEMPLATES.md](TEMPLATES.md)。
 
 ## ディレクトリ規約
-エンティティ ID の型 → ディレクトリ（既存の複数形ディレクトリに合わせる）
-
-| ID 接頭辞 | ディレクトリ | 例 |
-|---|---|---|
-| `set:` | `sets/` | `set:01-the-first-chapter` → `sets/01-the-first-chapter.md` |
-| `character:` | `characters/` | `character:mickey-mouse` → `characters/mickey-mouse.md` |
-| `location:` | `locations/` | |
-| `concept:` | `concepts/` | |
-| `faction:` | `factions/` | |
-| `media:` | `media/` | |
-| `event:` | `events/` | |
+| ID 接頭辞 | ディレクトリ |
+|---|---|
+| `set:` | `sets/` |
+| `character:` | `characters/` |
+| `location:` | `locations/` |
+| `concept:` | `concepts/` |
+| `faction:` | `factions/` |
+| `media:` | `media/` |
+| `event:` | `events/` |
 
 ## 取り込み状況
-| raw ブランチ | 取り込んだコミット | 取り込み日 |
-|---|---|---|
-| claude/lorcana-raw-r3-media | 00d2fff | 2026-12-12 |
+| raw ブランチ | 取り込んだコミット | 取り込み日 | 備考 |
+|---|---|---|---|
+| claude/lorcana-raw-r3-media | 00d2fff | 2026-12-12 | 全記述が検索要約経由（本文未確認） |
+| claude/lorcana-raw-r2-card-flavor | e840e83 | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv |
+| claude/lorcana-raw-r4-community-ja | 692c838 | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
+| claude/lorcana-raw-r1-official-story | — | — | 未着 |
 
-## エンティティ一覧（66 件）
+## 正規 ID と raw 側の別 ID（エイリアス）
+| 正規 ID | raw で使われた別 ID | 理由 |
+|---|---|---|
+| faction:the-vine | concept:the-vine (r2) | 敵対勢力として faction に統一 |
+| event:the-flood | event:ink-flood (r4) | r2 の使用数が多い方 |
+| concept:chromicon | concept:chromicons (r4) | concept:coil と単数形で揃える |
+| location:edge-of-lorcana | concept:edge-of-lorcana (r2) | 場所として扱う |
+| media:iq-deep-trouble | media:illumineers-quest-deep-trouble, set:q1-deep-trouble (r2) | r3 の ID を正とする |
+| media:iq-palace-heist | media:illumineers-quest-palace-heist, set:q2-palace-heist (r2) | 同上 |
+| set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
+
+## エンティティ一覧（109 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
 |---|---|---|---|
 | [`set:01-the-first-chapter`](sets/01-the-first-chapter.md) | The First Chapter | THE FIRST CHAPTER 物語のはじまり | official |
-| [`set:02-rise-of-the-floodborn`](sets/02-rise-of-the-floodborn.md) | Rise of the Floodborn | — | official |
-| [`set:03-into-the-inklands`](sets/03-into-the-inklands.md) | Into the Inklands | — | official |
-| [`set:04-ursulas-return`](sets/04-ursulas-return.md) | Ursula's Return | — | official |
-| [`set:05-shimmering-skies`](sets/05-shimmering-skies.md) | Shimmering Skies | — | official |
+| [`set:02-rise-of-the-floodborn`](sets/02-rise-of-the-floodborn.md) | Rise of the Floodborn | フラッドボーンの渾沌 | official |
+| [`set:03-into-the-inklands`](sets/03-into-the-inklands.md) | Into the Inklands | インクランド探訪 | official |
+| [`set:04-ursulas-return`](sets/04-ursulas-return.md) | Ursula's Return | 逆襲のアースラ | official |
+| [`set:05-shimmering-skies`](sets/05-shimmering-skies.md) | Shimmering Skies | 星々の輝き | official |
 | [`set:06-azurite-sea`](sets/06-azurite-sea.md) | Azurite Sea | 大いなるアズライト | official |
-| [`set:07-archazias-island`](sets/07-archazias-island.md) | Archazia's Island | — | official |
-| [`set:08-reign-of-jafar`](sets/08-reign-of-jafar.md) | Reign of Jafar | — | official |
-| [`set:09-fabled`](sets/09-fabled.md) | Fabled | — | official |
+| [`set:07-archazias-island`](sets/07-archazias-island.md) | Archazia's Island | アーケイジアと魔法の島 | official |
+| [`set:08-reign-of-jafar`](sets/08-reign-of-jafar.md) | Reign of Jafar | ジャファーの王権 | official |
+| [`set:09-fabled`](sets/09-fabled.md) | Fabled | FABLED 物語のおもいで | official |
 | [`set:10-whispers-in-the-well`](sets/10-whispers-in-the-well.md) | Whispers in the Well | — | official |
 | [`set:11-winterspell`](sets/11-winterspell.md) | Winterspell | — | official |
-| [`set:14-hyperia-city`](sets/14-hyperia-city.md) | Hyperia City | — | official |
-| [`set:attack-of-the-vine`](sets/attack-of-the-vine.md) | Attack of the Vine! | — | official |
-| [`set:wilds-unknown`](sets/wilds-unknown.md) | Wilds Unknown | WILDS UNKNOWN 未知なる彼方へ! | secondary |
+| [`set:12-wilds-unknown`](sets/12-wilds-unknown.md) | Wilds Unknown | WILDS UNKNOWN 未知なる彼方へ！ | secondary |
+| [`set:13-attack-of-the-vine`](sets/13-attack-of-the-vine.md) | Attack of the Vine! | ヴァインズ・アタック! | official |
+| [`set:14-hyperia-city`](sets/14-hyperia-city.md) | Hyperia City | ハイペリアシティ | official |
+| [`set:g1-gateway`](sets/g1-gateway.md) | Gateway | — | official |
 
 ### キャラクター (characters)
 | ID | English | 日本語 | 信頼度 |
 |---|---|---|---|
-| [`character:archazia`](characters/archazia.md) | Archazia | — | official |
-| [`character:jafar`](characters/jafar.md) | Jafar | — | secondary |
-| [`character:martin`](characters/martin.md) | Martin | — | official |
-| [`character:mulan`](characters/mulan.md) | Mulan | — | secondary |
+| [`character:amazu`](characters/amazu.md) | Amazu | — | official |
+| [`character:archazia`](characters/archazia.md) | Archazia | アーケイジア | official |
+| [`character:basil`](characters/basil.md) | Basil | — | official |
+| [`character:belle`](characters/belle.md) | Belle | — | official |
+| [`character:elsa`](characters/elsa.md) | Elsa | — | official |
+| [`character:hades`](characters/hades.md) | Hades | — | official |
+| [`character:hana`](characters/hana.md) | Hana | — | official |
+| [`character:jafar`](characters/jafar.md) | Jafar | ジャファー | official |
+| [`character:judy-hopps`](characters/judy-hopps.md) | Judy Hopps | — | official |
+| [`character:maleficent`](characters/maleficent.md) | Maleficent | — | official |
+| [`character:martin`](characters/martin.md) | Martin | マーティン | official |
+| [`character:merlin`](characters/merlin.md) | Merlin | — | official |
+| [`character:mickey-mouse`](characters/mickey-mouse.md) | Mickey Mouse | — | official |
+| [`character:minnie-mouse`](characters/minnie-mouse.md) | Minnie Mouse | — | official |
+| [`character:mirabel-madrigal`](characters/mirabel-madrigal.md) | Mirabel Madrigal | — | official |
+| [`character:mr-smee`](characters/mr-smee.md) | Mr. Smee | — | official |
+| [`character:mulan`](characters/mulan.md) | Mulan | ムーラン | secondary |
 | [`character:pegasus`](characters/pegasus.md) | Pegasus | — | official |
-| [`character:peter-pan`](characters/peter-pan.md) | Peter Pan | — | official |
-| [`character:piglet`](characters/piglet.md) | Piglet | — | secondary |
+| [`character:peter-pan`](characters/peter-pan.md) | Peter Pan | ピーター・パン | official |
+| [`character:piglet`](characters/piglet.md) | Piglet | ピグレット | secondary |
+| [`character:queen-of-hearts`](characters/queen-of-hearts.md) | Queen of Hearts | — | official |
 | [`character:rayyan`](characters/rayyan.md) | Rayyan | — | secondary |
-| [`character:shanzay`](characters/shanzay.md) | Shanzay | — | official |
-| [`character:the-curator`](characters/the-curator.md) | The Curator | — | official |
-| [`character:ursula`](characters/ursula.md) | Ursula | — | official |
-| [`character:venturo`](characters/venturo.md) | Venturo | — | community |
-| [`character:winnie-the-pooh`](characters/winnie-the-pooh.md) | Winnie the Pooh | — | secondary |
+| [`character:shanzay`](characters/shanzay.md) | Shanzay | シャンザイ | official |
+| [`character:the-curator`](characters/the-curator.md) | The Curator | キュレーター | official |
+| [`character:ursula`](characters/ursula.md) | Ursula | アースラ | official |
+| [`character:venturo`](characters/venturo.md) | Venturo | ヴェンチュロ | official |
+| [`character:winnie-the-pooh`](characters/winnie-the-pooh.md) | Winnie the Pooh | くまのプーさん | secondary |
 | [`character:yen-sid`](characters/yen-sid.md) | Yen Sid | — | secondary |
 
 ### 場所 (locations)
 | ID | English | 日本語 | 信頼度 |
 |---|---|---|---|
 | [`location:archazias-island`](locations/archazias-island.md) | Archazia's Island | — | official |
-| [`location:great-illuminary`](locations/great-illuminary.md) | Great Illuminary | — | official |
-| [`location:hyperia-city`](locations/hyperia-city.md) | Hyperia City | — | official |
+| [`location:azurite-sea`](locations/azurite-sea.md) | Azurite Sea | アズライト海（r2 訳、公式訳未確認） | official |
+| [`location:beasts-castle`](locations/beasts-castle.md) | Beast's Castle | — | official |
+| [`location:edge-of-lorcana`](locations/edge-of-lorcana.md) | Edge of Lorcana | — | official |
+| [`location:great-illuminary`](locations/great-illuminary.md) | Great Illuminary | 大イルミナ | official |
+| [`location:hall-of-lorcana`](locations/hall-of-lorcana.md) | Hall of Lorcana | — | official |
+| [`location:hyperia-city`](locations/hyperia-city.md) | Hyperia City | ハイペリアシティ | official |
+| [`location:inklands`](locations/inklands.md) | Inklands | インクランド | official |
+| [`location:inkwell-caverns`](locations/inkwell-caverns.md) | Inkwell Caverns | — | official |
+| [`location:lorcana`](locations/lorcana.md) | Lorcana | ロルカナ | official |
+| [`location:mysterious-ruins`](locations/mysterious-ruins.md) | Mysterious Ruins | — | official |
+| [`location:remote-inklands`](locations/remote-inklands.md) | Remote Inklands (desert ruins) | — | official |
+| [`location:ring-of-stones`](locations/ring-of-stones.md) | Ring of Stones | — | official |
 
 ### 概念 (concepts)
 | ID | English | 日本語 | 信頼度 |
 |---|---|---|---|
+| [`concept:chromicon`](concepts/chromicon.md) | Chromicons | （章題「神秘の秘宝」、カタカナ表記未確認） | official |
+| [`concept:coil`](concepts/coil.md) | Coils | — | official |
 | [`concept:entangled-glimmer`](concepts/entangled-glimmer.md) | Entangled glimmers | — | official |
-| [`concept:floodborn`](concepts/floodborn.md) | Floodborn | — | official |
-| [`concept:glimmer`](concepts/glimmer.md) | Glimmer | グリマー | secondary |
+| [`concept:floodborn`](concepts/floodborn.md) | Floodborn | フラッドボーン | official |
+| [`concept:glimmer`](concepts/glimmer.md) | Glimmer | グリマー | official |
+| [`concept:hexwell`](concepts/hexwell.md) | Hexwell | — | official |
 | [`concept:hexwell-crown`](concepts/hexwell-crown.md) | Hexwell Crown | — | secondary |
 | [`concept:illumineer`](concepts/illumineer.md) | Illumineer | イルミニア | official |
+| [`concept:ink`](concepts/ink.md) | Ink | インク | official |
+| [`concept:ink-amplifier`](concepts/ink-amplifier.md) | Ink Amplifier | — | official |
+| [`concept:ink-colors`](concepts/ink-colors.md) | Ink colors (six) | アンバー / アメジスト / エメラルド / ルビー / サファイア / スティール | official |
 | [`concept:ink-drops`](concepts/ink-drops.md) | Ink drops | — | official |
-| [`concept:inkcaster`](concepts/inkcaster.md) | Inkcaster | — | official |
+| [`concept:inkcaster`](concepts/inkcaster.md) | Inkcaster | インクキャスター | official |
+| [`concept:inkrunner`](concepts/inkrunner.md) | Inkrunner | — | official |
 | [`concept:lore`](concepts/lore.md) | Lore | ロア | official |
 | [`concept:lorebook`](concepts/lorebook.md) | Lorebook | — | official |
+| [`concept:mixed-ink`](concepts/mixed-ink.md) | Mixed ink | — | official |
+| [`concept:prophecy`](concepts/prophecy.md) | Madrigal prophecy | — | official |
+| [`concept:sorcerers-spellbook`](concepts/sorcerers-spellbook.md) | The Sorcerer's Spellbook | — | official |
+| [`concept:story-star`](concepts/story-star.md) | Story Star | ストーリー・スター | official |
+| [`concept:thought-scrolls`](concepts/thought-scrolls.md) | Thought scrolls | — | official |
+| [`concept:triton-trident`](concepts/triton-trident.md) | Triton's trident | — | official |
+| [`concept:vine-replica`](concepts/vine-replica.md) | Vine replicas ("Created by the Vine") | — | official |
+| [`concept:vineling`](concepts/vineling.md) | Vineling | — | official |
+| [`concept:whisper`](concepts/whisper.md) | Whispers | — | official |
 
 ### 勢力 (factions)
 | ID | English | 日本語 | 信頼度 |
@@ -91,6 +144,7 @@
 | [`media:collectors-guide-sets-9-13`](media/collectors-guide-sets-9-13.md) | Official Collector's Guide: Sets 9–13 | — | official |
 | [`media:companion-app`](media/companion-app.md) | Official companion app | — | official |
 | [`media:digital-game`](media/digital-game.md) | Disney Lorcana digital game | — | official |
+| [`media:hanas-herborium`](media/hanas-herborium.md) | Hana's Herborium | — | official |
 | [`media:illumineer-tales`](media/illumineer-tales.md) | "Illumineer Tales" (video series) | — | community |
 | [`media:iq-deep-trouble`](media/iq-deep-trouble.md) | Illumineer's Quest: Deep Trouble | — | official |
 | [`media:iq-great-hunny-rescue`](media/iq-great-hunny-rescue.md) | Illumineer's Quest: The Great Hunny Rescue | — | secondary |
@@ -115,12 +169,16 @@
 |---|---|---|---|
 | [`event:d23-2026-lorcana-panel`](events/d23-2026-lorcana-panel.md) | D23 2026 Disney Lorcana panel | — | official |
 | [`event:epcot-festival-of-the-arts`](events/epcot-festival-of-the-arts.md) | EPCOT Festival of the Arts – Disney Lorcana | — | secondary |
+| [`event:the-flood`](events/the-flood.md) | The Flood (ink flood) | （インクの）洪水 / フラッド | official |
 
 ## 表記ゆれ・別名
 | 正規 ID | 別表記 | 備考 |
 |---|---|---|
-| character:shanzay | Shayzan | ファン記事（geekydomain）の表記。同一人物か未確認 |
-| set:wilds-unknown | Wilds Kingdom | Miniature Market の Collector's Guide 9–13 説明。誤記と推定 |
-| media:official-short-stories | "Rise of the Floodborn: The Roar of Rushing Ink" = "The Hall of Lorcana" | wiki による別名 |
-| media:lorecast | Lorcast | 公式 URL のスラッグ表記 |
-| set:wilds-unknown / set:attack-of-the-vine | （番号なし ID） | Set12/13 の割当が確定したら set:NN-slug に改名する |
+| character:shanzay | Shayzan（英）/ シャンサイ（disneylorcana.jp）/ シャンゼイ（r2 独自音写） | 公式和名はシャンザイ（タカラトミー） |
+| character:venturo | ヴェンチューロ（disneylorcana.jp） | 公式和名はヴェンチュロ |
+| location:great-illuminary | グレート・イルミナリー（disneylorcana.jp）/ Great Illusionary（Set2 リーク誤記）/ イルミナの塔（塔部分） | 公式和名は大イルミナ |
+| set:14-hyperia-city | ハイベリアシティ | 販売ページの誤記 |
+| set:12-wilds-unknown | Wilds Kingdom | Miniature Market の誤記と推定 |
+| media:official-short-stories | "The Roar of Rushing Ink" = "The Hall of Lorcana" | wiki による別名 |
+| media:lorecast | Lorcast | 公式 URL のスラッグ |
+| concept:ink-colors | Steel=スティール（スチールではない） | 公式日本語 |

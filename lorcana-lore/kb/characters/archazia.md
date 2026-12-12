@@ -1,22 +1,32 @@
 ---
 id: character:archazia
-names: {en: "Archazia", ja: ""}
+names: {en: "Archazia", ja: "アーケイジア"}
 type: character
 first_appearance: set:07-archazias-island
-related: [set:07-archazias-island, location:archazias-island, media:quest-of-wonders, character:rayyan]
+related: [set:07-archazias-island, location:archazias-island, media:quest-of-wonders, character:rayyan, concept:thought-scrolls, location:azurite-sea, concept:hexwell-crown]
 sources:
   - https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative
   - https://www.gamespot.com/articles/disney-lorcana-quest-of-wonders-art-book/1100-6539698/
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://wiki.mushureport.com/wiki/Archazia
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
-flavor: []
-conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md]
+flavor:
+  - {card: "Basil – Hypnotized Mouse", set: set:06-azurite-sea, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Archimedes – Exceptional Owl", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Baymax – Low Battery", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Jasmine – Inspired Researcher", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+conflicts:
+  - "正体: 公式カード=巨大なフクロウ（she）/ 二次（mushureport）=第一世代 Illumineer。両立する可能性あり（Illumineer がフクロウの姿）だが未確認"
+  - "r2 の索引ラベル「巨大フクロウの創造者」は不正確の可能性（カードは Archazia 自身を giant owl と書く）"
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
 updated: 2026-12-12
 ---
 
 ## 概要
-- [official] 賢く強大な人物で、Set7 の島を治める [official]。Quest of Wonders で行方不明の「師」とされる [secondary: GameSpot]。
+- [official] 賢く強大な存在で、Set7 の島を治める [official、r3 は検索要約経由]。Quest of Wonders で行方不明の「師」とされる [secondary: GameSpot]。
+- カード上の Archazia は**巨大なフクロウ**（"Archazia was fun, even if she was a giant owl." Toulouse, set7）。図書館・思考の巻物・罠・花壇を持ち、魔法の糸や宝石の首輪など多くの驚異を作った。フクロウがアズライト海を越えて王冠の片割れを持ち去った痕跡（set6）[official: r2]。
+- [secondary: r4] Curator の下にいた第一世代の Illumineer。Ursula 敗北後に砕けた Hexwell Crown の片割れを持ち帰った（mushureport wiki）。
 
 ## 時系列での登場
 - （未収集）
@@ -26,7 +36,53 @@ updated: 2026-12-12
 - [[location:archazias-island]]
 - [[media:quest-of-wonders]]
 - [[character:rayyan]]
+- [[concept:thought-scrolls]]
+- [[location:azurite-sea]]
+- [[concept:hexwell-crown]]
 
 ## 矛盾・未解決
-- なし
+- conflict: 正体: 公式カード=巨大なフクロウ（she）/ 二次（mushureport）=第一世代 Illumineer。両立する可能性あり（Illumineer がフクロウの姿）だが未確認
+- conflict: r2 の索引ラベル「巨大フクロウの創造者」は不正確の可能性（カードは Archazia 自身を giant owl と書く）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Basil – Hypnotized Mouse**（set:06-azurite-sea 79/204 EN 6）
+  - 原文: "“Hmm. Footprints from a large . . . owl? With droplets of water? Clearly some avian menace has crossed the Azurite Sea and absconded with the crown!”"
+  - 要約: バジル（催眠中）「大きなフクロウの足跡…水滴…鳥類の脅威がアズライト海を渡り王冠を盗んだ！」（フクロウ＝アーケイジアの示唆）。
+- [A] **Archimedes – Exceptional Owl**（set:07-archazias-island 76/204 EN 7）
+  - 原文: "Archazia’s library was a treasure trove of knowledge even for such an educated owl."
+  - 要約: アーケイジアの図書館は博識なフクロウ（アルキメデス）にとっても知識の宝庫だった。
+- [A] **Baymax – Low Battery**（set:07-archazias-island 87/204 EN 7）
+  - 原文: "“Processing data from Archazia's thought scrolls is taking a great deal of power. Extreme battery saver protocol engaged.”"
+  - 要約: ベイマックス「アーケイジアの思考の巻物（thought scrolls）のデータ処理で電力を大量消費」。
+- [A] **Jasmine – Inspired Researcher**（set:07-archazias-island 173/204 EN 7）
+  - 原文: "'Oh, this is wonderful! I knew Archazia's thought scrolls would be worth a little extra effort!'"
+  - 要約: ジャスミン「アーケイジアの思考の巻物は手間をかける価値があると思ってた！」
+- [B] **Suzy – Master Seamstress**（set:07-archazias-island 8/204 EN 7）
+  - 原文: "The devoted mice were excited to surprise Cinderella with a new dress. Smiling, Archazia gave them a spool of magic thread. “This will make it perfect,” she said."
+  - 要約: アーケイジアがネズミたちに魔法の糸を渡し、シンデレラのドレス作りを手伝う。
+- [B] **Mariano Guzman – Handsome Suitor**（set:07-archazias-island 16/204 EN 7）
+  - 原文: "The puzzles of the heart are trickier than anything Archazia could come up with."
+  - 要約: 心のパズルはアーケイジアの仕掛けより難しい（アーケイジアは仕掛け・謎の作り手）。
+- [B] **Pascal – Garden Chameleon**（set:07-archazias-island 19/204 EN 7）
+  - 原文: "Once Pascal got into Archazia’s flowerbeds, there was no getting him out."
+  - 要約: パスカルはアーケイジアの花壇に入り込んで出てこない。
+- [B] **Pepa Madrigal – Sensitive Sister**（set:07-archazias-island 37/204 EN 7）
+  - 原文: "Archazia’s calming presence helped Pepa dispel her dark mood."
+  - 要約: アーケイジアの穏やかな存在がペパの暗い気分を晴らした。
+- [B] **Magical Maneuvers**（set:07-archazias-island 80/204 EN 7）
+  - 原文: "“Oh, I’m sure it’s fine if we move these traps around. Archazia won't mind a little magic.” / —Flora"
+  - 要約: フローラ「罠を動かしてもアーケイジアは気にしないわ」（島には罠がある）。
+- [B] **Cheshire Cat – Perplexing Feline**（set:07-archazias-island 91/204 EN 7）
+  - 原文: "'He's not your average cat, after all. Then again, what cat is?' / —Archazia"
+  - 要約: アーケイジア「（チェシャ猫は）普通の猫じゃない。でも普通の猫って何？」
+- [B] **Toulouse – Artistic Kitten**（set:07-archazias-island 165/204 EN 7）
+  - 原文: "He squeezed more paint from the tube and wiggled in delight. Archazia was fun, even if she was a giant owl. She had so many new colors to paint with!"
+  - 要約: トゥルーズ「アーケイジアは巨大なフクロウでも楽しい」。アーケイジア＝巨大なフクロウ。
+- [B] **Heihei – Rambling Rooster**（set:07-archazias-island 185/204 EN 7）
+  - 原文: "Archazia: “Why is he wearing a coconut?” / Shanzay: “It’s probably better not to ask.”"
+  - 要約: アーケイジア「なぜ（ヘイヘイは）ココナッツを被ってるの？」シャンゼイ「聞かない方がいいわ」。
+- [B] **Jeweled Collar**（set:08-reign-of-jafar 120/204 EN 8）
+  - 原文: "Archazia created many wondrous things, but none as beautiful as this."
+  - 要約: アーケイジアは多くの驚異を生み出したが、これ（宝石の首輪）ほど美しいものはない。

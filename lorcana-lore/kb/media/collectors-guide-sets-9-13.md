@@ -3,7 +3,7 @@ id: media:collectors-guide-sets-9-13
 names: {en: "Official Collector's Guide: Sets 9–13", ja: ""}
 type: media
 first_appearance: 
-related: [set:09-fabled, set:10-whispers-in-the-well, set:11-winterspell, set:attack-of-the-vine, set:wilds-unknown, media:iq-great-hunny-rescue]
+related: [set:09-fabled, set:10-whispers-in-the-well, set:11-winterspell, set:13-attack-of-the-vine, set:12-wilds-unknown, media:iq-great-hunny-rescue]
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/04/books-announcement
   - https://shop.asmodee.ca/en/rav13000011
@@ -26,8 +26,8 @@ updated: 2026-12-12
 - [[set:09-fabled]]
 - [[set:10-whispers-in-the-well]]
 - [[set:11-winterspell]]
-- [[set:attack-of-the-vine]]
-- [[set:wilds-unknown]]
+- [[set:13-attack-of-the-vine]]
+- [[set:12-wilds-unknown]]
 - [[media:iq-great-hunny-rescue]]
 
 ## 矛盾・未解決

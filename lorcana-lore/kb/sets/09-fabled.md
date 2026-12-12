@@ -1,21 +1,26 @@
 ---
 id: set:09-fabled
-names: {en: "Fabled", ja: ""}
+names: {en: "Fabled", ja: "FABLED 物語のおもいで"}
 type: set
 first_appearance: set:09-fabled
 related: [media:collectors-guide-sets-9-13]
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/04/books-announcement
+  - https://x.com/DisneyLOR_JP/status/1974768382106009868
+  - https://www.takaratomy.co.jp/products/disneylorcana/news/column/48104/
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-coverage: {official_story: none, flavor_text: none, media: partial, ja_names: none, motivations: none}
-conflicts:
-  - "セット番号は Collector's Guide Sets 9–13 の列挙順から付与（raw に番号の明示なし、要確認）"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md]
+release: ja: 2025-12-27〜（特別プロモーションパック vol.1 は第7弾 BOX 同梱）
+coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
+conflicts: []
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-09-fabled.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Collector's Guide Sets 9–13 収録。
+- 日本語版（タカラトミー）: 「FABLED 物語のおもいで」 発売 2025-12-27〜（特別プロモーションパック vol.1 は第7弾 BOX 同梱） [r4]。
+- 日本語版では通常ブースターでなく特別プロモーションパック vol.1/vol.2 として展開 [official: 公式 X / コラム]。
 
 ## 時系列での登場
 - （未収集）
@@ -24,5 +29,11 @@ updated: 2026-12-12
 - [[media:collectors-guide-sets-9-13]]
 
 ## 矛盾・未解決
-- conflict: セット番号は Collector's Guide Sets 9–13 の列挙順から付与（raw に番号の明示なし、要確認）
+- なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Judy Hopps – Optimistic Officer**（set:09-fabled 157/204 EN 9）
+  - 原文: "'I’ll get to the bottom of what happened with the locked lorebook. You can count on me!'"
+  - 要約: （Fabled 再録版）ジュディ「鍵のかかったロアブックに何が起きたか突き止める」。セット2版とわずかに文言違い（that→the）。

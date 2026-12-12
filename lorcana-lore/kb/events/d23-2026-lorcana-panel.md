@@ -9,9 +9,10 @@ sources:
   - https://disneyparksblog.com/products/reveals-and-announcements-from-the-disney-lorcana-panel-at-d23-2026/
   - https://www.fantasylandnews.com/2026/08/17/every-disney-lorcana-tcg-reveal-from-the-d23-2026-panel/
   - https://www.laughingplace.com/disney-merchandise/ryan-miller-disney-lorcana-d23-interview-figment-digital/
+  - https://www.thegamer.com/disney-lorcana-narrative-lead-interview-lore-story-reveal/
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r3-media/media-catalog.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-community-claims.md]
 updated: 2026-12-12
 ---
 

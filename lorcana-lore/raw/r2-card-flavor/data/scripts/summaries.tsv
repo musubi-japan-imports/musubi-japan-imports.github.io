@@ -1,0 +1,225 @@
+0	A	魔法のインクによって「再創造」されたエルサが、まったく新しい世界（ロルカナ）にいることに気づく。グリマーがインクで生まれる存在であることを示す最初期の記述。	concept:ink concept:glimmer location:lorcana
+2	B	インクランド各地の川をミッキーの蒸気船が行き交う。インクランドという地名の初出例。	location:inklands
+3	A	氷の力ではフラッド（洪水）を止められないが、ロルカナを守る助けになる。	event:the-flood location:lorcana
+4	B	ピノキオが考えもなくインクランドへ駆け込む。	location:inklands
+6	A	イルミニアは知識の力を求めるが、その代償に注意しなければならない。イルミニアの性格づけ。	concept:illumineer
+7	A	アリス「インクがほとんどないのに、なぜフラッドはまだインクランドを変え続けるの？」チェシャ猫「物事は常に変わるものさ」。フラッドが土地を変容させ続けている描写。	event:the-flood location:inklands concept:ink
+8	B	リトル・ジョン「イカれたインクに流されたロア（物語の欠片）を探しに行く時間はたっぷりある」。フラッドでロアが流出したことを示す。	concept:lore event:the-flood
+9	A	ハートの女王がフラッドの中にロアの輝きを見つけ「呪文書だ！逃がすな！」と叫ぶ。流出した呪文書（Sorcerer's Spellbook 系）の争奪。	concept:lore event:the-flood concept:sorcerers-spellbook
+10	A	ピーター・パンの短剣を含む多くのロアは、フラッドまで大イルミナ（Great Illuminary）に安全に保管されていた。大イルミナ＝ロアの保管庫。	location:great-illuminary concept:lore event:the-flood
+11	A	バジル「大イルミナで何かが進行している、疑いの余地はない」。大イルミナ内部の陰謀の予兆。	location:great-illuminary character:basil
+13	B	大イルミナの資材が使えるようになり、ハイラム・フレイバーシャムの発明はさらに素晴らしくなった。グリマーが大イルミナで働く描写。	location:great-illuminary
+14	A	ジュディ「鍵のかかったロアブック（lorebook）に何が起きたのか突き止める」。ロアブックという概念の初出級。	concept:lorebook character:judy-hopps
+15	B	プリンス・チャーミングは舞踏会の乙女を探してインクランド中を巡ったが、見つかったのはさらなる謎だった。	location:inklands
+16	B	アリスがインクの渦に浮かびながら落ちていく（兎の穴＝インクの渦として再解釈）。	concept:ink
+17	B	オービル「3759便、搭乗開始！ロアを取りに行こう！」グリマーによるロア回収。	concept:lore
+18	A	ボゴ署長「インクのフラッドは爆発によるものと確認された」。フラッドの原因＝爆発という作中証言。	event:the-flood concept:ink
+19	B	ドナルド「ミニー、先に行って！こっちにロアがないか見てくる」（深海でのロア探し）。	concept:lore
+20	B	イーライ・ラ・ブッフ「そのインクキャスターで魔法のベニエをもっと作れないか？」。インクキャスター（イルミニアの道具）の初出級。	concept:inkcaster
+21	B	「何かが君のインク作品（inkworks）を壊しそうな時、そばにいると頼もしい」。	concept:ink
+22	B	「この新しい世界でなら、王冠はついに自分のものになる」。グリマーにとってロルカナは「新しい世界」。	location:lorcana
+23	B	ジョシュア・スウィート「インクランドへ出かけるのか？治療が必要なら戻ってきな」。	location:inklands
+24	B	キーダ「インクランドへようこそ！」（セット3『Into the Inklands』の導入）。	location:inklands set:03-into-the-inklands
+25	A	オービル「あれは何だ？インクランナー？」。インクランナー（Inkrunner、インクランドの飛行乗り物）の初出。	concept:inkrunner location:inklands
+26	A	ハートの女王はインクランドを占領すればするほど、さらに欲しがる（女王の領土拡大）。	character:queen-of-hearts location:inklands
+27	B	マダム・メデューサ「スヌープス！もっと探して！あのロアを見つけな！」。ヴィランによるロア争奪。	concept:lore
+28	B	インクで強化された魔法により、ディアブロの目からは何も逃れられない。	concept:ink
+29	B	アラジン「絨毯とならこっそりロアを取ってこれる」。	concept:lore
+30	B	マレフィセント「魔法のインクよりこの贈り物を呼び出す」。インクで魔法を行使。	concept:ink
+31	A	フロットサム「アースラは計画を完成させるためにロアが必要だ…」。セット3〜4のアースラの陰謀の伏線。	character:ursula concept:lore
+32	B	ジェットサム「ここには強力なロアがあるはずだ」。	concept:lore character:ursula
+33	A	イルミニアは失われた呪文書を探す者を必要とし、ピーターが真っ先に志願した。グリマーがイルミニアの依頼で動く構図。	concept:illumineer concept:sorcerers-spellbook
+34	B	アースラ「フロットサム、ジェットサム！散らばったロアを見張って。特別なものを見つけておいで！」	character:ursula concept:lore
+35	A	アースラ「欲しいのは一番強力なロアだけ」。	character:ursula concept:lore
+36	B	デラ・ダック「月で生き延びた私が、洪水に浸かったインクランドで怖気づく？」。	location:inklands event:the-flood
+37	B	マダム・メデューサ「ロア探しなんて子供から飴を取るくらい簡単」。	concept:lore
+38	A	突然の嵐により、エリックは「ロルカナの果てにある謎の建造物」に辿り着く前に引き返した。ロルカナの果て（edge of Lorcana）のミステリー。	concept:edge-of-lorcana location:lorcana
+39	B	シンバもおやつの後でロア狩りに参加する。	concept:lore
+40	B	キットはエアフォイルを取り戻し、インクランドへ飛び立った。	location:inklands
+41	A	イルミニアのヴェンチュロ「（オーレリアン・ジャイロセンサーは）失われたロアの方向を示すが、気をつけないと崖から落ちる」。オリジナルキャラ Venturo の初出。	character:venturo concept:illumineer concept:lore
+42	B	ロルカナで最も重要な道具の一部はここ（モーリスの工房）で作られている。	location:lorcana
+43	B	ウェビー「ロルカナで一番クールな家よ！」（マクダック邸がロルカナに存在）。	location:lorcana
+44	A	ミッキーは魔法使いの帽子（Sorcerer's Hat）を探す場所に心当たりがあったが、守護者がいるとは思わなかった。	character:mickey-mouse
+45	A	ギズモスーツは「ロルカナの殿堂（Hall of Lorcana）」に立ち、誰かが秘密の言葉を唱えるのを待っている。	location:hall-of-lorcana
+48	A	ミラベル「なぜブルーノはこの予言を壊したの？危険なもの？突き止めなきゃ」。セット4のマドリガル家の予言探索。	character:mirabel-madrigal concept:prophecy set:04-ursulas-return
+47	A	混ざり合ったインク（mixed ink）は薔薇以外のものも変えた。ミックスインク概念の初出級。	concept:mixed-ink character:belle
+46	A	アースラの使者は暗いインクの触手を残して逃げ去った。「エンタングル（絡め取られた）」グリマーの事件。	character:ursula concept:entangled-glimmer
+49	A	アースラ「これで王冠も三叉槍も私のもの！」	character:ursula concept:hexwell-crown concept:triton-trident
+50	A	ジェットサムが裏切られたグリマーから三叉槍をひったくる。	character:ursula concept:triton-trident concept:glimmer
+51	B	ルイーサ「この岩は任せて。予言を取りに行って！」	concept:prophecy
+52	B	ピコが山に謎の輝きを見つける。予言の失われた欠片か？	concept:prophecy
+53	A	アースラ「ヘックスウェル・クラウンがなければロルカナを支配できない！」。ヘックスウェル・クラウンの初出。	concept:hexwell-crown character:ursula
+54	A	「王冠と三叉槍が揃えば、我々は無敵！」	concept:hexwell-crown concept:triton-trident character:ursula
+55	A	ベルは野獣を癒す最後の望み（インクに包まれた薔薇）に手を伸ばす。	character:belle concept:ink
+56	A	アースラ「よくも裏切ったね！」ともう一人のグリマーに飛びかかる（アースラ同士/グリマー同士の対立）。	character:ursula concept:glimmer
+57	B	予言が読まれた時、運命は決まる（We Don't Talk About Bruno）。	concept:prophecy
+58	B	フリン「忙しそうだな、このロアは俺が見張っとくよ」。	concept:lore
+59	A	ハデス「この計画にはアースラの触手が絡んでいる…使える。彼女に厄介なイルミニアを足止めさせ、自分の計画を進めよう」。ハデスの暗躍。	character:hades character:ursula concept:illumineer
+60	A	ジョン・シルバー「地図の端には奇妙なものがある。海の魔女、絡め取られたグリマー…」。	concept:entangled-glimmer concept:edge-of-lorcana
+61	B	アースラ「（ジェットサムは）頑固なグリマーさえ揺さぶれる」。	character:ursula concept:glimmer
+62	A	アースラ「絡め取ったグリマーの最初にして最高の一人」（ミニー）。	concept:entangled-glimmer character:minnie-mouse character:ursula
+63	A	アースラが王冠をかぶると、王冠はより深い魔法を解き放った（Illumineer's Quest: Deep Trouble）。	concept:hexwell-crown character:ursula media:illumineers-quest-deep-trouble
+64	A	「大イルミナとして知られる巨大な物語の鍛冶場（story-forge）では、いつも仕事がある」。大イルミナの定義的記述。	location:great-illuminary
+65	A	魔法のほうきはロルカナの殿堂の貴重なグリマーたちを磨き続ける。	location:hall-of-lorcana concept:glimmer
+66	B	運搬能力が「マジでたくさん」の箒でも、魔法の洪水の中ではできることは限られる。	event:the-flood
+67	B	ピグレット「ロアがある、ぼ、僕が見つけるんだ！」	concept:lore
+68	A	不完全でも、壊れた王冠（ハーフ・ヘックスウェル・クラウン）は暗く神秘的な力を持つ。	concept:hexwell-crown
+69	B	「ロルカナかくれんぼ選手権」はナラのもの。ロルカナ内の祝祭・イベント。	location:lorcana set:05-shimmering-skies
+70	C	「チームで一番大きなグリマーではないが…」。「グリマー」が作中呼称として使われる例。	concept:glimmer
+71	A	ガゼル「こんばんは、ロルカナ！団結した時に何が可能かを祝う夜です」。セット5の祝祭（大イルミナの舞踏会）。	location:lorcana set:05-shimmering-skies
+72	A	モアナ「イルミナを隅々まで調べ、クロミコンを見つけ、イルミナを修復する」。セット5の主題＝大イルミナ修復とクロミコン。	concept:chromicon location:great-illuminary
+73	A	アラン・ア・デイル「フラッドボーンの友へ贈る歌、『マーティンとフラッド』」。オリジナル・フラッドボーン「マーティン」の言及。	character:martin concept:floodborn event:the-flood
+74	A	ミニー「あれはイルミナの一部？助けなきゃ！」（大イルミナの崩落）。	location:great-illuminary
+75	A	白ウサギ「イルミナから欠片が落ちた？！手遅れになる前に知らせなきゃ」。大イルミナ崩壊の危機。	location:great-illuminary
+76	B	巨鯨モンストロがアズライト海の水面に現れる。アズライト海の初出級。	location:azurite-sea
+77	A	突然、バジルは壊れた王冠を探したい強い欲求に駆られた（ジャファーの催眠）。	character:basil concept:hexwell-crown character:jafar
+78	A	壊れた王冠は暗く神秘的な力を持つ。	concept:hexwell-crown
+79	A	アメジスト・クロミコンの銘文「力のために力を求めるな」。	concept:chromicon concept:ink-colors
+80	A	バジル（催眠中）「王冠のための場所を空けたら…それを…彼に…届ける」。	character:basil concept:hexwell-crown character:jafar
+81	A	エメラルド・クロミコンの銘文「変化の風を信じよ」。	concept:chromicon concept:ink-colors
+82	C	「私についてこれるグリマーはいない」。	concept:glimmer
+83	B	デナヒ「アズライト海の果てまで追ってやる！」	location:azurite-sea
+84	A	ハデス「ロアブックに追放され戻されるなら、お前も道連れだ」。グリマーは倒されるとロアブックに戻される（banished back to the lorebook）という世界設定。	concept:lorebook concept:glimmer character:hades
+85	A	ルビー・クロミコンの銘文「恐れを置いていけ」。	concept:chromicon concept:ink-colors
+86	A	女王はインクが他のグリマーにもたらしたものを見た。自分には何をしてくれる？（インクによる変身・強化への欲望）	concept:ink concept:glimmer
+87	B	スクルージ「秘密の部屋はここのはず！この地図に1ペニーも払ったとは」。	location:great-illuminary
+88	A	「手遅れになる前にイルミナを修復しなければ。そのためにクロミコンという装置が必要だ」（Vision of the Future）。	concept:chromicon location:great-illuminary
+89	A	バジル「おや、ヘックスウェル・クラウンの欠片だ！」	concept:hexwell-crown character:basil
+90	A	サファイア・クロミコンの銘文「知識は永遠なり」。	concept:chromicon concept:ink-colors
+91	A	ジャファー「誰にも壊れた王冠を渡さぬ！」ジャファーが王冠争奪に参入。	character:jafar concept:hexwell-crown
+92	A	ルーディ「イルミナはこれほどのグルーヴに耐えられない！静かにしないと崩れる！」	location:great-illuminary
+93	B	クロンク「これがクロミコン？たぶん違う。あの魔法使いの話をもっと聞いておけば…」。	concept:chromicon
+94	A	スチール・クロミコンの銘文「意志強き者、戦いに強し」。	concept:chromicon concept:ink-colors
+95	B	バーナード「ここにいて。散らばったロアを探してくる」。	concept:lore
+96	A	コブラ・バブルス「つまり君の『魔法の』呪文書が『魔法の』インクの洪水に流されたと？」。Gateway（入門セット）の導入ストーリー。	concept:sorcerers-spellbook event:the-flood
+97	B	マダム・メデューサ「ダイヤのように輝くあのロアが欲しい！」	concept:lore
+98	A	ミッキーがいる限り、大イルミナにやって来た新参者はいつも温かく迎えられる。	location:great-illuminary character:mickey-mouse
+99	B	ルミエールと羽ぼうきのメイドがアメジストの木々に見惚れる。インク色名を冠した地形。	concept:ink-colors
+100	B	アリエル「沈没船はロアを探すのにいい場所」。	concept:lore
+101	B	ウェビー「グラップリングフックがあればロア探しは簡単」。	concept:lore
+102	B	オーロラの音楽がイルミナの庭を喜びと光で満たす。大イルミナには庭がある。	location:great-illuminary
+103	B	凍ったインクは切り出し、様々な用途に加工できる。インクの資源としての性質。	concept:ink
+104	A	ミニーが身を乗り出す。本当にあの島なのか？（セット6→7、アーケイジアの島発見への伏線）	location:archazias-island set:06-azurite-sea
+105	B	ルー「ママ、僕の船を見て！アズライト海に行くんだ！」	location:azurite-sea
+106	B	アズライト海で一番フレンドリーな船（プーの海賊船）。	location:azurite-sea
+107	A	ジャファー「もう半分はインクランドにある。小さな相棒よ、王冠を取ってこい！」	character:jafar concept:hexwell-crown location:inklands
+108	A	何かが無くなると、アズライト海の妖精の船を造るために持ち去られたのだ、という伝説。	location:azurite-sea
+109	A	バジル（催眠中）「大きなフクロウの足跡…水滴…鳥類の脅威がアズライト海を渡り王冠を盗んだ！」（フクロウ＝アーケイジアの示唆）。	character:basil concept:hexwell-crown location:azurite-sea character:archazia
+110	B	アリステア・クレイ「洗練され頑丈…インクランナーは驚異的な工学の産物だ」。	concept:inkrunner
+111	A	オリビアはバジルの手がかりを求めてイルミナ中を探したが、まったく予想外のものを見つけた…	location:great-illuminary character:basil
+112	B	アズライト海を渡るには勇気と幸運が要る。	location:azurite-sea
+113	A	ガジェット「手がかりはすべて島を指していたけど、地図で見られるなんて！」（アーケイジアの島の発見）。	location:archazias-island
+114	A	ジャファー「ヘックスウェル・クラウンの両半分があればロルカナ全土を支配できる！」	character:jafar concept:hexwell-crown location:lorcana
+115	B	アーケイジアがネズミたちに魔法の糸を渡し、シンデレラのドレス作りを手伝う。	character:archazia
+116	B	心のパズルはアーケイジアの仕掛けより難しい（アーケイジアは仕掛け・謎の作り手）。	character:archazia
+117	B	パスカルはアーケイジアの花壇に入り込んで出てこない。	character:archazia location:archazias-island
+118	B	アーケイジアの穏やかな存在がペパの暗い気分を晴らした。	character:archazia
+119	C	心が戻るとテ・フィティが本来の姿に戻った（映画の再現）。	
+120	A	マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とオリジナルキャラ・マーティン。	concept:coil character:martin
+121	A	ジャファー「ヘックスウェル・クラウンがついに我が物に。ロルカナのいかなる力も我に抗えぬ！」（セット7の結末→セット8『Reign of Jafar』）。	character:jafar concept:hexwell-crown set:07-archazias-island
+123	A	アーケイジアの図書館は博識なフクロウ（アルキメデス）にとっても知識の宝庫だった。	character:archazia location:archazias-island
+124	B	フローラ「罠を動かしてもアーケイジアは気にしないわ」（島には罠がある）。	character:archazia location:archazias-island
+125	A	ヘックスウェルが純粋な創造エネルギーで脈動し、王冠の破片が最後の力の奔流で融合した。「Hexwell」は王冠と別の力の源泉として登場。	concept:hexwell-crown concept:hexwell
+126	A	シャンゼイのコイルが輝き、傷ついたグリマーへ神秘のエネルギーを送った。オリジナルキャラ Shanzay。	character:shanzay concept:coil
+127	A	ベイマックス「アーケイジアの思考の巻物（thought scrolls）のデータ処理で電力を大量消費」。	character:archazia concept:thought-scrolls
+128	A	ヒロの頭脳でも、ミックスインクは独特なパズルだった。	concept:mixed-ink
+129	B	アーケイジア「（チェシャ猫は）普通の猫じゃない。でも普通の猫って何？」	character:archazia
+130	A	バジル「王冠の最後の欠片！ジャファーが喜ぶ」。	character:basil concept:hexwell-crown character:jafar
+131	A	マーティンのコイルは体だけでなく心も軽くした。	concept:coil character:martin
+132	B	イルミニアたちは、女王が障害にうんざりしたと察した。	concept:illumineer
+134	A	ヴェンチュロの腕のコイルが火花を放ち、緊張した筋肉にエネルギーが満ちた。	character:venturo concept:coil
+135	A	ガエタン「ありえないものが存在する。大イルミナよりも古いかもしれない」（アーケイジアの島の古代性）。	location:great-illuminary location:archazias-island
+136	B	トゥルーズ「アーケイジアは巨大なフクロウでも楽しい」。アーケイジア＝巨大なフクロウ。	character:archazia
+137	B	マリー「別のイルミニアを探して。この人は私のものよ」（グリマーとイルミニアの絆）。	concept:illumineer
+138	A	ジャスミン「アーケイジアの思考の巻物は手間をかける価値があると思ってた！」	character:archazia concept:thought-scrolls
+139	B	アーケイジア「なぜ（ヘイヘイは）ココナッツを被ってるの？」シャンゼイ「聞かない方がいいわ」。	character:archazia character:shanzay
+140	A	ジャファー「ついに王冠の両半分が我が手に！」	character:jafar concept:hexwell-crown
+141	A	コイルがシャンゼイの腕にはまると、明晰さが増した。	character:shanzay concept:coil
+142	A	ヴェンチュロ「一匹捕まえて再調整すれば、ジャファーの幻影を消せるかも！」（セット8、ジャファーの幻影）。	character:venturo character:jafar set:08-reign-of-jafar
+143	B	ジョック「イルミニアたちと狂った冒険の話をしてやろう…」	concept:illumineer
+144	B	アーケイジアは多くの驚異を生み出したが、これ（宝石の首輪）ほど美しいものはない。	character:archazia
+145	A	ワサビ「計画は『ワサビが見張り、その間に王冠を盗む』ね」（ジャファーから王冠を奪還する計画）。	concept:hexwell-crown set:08-reign-of-jafar
+146	B	ゴー・ゴー「この『インク』には無限の可能性がある」。	concept:ink
+147	A	ロックフォール「ジャファーの金庫にロアを隠すなんて、ジャファーは予想しないぞ！」	character:jafar concept:lore
+148	A	「ついに感じる！ロルカナ全土が我が前に震えるのだ！」（Illumineer's Quest: Palace Heist のジャファー）。	character:jafar media:illumineers-quest-palace-heist
+149	A	アンバー・クロミコンの銘文「弱き者、疲れた者を慰めよ」。	concept:chromicon concept:ink-colors
+150	A	ルートヴィッヒ・フォン・ドレイク「ロルカナの果てには暗い虚無がある。電磁放射が完全に欠如している…光がただ消えている」。ロルカナの果ての謎。	concept:edge-of-lorcana
+151	A	ヴェンチュロの脚のコイルの閃光はどんな敵も眩ませる。	character:venturo concept:coil
+152	A	（Fabled 再録版）ジュディ「鍵のかかったロアブックに何が起きたか突き止める」。セット2版とわずかに文言違い（that→the）。	concept:lorebook
+154	A	ヘッドレス・マンホースのマニーは、インクウェル洞窟の何かが自分を探しているとは思わなかった。	location:inkwell-caverns
+155	A	ウェビー「これはハナのハーバリウム第6章の植物よ」。イルミニア Hana の著作『Hana's Herborium』の初出。	character:hana media:hanas-herborium
+156	A	バギーラは神秘の遺跡（Mysterious Ruins）で光る川を見た。水のように動くが何か…違う（インクの川）。	location:mysterious-ruins concept:ink
+153	A	エリサ・メイザ「ロアブックのページを破いた犯人の手がかりを探すのよ」（大イルミナ・放棄された研究室）。セット10の謎の中心。	location:great-illuminary concept:lorebook set:10-whispers-in-the-well
+157	A	ジュディ「これロアブックのページ？」ニック「たぶんな。囁き（whispers）はそこから来てるのかも！」	concept:whisper concept:lorebook
+158	A	レナ「奇妙な魔法。『囁き』は独立しているようで、まだ不完全」。	concept:whisper
+159	B	ヴァイオレット「神秘の遺跡探検バッジを取るチャンス！」	location:mysterious-ruins
+160	B	ウェビー「近くに囁きがいる！見られるんだ！」	concept:whisper
+161	A	フック・ハンド「変な見た目のグリマーだな」と戸口でためらう囁きに声をかけ、スナッグリー・ダックリングへ迎え入れる。囁き＝不完全なグリマー的存在。	concept:whisper concept:glimmer
+162	A	エミリー「ハナのハーバリウム？あのイルミニアが書いた本？唯一の蔵書は貸出中」。	character:hana media:hanas-herborium
+163	A	シャンゼイ「この部屋の主が誰であれ、その人のインクキャスターを見つけたみたい」（謎のインクキャスター）。	character:shanzay concept:inkcaster
+164	A	『ハナのハーバリウム』より「インクウェル洞窟で薬草を集める時は注意。誰が見ているかわからない」。	media:hanas-herborium location:inkwell-caverns
+165	B	ピーター「インクウェル洞窟を最後に抜けた奴はタラだ！」	location:inkwell-caverns
+166	A	ヴェンチュロ「妖精の粉は破れたロアブックのページには効かないとわかった」。	character:venturo concept:lorebook
+167	A	ジュディ「また破れたロアブックのページ！誰がこんなことを？」	concept:lorebook
+168	B	『ハナのハーバリウム』より、トリスピリタスの葉の効能（スリー・ソーンズと混同注意）。	media:hanas-herborium
+169	B	『ハナのハーバリウム』より「小さなグリマーは神秘の遺跡周辺のジャングルで安心できる」。	media:hanas-herborium location:mysterious-ruins
+170	A	キュレーター（Curator）がこれらの小物を何のために意図したにせよ、サルタンは独自の使い道を見つけた。謎の人物「Curator」の言及。	character:the-curator
+171	A	グリマーたちが書斎に入ると、奇妙な装置（インク・アンプリファイア）が光った。	concept:ink-amplifier
+172	A	ジュディ「幽霊のようなグリマーが最初に目撃されたのはここ、破れたロアブックのページの跡はイルミナのこの部分から始まった…」	concept:whisper concept:lorebook location:great-illuminary
+173	A	ジョン・スミス「動物の足跡はヴァイン（巨大蔓）から離れていく。でも何へ向かって？」セット11でヴァイン初出。	concept:the-vine set:11-winterspell
+174	A	深い森の中からでも、木々の上にヴァインが突き出ているのが見えた。	concept:the-vine
+175	A	シャンゼイ「あなたの助けが必要。実力を見せて」。	character:shanzay concept:inkcaster
+176	A	「このヴァインを止める方法は一つ…待って、ミックスインクだらけ？多すぎる！制御できない！」（Freeze the Vine）。	concept:the-vine concept:mixed-ink
+177	A	エルサ「ヴァインは思ったより酷い。私が何とかしなきゃ」。	concept:the-vine character:elsa
+178	B	『ハナのハーバリウム』より冬のお茶のレシピ（ロルカナのスパイス：霜の胡椒、銀のカルダモン、願い星アニス）。	media:hanas-herborium
+179	A	シャンゼイ「裏目に出たわね。イルミナの解凍方法知ってる人？」（Winterspell の呪文が大イルミナを凍らせた）。	character:shanzay location:great-illuminary set:11-winterspell
+181	A	ウッディ（歌）「巨大なヴァインからジャングルを見下ろし…今はロルカナで迷子でひとりぼっち」。	concept:the-vine
+182	A	アラン・ア・デイル（歌）「ヴァインがのしかかり皆落ち込んだ時、マーティンが立ち上がり、今やイルミナへ向かう」。	concept:the-vine character:martin location:great-illuminary
+183	A	ドロレス「アマズは数週間後に戻ると言ってる。今は砂漠で足止め」。オリジナルキャラ Amazu の言及。	character:amazu
+184	A	イザベラ「ヴァインはフラッドのインクに満ちている。ちょっと後押しすると驚くことができる」。	concept:the-vine event:the-flood concept:ink
+185	C	スニージー「なんでヴァインの花はこんなに大き…ハクション！」	concept:the-vine
+186	C	ハッピー「このヴァイン妙だぞ！触っても大丈夫かな？」	concept:the-vine
+187	C	暖かい風、香り、揺れるヴァイン…眠くならないわけがない。	concept:the-vine
+180	B	マレフィセント「このグリマーを縛れ、邪悪な花々よ！」	concept:glimmer
+188	B	メリダ「キャンプにいろ、手本になれ…ヴァインの上にいればバレない」。	concept:the-vine
+189	C	魔女「ここで店を開こう！ヴァインがいい素朴さを出してる」。	concept:the-vine
+190	A	マクガフィン卿「ロルカナ中の植物と戦ってでもイルミナへの帰り道を見つける」。	location:great-illuminary
+191	B	ロルカナの荒野では、少しの幸運が大いに役立つ。	location:lorcana
+192	B	ロークス「機会を逃すな。このヴァイン？大きなチャンスに見える」。	concept:the-vine
+193	A	ロルカナは変わった。なぜか「大きく」なったように感じる。それでもペガサスは友を探し続ける。ロルカナ拡大（Wilds Unknown）の示唆。	location:lorcana set:12-wilds-unknown
+194	A	マイロ「アマズ、ヴァインがなければこの遺跡は発見できなかった！」	character:amazu concept:the-vine
+195	C	コッパー「根っこ一本ずつでもこのヴァインを片付けてやる」。	concept:the-vine
+196	A	イルミニアのアマズ「（このインクキャスターは）いつも新しい冒険への道を示す」。	character:amazu concept:inkcaster
+197	B	ロビン・フッド「あの光る記号は面白そうだ」（砂漠の遺跡）。	location:remote-inklands
+198	C	ヤング・マッキントッシュ「力も剣もある。どんなヴァインも敵じゃない」。	concept:the-vine
+199	C	マッキントッシュ卿「花もヴァインも木も恐れぬ。低木は別だが」。	concept:the-vine
+201	B	スペードの3「ヴァインを植えたのは私じゃない！9だ、9だ！」（ジョーク）。	concept:the-vine
+203	B	イザベラは仲間の道からヴァインを除くだけでなく、蔓を美しい景色に変えた。	concept:the-vine
+202	A	ポカホンタス「この蔓は自然じゃない。どこかに終わりがあるはず」。	concept:the-vine
+204	A	ヴァインが生み出したヴァネッサ（アースラ）の複製は美しくも危険だった。「Created by the Vine」＝ヴァインによる複製グリマー。	concept:vine-replica
+205	A	マレフィセント「この破壊！見渡す限りのヴァイン。そして我らはその中心にいる」。	concept:the-vine character:maleficent
+206	A	ヴァインの複製はミセス・インクレディブルから最も大切なもの＝アイデンティティを奪った。	concept:vine-replica
+207	B	本物のピート・グリマーより、ヴァインのコピーの方がまだ付き合いやすい。	concept:vine-replica
+208	B	シャンゼイ「あのひどい音は何？こっちに来る」。	character:shanzay
+209	A	「あれは…私？ヴァインが自分を守るために私のコピーを作ったの？」	concept:vine-replica
+210	A	ヴァインが生んだ複製たちの輝きは美しいが不穏だった。	concept:vine-replica
+211	A	ヴェンチュロ「またヴァインリング（vineling）が逃げた。捕まえに行こう」。	character:venturo concept:vineling
+212	A	イルミニアのハナ「まもなくロルカナのインクを一滴残らず吸い尽くすわ…」（Source of the Vine）。ヴァインの脅威の核心。	character:hana concept:the-vine concept:ink
+213	A	蔓がストーンサークルの石に巻き付き、さらなるインクを探す。	concept:the-vine location:ring-of-stones
+214	C	トッド「この蔓がもっと美味しければ楽なのに」。	concept:the-vine
+215	B	ミニーは茨の隙間からヴァイン内部へ続く細い通路を覗いた。	concept:the-vine
+216	A	ヴァインの複製はミックスインクの注入で輝いていた。	concept:vine-replica concept:mixed-ink
+217	C	コッパー「ヴァインがチーフの足に触れて、こんなふうに跳び上がった！」	concept:the-vine
+218	A	ハデス「このヴァインは計画外。でも臨機応変な神だ。海蛇を出そう」。	character:hades concept:the-vine
+219	C	エイモス「見ろ、コッパー。ヴァインもあの熊には敵わん」。	concept:the-vine
+220	B	ガストン「ヴァインが俺をコピーするのは当然だ」。	concept:vine-replica
+221	A	森に轟音が響き、ヴァインが野獣の城を土台から引き剥がした。	concept:the-vine location:beasts-castle
+222	C	ハセガワ夫人の果物屋にヴァインの影が落ちる。	concept:the-vine
+223	B	ミッキー「このヴァインを登った甲斐があった！見るものがたくさん」。	concept:the-vine character:mickey-mouse
+224	A	ハデス「この小さいの醜くて最高！フラッドのインクを吸い上げるとは、俺でも計画できなかった」。	character:hades concept:the-vine concept:ink
+225	A	ヴァインは周囲の土地を黙って見張る守護者（複製）を生み出した。	concept:vine-replica
+226	C	プルートはヴァインの匂いが気に入らない。	concept:the-vine
+227	B	アラジン「そいつは俺じゃない、ヴァインのコピーだ！」	concept:vine-replica
+228	A	シャンゼイ「アラジン・グリマーじゃない、ヴァインリングの複製よ！」	character:shanzay concept:vineling concept:vine-replica
+229	B	ヴァインの抱擁が複製たちを害から守った。	concept:vine-replica
+230	B	イルミニアのハナ「これは興味深い！どうやってるの？」（Absorbing Bloom）。	character:hana

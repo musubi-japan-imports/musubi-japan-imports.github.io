@@ -1,0 +1,73 @@
+---
+id: location:inklands
+names: {en: "Inklands", ja: "インクランド"}
+type: location
+first_appearance: set:01-the-first-chapter
+related: []
+sources:
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+confidence: official
+conflicts: []
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-06-azurite-sea.md]
+updated: 2026-12-12
+---
+
+## 概要
+- [official] 大イルミナの外に広がる地。洪水で流出したロアを求めてグリマーとヴィランが探索する（Into the Inklands）[official: r2/r4]。
+
+## 時系列での登場
+- （未収集）
+
+## 関連
+- なし
+
+## 矛盾・未解決
+- なし
+- 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Cheshire Cat – Always Grinning**（set:02-rise-of-the-floodborn 74/204 EN 2、日本語名: チェシャ猫 – ニヤニヤニャーニャー）
+  - 原文: "Alice felt quite confused. “But I don’t see much ink here at all. How can the flood still be changing the Inklands?” / “Things are always changing, you know,” said the cat. “It would be quite a change if they didn’t.”"
+  - 日本語公式訳: 「アリスはとても混乱しました。「でもここにはインクなんて全然ないわ。なのに、この洪水はインクランドを変化させ続けてるの？」 / 「物事は変化し続けるものなんだニャ」猫は言いました。「変化が止まったりしたら、それこそ大変な変化だニャ」」
+  - 要約: アリス「インクがほとんどないのに、なぜフラッドはまだインクランドを変え続けるの？」チェシャ猫「物事は常に変わるものさ」。フラッドが土地を変容させ続けている描写。
+- [A] **Orville – Ace Pilot**（set:03-into-the-inklands 13/204 EN 3、日本語名: オービル – エースパイロット）
+  - 原文: "'Boy, look at those things go! Whaddaya call 'em? Inkrunners? I wish I could fly like that.'"
+  - 日本語公式訳: 「「おい、空を見ろ！アレは何てんだ？”インクランナー”？俺もあんな風に飛んでみたいもんだぜ」」
+  - 要約: オービル「あれは何だ？インクランナー？」。インクランナー（Inkrunner、インクランドの飛行乗り物）の初出。
+- [A] **Queen of Hearts – Wonderland Empress**（set:03-into-the-inklands 20/204 EN 3、日本語名: ハートの女王 – ふしぎの国の女帝）
+  - 原文: "The more of the Inklands she claims, the more she wants."
+  - 日本語公式訳: 「インクランドを占領すればするほど、女王はさらに多くを求める。」
+  - 要約: ハートの女王はインクランドを占領すればするほど、さらに欲しがる（女王の領土拡大）。
+- [A] **Seeking the Half Crown**（set:06-azurite-sea 64/204 EN 6）
+  - 原文: "“I see the other half, in the Inklands. Quick, my tiny companion! Fetch me that crown!” / —Jafar"
+  - 要約: ジャファー「もう半分はインクランドにある。小さな相棒よ、王冠を取ってこい！」
+- [B] **Mickey Mouse – Steamboat Pilot**（set:01-the-first-chapter 89/204 EN 1、日本語名: ミッキーマウス – 蒸気船の操舵手）
+  - 原文: "On rivers throughout the Inklands, the little steamboat's whistle answers the cheery tunes of its pilot."
+  - 日本語公式訳: 「インクランド各地の川で、小さな蒸気船の汽笛が、操舵手の陽気な口笛に合いの手を入れる。」
+  - 要約: インクランド各地の川をミッキーの蒸気船が行き交う。インクランドという地名の初出例。
+- [B] **Pinocchio – On the Run**（set:02-rise-of-the-floodborn 57/204 EN 2、日本語名: ピノキオ – 逃走中）
+  - 原文: "He raced into the Inklands without a thought."
+  - 日本語公式訳: 「ピノキオは考えるより早く、インクランドに駆け込みました。」
+  - 要約: ピノキオが考えもなくインクランドへ駆け込む。
+- [B] **Prince Charming – Heir to the Throne**（set:02-rise-of-the-floodborn 157/204 EN 2、日本語名: プリンス・チャーミング – 王位継承者）
+  - 原文: "He’d searched across the Inklands for the young woman who’d stolen his heart at the ball, only to find more mysteries."
+  - 日本語公式訳: 「舞踏会で彼の心を奪った乙女を求めてインクランド中を探したが、見つかったのはさらなる謎ばかりだった。」
+  - 要約: プリンス・チャーミングは舞踏会の乙女を探してインクランド中を巡ったが、見つかったのはさらなる謎だった。
+- [B] **Joshua Sweet – The Doctor**（set:03-into-the-inklands 5/204 EN 3、日本語名: ジョシュア・スウィート – ドクター）
+  - 原文: "“Heading out to the Inklands? Come on back if you need patching up.”"
+  - 日本語公式訳: 「「インクランドへ向かうのか？首が痛くなったらいつでも戻ってきな」」
+  - 要約: ジョシュア・スウィート「インクランドへ出かけるのか？治療が必要なら戻ってきな」。
+- [B] **Kida – Atlantean**（set:03-into-the-inklands 6/204 EN 3、日本語名: キーダ – アトランティス人）
+  - 原文: "Welcome to the Inklands!"
+  - 日本語公式訳: 「インクランドへようこそ！」
+  - 要約: キーダ「インクランドへようこそ！」（セット3『Into the Inklands』の導入）。
+- [B] **Della Duck – Unstoppable Mom**（set:03-into-the-inklands 106/204 EN 3、日本語名: デラ・ダック – 無敵のママ）
+  - 原文: "“I survived the moon. How tough could the flooded Inklands be?”"
+  - 日本語公式訳: 「「私は月で10年ひっどい味のガム嚙んでたのよ。 / フラッドまみれがなんだってのよ？」」
+  - 要約: デラ・ダック「月で生き延びた私が、洪水に浸かったインクランドで怖気づく？」。
+- [B] **Kit Cloudkicker – Spunky Bear Cub**（set:03-into-the-inklands 148/204 EN 3、日本語名: キット・クラウドキッカー – 活発なクマの子）
+  - 原文: "Thrilled to have his airfoil back, he launched into the Inklands."
+  - 日本語公式訳: 「愛用のスカイボードを取り戻したことに興奮して、彼はインクランドに飛び立った。」
+  - 要約: キットはエアフォイルを取り戻し、インクランドへ飛び立った。

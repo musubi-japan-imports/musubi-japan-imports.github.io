@@ -1,0 +1,60 @@
+---
+id: character:basil
+names: {en: "Basil", ja: ""}
+type: character
+first_appearance: set:02-rise-of-the-floodborn
+related: []
+sources:
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+confidence: official
+motivation: {summary: "", source: "", confidence: ""}
+flavor:
+  - {card: "Basil – Perceptive Investigator", set: set:02-rise-of-the-floodborn, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Hypnotic Strength", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Hypnotic Deduction", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Basil's Magnifying Glass", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Basil – Hypnotized Mouse", set: set:06-azurite-sea, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Olivia Flaversham – The Toymaker's Daughter", set: set:06-azurite-sea, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Basil – Secret Informer", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+conflicts: []
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md]
+updated: 2026-12-12
+---
+
+## 概要
+- [official] Shimmering Skies でジャファーに催眠をかけられ、壊れた王冠探しに使われる。Archazia's Island で「王冠の最後の欠片！ジャファーが喜ぶ」[official: r2 カード]。
+
+## 時系列での登場
+- （未収集）
+
+## 関連
+- なし
+
+## 矛盾・未解決
+- なし
+- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Basil – Perceptive Investigator**（set:02-rise-of-the-floodborn 140/204 EN 2、日本語名: バジル – 鋭い私立探偵）
+  - 原文: "'There is no question: something is afoot in the Great Illuminary.'"
+  - 日本語公式訳: 「「疑問の余地はない。この大イルミナで何かが進行しているのだ」」
+  - 要約: バジル「大イルミナで何かが進行している、疑いの余地はない」。大イルミナ内部の陰謀の予兆。
+- [A] **Hypnotic Strength**（set:05-shimmering-skies 59/204 EN 5）
+  - 原文: "Suddenly, Basil felt a strong desire to find the broken crown."
+  - 要約: 突然、バジルは壊れた王冠を探したい強い欲求に駆られた（ジャファーの催眠）。
+- [A] **Hypnotic Deduction**（set:05-shimmering-skies 94/204 EN 5）
+  - 原文: "“A security device! Easily defeated, of course. Once I make room for the crown, I . . . can . . . bring . . . it . . . to . . . him."
+  - 要約: バジル（催眠中）「王冠のための場所を空けたら…それを…彼に…届ける」。
+- [A] **Basil's Magnifying Glass**（set:05-shimmering-skies 166/204 EN 5）
+  - 原文: "“I say, a piece of the Hexwell Crown!” —Basil"
+  - 要約: バジル「おや、ヘックスウェル・クラウンの欠片だ！」
+- [A] **Basil – Hypnotized Mouse**（set:06-azurite-sea 79/204 EN 6）
+  - 原文: "“Hmm. Footprints from a large . . . owl? With droplets of water? Clearly some avian menace has crossed the Azurite Sea and absconded with the crown!”"
+  - 要約: バジル（催眠中）「大きなフクロウの足跡…水滴…鳥類の脅威がアズライト海を渡り王冠を盗んだ！」（フクロウ＝アーケイジアの示唆）。
+- [A] **Olivia Flaversham – The Toymaker's Daughter**（set:06-azurite-sea 92/204 EN 6）
+  - 原文: "She had searched high and low in the Illuminary for any hint of Basil. Instead, she found something completely unexpected . . ."
+  - 要約: オリビアはバジルの手がかりを求めてイルミナ中を探したが、まったく予想外のものを見つけた…
+- [A] **Basil – Secret Informer**（set:07-archazias-island 93/204 EN 7）
+  - 原文: "'The final part of the crown! Jafar will be pleased.'"
+  - 要約: バジル「王冠の最後の欠片！ジャファーが喜ぶ」。

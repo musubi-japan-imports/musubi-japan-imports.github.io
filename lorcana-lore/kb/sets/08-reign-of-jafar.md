@@ -1,20 +1,25 @@
 ---
 id: set:08-reign-of-jafar
-names: {en: "Reign of Jafar", ja: ""}
+names: {en: "Reign of Jafar", ja: "ジャファーの王権"}
 type: set
 first_appearance: set:08-reign-of-jafar
 related: [media:iq-palace-heist, character:jafar, concept:hexwell-crown, media:collectors-guide-sets-5-8]
 sources:
   - https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative
+  - https://disneylorcana.jp/card/7443/
+  - https://uribimog.com/disney-lorcana-reign-of-jafar/
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-coverage: {official_story: none, flavor_text: none, media: partial, ja_names: none, motivations: none}
+release: ja: 2026-02-21
+coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] 公式 narrative 記事 "HIS REIGN BEGINS"（2025-05）。Illumineer's Quest: Palace Heist（Hexwell Crown 奪還）と連動。
+- 日本語版（タカラトミー）: 「ジャファーの王権」 発売 2026-02-21 [r4]。
 
 ## 時系列での登場
 - （未収集）
@@ -28,3 +33,24 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Scarab**（set:08-reign-of-jafar 83/204 EN 8）
+  - 原文: "“If we can catch one, maybe we can recalibrate it to help us get rid of Jafar's illusions!” / —Venturo, an Illumineer"
+  - 要約: ヴェンチュロ「一匹捕まえて再調整すれば、ジャファーの幻影を消せるかも！」（セット8、ジャファーの幻影）。
+- [A] **Wasabi – Always Prepared**（set:08-reign-of-jafar 158/204 EN 8）
+  - 原文: "“Okay, so the plan is ‘leave Wasabi to watch our backs while we steal the crown.' Good to know.”"
+  - 要約: ワサビ「計画は『ワサビが見張り、その間に王冠を盗む』ね」（ジャファーから王冠を奪還する計画）。
+- [A] **Roquefort – Lock Expert**（set:08-reign-of-jafar 172/204 EN 8）
+  - 原文: "“Jafar will never expect us to hide lore from him in his own safe! How exciting!'"
+  - 要約: ロックフォール「ジャファーの金庫にロアを隠すなんて、ジャファーは予想しないぞ！」
+- [B] **Jock – Attentive Uncle**（set:08-reign-of-jafar 112/204 EN 8）
+  - 原文: "“Settle in, ye wee pups, and let Uncle Jock tell ye a story about some Illumineers and a mad adventure . . .”"
+  - 要約: ジョック「イルミニアたちと狂った冒険の話をしてやろう…」
+- [B] **Jeweled Collar**（set:08-reign-of-jafar 120/204 EN 8）
+  - 原文: "Archazia created many wondrous things, but none as beautiful as this."
+  - 要約: アーケイジアは多くの驚異を生み出したが、これ（宝石の首輪）ほど美しいものはない。
+- [B] **Go Go Tomago – Mechanical Engineer**（set:08-reign-of-jafar 159/204 EN 8）
+  - 原文: "“Check it out! This ‘ink’ offers so many possibilities.”"
+  - 要約: ゴー・ゴー「この『インク』には無限の可能性がある」。

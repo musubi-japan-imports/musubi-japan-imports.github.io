@@ -1,0 +1,71 @@
+---
+id: event:the-flood
+names: {en: "The Flood (ink flood)", ja: "（インクの）洪水 / フラッド"}
+type: event
+first_appearance: set:02-rise-of-the-floodborn
+related: []
+sources:
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+confidence: official
+conflicts: []
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+updated: 2026-12-12
+---
+
+## 概要
+- [official] 鍵のかかった lorebook が開かれ、大イルミナが損傷、6 色すべてが混ざったインクの洪水が発生し、触れたグリマーが Floodborn に変わった [official: r4 — disneylorcana.com story/roar, s2-announcement, タカラトミー story]。2026 年の公式記事は "mistakenly flooded through the halls of the Great Illuminary" と表現 [official]。ロア（ピーター・パンの短剣、呪文書など）が流出 [official: r2]。洪水の中で Venturo が足をすくわれる [official: タカラトミー]。
+
+## 時系列での登場
+- （未収集）
+
+## 関連
+- なし
+
+## 矛盾・未解決
+- なし
+- 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
+
+## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Elsa – Gloves Off**（set:02-rise-of-the-floodborn 19/P1 EN 2）
+  - 原文: "The power of ice may not stop the flood, but it will help protect Lorcana."
+  - 要約: 氷の力ではフラッド（洪水）を止められないが、ロルカナを守る助けになる。
+- [A] **Cheshire Cat – Always Grinning**（set:02-rise-of-the-floodborn 74/204 EN 2、日本語名: チェシャ猫 – ニヤニヤニャーニャー）
+  - 原文: "Alice felt quite confused. “But I don’t see much ink here at all. How can the flood still be changing the Inklands?” / “Things are always changing, you know,” said the cat. “It would be quite a change if they didn’t.”"
+  - 日本語公式訳: 「アリスはとても混乱しました。「でもここにはインクなんて全然ないわ。なのに、この洪水はインクランドを変化させ続けてるの？」 / 「物事は変化し続けるものなんだニャ」猫は言いました。「変化が止まったりしたら、それこそ大変な変化だニャ」」
+  - 要約: アリス「インクがほとんどないのに、なぜフラッドはまだインクランドを変え続けるの？」チェシャ猫「物事は常に変わるものさ」。フラッドが土地を変容させ続けている描写。
+- [A] **Queen of Hearts – Impulsive Ruler**（set:02-rise-of-the-floodborn 119/204 EN 2、日本語名: ハートの女王 – 衝動的な支配者）
+  - 原文: "The glow of lore in the flood caught her eye. “The spellbook!” she cried. “Don’t let it get away!”"
+  - 日本語公式訳: 「フラッドの中のロアの輝きが女王の目をとらえた。「呪文書だ！」女王は叫んだ。「取り逃がすんじゃないよ！」」
+  - 要約: ハートの女王がフラッドの中にロアの輝きを見つけ「呪文書だ！逃がすな！」と叫ぶ。流出した呪文書（Sorcerer's Spellbook 系）の争奪。
+- [A] **Peter Pan's Dagger**（set:02-rise-of-the-floodborn 135/204 EN 2、日本語名: ピーター・パンの短剣）
+  - 原文: "Like so much other lore, Peter Pan's dagger was safe in the Great Illuminary until the flood."
+  - 日本語公式訳: 「他の無数のロアと同様、ピーター・パンの短剣も大イルミナで安全に保管されていた。フラッドが起こるまでは。」
+  - 要約: ピーター・パンの短剣を含む多くのロアは、フラッドまで大イルミナ（Great Illuminary）に安全に保管されていた。大イルミナ＝ロアの保管庫。
+- [A] **Chief Bogo – Respected Officer**（set:02-rise-of-the-floodborn 175/204 EN 2、日本語名: ボゴ署長 – 一目置かれた警官）
+  - 原文: "“We can confirm the ink flood was caused by an explosion. We have it under control—now clear the area.”"
+  - 日本語公式訳: 「「インクの大量漏洩は爆発が原因であることが確認されました。状況は制御下にあります…この場所から解散してください」」
+  - 要約: ボゴ署長「インクのフラッドは爆発によるものと確認された」。フラッドの原因＝爆発という作中証言。
+- [A] **Alan-a-Dale – Rockin' Rooster**（set:05-shimmering-skies 20/204 EN 5）
+  - 原文: "'Thank you! Now here's a little ditty for our floodborn friends that we call 'Martin and the Flood.''"
+  - 要約: アラン・ア・デイル「フラッドボーンの友へ贈る歌、『マーティンとフラッド』」。オリジナル・フラッドボーン「マーティン」の言及。
+- [A] **Metamorphosis**（set:12-wilds-unknown 31/204 EN 12）
+  - 原文: "'The vine is full of flood ink. You won't believe what it can do with a little encouragement!' / —Isabela Madrigal"
+  - 要約: イザベラ「ヴァインはフラッドのインクに満ちている。ちょっと後押しすると驚くことができる」。
+- [A] **Cobra Bubbles – Just a Social Worker**（set:g1-gateway 4/204 EN 2、日本語名: コブラ・バブルス – ただの福祉局員ですよ）
+  - 原文: "'Let me get this straight. Your ‘magic’ spellbook got washed away in a flood of ‘magic’ ink?'"
+  - 日本語公式訳: 「「つまり、こういうことかな。君の『魔法の』呪文書が『魔法の』大水に流された、と？」」
+  - 要約: コブラ・バブルス「つまり君の『魔法の』呪文書が『魔法の』インクの洪水に流されたと？」。Gateway（入門セット）の導入ストーリー。
+- [B] **Magic Broom – Industrial Model**（media:iq-deep-trouble 188/204 EN 2、日本語名: 魔法のほうき – 産業用モデル）
+  - 原文: "Even with a hauling weight of “seriously, a lot,” it can only do so much in a magical flood."
+  - 日本語公式訳: 「仕様上の運搬重量は「マジでたくさん」となってはいるけど、魔法の大水の中ではできることも限られるんだ。」
+  - 要約: 運搬能力が「マジでたくさん」の箒でも、魔法の洪水の中ではできることは限られる。
+- [B] **Little John – Loyal Friend**（set:02-rise-of-the-floodborn 84/204 EN 2、日本語名: リトル・ジョン – 義理堅い友）
+  - 原文: "'What’s the rush, Rob? Take a load off! There’s plenty of time to go lookin’ for lore lost in that crazy ink.'"
+  - 日本語公式訳: 「「何あわててんだ、ロビン？しっかり休もうぜ！イカレたインクに流されたロアを探しに行く時間なら、まだたっぷりあるさ」」
+  - 要約: リトル・ジョン「イカれたインクに流されたロア（物語の欠片）を探しに行く時間はたっぷりある」。フラッドでロアが流出したことを示す。
+- [B] **Della Duck – Unstoppable Mom**（set:03-into-the-inklands 106/204 EN 3、日本語名: デラ・ダック – 無敵のママ）
+  - 原文: "“I survived the moon. How tough could the flooded Inklands be?”"
+  - 日本語公式訳: 「「私は月で10年ひっどい味のガム嚙んでたのよ。 / フラッドまみれがなんだってのよ？」」
+  - 要約: デラ・ダック「月で生き延びた私が、洪水に浸かったインクランドで怖気づく？」。
