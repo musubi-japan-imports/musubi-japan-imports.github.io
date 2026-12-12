@@ -29,6 +29,9 @@ queries: ["Illumineer's Quest Deep Trouble story Ursula", "Illumineer's Quest Pa
   - エンティティ: [[media:iq-great-hunny-rescue]] [[character:piglet]] [[character:winnie-the-pooh]] [[faction:the-vine]]
 - [secondary] 収録カード名の例: "Mickey Mouse - Rescued from the Entrance"、"Sulley - Rescued from the Garden"、"Tightening Grip"、"Overwhelm"（全 37 枚）。「Entrance」「Garden」は Vine 内部の部屋（chambers）名と推定[community]。 [via search summary]
   - 出典: https://mightymeeple.com/products/mickey-mouse-rescued-from-the-entrance-1-37-illumineers-quest-the-great-hunny-rescue ; https://mightymeeple.com/products/sulley-rescued-from-the-garden-4-37-illumineers-quest-the-great-hunny-rescue
+- [secondary] 判明しているカード（小売カードリスト）: #1 Mickey Mouse - Rescued from the Entrance / #2 Rapunzel - Rescued from the Darkness / #3 Chamber Guardian - Vine Protector / #4 Sulley - Rescued from the Garden / #5 Maleficent - Rescued from the Staircase。総数は 37/38/42 と不一致。 [via search summary]
+  - 出典: https://sparkl.gg/lorcana/illumineers-quest-the-great-hunny-rescue/ ; https://www.houseofcardsnco.com.au/sets/lor-illumineer-s-quest/illumineer-s-quest-the-great-hunny-rescue ; https://wiki.mushureport.com/wiki/Illumineer's_Quest_-_The_Great_Hunny_Rescue
+  - エンティティ: [[location:vine-entrance]] [[location:vine-darkness]] [[location:vine-garden]] [[location:vine-staircase]] [[character:chamber-guardian]]（地名は Vine 内部の chamber 名と推定[community]）
 - [secondary] 構成: 60 枚構築済み×2、50 枚シナリオデッキ、ゲームボード、4 難易度、MSRP $59.99。インディアナポリス（Gen Con）で先行。 [via search summary]
 - conflict: 発売日 2026-10-02 / 10-03 / 10-13 / 10-23。
 ## 未確認・追加調査候補

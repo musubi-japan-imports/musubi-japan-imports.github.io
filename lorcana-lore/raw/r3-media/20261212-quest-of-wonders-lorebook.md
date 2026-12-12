@@ -23,6 +23,11 @@ queries: ["\"Quest of Wonders\" Illumineer's Lorebook Shanzay diary Lorcana", "Q
   - エンティティ: [[character:rayyan]]
 - [secondary] D23 2026 で「新しい in-world lorebook」が先行販売。ScreenRant は「ほぼ完売」と報道。 [via search summary]
   - 出典: https://disneyparksblog.com/products/reveals-and-announcements-from-the-disney-lorcana-panel-at-d23-2026/ ; https://screenrant.com/disney-lorcana-quest-of-wonders-illumineers-lorebook-book/
+- [secondary] Archazia は古代の Illumineer。Storylore（wiki）では Jafar が Archazia の島を堕落させ、主人公たちは後に砂時計に閉じ込められた Archazia を発見する。 [via search summary]
+  - 出典: https://wiki.mushureport.com/wiki/Lorcana_Storylore
+  - 備考: Palace Heist の Giant Hourglass（Jafar のアイテム）と符合[community]。
+- [secondary] 「裏切り」の当事者は公開情報からは不明（公式説明は "a tragic betrayal" のみ）。 [via search summary]
+
 ## conflict
 - 形式: 版元=日記形式の物語本 / Fandom wiki=「graphic novel」/ GameSpot=「art book」。
 - プロモカード名: 「Pegasus – Searching High and Low」(小売) と wiki の「Pegasus - Searching Far and Wide」が食い違う（Peter Pan 側と取り違えの可能性）。

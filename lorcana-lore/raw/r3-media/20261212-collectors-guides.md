@@ -17,6 +17,12 @@ queries: ["Official Collector's Guide Sets 1-4 story contents", "Official Collec
   - 出典: https://www.disneylorcana.com/en-US/news/2026/04/books-announcement ; https://shop.asmodee.ca/en/rav13000011
 - [community] 短編は Ravensburger Narrative team 執筆、未公開アートを含む（ファン podcast 説明文）。 [via search summary]
   - 出典: https://shows.acast.com/theinktable/episodes/6820bcdc182b2144affe519f
+- [secondary] 各巻の**書き下ろし短編**（wiki のみ、公式・小売で未確認）: Sets 1–4 =「A Fantastic Discovery」「Adventures on the Horizon」の 2 編 / Sets 5–8 =「Encountering Archazia」「The Vanishing Act」「The Mole and the Street Rat」の 3 編。 [via search summary]
+  - 出典: https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_1-4 ; https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8
+  - エンティティ: [[media:short-story-a-fantastic-discovery]] [[media:short-story-adventures-on-the-horizon]] [[media:short-story-encountering-archazia]] [[media:short-story-the-vanishing-act]] [[media:short-story-the-mole-and-the-street-rat]] [[character:archazia]]
+  - 備考[community]: "The Mole and the Street Rat" は Basil 系の "mole"（もぐら/スパイ）と Aladdin（street rat）の組合せを示唆。Palace Heist の Basil - Shadow Sleuth と関連する可能性。
+  - conflict: r3 の先行ファイルでは「A Fantastic Discovery」「Adventures on the Horizon」を公式サイト掲載の短編として挙げた（wiki の Storylore 一覧由来）。Collector's Guide 書き下ろしか、サイト掲載かは要確認。
+
 ## conflict
 - Sets 9–13 の収録: Miniature Market は Attack of the Vine! の代わりに「Wilds Kingdom」(= Wilds Unknown の誤記か) を挙げる。9–13 は 5 セットのはずなので両方入る可能性。
 ## 未確認・追加調査候補

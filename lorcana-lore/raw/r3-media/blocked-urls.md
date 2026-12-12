@@ -72,3 +72,8 @@ method: WebFetch/curl が proxy 403（許可ホスト外）で読めなかった
 - [B] https://www.laughingplace.com/disney-parks/disney-lorcana-offerings-festival-of-the-arts-2027/
 - [B] https://www.laughingplace.com/w/disney-merchandise/disney-lorcana-illumineers-quest-deep-trouble-review/
 - [B] https://www.miniaturemarket.com/Lorcana-TCG-Official-Collector-s-Guide-Sets-9-13-New-Arrival/RVN13000011
+- [B] https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_1-4
+- [B] https://wiki.mushureport.com/wiki/Official_Collector's_Guide:_Sets_5-8
+- [B] https://wiki.mushureport.com/wiki/Lorcana_Storylore
+- [B] https://wiki.mushureport.com/wiki/Illumineer's_Quest_-_The_Great_Hunny_Rescue
+- [B] https://sparkl.gg/lorcana/illumineers-quest-the-great-hunny-rescue/
