@@ -29,7 +29,7 @@ source_ja: https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff6406
   - 出典: https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json （card_identifier で検索、2026-12-12 取得） [official]
 - **[A] Alan-a-Dale – Rockin' Rooster** （20/204 EN 5）
   - 原文: "'Thank you! Now here's a little ditty for our floodborn friends that we call 'Martin and the Flood.''"
-  - 要約: アラン・ア・デイル「フラッドボーンの友へ贈る歌、『マーティンとフラッド』」。オリジナル・フラッドボーン「マーティン」の言及。
+  - 要約: アラン・ア・デイル「フラッドボーンの友へ贈る小唄、『マーティンとフラッド』」。オリジナルキャラ「マーティン」（後に set14 でイルミニアと明記）の初出級。フラッドでの出来事を歌った曲か。
   - エンティティ: [[set:05-shimmering-skies]] [[character:martin]] [[concept:floodborn]] [[event:the-flood]]
   - 出典: https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json （card_identifier で検索、2026-12-12 取得） [official]
 - **[A] Minnie Mouse – Compassionate Friend** （24/204 EN 5）

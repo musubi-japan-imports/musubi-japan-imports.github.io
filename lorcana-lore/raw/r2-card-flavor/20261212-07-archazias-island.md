@@ -19,7 +19,7 @@ source_ja: https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff6406
 
 - **[A] Amber Coil** （41/204 EN 7）
   - 原文: "Martin smiled as the coil snapped into place and he felt a surge of healing energy."
-  - 要約: マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とオリジナルキャラ・マーティン。
+  - 要約: マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とイルミニアのマーティン（set14 #4 で 'Martin the Illumineer'）。
   - エンティティ: [[set:07-archazias-island]] [[concept:coil]] [[character:martin]]
   - 出典: https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json （card_identifier で検索、2026-12-12 取得） [official]
 - **[A] Jafar – Newly Crowned** （51/204 EN 7）

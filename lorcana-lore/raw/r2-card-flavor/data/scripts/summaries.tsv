@@ -68,7 +68,7 @@
 70	C	「チームで一番大きなグリマーではないが…」。「グリマー」が作中呼称として使われる例。	concept:glimmer
 71	A	ガゼル「こんばんは、ロルカナ！団結した時に何が可能かを祝う夜です」。セット5の祝祭（大イルミナの舞踏会）。	location:lorcana set:05-shimmering-skies
 72	A	モアナ「イルミナを隅々まで調べ、クロミコンを見つけ、イルミナを修復する」。セット5の主題＝大イルミナ修復とクロミコン。	concept:chromicon location:great-illuminary
-73	A	アラン・ア・デイル「フラッドボーンの友へ贈る歌、『マーティンとフラッド』」。オリジナル・フラッドボーン「マーティン」の言及。	character:martin concept:floodborn event:the-flood
+73	A	アラン・ア・デイル「フラッドボーンの友へ贈る小唄、『マーティンとフラッド』」。オリジナルキャラ「マーティン」（後に set14 でイルミニアと明記）の初出級。フラッドでの出来事を歌った曲か。	character:martin concept:floodborn event:the-flood
 74	A	ミニー「あれはイルミナの一部？助けなきゃ！」（大イルミナの崩落）。	location:great-illuminary
 75	A	白ウサギ「イルミナから欠片が落ちた？！手遅れになる前に知らせなきゃ」。大イルミナ崩壊の危機。	location:great-illuminary
 76	B	巨鯨モンストロがアズライト海の水面に現れる。アズライト海の初出級。	location:azurite-sea
@@ -115,7 +115,7 @@
 117	B	パスカルはアーケイジアの花壇に入り込んで出てこない。	character:archazia location:archazias-island
 118	B	アーケイジアの穏やかな存在がペパの暗い気分を晴らした。	character:archazia
 119	C	心が戻るとテ・フィティが本来の姿に戻った（映画の再現）。	
-120	A	マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とオリジナルキャラ・マーティン。	concept:coil character:martin
+120	A	マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とイルミニアのマーティン（set14 #4 で 'Martin the Illumineer'）。	concept:coil character:martin
 121	A	ジャファー「ヘックスウェル・クラウンがついに我が物に。ロルカナのいかなる力も我に抗えぬ！」（セット7の結末→セット8『Reign of Jafar』）。	character:jafar concept:hexwell-crown set:07-archazias-island
 123	A	アーケイジアの図書館は博識なフクロウ（アルキメデス）にとっても知識の宝庫だった。	character:archazia location:archazias-island
 124	B	フローラ「罠を動かしてもアーケイジアは気にしないわ」（島には罠がある）。	character:archazia location:archazias-island

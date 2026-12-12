@@ -78,7 +78,7 @@ method: data/cards-flavor.csv（全 3,226 枚・フレーバー 1,912 件）を�
 - `[[concept:prophecy]]` 予言（マドリガル家） — 4 件: set4#19 Mirabel Madrigal; set4#47 Luisa Madrigal; set4#55 Pico; set4#97 We Don’t Talk About Bruno
 - `[[concept:mixed-ink]]` ミックスインク — 4 件: set4#36 Belle; set7#90 Hiro Hamada; set11#96 Freeze the Vine; set13#89 Peter Pan
 - `[[character:hades]]` ハデス — 4 件: set4#145 Hades; set5#130 Glimmer vs Glimmer; set13#96 Cetus; set13#156 Hades
-- `[[character:martin]]` マーティン（フラッドボーン） — 4 件: set5#20 Alan-a-Dale; set7#41 Amber Coil; set7#120 Emerald Coil; set12#7 Alan-a-Dale
+- `[[character:martin]]` マーティン（イルミニア） — 4 件: set5#20 Alan-a-Dale; set7#41 Amber Coil; set7#120 Emerald Coil; set12#7 Alan-a-Dale
 - `[[character:hana]]` ハナ（イルミニア） — 4 件: set10#9 Webby Vanderquack; set10#80 Emily Quackfaster; set13#72 Source of the Vine; set13#206 Absorbing Bloom
 - `[[concept:sorcerers-spellbook]]` 魔法使いの呪文書 — 3 件: set2#119 Queen of Hearts; set3#82 Peter Pan; gateway1#4 Cobra Bubbles
 - `[[concept:edge-of-lorcana]]` ロルカナの果て — 3 件: set3#121 Prince Eric; set4#148 John Silver; quest2#151 Ludwig von Drake
@@ -114,16 +114,19 @@ method: data/cards-flavor.csv（全 3,226 枚・フレーバー 1,912 件）を�
 1. **The First Chapter / Rise of the Floodborn**: グリマーは魔法のインクで「再創造」され新世界ロルカナに来る（Elsa promo）。大イルミナ＝「巨大な物語の鍛冶場」かつロアの保管庫。フラッド（インクの洪水）でロア（ピーター・パンの短剣、呪文書など）が流出（Peter Pan's Dagger, Queen of Hearts）。ボゴ署長は原因を「爆発」と証言。ロアブックが鍵をかけられる事件（Judy Hopps）。
 2. **Into the Inklands**: 流出ロアを求めてグリマーとヴィランがインクランドを探索（インクランナー、ハートの女王の領土拡大）。アースラが「計画のため」最強のロアを求める。イルミニア・ヴェンチュロ初登場。『ロルカナの果て』の謎の建造物（Prince Eric）。
 3. **Ursula's Return / Deep Trouble**: アースラがヘックスウェル・クラウンとトリトンの三叉槍を狙い、グリマーを「絡め取る（entangle）」。ミックスインクが変化をもたらす（Belle）。マドリガル家の予言の欠片探し。ハデスが裏で便乗。王冠は割れて Half Hexwell Crown に。
-4. **Shimmering Skies**: 大イルミナが崩れ始め、修復のために6色の**クロミコン**（各銘文: Amber『弱き者を慰めよ』, Amethyst『力のために力を求めるな』, Emerald『変化の風を信じよ』, Ruby『恐れを置いていけ』, Sapphire『知識は永遠』, Steel『意志強き者、戦いに強し』）を集める。ジャファーがバジルを催眠し壊れた王冠を狙う。グリマーは倒されると『ロアブックに追放』される（Glimmer vs Glimmer）。フラッドボーンのマーティン。
+4. **Shimmering Skies**: 大イルミナが崩れ始め、修復のために6色の**クロミコン**（各銘文: Amber『弱き者を慰めよ』, Amethyst『力のために力を求めるな』, Emerald『変化の風を信じよ』, Ruby『恐れを置いていけ』, Sapphire『知識は永遠』, Steel『意志強き者、戦いに強し』）を集める。ジャファーがバジルを催眠し壊れた王冠を狙う。グリマーは倒されると『ロアブックに追放』される（Glimmer vs Glimmer）。イルミニアのマーティン（歌『Martin and the Flood』）。
 5. **Azurite Sea → Archazia's Island**: ジャファーが王冠の片割れを追い、フクロウ（アーケイジア）がアズライト海を越えて王冠を持ち去った痕跡。島の発見。アーケイジア（巨大なフクロウ、図書館・思考の巻物・罠の作り手）、イルミニアのシャンゼイ/ヴェンチュロとマーティンが6色の**コイル**を装着。島は大イルミナより古いかもしれない。ヘックスウェルの力で王冠が復元され、ジャファーが戴冠。
 6. **Reign of Jafar / Palace Heist**: ジャファーの幻影（スカラベで対抗）、王冠の奪還作戦、ジャファーの金庫にロアを隠す。ロルカナの果ての『暗い虚無』（Ludwig Von Drake）。
 7. **Whispers in the Well**: 大イルミナの放棄された研究室で破られたロアブックのページ、不完全な幽霊のようなグリマー『囁き（whispers）』。インクウェル洞窟・神秘の遺跡。イルミニア・ハナの著書『ハナのハーバリウム』、謎の『キュレーター』、主のいない部屋のインクキャスター。
 8. **Winterspell**: ミックスインクに満ちた巨大な**ヴァイン**が出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。
 9. **Wilds Unknown**: ヴァインがロルカナを覆い、世界が『大きくなった』。イルミニア・アマズ（砂漠・遺跡、インクキャスター）。辺境インクランドの砂漠遺跡。
 10. **Attack of the Vine!**: ヴァインがフラッドのインクを吸い、ロルカナのインクを吸い尽くす脅威（Hana）。ヴァインがグリマーの複製（Created by the Vine / vineling）を生み、城やストーンサークルを奪う（Taken/Overrun by the Vine）。ハデスもヴァインを利用しようとする。
+11. **The Great Hunny Rescue（Illumineer's Quest 3）**: プーの仲間（Hunny Barbarian 等）がヴァインと戦う。ヴァインはミックスインクを糧にし、種が根を伸ばす。'Made by the Vine' の複製。
+12. **Hyperia City（set14）**: 舞台は都市ハイペリア・シティ。マーリンが鍛造する**インクドロップ**（ジオード由来）がシア・カーンの企業により流通し、ビッグ・ヒーロー6が研究。インクドロップの出所の捜査。新イルミニア **Cordelia**。インクキャスターは持ち主の趣味に合わせた形になる。Floodborn は 0 枚。
 
 ## 4. 矛盾・注意
 - Judy Hopps の文言: set2 は "that locked lorebook"、set9（Fabled 再録）は "the locked lorebook"（意味上の差はなし）。
 - （訂正済み）プロモ番号（例 37/P1 EN 4）を通常番号と誤結合しないよう日本語結合を修正済み。
 - conflict: Lantern（set1 #33 / gateway1 再録）の英語フレーバー "Lanterns fill the sky on one special night…" に対し、日本語版データはラプンツェルの台詞『この光は…毎年私の誕生日に現れるのよ…』。日本語版独自のフレーバーの可能性（要現物確認）。
+- set14 / Q3 は Lorcast スナップショット（bertcafecito/disney-lorcana-datahub）から別途抽出したので、上の頻度表には含まれない。
 - 日本語公式訳は本データではセット1〜4・Gateway・Deep Trouble のみ。セット5以降の日本語名は未収録。

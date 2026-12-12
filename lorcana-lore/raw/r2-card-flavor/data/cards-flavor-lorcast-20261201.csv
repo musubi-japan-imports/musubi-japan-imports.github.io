@@ -1,0 +1,391 @@
+set_code,set_name,number,type,name,subtitle,classifications,rarity,flavor_text
+14,Hyperia City,1,Character,Fru Fru,VIP Guest,Storyborn|Ally,Common,Gazelle's soaring voice and epic performances made Fru Fru feel ten feet tall.
+14,Hyperia City,2,Character,Abuelita,Loving Grandmother,Storyborn|Ally,Common,"Shoes held the family together, but music will now bring the family joy."
+14,Hyperia City,3,Character,Max Goof,Music Lover,Storyborn|Hero,Uncommon,
+14,Hyperia City,4,Character,Gazelle,Pop Diva,Dreamborn|Ally,Common,"""A very special shout-out to Martin the Illumineer over on rhythm guitar!"""
+14,Hyperia City,5,Character,Pete,Suave Showoff,Storyborn,Common,"""Powerline's going to want a picture with me."""
+14,Hyperia City,6,Character,Miriam Mendelsohn,Front-Row Fan,Storyborn|Ally,Uncommon,"""He looked at me! He looked right at me!"""
+14,Hyperia City,7,Character,Priya Mangal,Immovable Fan,Storyborn|Ally,Common,"""Front row is the best row!"""
+14,Hyperia City,8,Character,Yax,Concert Goer,Storyborn|Ally,Uncommon,"""Oh, wow, man. The stage is lit up like the Great Illuminary. Wait . . . 'Illuminary' . . . Is that why they call it that? Whoa . . ."""
+14,Hyperia City,9,Character,Judy Hopps,Helpful Officer,Storyborn|Hero|Detective,Common,"""Is it the heat? Or are you just starstruck?"""
+14,Hyperia City,10,Character,Miguel Rivera,Promising Musician,Storyborn|Hero,Common,"""I'm gonna be a musician!"""
+14,Hyperia City,11,Character,Nick Wilde,Inquisitive Harbormaster,Dreamborn|Ally|Detective,Rare,
+14,Hyperia City,12,Character,P.J. Pete,Devoted Fan,Storyborn|Ally,Common,"""Powerline really is the best!"""
+14,Hyperia City,13,Character,Mr. Manchas,Service with a Smile,Storyborn|Ally,Common,"""Your Nonstop Rooftop Pop-Up show was brilliant!"""
+14,Hyperia City,14,Character,Nick Wilde,Toy Drive Officer,Dreamborn|Ally|Detective,Super_rare,
+14,Hyperia City,15,Character,Clawhauser,Safety Officer,Storyborn|Ally|Detective,Uncommon,
+14,Hyperia City,16,Character,Elisa Maza,Hardworking Detective,Storyborn|Hero|Detective,Uncommon,"""Where are these geodes coming from?"""
+14,Hyperia City,17,Character,Powerline,Megastar,Storyborn,Legendary,
+14,Hyperia City,18,Character,Lionheart,Incumbent Mayor,Storyborn,Rare,
+14,Hyperia City,19,Character,Aurora,Delightful Musician,Dreamborn|Hero|Princess,Legendary,
+14,Hyperia City,20,Character,Russel,Finding Adventure,Storyborn|Hero,Rare,
+14,Hyperia City,21,Character,Miguel Rivera,Street Musician,Storyborn|Hero,Rare,
+14,Hyperia City,22,Character,Goofy,Knows the Band,Dreamborn|Hero,Rare,"""I'm with these folks!"""
+14,Hyperia City,23,Character,Mickey Mouse,Best in Town,Dreamborn|Hero,Super_rare,
+14,Hyperia City,24,Character,Judy Hopps,Always Vigilant,Dreamborn|Hero|Detective,Rare,
+14,Hyperia City,25,Character,Nick Wilde,Providing Backup,Storyborn|Ally|Detective,Uncommon,
+14,Hyperia City,26,Character,Miguel Rivera,Accomplished Musician,Dreamborn|Hero,Uncommon,
+14,Hyperia City,27,Action|Song,Shed Your Weary Load,,,Rare,
+14,Hyperia City,28,Action|Song,Never Too Far Apart,,,Rare,
+14,Hyperia City,29,Action|Song,Remember Me,,,Super_rare,
+14,Hyperia City,30,Action|Song,Never Gonna Let You Cry,,,Uncommon,
+14,Hyperia City,31,Item,Ancestral Guitar,,,Common,
+14,Hyperia City,32,Item,Speaker Stack,,,Common,"""You're gonna sound great, I promise! The cheese adds, uh, cheesification."" / —Bobby Zimuruski"
+14,Hyperia City,33,Item,Mamá Imelda's Blessing,,,Common,"""Well, technically, she can add any condition she wants."" / —Department of Family Reunions clerk"
+14,Hyperia City,34,Location,Port Authority,Center Hub,Hyperia City,Uncommon,
+14,Hyperia City,35,Character,Owen Burnett,Xanatos's Assistant,Storyborn|Ally,Common,"""Mr. Xanatos is unconcerned with costs. Remove the obstacle at once."""
+14,Hyperia City,36,Character,Scuttle,Directing Traffic,Storyborn|Ally,Uncommon,"""When he showed me that whistle, I thought, 'It's fine. What's the worst that could happen?' Big mistake."" - Cordelia, an Illumineer"
+14,Hyperia City,37,Character,David Xanatos,Arcane Industrialist,Dreamborn|Villain,Common,"""It would seem that our fair city is hiding a few secrets after all."""
+14,Hyperia City,38,Character,Lexington,Fearless Flier,Storyborn|Ally|Gargoyle,Common,
+14,Hyperia City,39,Character,Merlin,Bauble Expert,Storyborn|Mentor|Sorcerer,Common,"""Ah, you finally found them, have you?"""
+14,Hyperia City,40,Character,Pepita,Watchful Alebrije,Storyborn|Ally,Uncommon,"Tio Oscar: ""Real alebrijes. Spirit creatures."" / Tia Rosita: ""They guide souls on their journey."""
+14,Hyperia City,41,Character,Archimedes,Has Had Enough,Storyborn|Ally,Common,
+14,Hyperia City,42,Character,Tia Victoria,Disapproving Ancestor,Storyborn|Ally,Common,"""Sit down and listen to your elders before you cause even more trouble!"""
+14,Hyperia City,43,Character,Dante,Enthusiastic Stray,Storyborn|Ally,Common,"""Good boy, Dante!"" - Miguel"
+14,Hyperia City,44,Character,Mamá Coco,Visiting the Park,Storyborn|Ally,Rare,"""I remember the letters my papá would send. They were full of poems he wrote me—I kept them all!"""
+14,Hyperia City,45,Character,Tinker Bell,Curious Fairy,Storyborn|Ally|Fairy,Common,"""Tink finds the most unusual things. It makes traveling together an adventure!""  / —Cordelia, an Illumineer"
+14,Hyperia City,46,Character,Madam Mim,Bauble Chaser,Dreamborn|Villain|Sorcerer,Common,"""Aha! A lovely little drop of power to fuel my wickedness."""
+14,Hyperia City,47,Character,Peter Pan's Shadow,Elusive Prankster,Storyborn|Ally,Uncommon,
+14,Hyperia City,48,Character,Dante,Strange and Endearing,Storyborn|Ally,Uncommon,
+14,Hyperia City,49,Character,Fox Xanatos,Charismatic Outlaw,Storyborn|Ally,Uncommon,"""Watch closely, Cordelia, and I'll show you how a star handles things."""
+14,Hyperia City,50,Character,Brooklyn,Full Throttle,Dreamborn|Ally|Gargoyle,Uncommon,"""I love this bike!"""
+14,Hyperia City,51,Character,Mama Imelda,No-Nonsense Ancestor,Storyborn|Mentor,Rare,"""I have several bones to pick with you!"" - Mama Imelda"
+14,Hyperia City,52,Character,Merlin,Ink Drop Tinkerer,Dreamborn|Mentor|Sorcerer,Rare,
+14,Hyperia City,53,Character,Goliath,Transformed Warrior,Dreamborn|Hero|Gargoyle,Rare,
+14,Hyperia City,54,Character,Dante,Loyal Alebrije,Storyborn|Ally,Super_rare,
+14,Hyperia City,55,Character,Rapunzel,Outgoing Artist,Dreamborn|Hero|Princess,Legendary,"""Hold on, Eugene - I need to get your nose right."""
+14,Hyperia City,56,Character,Demona,Imperious Spellcaster,Dreamborn|Villain|Gargoyle|Sorcerer,Super_rare,
+14,Hyperia City,57,Character,Merlin,Profoundly Curious,Dreamborn|Mentor|Sorcerer,Super_rare,
+14,Hyperia City,58,Character,Archimedes,Messenger Owl,Storyborn|Ally,Rare,
+14,Hyperia City,59,Character,Madam Mim,Resourceful Trickster,Dreamborn|Villain|Sorcerer,Legendary,
+14,Hyperia City,60,Action|Song,Everyone Knows Juanita,,,Common,
+14,Hyperia City,61,Action,Mim's Malice,,,Common,"""This malevolent masterpiece is my best curse yet!"""
+14,Hyperia City,62,Action|Song,Higitus Figitus,,,Common,
+14,Hyperia City,63,Action|Song,Un Poco Loco,,,Rare,
+14,Hyperia City,64,Action|Song,"Magnificent, Marvelous",,,Uncommon,. . . Mad Madam Mim
+14,Hyperia City,65,Action,Creative Inspiration,,,Rare,"""I love this city. Just me, my inkcaster, and some murals to paint."" - Cordelia, an Illumineer"
+14,Hyperia City,66,Item,Merlin's Wand,,,Uncommon,"""Just a little shortcut to move things along."" - Merlin"
+14,Hyperia City,67,Item,Inkcaster Skates,,,Rare,"""Part inkcaster. Part skates. All awesome."" / —Cordelia, an Illumineer"
+14,Hyperia City,68,Location,Merlin's Shop and Smithy,Magical Market,Hyperia City,Uncommon,"""If we don't have it, we can make it!"" / —Shop slogan"
+14,Hyperia City,69,Character,Trusty,Along for the Ride,Storyborn|Ally,Common,"""You're awful excited, Jock. What's goin' on out there?"" / —Trusty"
+14,Hyperia City,70,Character,Don Karnage,Khan's Courier,Storyborn|Villain|Prince|Pirate,Common,"""I, Don Karnage, plunderer of treasures and thief extraordinaire, can never be caught by the likes of you!"""
+14,Hyperia City,71,Character,Hiro Hamada,Versatile Inventor,Dreamborn|Super|Hero|Inventor,Uncommon,
+14,Hyperia City,72,Character,Go Go Tomago,Extreme Tester,Dreamborn|Super|Hero|Inventor,Common,"""If I go 6#% faster with one ink drop, what happens when I have two?"""
+14,Hyperia City,73,Character,Molly Cunningham,Remembers to Share,Storyborn|Ally,Uncommon,"""Mommy, Mommy! Look at all the shinies!"""
+14,Hyperia City,74,Character,Kit Cloudkicker,Irrepressible Bear,Storyborn|Ally,Common,"""Louie's got ink drops? You think he'll mind sharing some with us?"""
+14,Hyperia City,75,Character,Belle,Reflective Writer,Dreamborn|Hero|Princess,Uncommon,
+14,Hyperia City,76,Character,Fred,Assembling the Team,Storyborn|Super|Hero,Uncommon,
+14,Hyperia City,77,Character,Captain Hook,Concerned Captain,Dreamborn|Villain|Pirate|Captain,Uncommon,"""Absolutely no pixies, children, or crocodiles allowed aboard the Jolly Roger."""
+14,Hyperia City,78,Character,Jock,Enjoying the Sights,Storyborn|Ally,Common,"""Ach, the city is so busy! Look, a whole crowd o' new Illumineers just arrived at the Port Authority!"""
+14,Hyperia City,79,Character,Lady,Relaxed and Rested,Storyborn|Hero,Uncommon,"""This glimmer makes me feel so safe. Anytime I inkcast her, I know things will be okay."" - Cordellia, an Illumineer"
+14,Hyperia City,80,Character,Rebecca Cunningham,Savvy Manager,Storyborn|Ally,Common,"As the owner of Higher for Hire, she prides herself on running a tight ship."
+14,Hyperia City,81,Character,Shere Khan,Opportunistic Tycoon,Dreamborn|Villain,Uncommon,
+14,Hyperia City,82,Character,Horace,Clumsy Clod,Storyborn|Ally,Common,"""Watch it, Jasper—you hit my plank with your face!"""
+14,Hyperia City,83,Character,Shere Khan,Ruthless Entrepreneur,Dreamborn|Villain,Super_rare,"""Unfortunately, your usefulness has come to an end."""
+14,Hyperia City,84,Character,Bobby Zimuruski,Soundboard Whiz,Storyborn|Ally,Super_rare,
+14,Hyperia City,85,Character,Baymax,Lab Assistant,Storyborn|Super|Hero|Robot,Rare,"""My analysis concludes that ink drops can improve operational outcomes by 80#%."""
+14,Hyperia City,86,Character,Fred,Awesome Boss,Dreamborn|Super|Hero,Rare,
+14,Hyperia City,87,Character,Lester the Possum,Park Mascot,Storyborn,Uncommon,
+14,Hyperia City,88,Character,Don Karnage,Debonair Pirate,Dreamborn|Villain|Prince|Pirate,Super_rare,
+14,Hyperia City,89,Character,Max Goof,Karaoke Star,Dreamborn|Hero,Legendary,
+14,Hyperia City,90,Character,Belle,Exceptional Writer,Dreamborn|Hero|Princess,Legendary,
+14,Hyperia City,91,Character,Fred,Big Stomper,Storyborn|Super|Hero,Common,"""I think I'm getting the hang of this."""
+14,Hyperia City,92,Character,Minnie Mouse,Busy Go-Getter,Storyborn|Hero,Common,You can always spot her zipping along the waterways of Hyperia City.
+14,Hyperia City,93,Character,Honey Lemon,Testing the Limits,Storyborn|Super|Hero|Inventor,Rare,
+14,Hyperia City,94,Action,Air Drop,,,Common,"""We don't need to steal the cargo, boss. It's coming right to us!"" / —Dumptruck"
+14,Hyperia City,95,Action|Song,Above the Crowd,,,Rare,
+14,Hyperia City,96,Action|Song,Another Tale to Spin,,,Common,
+14,Hyperia City,97,Action,This Is Business,,,Rare,
+14,Hyperia City,98,Action,Flippant Taunt,,,Common,
+14,Hyperia City,99,Action,Chemical Reaction,,,Uncommon,"""It should be safe."""
+14,Hyperia City,100,Item,Belle's City Guide,,,Rare,"""It also has book recommendations and a recipe for something called 'the gray stuff'?"" / —Cordelia, an Illumineer"
+14,Hyperia City,101,Item,Leaning Tower of Cheese-a,,,Rare,
+14,Hyperia City,102,Location,The Beanstalk,Onward and Upward,,Rare,
+14,Hyperia City,103,Character,Heihei,At the Crosswalk,Storyborn|Ally,Common,"That answers the how, but not the why."
+14,Hyperia City,104,Character,Abby Park,Intense Fan,Storyborn|Ally,Common,"""Best. Concert. EVER!"""
+14,Hyperia City,105,Character,Goofy,Dancing Superstar,Dreamborn|Hero,Rare,
+14,Hyperia City,106,Character,Héctor Rivera,Worldwide Sensation,Dreamborn|Mentor,Legendary,
+14,Hyperia City,107,Character,Yama,Notorious Criminal,Storyborn,Uncommon,"""No one hustles Yama!"""
+14,Hyperia City,108,Character,Abigail Callaghan,Seasoned Test Pilot,Storyborn|Ally,Common,"""Ever wonder what's out in the Inklands? My Illumineer and I have seen so many things you wouldn't believe."""
+14,Hyperia City,109,Character,Pepita,Sweet Kitty,Storyborn|Ally,Common,"The little kitten let the marigolds guide her, as she would one day guide others."
+14,Hyperia City,110,Character,Donald Duck,Taxi Driver,Dreamborn|Hero,Common,"""Move it, buster! I've got places to be!"""
+14,Hyperia City,111,Character,Goofy,Enthusiastic Tourist,Storyborn|Hero,Common,"""Gawrsh, Max, do you know who that is? Cause I don't. But they sound great!"""
+14,Hyperia City,112,Character,Tadashi Hamada,Making Waves,Storyborn|Mentor|Inventor,Uncommon,"""I've got to get these ink drops to Hiro and Honey Lemon before the lab closes!"""
+14,Hyperia City,113,Character,Cruella De Vil,Dodging Traffic,Storyborn|Villain,Common,"""Out of my way, imbeciles! I've got important business to see to!"""
+14,Hyperia City,114,Character,Jasper,Dodgy Boater,Storyborn|Ally,Uncommon,"""You can use the big boat when you've earned it."" / —Cruella"
+14,Hyperia City,115,Character,Peg,Late-Night Vocalist,Storyborn|Ally,Common,Hyperia City always has the best shows.
+14,Hyperia City,116,Character,Stacey,Powerline Superfan,Storyborn|Ally,Uncommon,"""Check it out—they had the limited-edition Powerline scented candle! I've been looking for that forever!"""
+14,Hyperia City,117,Character,Héctor Rivera,Street Musician,Storyborn|Mentor,Uncommon,
+14,Hyperia City,118,Character,Ernesto de la Cruz,Idol of Millions,Storyborn|Villain,Common,
+14,Hyperia City,119,Character,Pepita,Imelda's Right Hand,Storyborn|Ally,Super_rare,
+14,Hyperia City,120,Character,Ernesto de la Cruz,Ruthless Musician,Storyborn|Villain,Rare,
+14,Hyperia City,121,Character,Héctor Rivera,Gone to Pieces,Storyborn|Mentor,Rare,
+14,Hyperia City,122,Character,Tramp,Quick on His Feet,Storyborn|Hero,Rare,
+14,Hyperia City,123,Character,Meilin Lee,Ecstatic Fan,Storyborn|Hero|Red Panda,Common,
+14,Hyperia City,124,Character,Roxanne,Concert Lover,Dreamborn|Ally,Rare,
+14,Hyperia City,125,Character,Wasabi,Called into Battle,Dreamborn|Super|Hero|Inventor,Super_rare,
+14,Hyperia City,126,Character,Lady Tremaine,Scornful Snob,Storyborn|Villain,Super_rare,
+14,Hyperia City,127,Character,Mulan,Martial Arts Master,Dreamborn|Hero|Princess,Legendary,
+14,Hyperia City,128,Action,Intimidation Tactics,,,Uncommon,"""What were the ink drops doing here at Khan Stadium? We want answers, and you're going to give them to us."""
+14,Hyperia City,129,Action,Pushing Boundaries,,,Uncommon,"""There's no way your chem balls will hold up against these upgraded plasma blades!"""
+14,Hyperia City,130,Action|Song,If She Doesn't Scare You,,,Uncommon,. . . No evil thing will
+14,Hyperia City,131,Action|Song,Though I Have to Say Goodbye,,,Rare,
+14,Hyperia City,132,Item,Rivera Family Photo,,,Common,
+14,Hyperia City,133,Item,The Torn Corner,,,Rare,
+14,Hyperia City,134,Item,Jukebox,,,Rare,
+14,Hyperia City,135,Location,Land of the Dead,Marigold Bridge,,Uncommon,
+14,Hyperia City,136,Location,Khan Stadium,State of the Art,Hyperia City,Common,You can hear the cheers from blocks away.
+14,Hyperia City,137,Character,Carl Fredricksen,Wilderness Guide,Dreamborn|Hero,Common,"""Do they give us badges for eating ice cream? Because they should!"" / —Carl"
+14,Hyperia City,138,Character,Cinderella,Homespun Dressmaker,Dreamborn|Hero|Princess,Common,"""Maybe it is old-fashioned, but I'll fix that."""
+14,Hyperia City,139,Character,Wasabi,Future Thinker,Storyborn|Super|Hero|Inventor,Uncommon,
+14,Hyperia City,140,Character,Baymax,Qualified Physician,Dreamborn|Super|Hero|Robot,Common,"""On a scale from 1 to 10, how would you rate your pain?"""
+14,Hyperia City,141,Character,King Louie,Ice Cream Virtuoso,Storyborn|Ally|King,Common,"""Boy, I got flavors you've only ever dreamed of!"""
+14,Hyperia City,142,Character,Lafayette,All Ears,Storyborn,Uncommon,"""I don't know what I'm guarding or what I'm guarding it from, but by golly, I'm gonna guard it good."""
+14,Hyperia City,143,Character,Abigail & Amelia,Gossiping Geese,Storyborn,Common,"""I say, did you see that inkcaster, Abigail?"" / ""Simply marvelous, Amelia. I do enjoy how each one matches its Illumineer's interests."""
+14,Hyperia City,144,Character,Honey Lemon,Ingenious Researcher,Dreamborn|Super|Hero|Inventor,Uncommon,
+14,Hyperia City,145,Character,Go Go Tomago,Working Late,Storyborn|Super|Hero|Inventor,Uncommon,"""The numbers on these ink drops are unreal. I wonder if there's a way to use them to juice up an inkcaster."""
+14,Hyperia City,146,Character,Madam Mim,Nosy Neighbor,Storyborn|Villain|Sorcerer,Common,"""Yoo-hooo! Merlin! What are you playing with? Don't you know it's nice to share your toys?"""
+14,Hyperia City,147,Character,Lionheart,Cleaning Up the City,Storyborn,Uncommon,
+14,Hyperia City,148,Character,Priscilla,Efficient Clerk,Storyborn|Ally,Rare,
+14,Hyperia City,149,Character,Daisy Duck,Savvy Investor,Dreamborn|Hero,Common,Life in Hyperia City had never been better.
+14,Hyperia City,150,Character,Hiro Hamada,Pioneering Inventor,Storyborn|Super|Hero|Inventor,Common,"""What Tadashi did with Baymax is incredible. But my brother never had access to ink drops."""
+14,Hyperia City,151,Character,Honey Lemon,Endlessly Curious,Storyborn|Super|Hero|Inventor,Common,"""These geodes have really supercharged my research!"""
+14,Hyperia City,152,Character,Thomas O'Malley,Savvy Vagabond,Storyborn|Hero,Super_rare,
+14,Hyperia City,153,Character,Duchess,Cosmopolitan Cat,Storyborn|Hero,Rare,
+14,Hyperia City,154,Character,Judy Hopps,Day Camp Instructor,Storyborn|Hero|Detective,Rare,
+14,Hyperia City,155,Character,Minnie Mouse,Urban Visionary,Dreamborn|Hero,Super_rare,
+14,Hyperia City,156,Character,Ariel,Collector of Oddities,Dreamborn|Hero|Princess,Legendary,
+14,Hyperia City,157,Character,Cinderella,Unintentional Icon,Dreamborn|Hero|Princess,Super_rare,
+14,Hyperia City,158,Character,Baymax,Amped Up,Dreamborn|Super|Hero|Robot,Legendary,
+14,Hyperia City,159,Character,Bellwether,Highly Qualified,Storyborn|Villain,Rare,Everything was falling into place.
+14,Hyperia City,160,Character,Clarabelle,Out for a Stroll,Storyborn|Ally,Uncommon,
+14,Hyperia City,161,Character,Doug,Lying in Wait,Storyborn|Ally,Common,"""Just watch it. Doug is the opposite of friendly. He's unfriendly."" / —Duke Weaselton"
+14,Hyperia City,162,Action,A Dark Age No More,,,Rare,"""What strange rocks! I'd better take one to Merlin."""
+14,Hyperia City,163,Action|Song,Everything Else Is Obsolete,,,Common,
+14,Hyperia City,164,Action,Intense Research,,,Rare,
+14,Hyperia City,165,Action,Scram!,,,Uncommon,"""For the last time, I don't take on apprentices!"""
+14,Hyperia City,166,Item,Blinding Chem Ball,,,Uncommon,
+14,Hyperia City,167,Item,Prototype Chem Ball,,,Common,
+14,Hyperia City,168,Item,Spyglass Hat,,,Rare,
+14,Hyperia City,169,Item,Upgraded Chem Purse,,,Rare,
+14,Hyperia City,170,Location,Institute of Technology,Honey Lemon's Lab,,Uncommon,
+14,Hyperia City,171,Character,Flash,Efficient Clerk,Storyborn|Ally,Rare,
+14,Hyperia City,172,Character,Arthur,Merlin's Assistant,Storyborn|Hero,Rare,
+14,Hyperia City,173,Character,Edgar Balthazar,Long-Suffering Butler,Storyborn|Villain,Common,"""I don't mind a spot of villainy, but there's no excuse for rudeness!"""
+14,Hyperia City,174,Character,Kit Cloudkicker,Unpredictable Courier,Dreamborn|Ally,Common,"""Sorry! I've got a delivery on the other side of the city and it can't wait!"""
+14,Hyperia City,175,Character,Tick-Tock,Canal Croc,Storyborn,Uncommon,"There are no alligators in the canals of Hyperia City. There is, however, a crocodile."
+14,Hyperia City,176,Character,Tiana,Restauranteur,Dreamborn|Hero|Princess,Common,"""There's a little something for everyone here."""
+14,Hyperia City,177,Character,Raya,Determined Explorer,Storyborn|Hero|Princess,Rare,"""There's still so much of Lorcana to explore."""
+14,Hyperia City,178,Character,Woolter & Jesse,Bellwether's Henchmen,Storyborn|Ally,Uncommon,
+14,Hyperia City,179,Character,Napoleon,Patient Watchdog,Storyborn,Common,"""Sonny, I was asked to guard this door by my Illumineer, and that's just what I'm gonna do."""
+14,Hyperia City,180,Character,Wildcat,Unconventional Mechanic,Storyborn|Ally,Common,"""Hoooo boy, I'm gonna need a spool of wire, a spatula, and at least seven ice cubes to get this running again."""
+14,Hyperia City,181,Character,Sir Kay,Determined to Win,Storyborn|Knight,Common,"""Pffft. Not like I need an ink drop to win. But I won't say no."""
+14,Hyperia City,182,Character,Toulouse,Rough and Tumble,Storyborn|Ally,Uncommon,The size of a house slipper with the heart of a tiger.
+14,Hyperia City,183,Character,Chief Bogo,Police Commissioner,Dreamborn,Uncommon,
+14,Hyperia City,184,Character,Sir Pellinore,Tougher Than He Looks,Dreamborn|Knight,Uncommon,
+14,Hyperia City,185,Character,Arthur,Novice Blacksmith,Dreamborn|Hero,Common,"""You need a strong arm and a strong mind to craft these ink drops."" / —Merlin"
+14,Hyperia City,186,Character,Berlioz,Tiny Rascal,Storyborn|Ally,Rare,"""This'll show that mean ol' butler."""
+14,Hyperia City,187,Character,Marie,Caught in the Act,Storyborn|Ally,Rare,"""Danger is no excuse to forget one's manners."""
+14,Hyperia City,188,Character,Baloo,Delivery Pilot,Storyborn|Hero|Captain,Uncommon,"""I guess now's the best time to mention that the tip isn't included with the shippin' fee . . ."""
+14,Hyperia City,189,Character,Koslov,Imposing Enforcer,Storyborn|Ally,Common,"""Times were tough back then. Koslov and me, we were just two young mammals trying to make our way in the world. I helped him out, he helped me out."" / —Mr. Big"
+14,Hyperia City,190,Character,Sir Ector,Blustery Knight,Storyborn|Knight,Uncommon,"""I tell you, I won't have any of Marvin's ink drop nonsense, and that's final!"""
+14,Hyperia City,191,Character,Baloo,Freight Pilot,Storyborn|Hero|Captain,Common,"""Hey, no fair! You're air pirates—you're not supposed to attack me on the ground!"""
+14,Hyperia City,192,Character,Kit Cloudkicker,Sure Shot,Dreamborn|Ally,Super_rare,
+14,Hyperia City,193,Character,Arthur,Jousting Knight,Dreamborn|Hero|Knight,Super_rare,
+14,Hyperia City,194,Character,Mr. Big,Distribution Magnate,Storyborn,Super_rare,"""This stays between us."""
+14,Hyperia City,195,Character,Shere Khan,Khan Industries CEO,Storyborn|Villain,Legendary,
+14,Hyperia City,196,Character,Tiana,Party Hostess,Dreamborn|Hero|Princess,Legendary,
+14,Hyperia City,197,Action,Jousting Match,,,Rare,"""Jousting is a fine skill. It's . . . it's a highly developed science."" / —Sir Pellinore"
+14,Hyperia City,198,Action,Ink Explosion,,,Common,"""I prefer the term 'unanticipated rapid deconstruction.'"" / —Honey Lemon"
+14,Hyperia City,199,Action,Khan Transport Delivery,,,Common,"""What we sell is power. The power of convenience."" / —Shere Khan"
+14,Hyperia City,200,Action|Song,People Gonna Come Here,,,Rare,
+14,Hyperia City,201,Item,Hyperia City Express,,,Uncommon,"Arrive on time, every time."
+14,Hyperia City,202,Item,Pirate Plane,,,Uncommon,
+14,Hyperia City,203,Location,Central Station,Transportation Hub,Hyperia City,Common,
+14,Hyperia City,204,Location,Khan Industries,Greenway Landmark,Hyperia City,Rare,"Shere Khan's business headquarters, home to an ink drop empire."
+14,Hyperia City,205,Character,Nick Wilde,Providing Backup,Storyborn|Ally|Detective,Epic,
+14,Hyperia City,206,Character,Judy Hopps,Always Vigilant,Dreamborn|Hero|Detective,Epic,
+14,Hyperia City,207,Item,Ancestral Guitar,,,Epic,
+14,Hyperia City,208,Character,Dante,Enthusiastic Stray,Storyborn|Ally,Epic,"""Good boy, Dante!""  / —Miguel"
+14,Hyperia City,209,Character,Tinker Bell,Curious Fairy,Storyborn|Ally|Fairy,Epic,"""Tink finds the most unusual things. It makes traveling together an adventure!""  / —Cordelia, an Illumineer"
+14,Hyperia City,210,Character,Archimedes,Messenger Owl,Storyborn|Ally,Epic,
+14,Hyperia City,211,Character,Go Go Tomago,Extreme Tester,Dreamborn|Super|Hero|Inventor,Epic,"""If I go 6#% faster with one ink drop, what happens when I have two?"""
+14,Hyperia City,212,Character,Belle,Reflective Writer,Dreamborn|Hero|Princess,Epic,
+14,Hyperia City,213,Character,Baymax,Lab Assistant,Storyborn|Super|Hero|Robot,Epic,"""My analysis concludes that ink drops can improve operational outcomes by 80#%."""
+14,Hyperia City,214,Character,Meilin Lee,Ecstatic Fan,Storyborn|Hero|Red Panda,Epic,
+14,Hyperia City,215,Character,Héctor Rivera,Street Musician,Storyborn|Mentor,Epic,
+14,Hyperia City,216,Action|Song,Though I Have to Say Goodbye,,,Epic,
+14,Hyperia City,217,Character,Daisy Duck,Savvy Investor,Dreamborn|Hero,Epic,Life in Hyperia City had never been better.
+14,Hyperia City,218,Character,Wasabi,Future Thinker,Storyborn|Super|Hero|Inventor,Epic,
+14,Hyperia City,219,Character,Priscilla,Efficient Clerk,Storyborn|Ally,Epic,
+14,Hyperia City,220,Character,Tiana,Restauranteur,Dreamborn|Hero|Princess,Epic,"""There's a little something for everyone here."""
+14,Hyperia City,221,Character,Toulouse,Rough and Tumble,Storyborn|Ally,Epic,The size of a house slipper with the heart of a tiger.
+14,Hyperia City,222,Character,Flash,Efficient Clerk,Storyborn|Ally,Epic,
+14,Hyperia City,223,Character,Aurora,Delightful Musician,Dreamborn|Hero|Princess,Enchanted,
+14,Hyperia City,224,Character,Miguel Rivera,Street Musician,Storyborn|Hero,Enchanted,
+14,Hyperia City,225,Action|Song,Remember Me,,,Enchanted,
+14,Hyperia City,226,Character,Rapunzel,Outgoing Artist,Dreamborn|Hero|Princess,Enchanted,
+14,Hyperia City,227,Character,Merlin,Profoundly Curious,Dreamborn|Mentor|Sorcerer,Enchanted,
+14,Hyperia City,228,Action|Song,Un Poco Loco,,,Enchanted,
+14,Hyperia City,229,Character,Max Goof,Karaoke Star,Dreamborn|Hero,Enchanted,
+14,Hyperia City,230,Character,Belle,Exceptional Writer,Dreamborn|Hero|Princess,Enchanted,
+14,Hyperia City,231,Character,Shere Khan,Ruthless Entrepreneur,Dreamborn|Villain,Enchanted,
+14,Hyperia City,232,Character,Héctor Rivera,Worldwide Sensation,Dreamborn|Mentor,Enchanted,
+14,Hyperia City,233,Character,Pepita,Imelda's Right Hand,Storyborn|Ally,Enchanted,
+14,Hyperia City,234,Character,Mulan,Martial Arts Master,Dreamborn|Hero|Princess,Enchanted,
+14,Hyperia City,235,Character,Thomas O'Malley,Savvy Vagabond,Storyborn|Hero,Enchanted,
+14,Hyperia City,236,Character,Ariel,Collector of Oddities,Dreamborn|Hero|Princess,Enchanted,
+14,Hyperia City,237,Character,Baymax,Amped Up,Dreamborn|Super|Hero|Robot,Enchanted,
+14,Hyperia City,238,Character,Marie,Caught in the Act,Storyborn|Ally,Enchanted,
+14,Hyperia City,239,Character,Tiana,Party Hostess,Dreamborn|Hero|Princess,Enchanted,
+14,Hyperia City,240,Character,Raya,Determined Explorer,Storyborn|Hero|Princess,Enchanted,
+14,Hyperia City,241,Character,Mickey Mouse,Best in Town,Dreamborn|Hero,Iconic,
+14,Hyperia City,242,Character,Cinderella,Unintentional Icon,Dreamborn|Hero|Princess,Iconic,
+C2,Lorcana Challenge Year 3,1,Character,Pegasus,Gift for Hercules,Storyborn|Ally,Promo,"""His name is Pegasus. And he's all yours. . . ."" / - Zeus"
+C2,Lorcana Challenge Year 3,2,Character,Elsa,Ice Maker,Floodborn|Hero|Queen|Sorcerer,Promo,
+C2,Lorcana Challenge Year 3,3,Character,Mulan,Charging Ahead,Storyborn|Hero|Princess,Promo,
+C2,Lorcana Challenge Year 3,4,Character,Simba,Pride Protector,Floodborn|Hero|Prince,Promo,
+C2,Lorcana Challenge Year 3,5,Character,Pegasus,Gift for Hercules,,Promo,"""His name is Pegasus. And he's all yours. . . ."" / –Zeus"
+C2,Lorcana Challenge Year 3,6,Character,Elsa,Ice Maker,Floodborn|Hero|Queen|Sorcerer,Promo,
+C2,Lorcana Challenge Year 3,7,Character,Mulan,Charging Ahead,Storyborn|Hero|Princess,Promo,
+C2,Lorcana Challenge Year 3,8,Character,Simba,Pride Protector,Floodborn|Hero|Prince,Promo,
+C2,Lorcana Challenge Year 3,9,Action,Dragon Fire,,,Promo,Rare is the hero who can withstand a dragon's wrath.
+C2,Lorcana Challenge Year 3,10,Action|Song,Let It Go,,,Promo,It's time to see what I can do / To test the limits and break through
+C2,Lorcana Challenge Year 3,15,Action|Song,Stand Out,,,Promo,
+C2,Lorcana Challenge Year 3,16,Action|Song,Down In New Orleans,,,Promo,
+C2,Lorcana Challenge Year 3,17,Character,The Headless Horseman,Cursed Rider,Floodborn|Villain,Promo,
+C2,Lorcana Challenge Year 3,18,Character,Tinker Bell,Insistent Fairy,Storyborn|Ally|Fairy,Promo,
+CC1,Curator's Collection: Heroines Edition,1,Character,Ariel,Spectacular Singer,Storyborn|Hero|Princess,Promo,
+CC1,Curator's Collection: Heroines Edition,2,Character,Elsa,Trusted Sister,Storyborn|Hero|Queen|Sorcerer,Promo,"""Fear is what can't be trusted."""
+CC1,Curator's Collection: Heroines Edition,3,Character,Jasmine,Royal Seafarer,Storyborn|Hero|Princess,Promo,
+CC1,Curator's Collection: Heroines Edition,4,Character,Mulan,Elite Archer,Floodborn|Hero|Princess,Promo,
+CC1,Curator's Collection: Heroines Edition,5,Character,Anna,Trusting Sister,Storyborn|Hero|Queen,Promo,
+CC1,Curator's Collection: Heroines Edition,6,Character,Tinker Bell,Giant Fairy,Floodborn|Ally|Fairy,Promo,
+DIS,EPCOT Festival of the Arts,1,Character,Rapunzel,Appreciative Artist,Dreamborn|Hero|Princess,Promo,"""Pascal! A new flower for the wall!"""
+DIS,EPCOT Festival of the Arts,2,Character,Donald Duck,Pie Slinger,Floodborn|Hero|Knight,Promo,
+DIS,EPCOT Festival of the Arts,3,Character,Stitch,Rock Star,Floodborn|Hero|Alien,Rare,The best part about a beachside concert is that there's always room for one more.
+P3,Promo Set 3,1,Character,Dumbo,The Flying Elephant,Storyborn|Hero,Promo,
+P3,Promo Set 3,2,Character,Alice,Accidentally Adrift,Storyborn|Hero,Promo,
+P3,Promo Set 3,3,Character,The Queen,Conceited Ruler,Storyborn|Villain|Queen|Sorcerer,Promo,
+P3,Promo Set 3,4,Character,Maleficent,Monstrous Dragon,Storyborn|Villain|Dragon,Promo,"The ninth Rule of Villainy: When all else fails, turn into a dragon."
+P3,Promo Set 3,5,Character,Maleficent,Monstrous Dragon,Storyborn|Villain|Dragon,Promo,
+P3,Promo Set 3,6,Character,Elsa,The Fifth Spirit,Dreamborn|Hero|Queen|Sorcerer,Promo,
+P3,Promo Set 3,7,Character,Cursed Merfolk,Ursula's Handiwork,Storyborn,Promo,"""Now it's happened once or twice, someone couldn't pay the price..."" / —Ursula"
+P3,Promo Set 3,8,Action|Song,Strength of a Raging Fire,,,Promo,Tranquil as a forest / But on fire within
+P3,Promo Set 3,9,Character,Sisu,Daring Visitor,Storyborn|Hero|Deity|Dragon,Promo,"""Come on—what's the worst that can happen?"""
+P3,Promo Set 3,10,Character,Mickey Mouse,True Friend,Storyborn|Hero,Promo,"As long as he's around, newcomers to the Great / Illuminariy will always get a warm welcome."
+P3,Promo Set 3,11,Character,Tinker Bell,Giant Fairy,Floodborn|Ally|Fairy,Promo,
+P3,Promo Set 3,12,Character,The Queen,Mirror Seeker,Storyborn|Villain|Queen|Sorcerer,Promo,"She has only one question, and she'd better like the answer."
+P3,Promo Set 3,13,Character,Mickey Mouse,Pirate Captain,Floodborn|Hero|Pirate|Captain,Promo,
+P3,Promo Set 3,14,Character,Goofy,Expert Shipwright,Dreamborn|Hero|Inventor,Promo,
+P3,Promo Set 3,15,Character,Donald Duck,Buccaneer,Dreamborn|Hero|Pirate|Captain,Promo,Nobody stands a chance against the daring duck of the high seas!
+P3,Promo Set 3,16,Character,Daisy Duck,Pirate Captain,Dreamborn|Hero|Pirate|Captain,Promo,"""The answers we're looking for are on the other side of that maze, I just know it!"""
+P3,Promo Set 3,17,Character,Minnie Mouse,Pirate Lookout,Dreamborn|Hero|Pirate,Promo,Minnie leaned forward. Could it be true? Was this the island at last?
+P3,Promo Set 3,18,Character,Zeus,Missing His Spark,Storyborn|King|Deity|Whisper,Promo,
+P3,Promo Set 3,19,Location,The Great Illuminary,Abandoned Laboratory,,Promo,"Remember, we're looking for clues to who tore up the lorebook pages. —Elisa Maza"
+P3,Promo Set 3,20,Action,The Horseman Strikes!,,,Promo,Just when you thought you'd escaped...
+P3,Promo Set 3,21,Character,Scar,Eerily Prepared,Storyborn|Villain|Whisper,Promo,
+P3,Promo Set 3,22,Character,Elsa,Exploring the Unknown,Dreamborn|Hero|Queen|Sorcerer,Promo,"""This world still has secrets to uncover."""
+P3,Promo Set 3,23,Character,Daisy Duck,Paranormal Investigator,Floodborn|Hero|Detective,Promo,
+P3,Promo Set 3,24,Character,Daisy Duck,Paranormal Investigator,Floodborn|Hero|Detective,Promo,
+P3,Promo Set 3,25,Character,Goofy,Emerald Champion,Dreamborn|Hero,Promo,
+P3,Promo Set 3,26,Character,Jasmine,Soothing Princess,Storyborn|Hero|Princess|Whisper,Promo,
+P3,Promo Set 3,27,Action,Putting It All Together,,,Promo,"""Stop! It's Hopps and Wilde! We have questions!"" / —Judy Hopps"
+P3,Promo Set 3,28,Character,Gramma Tala,Connected to Nature,Storyborn|Mentor,Promo,"""Ice fishing? No, no—this is ice feeding!"""
+P3,Promo Set 3,29,Character,White Rabbit,Late Again,Storyborn|Ally,Promo,
+P3,Promo Set 3,30,Character,Elisa Maza,Transformed Gargoyle,Storyborn|Hero|Gargoyle|Detective,Promo,"""I'll never get the hang of jumping off rooftops."""
+P3,Promo Set 3,31,Character,Beast,Snowfield Troublemaker,Storyborn|Hero|Prince,Promo,
+P3,Promo Set 3,32,Character,Timon,Snowball Swiper,Storyborn|Ally,Promo,"""Okay, Pumbaa—hit it!"""
+P3,Promo Set 3,33,Character,Tinker Bell,Snowflake Collector,Dreamborn|Ally|Fairy,Promo,
+P3,Promo Set 3,34,Character,Tinker Bell,Snowflake Collector,Dreamborn|Ally|Fairy,Promo,
+P3,Promo Set 3,35,Character,Stitch,High Badness Level,Storyborn|Hero|Alien,Promo,"""No more caffeine for you."" / —Lilo"
+P3,Promo Set 3,36,Character,Scrooge McDuck,S.H.U.S.H. Agent,Storyborn|Hero,Promo,
+P3,Promo Set 3,37,Character,Belle,Apprentice Inventor,Storyborn|Hero|Princess|Inventor,Promo,Helping her dad keep the flying debris to a minimum.
+P3,Promo Set 3,38,Character,Mulan,Disguised Soldier,Storyborn|Hero|Princess,Promo,"""Okay this is it, time to show 'em your man walk."" / —Mushu"
+P3,Promo Set 3,39,Character,Goofy,Set for Adventure,Storyborn|Hero,Promo,
+P3,Promo Set 3,40,Character,Beast,Gracious Prince,Storyborn|Hero|Prince,Promo,His heart warmed as the music began and the dancers took their places.
+P3,Promo Set 3,41,Character,Belle,Accomplished Mystic,Floodborn|Hero|Princess|Sorcerer,Promo,The mixed ink had changed more than just the rose.
+P3,Promo Set 3,42,Character,Stitch,Carefree Snowboarder,Storyborn|Hero|Alien,Promo,"""First one down the mountain gets all the marshmallows for their cocoa!"" / —Lilo"
+P3,Promo Set 3,43,Character,Ariel,Curious Traveler,Dreamborn|Hero|Princess,Promo,"""Isn't it wonderful? See if there's anything that catches your eye."""
+P3,Promo Set 3,44,Character,Maleficent,Imperious Traveler,Dreamborn|Villain|Sorcerer,Promo,"""Bind this glimmer, fiendish flowers!"""
+P3,Promo Set 3,45,Character,Cruella De Vil,Judgmental Traveler,Dreamborn|Villain,Promo,"""Can I help you? Not with your sense of style, darling."""
+P3,Promo Set 3,46,Character,Queen of Hearts,Impatient Traveler,Dreamborn|Villain|Queen,Promo,Hours of walking in the heat had not improved her rosy disposition.
+P3,Promo Set 3,47,Character,Cinderella,Resourceful Traveler,Dreamborn|Hero|Princess,Promo,"No matter how difficult the journey, she always takes care of her friends."
+P3,Promo Set 3,48,Character,Pocahontas,Steadfast Traveler,Dreamborn|Hero|Princess,Promo,"""Sometimes the right path is not the easiest one."" / —Grandmother Willow"
+P3,Promo Set 3,49,Character,Lenny,Toy Binoculars,Storyborn|Ally|Toy,Promo,
+P3,Promo Set 3,50,Character,Zipper,Tiny Helper,Storyborn|Ally,Promo,"""Crikey! I've seen fellas who are twice the size with half the heart as that wee dodger!"" / —Monterey Jack"
+P3,Promo Set 3,51,Character,Will o' the Wisp,Forest Spirit,Storyborn,Promo,They always come back when you need them.
+P3,Promo Set 3,52,Character,Dash Parr,Lava Runner,Storyborn|Super|Hero,Promo,"""Whoa! A hidden place inside the mountain!"""
+P3,Promo Set 3,53,Character,Woody,Jungle Guide,Floodborn|Hero|Toy,Promo,
+P3,Promo Set 3,54,Character,Woody,Jungle Guide,Floodborn|Hero|Toy,Promo,
+P3,Promo Set 3,55,Character,Violet Parr,Learning New Powers,Storyborn|Super|Hero,Promo,
+P3,Promo Set 3,57,Character,Buzz Lightyear,Space Ranger,Storyborn|Hero|Toy|Captain,Promo,"“Environment appears habitable, but the flora seems to have undergone some strange mutations. Could be Zurg’s influence.”"
+P4,Promo Set 4,7,Character,Daisy Duck,Paranormal Investigator,Floodborn|Hero|Detective,Promo,
+P4,Promo Set 4,8,Character,Daisy Duck,Paranormal Investigator,Floodborn|Hero|Detective,Promo,
+P4,Promo Set 4,9,Character,Morph,Little Imitator,Storyborn|Ally|Alien,Promo,"""Listen up. I've got a special job for you."" / —John Silver"
+P4,Promo Set 4,10,Character,Meilin Lee,Lead Vocalist,Dreamborn|Hero|Red Panda,Promo,
+P4,Promo Set 4,11,Character,Randall Boggs,Scary Smart,Dreamborn|Villain|Monster,Promo,
+P4,Promo Set 4,12,Character,Tigger,Hunny Barbarian,Dreamborn|Ally|Tigger|Hunny,Promo,
+P4,Promo Set 4,13,Character,Belle,Always Reading,Storyborn|Hero|Princess,Promo,"""I just finished the most wonderful story about a beanstalk and an ogre . . ."""
+P4,Promo Set 4,14,Action|Song,If I Didn't Have You,,,Promo,
+P4,Promo Set 4,15,Character,Rapunzel,Escaping the Tower,Storyborn|Hero|Princess,Promo,
+P4,Promo Set 4,16,Character,Rapunzel,Escaping the Tower,Storyborn|Hero|Princess,Promo,
+PD1,PD1,1,Character,Beast,Snowfield Troublemaker,Storyborn|Hero|Prince,Promo,
+PD1,PD1,2,Character,Rapunzel,Ethereal Protector,Storyborn|Hero|Princess|Whisper,Promo,
+PD1,PD1,3,Character,Pocahontas,Guiding the Tribe,Storyborn|Hero|Princess,Promo,“These vines are far from natural. They must end somewhere.”
+PD1,PD1,4,Character,Vixey,Expert Fisher,Storyborn|Ally,Promo,"“I’ve got my dinner. Where’s yours, Tod?”"
+PD1,PD1,5,Character,Buzz Lightyear,Providing Cover,Storyborn|Hero|Toy|Captain,Promo,
+PD1,PD1,6,Character,Boo,Energetic Child,Storyborn|Hero,Promo,
+PD1,PD1,7,Character,Merlin,Envisioning the Future,Dreamborn|Mentor|Sorcerer,Promo,
+PD1,PD1,8,Character,Maximus,Relentless Stallion,Storyborn|Ally,Promo,
+PD1,PD1,9,Character,Nick Wilde,Inquisitive Harbormaster,Dreamborn|Ally|Detective,Promo,
+PD1,PD1,10,Character,Merlin,Ink Drop Tinkerer,Dreamborn|Mentor|Sorcerer,Promo,
+PD1,PD1,11,Action|Song,Above the Crowd,,,Promo,
+PD1,PD1,12,Character,Goofy,Dancing Superstar,Dreamborn|Hero,Promo,
+PD1,PD1,13,Character,Judy Hopps,Day Camp Instructor,Storyborn|Hero|Detective,Promo,
+PD1,PD1,14,Character,Berlioz,Tiny Rascal,Storyborn|Ally,Promo,"""This'll show that mean ol' butler."""
+PD1,PD1,17,Location,The Beanstalk,Onward and Upward,,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,1,Character,Mickey Mouse,Rescued from the Entrance,Storyborn|Hero,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,2,Character,Rapunzel,Rescued from the Darkness,Storyborn|Hero|Princess,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,3,Character,Chamber Guardian,Vine Protector,Boss|Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,4,Character,Sulley,Rescued from the Garden,Storyborn|Hero|Monster,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,5,Character,Maleficent,Rescued from the Staircase,Storyborn|Villain|Sorcerer,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,6,Character,The Vine Maw,Final Foe,Boss|Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,7,Character,Yzma,Made by the Vine,Floodborn|Sorcerer|Vineling,Promo,Every bit as intimidating as the original.
+Q3,Hunny Rescue – Illumineer's Quest,8,Character,Kronk,Made by the Vine,Floodborn|Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,9,Character,Flynn Rider,Made by the Vine,Floodborn|Prince|Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,10,Character,Bramble Bully,Protecting the Stalk,Vineling,Promo,"A dry, whispering laugh fills the air. This is no mere vine sprout."
+Q3,Hunny Rescue – Illumineer's Quest,11,Character,Vine Sprout,Thrasher,Vineling,Promo,"""I've never seen a plant do that before! Do you think it knows any other tricks?"" / —Tigger, Hunny Barbarian"
+Q3,Hunny Rescue – Illumineer's Quest,12,Character,Isabela Madrigal,Made by the Vine,Floodborn|Madrigal|Vineling,Promo,A bloom as flawless as any other the vine has created.
+Q3,Hunny Rescue – Illumineer's Quest,13,Character,Sulley,Made by the Vine,Floodborn|Monster|Vineling,Promo,"""Yikes! That vine-created copy could be Top Scarer!"" —Mike Wazowski"
+Q3,Hunny Rescue – Illumineer's Quest,14,Character,Pete,Made by the Vine,Floodborn|Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,15,Character,Cruella De Vil,Made by the Vine,Floodborn|Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,16,Character,Budding Stalk,Mass of Tendrils,Vineling,Promo,"""It's going to take all of us working together to pull this weed!"" / —Rabbit, Hunny Paladin"
+Q3,Hunny Rescue – Illumineer's Quest,17,Character,Rapunzel,Made by the Vine,Floodborn|Princess|Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,18,Character,Vine Sprout,Buzzer,Vineling,Promo,The high-pitched whine of their tiny wings buzzes in your ear.
+Q3,Hunny Rescue – Illumineer's Quest,19,Character,Ming Lee,Made by the Vine,Floodborn|Red Panda|Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,20,Character,Vine Cluster,Aggressive Chomper,Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,21,Character,Vine Sprout,Flicker,Vineling,Promo,"""What's that sparkly light, Mama? It's so pretty."" / —Roo, Hunny Rogue"
+Q3,Hunny Rescue – Illumineer's Quest,22,Character,4*Town,Made by the Vine,Floodborn|Vineling,Promo,"When they open their mouths, a horrible sound fills the air, drowning out everything else."
+Q3,Hunny Rescue – Illumineer's Quest,23,Character,Vine Sprout,Bruiser,Vineling,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,24,Action,Accelerated Growth,,,Promo,New tendrils make it even more difficult to find the way through the room. Perhaps a little magic will clear the path . . .
+Q3,Hunny Rescue – Illumineer's Quest,25,Action,Overwhelm,,,Promo,"""I propose, my dear archmage, that we decamp post-haste."" / —Owl, Hunny Ranger"
+Q3,Hunny Rescue – Illumineer's Quest,26,Action,Catastrophic Rupture,,,Promo,Colorful energy overwhelms you as mixed ink bursts from the vine.
+Q3,Hunny Rescue – Illumineer's Quest,27,Action,Wild Growth,,,Promo,A skittering noise fills the air as vinelings and a thicket of thorns surround you.
+Q3,Hunny Rescue – Illumineer's Quest,28,Action,Tightening Grip,,,Promo,"""What a sticky predicament."" / —Winnie the Pooh, Hunny Archmage"
+Q3,Hunny Rescue – Illumineer's Quest,29,Action,Uproot,,,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,30,Action,Regenerate,,,Promo,There's something very strange about the way they regenerate.
+Q3,Hunny Rescue – Illumineer's Quest,31,Action,Ink Vortex,,,Promo,"""I knew I should have learned how to swim. Probably wouldn't help, though."" / —Eeyore, Hunny Scholar"
+Q3,Hunny Rescue – Illumineer's Quest,32,Action,Unseen Attack,,,Promo,"Before you know it, the vine lashes out in all directions with wicked thorns!"
+Q3,Hunny Rescue – Illumineer's Quest,33,Action,Overprune,,,Promo,"The vine pulls back its tendrils, and you breathe a sigh of relief. Then the true scale of the plant becomes clear . . ."
+Q3,Hunny Rescue – Illumineer's Quest,34,Action,Cut Down,,,Promo,"""What rotten luck!"" / —Tigger, Hunny Barbarian"
+Q3,Hunny Rescue – Illumineer's Quest,35,Item,Overgrown Defenses,,,Promo,
+Q3,Hunny Rescue – Illumineer's Quest,36,Item,Sprouting Seed,,,Promo,"Filled with an eerie light, the seed is already putting out roots, seeking more mixed ink."
+Q3,Hunny Rescue – Illumineer's Quest,37,Item,Story Star Cage,,,Promo,
+RPH,RPH,1,Action|Song,Everyone Knows Juanita,,,Promo,
+RPH,RPH,2,Character,Tramp,Quick on His Feet,Storyborn|Hero,Promo,
+RPH,RPH,3,Character,Arthur,Novice Blacksmith,Dreamborn|Hero,Promo,"""You need a strong arm and a strong mind to craft these ink drops."" / —Merlin"
+RPH,RPH,4,Character,Minnie Mouse,Urban Visionary,Dreamborn|Hero,Promo,
+RPH,RPH,5,Character,Nick Wilde,Providing Backup,Storyborn|Ally|Detective,Promo,
+RPH,RPH,6,Character,Honey Lemon,Testing the Limits,Storyborn|Super|Hero|Inventor,Promo,
+RPH,RPH,7,Character,Honey Lemon,Testing the Limits,Storyborn|Super|Hero|Inventor,Promo,
