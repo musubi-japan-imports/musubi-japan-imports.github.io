@@ -1,6 +1,6 @@
 ---
 id: location:archazias-island
-names: {en: "Archazia's Island", ja: ""}
+names: {en: "Archazia's Island", ja: "アーケイジアの島（地名形は推定）"}
 type: location
 first_appearance: set:07-archazias-island
 related: [character:archazia, set:07-archazias-island]
@@ -10,7 +10,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r5-questions/q01-archazia-identity.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r5-questions/q01-archazia-identity.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 

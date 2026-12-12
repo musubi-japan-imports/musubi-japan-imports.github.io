@@ -8,7 +8,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md]
 updated: 2026-12-12
 ---
 
@@ -24,6 +24,7 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - なし
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
+- 注: 和名なし（日本語版未収録と推定）[r4]。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

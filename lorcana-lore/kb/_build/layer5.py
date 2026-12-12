@@ -67,15 +67,15 @@ add("media:iq-deep-trouble","r5-questions",Q("q07-en-release-dates.md"),[W+"prod
 add("media:iq-great-hunny-rescue","r5-questions",Q("q07-en-release-dates.md"),[W+"product/great-hunny-rescue/"],summary="公式製品ページ: Piglet が Vine にさらわれ、救出したあと \"delve further into the roots and uncover the heart of this thorny problem\" [official: r5]。")
 for (id,en,summ,rel) in [
  ("set:15-into-the-inkdark","Into the Inkdark","英語版 先行 2027-02-05 / 一般 2027-02-12（予定）。\"In the depths of the Inkdark, one meticulous plotter is devising a most ambitious plan. With his corrupt cohort fanning the flames of ambition, this villainous hothead…\" D23 ページ: \"delve into the depths below the Inklands\" [official: r5]。主役の悪役は Hades と推定（\"Meticulous Plotter\" は Set4 Hades の副題、\"hothead\"）[community]。Gen Con では Collector Boosters「Into the Inkdark」（2027 Q1）とも報道 [secondary: r3]。",["character:hades","location:inklands","event:d23-2026-lorcana-panel"]),
- ("set:cosmic-quest","Cosmic Quest","2027 Q2 予定。\"Lorcana's age of cosmic exploration… rocket into the mystical, far-off reaches to rescue story stars.\" D23: \"soar among the story stars in the Cosmos\" [official: r5]。宇宙テーマ（D23 2026 発表）[r3]。",["concept:story-star","event:d23-2026-lorcana-panel"]),
+ ("set:16-cosmic-quest","Cosmic Quest","2027 Q2 予定。\"Lorcana's age of cosmic exploration… rocket into the mystical, far-off reaches to rescue story stars.\" D23: \"soar among the story stars in the Cosmos\" [official: r5]。宇宙テーマ（D23 2026 発表）[r3]。",["concept:story-star","event:d23-2026-lorcana-panel"]),
 ]:
     e = get(id, en, "", "official", "", id)
     ok(id, Q("q07-en-release-dates.md"), [W+"product/into-the-inkdark/" if "inkdark" in id else W+"product/cosmic-quest/", W+"d23/"], summary=summ, related=rel)
     e["summary"]=e["summary"].lstrip("\n- ")
     e["extra"]["coverage"]={"official_story":"partial","flavor_text":"none","media":"none","ja_names":"none","motivations":"none"}
 IDX["set:15-into-the-inkdark"]["extra"]["release"]={"en":"先行 2027-02-05 / 一般 2027-02-12（予定）"}
-IDX["set:15-into-the-inkdark"]["conflicts"]=["主役の悪役が Hades かは推定","Collector Boosters（r3 の Gen Con 報道）か通常セットか — 公式製品ページは Set15 として扱う"]
-IDX["set:cosmic-quest"]["conflicts"]=["セット番号未確定（Set16 か別製品か）"]
+IDX["set:15-into-the-inkdark"]["conflicts"]=["Collector Boosters（r3 の Gen Con 報道）か通常セットか — 公式製品ページは Set15 として扱う"]
+IDX["set:16-cosmic-quest"]["conflicts"]=[]
 add("character:hades","r5-questions",Q("q07-en-release-dates.md"),summary="Set15 Into the Inkdark の \"meticulous plotter\" / \"villainous hothead\" が Hades と推定 [community: r5]。",related=["set:15-into-the-inkdark"])
 for sid in ("set:03-into-the-inklands","set:07-archazias-island","set:08-reign-of-jafar","set:10-whispers-in-the-well","set:11-winterspell","set:13-attack-of-the-vine"):
     if IDX[sid]["extra"]["coverage"]["official_story"]=="none": IDX[sid]["extra"]["coverage"]["official_story"]="partial"

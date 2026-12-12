@@ -3,7 +3,7 @@ id: set:14-hyperia-city
 names: {en: "Hyperia City", ja: "ハイペリアシティ"}
 type: set
 first_appearance: set:14-hyperia-city
-related: [location:hyperia-city, concept:ink-drops, event:d23-2026-lorcana-panel]
+related: [location:hyperia-city, concept:ink-drops, event:d23-2026-lorcana-panel, location:city-center, location:wandering-straits, location:old-towne-hyperia, location:marigold-district, location:magic-hyperia, character:lionheart]
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements
   - https://www.gametrader.sg/blog/disney-lorcana-digital-d23-2026-hyperia-city-inkdark/
@@ -13,12 +13,15 @@ sources:
   - https://www.disneylorcana.com/en-GB/product/hyperia-city
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://disneylorcana.com/en/product-archive/
+  - https://disneylorcana.com/en/news/2026/09/disney-lorcana-trading-card-game-heads-to-hyperia-city/
+  - https://disneylorcana.com/en/news/2026/09/get-ready-for-some-city-living/
+  - https://disneylorcana.com/en/product/hyperia-city/
 confidence: official
 release: {en: "先行 2026-10-16 / 一般 2026-10-23", ja: "2026-10-16"}
-coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
+coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q07-en-release-dates.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q08-official-story-backbone.md]
 updated: 2026-12-12
 ---
 
@@ -28,6 +31,7 @@ updated: 2026-12-12
 - 日本語版カード番号は英語版のセット番号（14）を使う。日本での発売順は 11 番目 [secondary: lorcanalab]。
 - カード 242 枚（フレーバーあり 112）。Floodborn が 0 枚。中心テーマはインクドロップとジオード、新 Illumineer Cordelia [official: r2]。
 - 英語版発売 2026-10-23、プレリリース 10-16。製品: booster、Illumineer's Trove（$49.99）、2-Player Starter Set（$29.99）、Prerelease Box、Beast Gift Box（11-13）。Hyperia City 専用の lorebook / Collector's Guide / Illumineer's Quest は見つからない [secondary, via search summary]。
+- 公式: 地区は City Center、Wandering Straits、Old Towne Hyperia、Marigold District（Coco のグリマーが路上で演奏）、街の外れに M.A.G.I.C.。ink drops は最近発見された新しいエネルギー源で inkcasting を強める。路地や水路で「怪しい動き」（"something nefarious is happening in the back alleys and waterways"）。Judy と Nick が ink drops の件を捜査。Shere Khan は "Khan Industries CEO"。公式記事で「14 番目のセット」[official: r1/r3/r5]。
 
 ## 時系列での登場
 - （未収集）
@@ -36,11 +40,18 @@ updated: 2026-12-12
 - [[location:hyperia-city]]
 - [[concept:ink-drops]]
 - [[event:d23-2026-lorcana-panel]]
+- [[location:city-center]]
+- [[location:wandering-straits]]
+- [[location:old-towne-hyperia]]
+- [[location:marigold-district]]
+- [[location:magic-hyperia]]
+- [[character:lionheart]]
 
 ## 矛盾・未解決
 - conflict: 和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

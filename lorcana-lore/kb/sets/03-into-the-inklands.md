@@ -15,9 +15,9 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 release: {en: "先行 2024-02-23 / 一般 2024-03-08", ja: "2025-05-17"}
-coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
+coverage: {official_story: done, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q07-en-release-dates.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q07-en-release-dates.md, raw/r5-questions/q08-official-story-backbone.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 

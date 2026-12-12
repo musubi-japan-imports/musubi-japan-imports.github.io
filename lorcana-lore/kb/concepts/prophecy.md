@@ -1,15 +1,15 @@
 ---
 id: concept:prophecy
-names: {en: "Madrigal prophecy", ja: ""}
+names: {en: "Madrigal prophecy", ja: "予言"}
 type: concept
 first_appearance: set:04-ursulas-return
 related: []
 sources:
-  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -24,7 +24,7 @@ updated: 2026-12-12
 
 ## 矛盾・未解決
 - なし
-- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Mirabel Madrigal – Prophecy Finder**（set:04-ursulas-return 19/204 EN 4、日本語名: ミラベル・マドリガル – 予言を探す者）

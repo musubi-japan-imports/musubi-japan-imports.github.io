@@ -1,20 +1,23 @@
 ---
 id: concept:mixed-ink
-names: {en: "Mixed ink", ja: ""}
+names: {en: "Mixed ink", ja: "混ざり合ったインク"}
 type: concept
 first_appearance: set:04-ursulas-return
 related: []
 sources:
+  - https://disneylorcana.com/en/product/attack-of-the-vine/
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] 混ざり合ったインク。変化をもたらし（Belle, set4）、ヒロにも難問（set7）、Vine はミックスインクに満ちている（set11）[official: r2]。洪水は 6 色すべてが混ざったインクだった [official: r4]。
+- 公式では "flood ink" とも呼ぶ。Set12 の間に Vine がすべて吸い上げ、Set13 で Vineling を生む。以降グリマーは flood ink なしで Shift する [official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -25,6 +28,7 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - なし
 - 注: r4-community-ja は検索抜粋経由（ページ本文未確認）。
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

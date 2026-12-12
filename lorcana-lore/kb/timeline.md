@@ -24,8 +24,8 @@
 | 13 | set:13-attack-of-the-vine | Attack of the Vine! | ヴァインズ・アタック! | 2026-07-17 / 2026-07-24 | 2026-07-17（conflict） | Vine が混合インクを吸い尽くす、Vineling | r2, r4, r5 | official |
 | — | media:iq-great-hunny-rescue | Illumineer's Quest: The Great Hunny Rescue | — | — / 2026-10-02 | — | Vine アーク完結 | r2, r3, r5 | official |
 | 14 | set:14-hyperia-city | Hyperia City | ハイペリアシティ | 2026-10-16 / 2026-10-23 | 2026-10-16 | 都市、インクドロップ、Cordelia | r2, r4, r5 | official |
-| 15 | set:15-into-the-inkdark | Into the Inkdark | — | 2027-02-05 / 2027-02-12（予定） | — | インクランドの下の深み、"meticulous plotter"（Hades と推定） | r5 | official / community |
-| ? | set:cosmic-quest | Cosmic Quest | — | — / 2027 Q2（予定） | — | 宇宙探検、story stars の救出 | r5 | official |
+| 15 | set:15-into-the-inkdark | Into the Inkdark | — | 2027-02-05 / 2027-02-12（予定） | — | インクランドの下の深み（Inkdark）で Hades が計画 | r1, r5 | official |
+| 16 | set:16-cosmic-quest | Cosmic Quest | — | 2027 春 / Q2（予定） | — | 宇宙探検、story stars の救出、WALL-E と EVE 初登場 | r1, r5 | official |
 | — | set:g1-gateway | Gateway | — | 未収集 | — | 入門製品 | r2 | official |
 
 ## B. 物語内の出来事順（イルミニア世界の時系列・暫定）
@@ -36,20 +36,21 @@
 | 0 | Curator が大イルミナを建て、ストーリー・スターの力で物語を集め再構築しようとした。弟子＝最初の Illumineers。何時代も後に Curator と最初の Illumineers が失踪 | — | character:the-curator, concept:story-star | r4（ルールマニュアル=official、建設・失踪=secondary） | official / secondary |
 | ? | （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を探す旅。陰謀と裏切り | set:07 前日譚的 | character:rayyan, character:archazia, media:quest-of-wonders | r3 | official / secondary |
 | 1 | プレイヤーが想像力ゆえに大イルミナへ召喚され Illumineer に。インクキャスターでグリマーを召喚 | set:01 | concept:illumineer, concept:inkcaster | r3, r4 | official |
-| 2 | Shanzay・Martin・Venturo がロルカナに来て間もなく、Martin が好奇心から施錠 lorebook を開け（インクキャスターで音を奏でて）、大イルミナで爆発、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn 化、ロア（ピーター・パンの短剣、呪文書、三叉槍?）が流出。Venturo が洪水に足をすくわれる | set:02 | event:the-flood, character:martin, concept:floodborn | r2, r3, r4 | official |
+| 2 | Shanzay・Martin・Venturo がロルカナに来て間もなく、そのうち 1 人が好奇心から誤って洪水を起こす（公式。カードの歌「Martin and the Flood」で Martin と分かる。施錠 lorebook をインクキャスターで開けたという描写は削除済み章の検索要約のみ）。大イルミナで爆発、6 色混合インクの洪水。大イルミナ損傷、グリマーが Floodborn 化、ロア（ピーター・パンの短剣、呪文書、三叉槍?）が流出。Venturo が洪水に足をすくわれる | set:02 | event:the-flood, character:martin, concept:floodborn | r2, r3, r4 | official |
 | 3 | 散らばったロアを「悪い手に落ちる前に」Hall of Lorcana へ戻すため、Illumineers とグリマー（とヴィラン）がインクランドを探索。人魚の姉妹の一人が行方不明（event:missing-mermaid）。Ursula が「計画のため」最強のロアを求める。ロルカナの果ての謎の建造物 | set:03 | location:inklands, location:edge-of-lorcana | r2 | official |
 | 4 | 大イルミナから解き放たれた Ursula glimmer が計画を動かす。Ursula が Hexwell Crown と Triton の三叉槍を手に入れ、グリマー（Minnie、Jafar ほか）を絡め取る。Minnie 囚われ、Ursula が Hans を使って Anna を攫う（event:anna-abduction）、Belle は野獣の傷（病的な物質）を癒やす薔薇を探す、マドリガル家の予言。王冠は割れて Half Hexwell Crown に。エピローグ "The Missing Piece": Ursula 敗北後、Illumineers が泥の中から王冠の破片を見つけ Hall of Lorcana の保護球で守る（Venturo がドローン、Shanzay が Sleepy と Kronk を見張りに） | set:04 / iq-deep-trouble | character:ursula, concept:hexwell-crown | r2, r3, r4 | official |
 | 5 | イルミナの塔が倒壊し大イルミナが崩れ始める。Merlin が Chromicons の幻視、捜索隊。6 色の Chromicons を集めて修復。Jafar が Basil を催眠して王冠を追う。Martin は Chromicons がより大きな謎の一部と気づく | set:05 | concept:chromicon, character:merlin, character:jafar | r2, r4 | official |
-| 6 | アズライト海（Smee の企み）。巨大なフクロウ（Archazia）が王冠片を持って海を越えた痕跡 | set:06 | location:azurite-sea, character:archazia | r2, r4 | official |
-| 7 | Illumineers が大イルミナ復興のため Archazia の島へ。フクロウの装束と仮面をまとう古代の Illumineer Archazia（最初の Illumineers の一人）が、失われた技法 dual-inkcasting を教える。Martin/Shanzay/Venturo が Coils を装着。Hexwell の力で王冠が復元し Jafar が戴冠 | set:07 | location:archazias-island, concept:coil, concept:hexwell | r2, r3 | official |
-| 8 | Jafar が「high sultan」として治世、森に砂が広がる（event:jafars-reign）。幻影の glimmer（スカラベで対抗）、金庫にロアを隠す。Illumineers が宮殿（Ink Moat〜Crystal Gate）に潜入し The Reforged Crown（= Hexwell Crown と推定）を奪還（Palace Heist）。[secondary] Jafar が Archazia の島を堕落させ、Archazia は砂時計に閉じ込められる | set:08 / iq-palace-heist | character:jafar, media:iq-palace-heist | r2, r3 | official / secondary |
+| 5.5 | Ursula に勝った後、大イルミナのそばで領域を挙げた祝祭。騒ぎの中で、海の向こうの隠された島を示す謎めいた地図が見つかる（event:festival-and-cryptic-map）。七人の小人が騎士として見張り。Jafar が王冠の破片を持つ Basil を脅す（Set5 エピローグ） | set:05 | event:festival-and-cryptic-map | r1, r5 | official |
+| 6 | 古い地図を頼りにアズライト海を航海（kakamora の海賊、Smee の企み）。巨大なフクロウ（Archazia）が王冠片を持って海を越えた痕跡 | set:06 | location:azurite-sea, character:archazia | r2, r4 | official |
+| 7 | Illumineers が大イルミナ復興のため Archazia の島へ。フクロウの装束と仮面をまとう古代の Illumineer Archazia（最初の Illumineers の一人）が、失われた技法 dual-inkcasting を教える。Martin/Shanzay/Venturo が Coils を装着。島の中心の城塞の奥に伝説の鍛冶場。背後で陰謀（Basil の催眠） | set:07 | location:archazias-island, concept:coil, concept:hexwell | r2, r3 | official |
+| 8 | Jafar が Archazia の宮殿の深部で王冠を再鍛造し戴冠、"Supreme Sorcerer of Lorcana" に。島を砂で荒れ地に、城塞を要塞に変える。Jafar が「high sultan」として治世、森に砂が広がる（event:jafars-reign）。幻影の glimmer（スカラベで対抗）、金庫にロアを隠す。Illumineers が宮殿（Ink Moat〜Crystal Gate）に潜入し The Reforged Crown（= Hexwell Crown と推定）を奪還（Palace Heist）。[secondary] Jafar が Archazia の島を堕落させ、Archazia は砂時計に閉じ込められる | set:08 / iq-palace-heist | character:jafar, media:iq-palace-heist | r2, r3 | official / secondary |
 | 8.5 | Fabled: 大イルミナへの帰還、王女たちの祝宴（物語上の休止・再出発） | set:09 | set:09-fabled | r5 | official |
-| 9 | 新アーク開始。大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター | set:10 | concept:whisper, character:hana, media:hanas-herborium | r2 | official |
-| 10 | 「花が眠る間に別の何かが芽吹いた」（Beast's Castle）。ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） | set:11 | faction:the-vine, character:shanzay, character:elsa | r2, r4 | official / secondary |
-| 11 | Vine がロルカナを覆い世界が「大きくなった」。Vine の花に戦意を失わせる作用。ヴィランの「評議会（the Council）」が暗躍。Illumineer Amazu、辺境インクランドの砂漠遺跡 | set:12 | faction:the-vine, character:amazu | r2 | official |
-| 12 | Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Illumineers が Vine 内部（入口・暗闇・庭・階段・部屋）を進み、Heart of the Vine で最終ボス The Vine Maw を倒して Piglet 救出、Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） | set:13 / iq-great-hunny-rescue | faction:the-vine, concept:vine-replica | r2, r3 | official / secondary |
-| 14 | （予定）Into the Inkdark: インクランドの下の深みで "meticulous plotter" が野心的な計画（Hades と推定）。Cosmic Quest: 宇宙で story stars を救出 | set:15, cosmic-quest | set:15-into-the-inkdark, set:cosmic-quest | r5 | official / community |
-| 13 | Hyperia City（水路のある都市）。新しい Illumineer の一団が Port Authority に到着、Cordelia。Merlin が鍛造し Shere Khan の Khan Industries が流通させるインクドロップ。ジオードの出所が謎 | set:14 | location:hyperia-city, concept:ink-drops, character:cordelia | r2, r3, r4 | official |
+| 9 | 新アーク開始。大イルミナの奥の洞窟群へ、破れたロアブックのページの跡をたどって Inkwell Caverns へ（廃墟、地下の森、The Black Cauldron と Horned King）。大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター | set:10 | concept:whisper, character:hana, media:hanas-herborium | r2 | official |
+| 10 | 「花が眠る間に別の何かが芽吹いた」（Beast's Castle）。Inklands から謎の Vine が生え、Elsa が凍らせようとして冬の衝撃波 → 終わらない冬（event:endless-winter）、Anna の助けで終わる。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） | set:11 | faction:the-vine, character:shanzay, character:elsa | r2, r4 | official / secondary |
+| 11 | 領域の果ての危険な地形を越えて大イルミナへ帰る旅（Martin が先頭に立つ）。その間に Vine が混合インク（flood ink）をすべて吸い上げる。Vine がロルカナを覆い世界が「大きくなった」。Vine の花に戦意を失わせる作用。ヴィランの「評議会（the Council）」が暗躍。Illumineer Amazu、辺境インクランドの砂漠遺跡 | set:12 | faction:the-vine, character:amazu | r2 | official |
+| 12 | flood ink から Vineling が誕生（生まれつき Floodborn）、Vine はグリマーを捕らえて葉の複製を作る。flood ink を失ったグリマーは絆の力で Shift（Team）。Vine がロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Illumineers が Vine 内部（入口・暗闇・庭・階段・部屋）を進み、Heart of the Vine で最終ボス The Vine Maw を倒して Piglet 救出、Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） | set:13 / iq-great-hunny-rescue | faction:the-vine, concept:vine-replica | r2, r3 | official / secondary |
+| 14 | （予定）Into the Inkdark: ロルカナの地下深くの Inkdark で Hades が燃えるような野心の計画。Cosmic Quest（Set16）: 宇宙探検の時代、story stars を救出。2027 年末に "a certain magical mayhem" | set:15, set:16 | set:15-into-the-inkdark, set:16-cosmic-quest, location:inkdark, location:cosmos | r1, r5 | official |
+| 13 | Hyperia City（City Center、Wandering Straits、Old Towne、Marigold District、M.A.G.I.C.）。市長 Lionheart。新しい Illumineer の一団が Port Authority に到着、Cordelia。Merlin が鍛造し Shere Khan の Khan Industries が流通させるインクドロップ。ジオードの出所が謎 | set:14 | location:hyperia-city, concept:ink-drops, character:cordelia | r2, r3, r4 | official |
 | ? | Shanzay が古い lorebook（Rayyan の日記）を見つけ余白に注を書く（現在時点、時期不明） | — | character:shanzay, media:quest-of-wonders | r3 | official |
 
 ## C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）
@@ -63,12 +64,13 @@
 | 2025-01-25 | media:ja-edition | 日本語版 第 1 弾 | set:01 | タカラトミー / dengekionline | official / secondary |
 | 2025-06-06 | media:iq-palace-heist | Illumineer's Quest: Palace Heist | set:08 | ICv2 | secondary |
 | 2026-02-01 | media:collectors-guide-sets-1-4 | Official Collector's Guide: Sets 1–4 | set:01–04 | disneylorcana.com | official |
-| 2026-02 頃 | media:collectors-guide-sets-5-8 | Official Collector's Guide: Sets 5–8 | set:05–08 | 小売 | official |
+| 2026-02-01 | media:collectors-guide-sets-5-8 | Official Collector's Guide: Sets 5–8 | set:05–08 | 小売 | official |
 | 2026-08 | event:d23-2026-lorcana-panel | D23 2026 パネル | set:14 | disneylorcana.com | official |
 | 2026-09-01 | media:quest-of-wonders | Quest of Wonders: An Illumineer's Lorebook | set:07 | Amazon / disneylorcana.com | official |
 | 2026-10-02（Lorcast） | media:iq-great-hunny-rescue | Illumineer's Quest: The Great Hunny Rescue | set:13 | 小売 / ScreenRant | secondary |
 | 2026-11-01（wiki は 2027-02-01 延期と記載） | media:collectors-guide-sets-9-13 | Official Collector's Guide: Sets 9–13 | set:09–13 | disneylorcana.com | official |
-| 2027（見込み） | media:visual-guide / media:digital-game | Visual Guide / デジタル版 | — | 報道 | secondary |
+| 2027 | media:visual-guide | A Visual Guide Through the Magical Realm | — | disneylorcana.com | official |
+| 2027（見込み） | media:digital-game | デジタル版 | — | 報道 | secondary |
 
 ## 矛盾・未解決
 - 解決: Set12 = Wilds Unknown、Set13 = Attack of the Vine!（r2 公式カタログ・r4 日本語版番号）。Set9–11 の番号も r2 で確認。
@@ -79,7 +81,12 @@
 - conflict: Ursula 敗北後の王冠片の行方 — 公式エピローグ（検索要約）は Illumineers が回収 / wiki は Archazia が片割れを持ち帰った（両立の可能性）。
 - conflict: ヴァインズ・アタック! 日本語版発売日 2026-07-17 / モール表示 2026-11-24（再販配送日と推定）。
 - 解決: Vine の初出は Set11 Winterspell（公式 2026-01-20、それ以前の公式本文に "vine" 0 件。Set10 は伏線のみ）。
-- conflict: Palace Heist の王冠名 — カード "The Reforged Crown" / 報道 "Hexwell Crown"。
+- 解決: Palace Heist の Reforged Crown = 再鍛造された Hexwell Crown（公式製品ページ）。
+- 解決: Pegasus = Searching High and Low（Set12 #106）、Peter Pan = Searching Far and Wide（Set12 #81）。
+- 解決: Set15 の悪役は Hades（公式）。Cosmic Quest は Set16。
+- 解決: 公式和名 大イルミナ / ヴェンチュロ（非公式サイトの表記は誤り）。
+- conflict: 「Martin が lorebook を開けた」は公式本文に無い（公式は "one of them accidentally"）。Martin＝洪水の当人はカードの歌の題名で裏付け。
+- conflict: Sulley のデビュー（Wilds Unknown の検索要約 / 公式は Attack of the Vine!）、Winterspell の発売時期 Q1/Q2 表記、Set13 の Enchanted 様式名 Cinemagic/Cinemayhem。
 - conflict: "A Fantastic Discovery" / "Adventures on the Horizon" が公式サイト短編か Collector's Guide 書き下ろしか。
 - 解決: Archazia は古代の Illumineer（最初の Illumineers の一人）で、フクロウは装束・称号（公式記事 2025-02）。
 - 解決: Martin は Illumineer（set14 "Martin the Illumineer"、r2 が自ら訂正）。

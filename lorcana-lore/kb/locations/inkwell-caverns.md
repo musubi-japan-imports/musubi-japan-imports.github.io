@@ -3,27 +3,35 @@ id: location:inkwell-caverns
 names: {en: "Inkwell Caverns", ja: ""}
 type: location
 first_appearance: set:10-whispers-in-the-well
-related: []
+related: [location:the-bitterwood, concept:the-black-cauldron, location:mysterious-ruins]
 sources:
+  - https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/
+  - https://www.merdisney.jp/product/4204
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
+conflicts:
+  - "Inkdark（Set15）と Inkwell Caverns（Set10）が同じ地下世界かは未確認"
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Whispers in the Well の洞窟。『Hana's Herborium』に「薬草を集める時は注意。誰が見ているかわからない」[official: r2]。
+- 公式: 大イルミナの奥深くの洞窟群。破れたロアブックのページの跡をたどって入る。底に奇妙な建物の廃墟、遠くに地下の森（The Bitterwood と推定）、The Black Cauldron [official: r1]。
+- 和名: 固有名の直訳形は未確認。Illuminary Tunnels – Linked Caverns（10-202）は「イルミナのトンネル【繋がり合った洞窟網】」[secondary: r4]。
 
 ## 時系列での登場
 - （未収集）
 
 ## 関連
-- なし
+- [[location:the-bitterwood]]
+- [[concept:the-black-cauldron]]
+- [[location:mysterious-ruins]]
 
 ## 矛盾・未解決
-- なし
-- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+- conflict: Inkdark（Set15）と Inkwell Caverns（Set10）が同じ地下世界かは未確認
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Headless Manhorse – Manny**（set:10-whispers-in-the-well 4/204 EN 10）

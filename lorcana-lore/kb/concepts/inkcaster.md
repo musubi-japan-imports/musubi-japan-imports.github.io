@@ -10,12 +10,13 @@ sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/
   - https://disneylorcana.com/en/news/2026/09/get-ready-for-some-city-living/
+  - https://www.merdisney.jp/product/6167
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts:
   - "Hidden Inkcaster（Set4）と Enigmatic Inkcaster（Set10）の持ち主は不明（最初の Illumineers / Curator の遺品?）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r5-questions/q06-inkcaster-meaning.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r5-questions/q06-inkcaster-meaning.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -24,6 +25,8 @@ updated: 2026-12-12
 - グリマー召喚の道具。本（lorebook）の上に掲げ、インクとストーリー・スターの光でキャラが飛び出す。タカラトミー story「それはインクキャスターだ。」[official: r4]。カード: Enigmatic Inkcaster（主のいない部屋の、set10）、Mystical Inkcaster（set11）、Amazu's Inkcaster（set12）[official: r2]。
 - インクキャスターは持ち主の Illumineer の趣味に合わせた形をしている（"how each one matches its Illumineer's interests"）。グリマーを召喚することを「インクキャスト（inkcast）」と言う [official: r2 set14]。
 - **Illumineer の個人の道具（r5, official）**。動詞 inkcast / inkcasting = グリマーを呼び出すこと（"Inkcasting glimmers of Webby Vanderquack…"）。持ち主の名がつく inkcaster（Amazu's: "It always points the way to new adventures."、Hana's）と持ち主不明の古い inkcaster（Hidden: "It looks like it's been here forever."、Enigmatic）。Archazia は "owner of the mysterious inkcaster"。Set14: "ink drops now allows Illumineers to supercharge their inkcasting abilities"。[secondary] 持ち主の創作の仕方で形が変わる（作家ならペン、音楽家ならギター）。
+- 持ち主の趣味に合わせた形は公式カードで確認（Set14 #143 Abigail & Amelia "each one matches its Illumineer's interests"）→ secondary から official に格上げ [r5]。
+- 和名: 隠されしインクキャスター（4-98, official）、謎めいたインクキャスター（10-100, secondary）[r4]。
 
 ## 時系列での登場
 - （未収集）

@@ -24,7 +24,7 @@ conflicts:
   - "陰謀・裏切りの具体内容は未収集"
   - "発売日: 2026-09-01 / 米国版 09-03 とする表記あり"
   - "裏切りの当事者は未公開（Curator / 最初の Illumineers / Rayyan 自身?）"
-raw: [raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q05-quest-of-wonders.md]
+raw: [raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r3-media/media-catalog.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q05-quest-of-wonders.md, raw/r3-media/20261212-official-verification-via-r1.md]
 updated: 2026-12-12
 ---
 
@@ -36,6 +36,7 @@ updated: 2026-12-12
 - 「裏切り」の当事者は公開情報からは不明（公式説明は "a tragic betrayal" のみ）[r3]。
 - 付属プロモは "Pegasus - Searching High and Low"（Disney Lorcana Promo Cards #15）で決着。フレーバー（Rayyan）: "This Pegasus can carry almost anything on his back—even a terrified archivist."（「怯えた記録係」が物語中の人物を示唆 [community]）。形式は版元説明（日記・手書きメモ・挿絵などの ephemera）を採用 [r3, via search summary]。
 - 公式製品ページ: "A first-of-its-kind in-world book that follows the journey of an enigmatic Illumineer from the past. Written in diary form with notes from Illumineer Shanzay, it explores the realm's deeper lore and mysteries." [official: r5]。公式 2026 Worlds のデッキリストに "Pegasus – Searching High and Low"。
+- 公式ページには著者名・プロモ名・"Rayyan" の記載なし（"an enigmatic Illumineer from the past" のみ）。"For those not attending, this book will be available in September."（/en/d23/）[official: r3]。
 
 ## 時系列での登場
 - 2026-08 D23 2026 で先行販売 [secondary]

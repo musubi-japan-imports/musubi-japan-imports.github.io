@@ -14,13 +14,14 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] インク色別の装具。Archazia's Island で Martin・Shanzay・Venturo が装着し、癒し・神秘の力などを得る [official: r2]。Hexwell で作られた道具の一つとされる [secondary: r4]。
 - カード和名: アンバー・コイル / アメジスト・コイル / エメラルド・コイル / ルビー・コイル / サファイア・コイル / スティール・コイル [secondary: ショップ単品ページ・disneylorcana.jp, via search summary]。Chromicon は「アメジスト**の**クロミコン」、Coil は「アメジスト**・**コイル」と作り方が異なる。
+- 割り当て: Martin = Amber・Emerald、Shanzay = Amethyst・Steel、Venturo = Ruby・Sapphire [official: r5 カード]。
 
 ## 時系列での登場
 - （未収集）

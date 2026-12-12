@@ -1,27 +1,29 @@
 ---
 id: character:hades
-names: {en: "Hades", ja: ""}
+names: {en: "Hades", ja: "ハデス"}
 type: character
 first_appearance: 
 related: [set:15-into-the-inkdark]
 sources:
-  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://disneylorcana.com/en/product/into-the-inkdark/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-motivation: {summary: "", source: "", confidence: ""}
+motivation: {summary: "燃えるような野心でロルカナで最も急成長する脅威になること（Set15）", source: "https://disneylorcana.com/en/product/into-the-inkdark/", confidence: "official"}
 flavor:
   - {card: "Hades – Meticulous Plotter", set: set:04-ursulas-return, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Glimmer vs Glimmer", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Cetus – Mighty Serpent", set: set:13-attack-of-the-vine, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Hades – Meticulous Schemer", set: set:13-attack-of-the-vine, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r5-questions/q07-en-release-dates.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Ursula の計画に裏で便乗し、Attack of the Vine! では Vine を利用しようとする [official: r2 カード要約]。
 - Set15 Into the Inkdark の "meticulous plotter" / "villainous hothead" が Hades と推定 [community: r5]。
+- Set15: ロルカナの地下深くで「燃えるような野心」を抱く（公式）[official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -31,7 +33,8 @@ updated: 2026-12-12
 
 ## 矛盾・未解決
 - なし
-- 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
+- 注: 解決: Set15 の策略家は Hades（公式）。
+- 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Hades – Meticulous Plotter**（set:04-ursulas-return 145/204 EN 4、日本語名: ハデス – 緻密な計略家）

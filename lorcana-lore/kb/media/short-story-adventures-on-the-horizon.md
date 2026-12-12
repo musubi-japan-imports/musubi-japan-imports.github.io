@@ -9,7 +9,7 @@ sources:
 confidence: secondary
 conflicts:
   - "掲載媒体: 公式サイト掲載の短編（wiki の Storylore 一覧、r3 先行ファイル）か Collector's Guide Sets 1–4 の書き下ろし（wiki の Guide ページ）か不一致"
-raw: [raw/r3-media/20261212-collectors-guides.md]
+raw: [raw/r3-media/20261212-collectors-guides.md, raw/r3-media/20261212-official-verification-via-r1.md]
 updated: 2026-12-12
 ---
 
@@ -24,3 +24,4 @@ updated: 2026-12-12
 
 ## 矛盾・未解決
 - conflict: 掲載媒体: 公式サイト掲載の短編（wiki の Storylore 一覧、r3 先行ファイル）か Collector's Guide Sets 1–4 の書き下ろし（wiki の Guide ページ）か不一致
+- 注: 公式 books ページに短編タイトルの記載なし → secondary（wiki のみ）のまま。

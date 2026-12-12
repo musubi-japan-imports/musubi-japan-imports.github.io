@@ -13,15 +13,16 @@ sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://disneylorcana.com/en/news/2026/06/flood-ink-evolved/
 confidence: official
-motivation: {summary: "好奇心（\"Driven by curiosity\" — 洪水を起こした Illumineer）", source: "https://disneylorcana.com/en/product/books/", confidence: "official（Martin と特定するのは r1 の章ページ検索要約）"}
+motivation: {summary: "好奇心（洪水を起こした Illumineer）→ Set12 で皆を大イルミナへ連れ帰るリーダー", source: "https://disneylorcana.com/en/product/books/ ; Set5 #20 / Set12 #7 Alan-a-Dale", confidence: "official（Martin＝洪水の当人はカードの歌の題名から）"}
 flavor:
   - {card: "Alan-a-Dale – Rockin' Rooster", set: set:05-shimmering-skies, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Amber Coil", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Emerald Coil", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Alan-a-Dale – Loyal Bard", set: set:12-wilds-unknown, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Gazelle – Pop Diva", set: set:14-hyperia-city, source: "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"}
-conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+conflicts:
+  - "洪水の起点: 公式記事は \"one of them accidentally unleashes a flood\"（Collector's Guide 1–4）/ \"mistakenly flooded\"（2026）とだけ書き、Martin の名は出さない。Martin が原因なのはカード（歌の題名）が裏付け。「lorebook を開けた」という具体的行為は削除済み章ページの検索要約のみ（公式本文で未確認）"
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
 updated: 2026-12-12
 ---
 
@@ -32,6 +33,7 @@ updated: 2026-12-12
 - Set14 のカードで "Martin the Illumineer"（リズムギター担当, Gazelle – Pop Diva）と明示 [official: r2]。
 - 2026 年の公式記事: Shanzay・Martin・Venturo がロルカナに来て間もなく洪水が起きた [official: r1]。
 - 削除済み章 "The Roar of Rushing Ink" の検索要約: 奥の通路で鍵のかかったロアブックを見つけ、インクキャスターで音を奏でて開いてしまう。公式あらすじは「好奇心から 1 人が誤って洪水を起こした」[official: r1]。
+- **役割（r5, 公式カード）**: 音楽家（rhythm guitar）。洪水を起こした張本人として歌で語られる（Set5 "Martin and the Flood"）。Set12 では Vine に対して先頭に立ち皆を大イルミナへ連れ帰る: "When the vine was loomin' large… Ol' Martin stood up, took charge / And now we're Illuminary bound"（Alan-a-Dale #7）。Coil は Amber・Emerald。
 
 ## 時系列での登場
 - （未収集）
@@ -47,7 +49,7 @@ updated: 2026-12-12
 - [[concept:chromicon]]
 
 ## 矛盾・未解決
-- なし
+- conflict: 洪水の起点: 公式記事は "one of them accidentally unleashes a flood"（Collector's Guide 1–4）/ "mistakenly flooded"（2026）とだけ書き、Martin の名は出さない。Martin が原因なのはカード（歌の題名）が裏付け。「lorebook を開けた」という具体的行為は削除済み章ページの検索要約のみ（公式本文で未確認）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: 解決済み: r2 は当初 Martin を Floodborn と分類したが、set14 #4 "Martin the Illumineer" により r2 自身が訂正（Illumineer で確定）。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。

@@ -16,7 +16,7 @@ queries: ["Illumineer's Quest Deep Trouble story Ursula", "Illumineer's Quest Pa
 - [secondary] 第 1 年目のストーリーのクライマックス。 [via search summary]
   - 出典: https://www.laughingplace.com/w/disney-merchandise/disney-lorcana-illumineers-quest-deep-trouble-review/
 ## Palace Heist（2025-06-06, Set8 Reign of Jafar 連動）
-- [secondary] Jafar の宮殿に忍び込み Hexwell Crown を奪い返して脱出し、Jafar の力を削ぐ。ゲーム上は Jafar を王冠から遠ざけるのが勝利手段。Jafar の手下と、Aladdin 作品の「幻影の heel-turn キャラ」とも戦う。 [via search summary]
+- [official] Jafar の宮殿に忍び込み Hexwell Crown を奪い返して脱出し、Jafar の力を削ぐ。ゲーム上は Jafar を王冠から遠ざけるのが勝利手段。Jafar の手下と、Aladdin 作品の「幻影の heel-turn キャラ」とも戦う。 [via search summary]
   - 原文: "It's up to the Illumineers to steal back the Hexwell Crown and escape, thus robbing Jafar of his power."
   - 出典: https://icv2.com/articles/reviews/view/59846/review-disney-lorcana-tcg-illumineers-quest-palace-heist-card-game-expansion ; https://gamingtrend.com/reviews/lorcana-illumineers-quest-palace-heist-review-lorcana-perfected ; https://www.goonhammer.com/mikey-mouse-club-62-illumineers-quest-place-heist-reviewed
   - エンティティ: [[media:iq-palace-heist]] [[character:jafar]] [[concept:hexwell-crown]] [[set:08-reign-of-jafar]]

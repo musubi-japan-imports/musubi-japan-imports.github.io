@@ -9,18 +9,20 @@ sources:
   - https://x.com/DisneyLOR_JP/status/1928768890185855141
   - https://lorcanalab.com/ch5-info/
   - https://disneylorcana.com/en/product-archive/
+  - https://disneylorcana.com/en/product/shimmering-skies/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 release: {en: "先行 2024-08-09 / 一般 2024-08-23", ja: "2025-09-06"}
 coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r5-questions/q08-official-story-backbone.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Collector's Guide Sets 5–8 収録。
 - 日本語版（タカラトミー）: 「星々の輝き」 発売 2025-09-06 [r4]。
+- 公式: 大イルミナのそばで祝祭（"games, food, music, dancing… an event the realm will always remember!"）。新作品は Wreck-It Ralph と Frozen 2（魔法の森から戻った Anna, Elsa, Olaf）[official: r1]。削除済み章 3 本（検索要約）: "Days and Knights of Peace"（七人の小人が騎士になり見張り）、"A Vision of Discovery"（Merlin の捜索隊が隠された部屋でサファイアの Chromicon を発見）、"The After Party – An Epilogue"（王冠の破片を持つ Basil を Jafar が脅す: "Once I have the Hexwell Crown, Lorcana shall be mine."）。
 
 ## 時系列での登場
 - （未収集）
@@ -32,6 +34,7 @@ updated: 2026-12-12
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

@@ -39,7 +39,7 @@ URL はすべて https://disneylorcana.com/en/ の下（2026-12-12 取得, WP RE
 - [official] "Into the Inkdark … Prelease: Feb 5, 2027 Everywhere: Feb 12, 2027"
 
 ## 矛盾（conflict）
-- Azurite Sea の一般発売: 告知記事 11-27 / product-archive 11-25。
+- Azurite Sea の一般発売: 告知記事（2024-11-13）11-27 / product-archive・製品ページ "Everywhere: 11/25/24" は 11-25。公式どうしで食い違う。
 - Reign of Jafar の一般発売: 告知記事 06-06 / product-archive 06-05（Palace Heist は archive でも 06-06）。
 - product-archive の Ursula's Return は 05-17 で、これは hobby 日。ほかのセットは一般発売日なので、archive の表記がそろっていない。
 - Set1 の hobby 日（一般に 2023-08-18 とされる）は WP の本文に無い。未確認。

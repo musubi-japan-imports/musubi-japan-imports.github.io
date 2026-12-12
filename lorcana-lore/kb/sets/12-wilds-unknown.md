@@ -12,14 +12,18 @@ sources:
   - https://www.gamer.ne.jp/news/202604160017/
   - https://www.takaratomy.co.jp/products/disneylorcana/news/other/66614/
   - https://disneylorcana.com/en/product-archive/
+  - https://disneylorcana.com/en/product/wilds-unknown/
+  - https://disneylorcana.com/en/news/2026/06/flood-ink-evolved/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: secondary
 release: {en: "先行 2026-05-08 / 一般 2026-05-15", ja: "2026-05-08（英語版と同時）"}
-coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
+coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定"
   - "日本語版は「英語版と同時」2026-05-08 とされるが、英語版の 05-08 は先行（プレリリース）日で一般は 05-15"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+  - "Sulley（Monsters, Inc.）のデビュー: Wilds Unknown プレスリリース（欠落、検索要約）は言及 / 公式 2026-07 記事は Attack of the Vine! で導入"
+  - "Illumineers が「なぜ」遠い場所にいたか（帰り道の出発点）は欠落したプレスリリースにあるはずで未確認"
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r5-questions/q08-official-story-backbone.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -27,6 +31,7 @@ updated: 2026-12-12
 - [secondary] 日本語版が英語版と初の同時発売（2026-05-08）[secondary]。Collector's Guide Sets 9–13 収録の可能性（Miniature Market の「Wilds Kingdom」表記）。
 - 日本語版（タカラトミー）: 「WILDS UNKNOWN 未知なる彼方へ！」 発売 2026-05-08（英語版と同時） [r4]。
 - 日本限定「ここからはじまる！スタートデッキ 家族のきずな / 氷上の大冒険！」も同日発売 [official X]。
+- 公式: "Brave glimmers of all shapes and plastics must traverse together through treacherous terrains to get back home." 領域の遠い片隅の脅威的な地形。Pixar 作品が初登場（Toy Story, The Incredibles, Brave）。その間に "the vine sucked up all the magical mixed ink for itself" [official: r1]。プレリリースボックスにバイオームのポストカードと旅人のプロモ。
 
 ## 時系列での登場
 - （未収集）
@@ -38,8 +43,11 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - conflict: 解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定
 - conflict: 日本語版は「英語版と同時」2026-05-08 とされるが、英語版の 05-08 は先行（プレリリース）日で一般は 05-15
+- conflict: Sulley（Monsters, Inc.）のデビュー: Wilds Unknown プレスリリース（欠落、検索要約）は言及 / 公式 2026-07 記事は Attack of the Vine! で導入
+- conflict: Illumineers が「なぜ」遠い場所にいたか（帰り道の出発点）は欠落したプレスリリースにあるはずで未確認
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

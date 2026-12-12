@@ -3,24 +3,26 @@ id: set:07-archazias-island
 names: {en: "Archazia's Island", ja: "アーケイジアと魔法の島"}
 type: set
 first_appearance: set:07-archazias-island
-related: [media:lore-cards-set7, character:archazia, location:archazias-island, media:quest-of-wonders, media:collectors-guide-sets-5-8]
+related: [media:lore-cards-set7, character:archazia, location:archazias-island, media:quest-of-wonders, media:collectors-guide-sets-5-8, location:archazias-palace]
 sources:
   - https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative
   - https://x.com/DisneyLOR_JP/status/1997939206060912887
   - https://cuberoomblog.com/lorcana-archazias-island-info/
   - https://disneylorcana.com/en/product-archive/
+  - https://disneylorcana.com/en/news/2025/02/2025-2-10_archazias-island-narrative/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 release: {en: "先行 2025-03-07 / 一般 2025-03-21", ja: "2025-12-27"}
-coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
+coverage: {official_story: done, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r5-questions/q08-official-story-backbone.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Illumineers は Great Illuminary 復興のため出航し、Archazia が治める島へ。ブースターに物語入り Lore カード [official]。Quest of Wonders は関連する前日譚的内容。
 - 日本語版（タカラトミー）: 「アーケイジアと魔法の島」 発売 2025-12-27 [r4]。
+- 公式: 島は猫や犬などの生き物の楽園で中心に城塞（citadel）。城塞の奥に伝説の鍛冶場（forge）があり "some of the most unique talismans in all of Lorcana were crafted"。Archazia は鍛冶場を守る罠と試練を作り、それが Illumineers の訓練場になる。背後では陰謀（"ずる賢い大臣が中心にいるのか"、"Basil を催眠にかけたのは誰か"）。各パックに物語のロアカード [official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -31,11 +33,13 @@ updated: 2026-12-12
 - [[location:archazias-island]]
 - [[media:quest-of-wonders]]
 - [[media:collectors-guide-sets-5-8]]
+- [[location:archazias-palace]]
 
 ## 矛盾・未解決
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

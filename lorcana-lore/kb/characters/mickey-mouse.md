@@ -1,19 +1,19 @@
 ---
 id: character:mickey-mouse
-names: {en: "Mickey Mouse", ja: ""}
+names: {en: "Mickey Mouse", ja: "ミッキーマウス"}
 type: character
 first_appearance: 
 related: []
 sources:
-  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
 flavor:
   - {card: "Mickey Mouse – Stalwart Explorer", set: set:03-into-the-inklands, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Mickey Mouse – True Friend", set: set:g1-gateway, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/media-catalog.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-g1-gateway.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-g1-gateway.md]
 updated: 2026-12-12
 ---
 

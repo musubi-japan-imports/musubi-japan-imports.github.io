@@ -1,11 +1,12 @@
 ---
 id: character:minnie-mouse
-names: {en: "Minnie Mouse", ja: ""}
+names: {en: "Minnie Mouse", ja: "ミニーマウス"}
 type: character
 first_appearance: set:04-ursulas-return
 related: [concept:entangled-glimmer]
 sources:
   - https://www.npmjs.com/package/lorcana-oracle
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
@@ -13,7 +14,7 @@ flavor:
   - {card: "Minnie Mouse – Wild-Eyed Diver", set: media:iq-deep-trouble, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "The Sorcerer's Hat", set: media:iq-deep-trouble, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 

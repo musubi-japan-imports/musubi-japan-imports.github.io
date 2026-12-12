@@ -3,7 +3,7 @@ id: location:hyperia-city
 names: {en: "Hyperia City", ja: "ハイペリアシティ"}
 type: location
 first_appearance: set:14-hyperia-city
-related: [set:14-hyperia-city, location:port-authority, location:khan-industries, location:khan-stadium, location:merlins-shop-and-smithy, character:cordelia, character:shere-khan, concept:ink-drops]
+related: [set:14-hyperia-city, location:port-authority, location:khan-industries, location:khan-stadium, location:merlins-shop-and-smithy, character:cordelia, character:shere-khan, concept:ink-drops, location:city-center, location:wandering-straits, location:old-towne-hyperia, location:marigold-district, location:magic-hyperia, character:lionheart]
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements
   - https://www.gametrader.sg/blog/disney-lorcana-digital-d23-2026-hyperia-city-inkdark/
@@ -12,8 +12,9 @@ sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-conflicts: []
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+conflicts:
+  - "Hyperia City の「裏路地と水路の何か」の正体、Set15 Inkdark（Hades）との関係は未確認"
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q11-hyperia-city.md]
 updated: 2026-12-12
 ---
 
@@ -22,6 +23,7 @@ updated: 2026-12-12
 - Coco が初登場（Remember Me）[official]。ここで新たな大きな謎が始まり 2027 年まで続くという予想 [community]。
 - カード [official: r2]: 水路のある都市。Port Authority、Central Station、Khan Stadium、Khan Industries、Institute of Technology、Merlin's Shop and Smithy、The Beanstalk、Land of the Dead – Marigold Bridge などのロケーション。新しい Illumineer の一団が Port Authority に到着する。「この街にも秘密が隠れている」（David Xanatos）。
 - 伏線 [official: r2]: Powerline のコンサート（set9）、Prophetic Vision（set13）"The vision showed the city but not the source of its power."、Sir Ector の「マーヴィン」（set5）。
+- r5 の整理: 物語の軸は ink drops の発見と Shere Khan の Khan Industries による独占（"home to an ink drop empire"）、その裏で路地と水路に何かがいる。Cordelia の台詞が 7 枚。市長は Lionheart。Set15 Inkdark とのつながりは未確定 [official / 推測]。
 
 ## 時系列での登場
 - （未収集）
@@ -35,9 +37,15 @@ updated: 2026-12-12
 - [[character:cordelia]]
 - [[character:shere-khan]]
 - [[concept:ink-drops]]
+- [[location:city-center]]
+- [[location:wandering-straits]]
+- [[location:old-towne-hyperia]]
+- [[location:marigold-district]]
+- [[location:magic-hyperia]]
+- [[character:lionheart]]
 
 ## 矛盾・未解決
-- なし
+- conflict: Hyperia City の「裏路地と水路の何か」の正体、Set15 Inkdark（Hades）との関係は未確認
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 

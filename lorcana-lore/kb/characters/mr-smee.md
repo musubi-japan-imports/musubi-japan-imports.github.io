@@ -1,15 +1,16 @@
 ---
 id: character:mr-smee
-names: {en: "Mr. Smee", ja: ""}
+names: {en: "Mr. Smee", ja: "ミスター・スミー"}
 type: character
 first_appearance: set:06-azurite-sea
 related: []
 sources:
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
 flavor: []
 conflicts: []
-raw: [raw/r4-community-ja/20261212-community-claims.md]
+raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r4-community-ja/20261212-missing-ja-fill.md]
 updated: 2026-12-12
 ---
 

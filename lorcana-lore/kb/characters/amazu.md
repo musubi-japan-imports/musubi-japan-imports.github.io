@@ -16,13 +16,14 @@ flavor:
   - {card: "Amazu's Inkcaster", set: set:12-wilds-unknown, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts:
   - "アマズのインクキャスターの番号: 134/204 / 134/224（ショップ表記の食い違い）"
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Illumineer（Wilds Unknown のカードで登場）。砂漠・遺跡、『Amazu's Inkcaster』[official: r2 カード]。
 - カード和名「アマズのインクキャスター」(134/204 JA-12) [secondary: ショップ単品ページ]。
+- 公式カードで "an Illumineer" と署名される [official: r5]。Shanzay・Martin・Venturo と同じ世代か別の時期に呼ばれたかは未確認。
 
 ## 時系列での登場
 - （未収集）

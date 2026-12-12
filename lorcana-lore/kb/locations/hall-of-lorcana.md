@@ -1,17 +1,17 @@
 ---
 id: location:hall-of-lorcana
-names: {en: "Hall of Lorcana", ja: ""}
+names: {en: "Hall of Lorcana", ja: "ロルカナの殿堂"}
 type: location
 first_appearance: set:03-into-the-inklands
 related: []
 sources:
   - https://disneylorcana.com/en/news/2023/12/s3-announcement-1/
   - https://disneylorcana.com/en/product/into-the-inklands/
-  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/media-catalog.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/media-catalog.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 

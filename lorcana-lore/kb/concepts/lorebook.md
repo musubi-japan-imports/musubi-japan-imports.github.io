@@ -1,18 +1,18 @@
 ---
 id: concept:lorebook
-names: {en: "Lorebook", ja: ""}
+names: {en: "Lorebook", ja: "ロアの書"}
 type: concept
 first_appearance: set:02-rise-of-the-floodborn
 related: [character:martin, concept:floodborn, media:quest-of-wonders]
 sources:
   - https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn
   - https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027
-  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts:
   - "Judy Hopps のフレーバー: set2 \"that locked lorebook\" / set9 再録 \"the locked lorebook\"（意味差なし）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-open-mysteries.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-09-fabled.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-open-mysteries.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-09-fabled.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 

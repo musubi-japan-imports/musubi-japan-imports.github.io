@@ -214,6 +214,7 @@ add("media:ja-edition","r4-community-ja",R4G,["https://www.disney.co.jp/shopping
 exec(open(os.path.join(os.path.dirname(__file__),'layer3.py')).read())
 exec(open(os.path.join(os.path.dirname(__file__),'layer4.py')).read())
 exec(open(os.path.join(os.path.dirname(__file__),'layer5.py')).read())
+exec(open(os.path.join(os.path.dirname(__file__),'layer6.py')).read())
 # ---------- r2 フレーバー割当 ----------
 for it in items:
     targets = set(it["ents"]) | {it["setid"]}

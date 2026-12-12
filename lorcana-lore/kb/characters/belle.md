@@ -1,6 +1,6 @@
 ---
 id: character:belle
-names: {en: "Belle", ja: ""}
+names: {en: "Belle", ja: "ベル"}
 type: character
 first_appearance: set:04-ursulas-return
 related: []
@@ -15,7 +15,7 @@ flavor:
   - {card: "Belle – Untrained Mystic", set: set:04-ursulas-return, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Beast – Wounded", set: set:04-ursulas-return, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-04-ursulas-return.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-04-ursulas-return.md]
 updated: 2026-12-12
 ---
 

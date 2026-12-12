@@ -3,7 +3,7 @@ id: character:shanzay
 names: {en: "Shanzay", ja: "シャンザイ"}
 type: character
 first_appearance: media:quest-of-wonders
-related: [media:quest-of-wonders, character:rayyan, character:martin, character:venturo, character:archazia, concept:coil, set:11-winterspell]
+related: [media:quest-of-wonders, character:rayyan, character:martin, character:venturo, character:archazia, concept:coil, set:11-winterspell, event:endless-winter]
 sources:
   - https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027
   - https://www.takaratomy.co.jp/products/disneylorcana/story/
@@ -22,7 +22,7 @@ flavor:
 conflicts:
   - "日本語表記: タカラトミー「シャンザイ」/ disneylorcana.jp「シャンサイ」/ r2 の独自音写「シャンゼイ」（公式訳ではない）"
   - "英語綴り: Shanzay / Shayzan（community 報告）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
@@ -32,6 +32,7 @@ updated: 2026-12-12
 - カード: Amethyst/Steel Coil（set7）、Archazia と会話（Heihei, set7）、Enigmatic/Mystical Inkcaster（set10/11）、凍結呪文が裏目に出て大イルミナまで凍る（Winterspell, set11）、Petrify / Aladdin（set13）[official: r2]。
 - 2026 年の公式記事: Shanzay・Martin・Venturo がロルカナに来て間もなく洪水が起きた [official: r1]。
 - Set4 エピローグの検索要約: 王冠の破片の見張りに Sleepy と Kronk のグリマーを置いた [r1, via search summary]。
+- **役割（r5）**: 魔法・神秘と調査・記録の担当。Coil は Amethyst・Steel。Enigmatic Inkcaster を発見、Set11 "Well, that backfired. Anyone know how to thaw an Illuminary?"、Set13 で Vineling を見抜く。Quest of Wonders の余白注 [official]。
 
 ## 時系列での登場
 - （未収集）
@@ -44,6 +45,7 @@ updated: 2026-12-12
 - [[character:archazia]]
 - [[concept:coil]]
 - [[set:11-winterspell]]
+- [[event:endless-winter]]
 
 ## 矛盾・未解決
 - conflict: 日本語表記: タカラトミー「シャンザイ」/ disneylorcana.jp「シャンサイ」/ r2 の独自音写「シャンゼイ」（公式訳ではない）

@@ -57,3 +57,30 @@ queries: ["Disney Lorcana novel book series Illumineers", "Disney Lorcana comic 
 | media:companion-app | 公式コンパニオンアプリ | 2023-07 | カード/ルール DB。物語なし | https://www.disneylorcana.com/en-US/app |
 | event:epcot-fota-2026 / 2027 | EPCOT Festival of the Arts Collection Quest / Questbook | 2026-01〜、2027-01-15〜03-01 | 限定物語は確認できず（Questbook の中身は要確認） | https://wdwnt.com/2026/01/disney-lorcana-questbook-epcot-festival-of-the-arts-2026/ ; https://blogmickey.com/2026/11/disney-lorcana-collection-revealed-for-2027-festival-of-the-arts-at-epcot/ |
 | media:ja-edition | 日本語版（タカラトミー） | 第1弾 2025-01-25、Wilds Unknown（未知なる彼方へ！）2026-05-08 英語版と同時 | 日本語用語：イルミニア、グリマー、ロアのかけら | https://dengekionline.com/article/202504/38812 ; https://gamebiz.jp/news/419663 |
+
+## F. 公式サイト上の関連ページ（R1 の wp-index.json より、2026-12-12 時点。本文確認は R1 経由で依頼中）
+
+※ 2026-04〜06 の記事（books-announcement 等）と旧 /en-US/story ページは新サイトに残っていない（統制・R1 報告）。
+
+| 日付 | 種別 | タイトル | URL |
+|---|---|---|---|
+| 2026-08-20 | page | Deep Trouble | https://disneylorcana.com/en/product/deep-trouble/ |
+| 2026-08-21 | page | Palace Heist | https://disneylorcana.com/en/product/palace-heist/ |
+| 2026-08-26 | page | Great Hunny Rescue | https://disneylorcana.com/en/product/great-hunny-rescue/ |
+| 2026-08-27 | page | Books | https://disneylorcana.com/en/product/books/ |
+| 2026-09-02 | page | Cosmic Quest | https://disneylorcana.com/en/product/cosmic-quest/ |
+| 2026-10-21 | page | D23 | https://disneylorcana.com/en/d23/ |
+| 2023-03-13 | post | ANNOUNCING THE INAUGURAL LORECAST | https://disneylorcana.com/en/news/2023/03/lorcast-march202024/ |
+| 2024-05-30 | post | ANOTHER LORECAST IS COMING SOON | https://disneylorcana.com/en/news/2024/05/another-lorecast-is-coming-soon/ |
+| 2024-08-21 | post | TIME FOR ANOTHER LORECAST | https://disneylorcana.com/en/news/2024/08/lorecast-sept-10-2024/ |
+| 2025-02-06 | post | Enter Archazia’s Island | https://disneylorcana.com/en/news/2025/02/2025-2-10_archazias-island-narrative/ |
+| 2025-05-06 | post | HIS REIGN BEGINS | https://disneylorcana.com/en/news/2025/05/2025-5_narrative/ |
+| 2025-08-04 | post | Disney Lorcana Collection Quest | https://disneylorcana.com/en/news/2025/08/2025-07-disney-lorcana-collection-quest/ |
+| 2026-07-14 | post | D23: The Ultimate Disney Fan Event Showcases Disney Lorcana Trading Card Game | https://disneylorcana.com/en/news/2026/07/d23-the-ultimate-disney-fan-event-showcases-disney-lorcana-trading-card-game/ |
+| 2026-07-15 | post | Collection Quest Events Coming to Stores in the United States and Canada This August! | https://disneylorcana.com/en/news/2026/07/collection-quest-events-coming-to-stores-in-the-united-states-and-canada-this-august/ |
+| 2026-07-28 | post | New Collection Quests in Paris and Hong Kong | https://disneylorcana.com/en/news/2026/07/disney-lorcana-sammelkartenspiel-collection-quests-im-disneyland-paris-und-im-disneyland-hong-kong/ |
+| 2026-08-15 | post | Disney Lorcana TCG Announces Digital Game at D23 | https://disneylorcana.com/en/news/2026/08/d23-announcements/ |
+| 2026-10-29 | post | Disney Lorcana TCG Products from D23: The Ultimate Disney Fan Event Now Available Online | https://disneylorcana.com/en/news/2026/10/disney-lorcana-tcg-products-from-d23-the-ultimate-disney-fan-event-now-available-online-2/ |
+| 2026-11-05 | post | Disney Lorcana TCG Hunny Rescue Playmat Coming Soon | https://disneylorcana.com/en/news/2026/11/disney-lorcana-tcg-hunny-rescue-playmat-coming-soon/ |
+| 2026-11-19 | post | The Disney Lorcana TCG returns to the EPCOT International Festival of the Arts in 2027 | https://disneylorcana.com/en/news/2026/11/the-disney-lorcana-tcg-returns-to-the-epcot-international-festival-of-the-arts-in-2027/ |
+| 2026-11-20 | post | Disney Lorcana Digital Game Dev Blog #1 | https://disneylorcana.com/en/news/2026/11/disney-lorcana-digital-game-dev-blog-1/ |

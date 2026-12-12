@@ -1,15 +1,16 @@
 ---
 id: concept:illusion-glimmer
-names: {en: "Illusion / phantasm glimmers", ja: ""}
+names: {en: "Illusion / phantasm glimmers", ja: "イリュージョン（クラス名）"}
 type: concept
 first_appearance: media:iq-palace-heist
 related: [media:iq-palace-heist, character:jafar]
 sources:
   - https://www.npmjs.com/package/lorcana-oracle
   - https://github.com/LorcanaJSON/LorcanaJSON
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-illumineers-quest-card-text.md]
+raw: [raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r4-community-ja/20261212-missing-ja-fill.md]
 updated: 2026-12-12
 ---
 

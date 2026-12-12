@@ -11,6 +11,7 @@ sources:
   - https://lorcana.fandom.com/wiki/Venturo_(Illumineer)
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://disneylorcana.com/en/news/2026/06/flood-ink-evolved/
+  - https://disneylorcana.com/en/news/2025/10/2025-10-prizes-and-promos/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 motivation: {summary: "", source: "", confidence: ""}
@@ -21,9 +22,8 @@ flavor:
   - {card: "Scarab", set: set:08-reign-of-jafar, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Tinker Bell – Fancy Footwork", set: set:10-whispers-in-the-well, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Broken Pod", set: set:13-attack-of-the-vine, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
-conflicts:
-  - "日本語表記: タカラトミー「ヴェンチュロ」/ disneylorcana.jp「ヴェンチューロ」"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
+conflicts: []
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q2-palace-heist.md]
 updated: 2026-12-12
 ---
 
@@ -33,6 +33,7 @@ updated: 2026-12-12
 - カード初出は Into the Inklands の Aurelian Gyrosensor「こいつは失われたロアの在処を指し示してくれる。ただし足下は自分で注意しろ」（日本語公式訳）。Ruby Coil（set7）、ジャファーの幻影対策にスカラベを再調整（set8）、破れたロアブックのページを調査（set10）[official: r2]。
 - 2026 年の公式記事: Shanzay・Martin・Venturo がロルカナに来て間もなく洪水が起きた [official: r1]。
 - Set4 エピローグ "The Missing Piece" の検索要約: 回収した王冠の破片を守る保護球に防犯機能とドローンを加えた [r1, via search summary]。
+- **役割（r5）**: 発明家・技術屋（Aurelian Gyrosensor、Scarab の再調整、pixie dust の実験、Set13 Broken Pod）。Coil は Ruby・Sapphire（Palace Heist #179 "the coil on Venturo's leg"）。公式商品の絵柄（Whispers in the Well storage box）にもなる正式な Illumineer [official]。
 
 ## 時系列での登場
 - （未収集）
@@ -44,9 +45,10 @@ updated: 2026-12-12
 - [[concept:lorebook]]
 
 ## 矛盾・未解決
-- conflict: 日本語表記: タカラトミー「ヴェンチュロ」/ disneylorcana.jp「ヴェンチューロ」
+- なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
+- 注: 解決: 公式和名は「ヴェンチュロ」（ja カタログ 3-163）。「ヴェンチューロ」は非公式。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
