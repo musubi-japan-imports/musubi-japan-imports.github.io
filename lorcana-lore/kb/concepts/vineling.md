@@ -5,16 +5,18 @@ type: concept
 first_appearance: set:13-attack-of-the-vine
 related: []
 sources:
+  - https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Vine から生まれる存在（Attack of the Vine!）[official: r2]。
+- Great Hunny Rescue では Vine 側キャラクターの分類名（"Made by the Vine" の Floodborn 複製もすべて Vineling）[official: r2]。
 
 ## 時系列での登場
 - （未収集）

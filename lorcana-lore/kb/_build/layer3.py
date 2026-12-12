@@ -42,3 +42,30 @@ h["conflicts"] = ["発売日: 2026-10-02（多数説、Lorcast の released_at �
 add("faction:the-vine","r2-card-flavor",R2Q3,[DH],summary="Great Hunny Rescue のカード: Vine はミックスインクを糧にし、種がさらなるミックスインクを求めて根を伸ばす。囁くような笑い声＝意志の示唆 [official: r2]。")
 add("concept:vine-replica","r2-card-flavor",R2Q3,[DH],summary="Great Hunny Rescue では \"Made by the Vine\"（\"A bloom as flawless as any other the vine has created.\"）[official: r2]。")
 add("concept:story-star","r2-card-flavor",R2Q3,[DH],summary="Great Hunny Rescue にカード名 \"Story Star Cage\"（意味は未確認）[official: r2]。")
+
+# --- r2 fd053cb: Vine 内部の地名（Q3）---
+R2VI = R2 + "/20261212-q3-vine-interior-places.md"
+Q3J = "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
+VI = [
+ ("location:vine-entrance","Vine Entrance","Vine 内部の入口。Mickey Mouse – Rescued from the Entrance（Q3 #1）。Set13 #207 のロケーション \"Vine Entrance – Ominous Passageway\" と同じ場所と思われる [official: カード名 / 同一視は r2 の推定]。","set:13-attack-of-the-vine"),
+ ("location:vine-darkness","Darkness (inside the Vine)","Vine 内部の暗闇。Rapunzel – Rescued from the Darkness（Q3 #2）[official]。","media:iq-great-hunny-rescue"),
+ ("location:vine-garden","Garden (inside the Vine)","Vine 内部の庭。Sulley – Rescued from the Garden（Q3 #4）[official]。","media:iq-great-hunny-rescue"),
+ ("location:vine-staircase","Staircase (inside the Vine)","Vine 内部の階段。Maleficent – Rescued from the Staircase（Q3 #5）[official]。","media:iq-great-hunny-rescue"),
+ ("location:vine-chamber","Chamber (inside the Vine)","ボス \"Chamber Guardian – Vine Protector\"（Q3 #3）が守る部屋。倒すと「The Search for Piglet」の報酬パックが開く [official]。内部は部屋ごとに分かれる（Accelerated Growth のフレーバー \"…find the way through the room.\"）。","media:iq-great-hunny-rescue"),
+ ("location:heart-of-the-vine","Heart of the Vine","Vine の中心部。最終ボス \"The Vine Maw – Final Foe\"（Q3 #6）を倒すと「The Heart of the Vine」の報酬パックが開く [official]。これが地名かパック名かは未確認。","media:iq-great-hunny-rescue"),
+ ("concept:story-star-cage","Story Star Cage","Great Hunny Rescue の Vine 側アイテム（Q3 #37）。「物語の星」が囚われていることを示す名前だが詳細不明 [official: カード名]。","media:iq-great-hunny-rescue"),
+]
+for (id,en,summ,first) in VI:
+    e = get(id, en, "", "official", "", first)
+    add(id, "r2-card-flavor", R2VI, [Q3J], summary=summ, first=first, related=["faction:the-vine","media:iq-great-hunny-rescue"])
+    e["summary"] = e["summary"].lstrip("\n- ")
+    e["notes"] = ["カード本文は Lorcast API スナップショット（GitHub ミラー）由来。"]
+IDX["location:heart-of-the-vine"]["conflicts"]=["「The Heart of the Vine」「The Search for Piglet」が報酬パック名かシナリオ名か未確認"]
+IDX["location:vine-entrance"]["conflicts"]=["Set13 の Vine Entrance – Ominous Passageway と同一かは推定"]
+add("media:iq-great-hunny-rescue","r2-card-flavor",R2VI,[Q3J],
+    summary="Vine 内部: Entrance / Darkness / Garden / Staircase（\"Rescued from the X\" は 4 枚のみ）、Chamber（ボス Chamber Guardian）、最終ボス The Vine Maw → Heart of the Vine。The Stalk。プーの仲間のクラス: Tigger=Hunny Barbarian, Rabbit=Paladin, Roo=Rogue, Owl=Ranger, Pooh=Archmage, Eeyore=Scholar [official: r2]。",
+    conflicts=["r3 は「全 37 枚」を \"Rescued from the X\" 系と読める記述をしたが、r2 によれば該当は 4 枚（37 はセット全体）"],
+    related=[x[0] for x in VI])
+add("faction:the-vine","r2-card-flavor",R2VI,[Q3J],related=[x[0] for x in VI],summary="Vine の内部は部屋に分かれ、入口・暗闇・庭・階段・部屋・中心（Heart of the Vine）がある。Vine 側キャラは Vineling に分類（\"Made by the Vine\" の複製も Vineling）[official: r2]。")
+add("concept:vineling","r2-card-flavor",R2VI,[Q3J],summary="Great Hunny Rescue では Vine 側キャラクターの分類名（\"Made by the Vine\" の Floodborn 複製もすべて Vineling）[official: r2]。")
+add("concept:story-star","r2-card-flavor",R2VI,[Q3J],related=["concept:story-star-cage"])

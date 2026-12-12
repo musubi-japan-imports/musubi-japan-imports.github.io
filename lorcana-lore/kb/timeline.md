@@ -39,7 +39,7 @@
 | 9 | 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター | set:10 | concept:whisper, character:hana, media:hanas-herborium | r2 | official |
 | 10 | ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） | set:11 | faction:the-vine, character:shanzay, character:elsa | r2, r4 | official / secondary |
 | 11 | Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡 | set:12 | faction:the-vine, character:amazu | r2 | official |
-| 12 | Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Piglet 救出で Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） | set:13 / iq-great-hunny-rescue | faction:the-vine, concept:vine-replica | r2, r3 | official / secondary |
+| 12 | Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Illumineers が Vine 内部（入口・暗闇・庭・階段・部屋）を進み、Heart of the Vine で最終ボス The Vine Maw を倒して Piglet 救出、Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） | set:13 / iq-great-hunny-rescue | faction:the-vine, concept:vine-replica | r2, r3 | official / secondary |
 | 13 | Hyperia City（水路のある都市）。新しい Illumineer の一団が Port Authority に到着、Cordelia。Merlin が鍛造し Shere Khan の Khan Industries が流通させるインクドロップ。ジオードの出所が謎 | set:14 | location:hyperia-city, concept:ink-drops, character:cordelia | r2, r3, r4 | official |
 | ? | Shanzay が古い lorebook（Rayyan の日記）を見つけ余白に注を書く（現在時点、時期不明） | — | character:shanzay, media:quest-of-wonders | r3 | official |
 

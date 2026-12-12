@@ -3,12 +3,13 @@ id: concept:story-star
 names: {en: "Story Star", ja: "ストーリー・スター"}
 type: concept
 first_appearance: set:01-the-first-chapter
-related: []
+related: [concept:story-star-cage]
 sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+  - https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json
 confidence: official
 conflicts: []
-raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md]
+raw: [raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md]
 updated: 2026-12-12
 ---
 
@@ -20,7 +21,7 @@ updated: 2026-12-12
 - （未収集）
 
 ## 関連
-- なし
+- [[concept:story-star-cage]]
 
 ## 矛盾・未解決
 - なし
