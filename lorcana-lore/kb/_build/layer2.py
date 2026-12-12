@@ -17,7 +17,8 @@ IDX = {e["id"]: e for e in E}
 ALIAS = {"concept:the-vine": "faction:the-vine", "media:illumineers-quest-deep-trouble": "media:iq-deep-trouble",
          "media:illumineers-quest-palace-heist": "media:iq-palace-heist", "event:ink-flood": "event:the-flood",
          "concept:chromicons": "concept:chromicon", "concept:edge-of-lorcana": "location:edge-of-lorcana",
-         "set:q1-deep-trouble": "media:iq-deep-trouble", "set:q2-palace-heist": "media:iq-palace-heist"}
+         "set:q1-deep-trouble": "media:iq-deep-trouble", "set:q2-palace-heist": "media:iq-palace-heist",
+         "set:q3-hunny-rescue": "media:iq-great-hunny-rescue", "media:illumineers-quest-hunny-rescue": "media:iq-great-hunny-rescue"}
 canon = lambda i: ALIAS.get(i, i)
 
 def get(id, en="", ja="", conf="official", summary="", first="", related=()):
@@ -54,11 +55,12 @@ for f in sorted(glob.glob(os.path.join(RAWROOT, "r2-card-flavor", "20261212-*.md
     if "recurring" in f: continue
     txt = open(f).read()
     m = re.search(r"（\[\[(set:[^\]]+)\]\]）", txt); setid = canon(m.group(1))
+    ms = re.search(r"^source(?:_en)?: (\S+)", txt, re.M); fsrc = ms.group(1) if ms else GH
     sec = txt.split("## 物語的に重要なフレーバーテキスト", 1)[1].split("\n## ", 1)[0]
     for blk in re.split(r"\n(?=- \*\*\[)", sec):
         m = re.match(r"- \*\*\[([ABC])\] (.+?)\*\* （([^）]*)）", blk.strip())
         if not m: continue
-        it = {"rank": m.group(1), "card": m.group(2), "num": m.group(3), "setid": setid, "src": GH,
+        it = {"rank": m.group(1), "card": m.group(2), "num": m.group(3), "setid": setid, "src": fsrc,
               "raw": R2 + "/" + os.path.basename(f)}
         for key, lab in (("en", "原文"), ("ja", "日本語公式訳"), ("sum", "要約")):
             mm = re.search(r"  - " + lab + r": (.*)", blk); it[key] = mm.group(1).strip() if mm else ""
@@ -207,6 +209,7 @@ add("location:hyperia-city","r4-community-ja",R4C,["https://www.disneylorcana.co
 add("media:iq-palace-heist","r4-community-ja",R4C,["https://screenrant.com/disney-lorcana-illumineers-quest-palace-heist-jafars-story/","https://www.disneylorcana.com/en-GB/story/missing-piece-an-epilogue"],summary="公式エピローグ \"Missing Piece: An Epilogue\" あり [official: r4、本文未確認]。")
 add("media:ja-edition","r4-community-ja",R4G,["https://www.disney.co.jp/shopping/itemnews/20240911_01",TT+"news/other/20909/"],summary="2024-08-29 プレスリリースで発表（東京おもちゃショー2024）。公式サイト "+TT+"、公式 X @DisneyLOR_JP。日本語版はローテーションを英語版に追いつくまで実施しない [secondary]。セット別の和名・発売日は各 set エンティティ参照。")
 
+exec(open(os.path.join(os.path.dirname(__file__),'layer3.py')).read())
 # ---------- r2 フレーバー割当 ----------
 for it in items:
     targets = set(it["ents"]) | {it["setid"]}
@@ -215,11 +218,11 @@ for it in items:
         e = IDX[t]
         e.setdefault("flavor_items", []).append(it)
         if it["raw"] not in e["rawrefs"]: e["rawrefs"].append(it["raw"])
-        if GH not in e["sources"]: e["sources"].append(GH); e["streams"][GH]=["r2-card-flavor"]
+        if it["src"] not in e["sources"]: e["sources"].append(it["src"]); e["streams"][it["src"]]=["r2-card-flavor"]
         if it.get("ja") and GHJA not in e["sources"]: e["sources"].append(GHJA); e["streams"][GHJA]=["r2-card-flavor"]
 for e in E:
     if e.get("flavor_items"): e["flavor_items"].sort(key=lambda x:(x["rank"], x["setid"]))
-    if e["id"].startswith("set:") and e["id"][4:6].isdigit() and int(e["id"][4:6])<=13:
+    if e["id"].startswith("set:") and e["id"][4:6].isdigit() and int(e["id"][4:6])<=14:
         e["extra"]["coverage"]["flavor_text"]="done"
     if any("r2-card-flavor" in r for r in e["rawrefs"]) and not any("r3-media" in r or "r4-" in r for r in e["rawrefs"]):
         e["notes"] = ["r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。"]

@@ -49,7 +49,7 @@ updated: 2026-12-12
   - 要約: ボゴ署長「インクのフラッドは爆発によるものと確認された」。フラッドの原因＝爆発という作中証言。
 - [A] **Alan-a-Dale – Rockin' Rooster**（set:05-shimmering-skies 20/204 EN 5）
   - 原文: "'Thank you! Now here's a little ditty for our floodborn friends that we call 'Martin and the Flood.''"
-  - 要約: アラン・ア・デイル「フラッドボーンの友へ贈る歌、『マーティンとフラッド』」。オリジナル・フラッドボーン「マーティン」の言及。
+  - 要約: アラン・ア・デイル「フラッドボーンの友へ贈る小唄、『マーティンとフラッド』」。オリジナルキャラ「マーティン」（後に set14 でイルミニアと明記）の初出級。フラッドでの出来事を歌った曲か。
 - [A] **Metamorphosis**（set:12-wilds-unknown 31/204 EN 12）
   - 原文: "'The vine is full of flood ink. You won't believe what it can do with a little encouragement!' / —Isabela Madrigal"
   - 要約: イザベラ「ヴァインはフラッドのインクに満ちている。ちょっと後押しすると驚くことができる」。

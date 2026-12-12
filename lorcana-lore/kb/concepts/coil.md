@@ -32,7 +32,7 @@ updated: 2026-12-12
   - 要約: ヴェンチュロの脚のコイルの閃光はどんな敵も眩ませる。
 - [A] **Amber Coil**（set:07-archazias-island 41/204 EN 7）
   - 原文: "Martin smiled as the coil snapped into place and he felt a surge of healing energy."
-  - 要約: マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とオリジナルキャラ・マーティン。
+  - 要約: マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とイルミニアのマーティン（set14 #4 で 'Martin the Illumineer'）。
 - [A] **Amethyst Coil**（set:07-archazias-island 84/204 EN 7）
   - 原文: "Shanzay's coil flared, sending a tendril of mystical energy toward the damaged glimmer."
   - 要約: シャンゼイのコイルが輝き、傷ついたグリマーへ神秘のエネルギーを送った。オリジナルキャラ Shanzay。

@@ -10,9 +10,10 @@ sources:
   - https://www.takaratomy.co.jp/products/disneylorcana/common/pdf/rulemanual_aa.pdf
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -57,6 +58,9 @@ updated: 2026-12-12
 - [A] **Hook Hand – Unexpectedly Friendly**（set:10-whispers-in-the-well 78/204 EN 10）
   - 原文: "'You're a strange lookin' glimmer, ain'tcha?' he said to the whisper lingering uncertainly in the doorway. 'Welcome to the Snuggly Duckling!'"
   - 要約: フック・ハンド「変な見た目のグリマーだな」と戸口でためらう囁きに声をかけ、スナッグリー・ダックリングへ迎え入れる。囁き＝不完全なグリマー的存在。
+- [A] **Lady – Relaxed and Rested**（set:14-hyperia-city #79）
+  - 原文: "'This glimmer makes me feel so safe. Anytime I inkcast her, I know things will be okay.' - Cordelia, an Illumineer"
+  - 要約: コーデリア「このグリマーをインクキャストするたび安心できる」。グリマーをインクキャスト（召喚）するという動詞の用例。
 - [B] **Jetsam – Wicked Whisperer**（media:iq-deep-trouble 9/31 EN Q1）
   - 原文: "“My little poopsie can sway even the most stubborn glimmers.” / —Ursula"
   - 要約: アースラ「（ジェットサムは）頑固なグリマーさえ揺さぶれる」。

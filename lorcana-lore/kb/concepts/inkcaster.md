@@ -3,21 +3,23 @@ id: concept:inkcaster
 names: {en: "Inkcaster", ja: "インクキャスター"}
 type: concept
 first_appearance: set:07-archazias-island
-related: [set:07-archazias-island, concept:story-star, concept:lorebook, character:amazu]
+related: [set:07-archazias-island, concept:story-star, concept:lorebook, character:amazu, character:cordelia]
 sources:
   - https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative
   - https://www.takaratomy.co.jp/products/disneylorcana/story/the-first-chapter/
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] r3-media が Set7 Lore カード記事の関連エンティティとして挙げた語。内容は raw に記述なし。
 - グリマー召喚の道具。本（lorebook）の上に掲げ、インクとストーリー・スターの光でキャラが飛び出す。タカラトミー story「それはインクキャスターだ。」[official: r4]。カード: Enigmatic Inkcaster（主のいない部屋の、set10）、Mystical Inkcaster（set11）、Amazu's Inkcaster（set12）[official: r2]。
+- インクキャスターは持ち主の Illumineer の趣味に合わせた形をしている（"how each one matches its Illumineer's interests"）。グリマーを召喚することを「インクキャスト（inkcast）」と言う [official: r2 set14]。
 
 ## 時系列での登場
 - （未収集）
@@ -27,6 +29,7 @@ updated: 2026-12-12
 - [[concept:story-star]]
 - [[concept:lorebook]]
 - [[character:amazu]]
+- [[character:cordelia]]
 
 ## 矛盾・未解決
 - なし
@@ -43,6 +46,21 @@ updated: 2026-12-12
 - [A] **Amazu's Inkcaster**（set:12-wilds-unknown 134/204 EN 12）
   - 原文: "'It always points the way to new adventures.' / —Amazu, an Illumineer"
   - 要約: イルミニアのアマズ「（このインクキャスターは）いつも新しい冒険への道を示す」。
+- [A] **Creative Inspiration**（set:14-hyperia-city #65）
+  - 原文: "'I love this city. Just me, my inkcaster, and some murals to paint.' - Cordelia, an Illumineer"
+  - 要約: コーデリア「この街が大好き。私とインクキャスターと壁画があればいい」。コーデリアは芸術家肌のイルミニア。
+- [A] **Inkcaster Skates**（set:14-hyperia-city #67）
+  - 原文: "'Part inkcaster. Part skates. All awesome.' / —Cordelia, an Illumineer"
+  - 要約: インクキャスター兼スケート。インクキャスターは所有者ごとに形が異なる。
+- [A] **Lady – Relaxed and Rested**（set:14-hyperia-city #79）
+  - 原文: "'This glimmer makes me feel so safe. Anytime I inkcast her, I know things will be okay.' - Cordelia, an Illumineer"
+  - 要約: コーデリア「このグリマーをインクキャストするたび安心できる」。グリマーをインクキャスト（召喚）するという動詞の用例。
+- [A] **Abigail & Amelia – Gossiping Geese**（set:14-hyperia-city #143）
+  - 原文: "'I say, did you see that inkcaster, Abigail?' / 'Simply marvelous, Amelia. I do enjoy how each one matches its Illumineer's interests.'"
+  - 要約: 「インクキャスターはそれぞれ持ち主のイルミニアの趣味に合わせた形をしている」。インクキャスター設定の明示。
+- [A] **Go Go Tomago – Working Late**（set:14-hyperia-city #145）
+  - 原文: "'The numbers on these ink drops are unreal. I wonder if there's a way to use them to juice up an inkcaster.'"
+  - 要約: 「インクドロップでインクキャスターを強化できないか」。
 - [B] **Eli La Bouff – Big Daddy**（set:02-rise-of-the-floodborn 179/204 EN 2、日本語名: イーライ・ラバフ – ビッグ・ダディ）
   - 原文: "“I don’t suppose y’all could whip up some more magical beignets with them inkcasters?”"
   - 日本語公式訳: 「「諸君のそのインクキャスターとやらで、もっとたくさん魔法のベニエをこさえたりできないものかね？」」

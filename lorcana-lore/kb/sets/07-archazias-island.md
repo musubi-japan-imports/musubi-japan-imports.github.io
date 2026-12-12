@@ -39,7 +39,7 @@ updated: 2026-12-12
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Amber Coil**（set:07-archazias-island 41/204 EN 7）
   - 原文: "Martin smiled as the coil snapped into place and he felt a surge of healing energy."
-  - 要約: マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とオリジナルキャラ・マーティン。
+  - 要約: マーティンにコイルが嵌まると癒しのエネルギーが湧いた。コイル（インク色別の装具）とイルミニアのマーティン（set14 #4 で 'Martin the Illumineer'）。
 - [A] **Jafar – Newly Crowned**（set:07-archazias-island 51/204 EN 7）
   - 原文: "'Now that the Hexwell Crown is finally mine, no force in Lorcana can stand against me!'"
   - 要約: ジャファー「ヘックスウェル・クラウンがついに我が物に。ロルカナのいかなる力も我に抗えぬ！」（セット7の結末→セット8『Reign of Jafar』）。

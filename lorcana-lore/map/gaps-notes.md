@@ -1,9 +1,9 @@
-_Mapper の手書き分析（kb スナップショット: archive bb10f22、r2・r3・r4 を取り込んだ後。エンティティ 109 件）。下の「自動検出」の一覧と合わせて読む。_
+_Mapper の手書き分析（kb スナップショット: archive f624e2d、r2（set14 / Q3 を追加）・r3・r4 を取り込んだ後。エンティティ 115 件）。下の「自動検出」の一覧と合わせて読む。_
 
 ### 全体の所見
-- **前回から解決したこと:** セット番号（Wilds Unknown=12 / Attack of the Vine!=13）。フレーバーテキストが Set1〜13 で揃った（r2、公式カードカタログ由来で本文確認済み）。物語内の出来事順（timeline B 表 0〜13）。
+- **前回から解決したこと:** セット番号（Wilds Unknown=12 / Attack of the Vine!=13）。フレーバーテキストが Set1〜14 で揃った（r2、公式カードカタログ由来で本文確認済み）。物語内の出来事順（timeline B 表 0〜13）。Martin は Illumineer で確定（r2 が自ら訂正）。Set14 は Port Authority・Cordelia・Khan Industries などで物語の要点が入った。
 - **物語の骨格（kb/timeline.md B 表）:** Curator が大イルミナを建てる → Illumineer の召喚（Set1）→ Martin が lorebook を開けて洪水と Floodborn（Set2）→ インクランド探索（Set3）→ Ursula と Hexwell Crown（Set4）→ Chromicons で修復（Set5）→ アズライト海（Set6）→ Archazia の島と Coils（Set7）→ Jafar の治世（Set8）→ Whispers と研究室（Set10）→ Vine と凍結（Set11）→ Vine の拡大と Amazu（Set12）→ Vine アーク完結（Set13）→ Hyperia City（Set14）。
-- **B 表で抜けている所:** Set9（Fabled）の物語上の出来事が無い。Set14 は「新たな謎の開始（予想）」だけで community 扱い。
+- **B 表で抜けている所:** Set9（Fabled）の物語上の出来事が無い。
 - **一番大きな穴は公式ストーリー本文**（r1 がまだ届いていない）。official_story は全セット partial で、full が 1 つも無い。カードの断片はそろったが、公式 story ページ・narrative 記事の本文による骨格の裏付けが無い。
 - **検索要約経由で本文が未確認のもの:** r3 由来 66 件、r4 由来 19 件。
 
@@ -16,10 +16,10 @@ _Mapper の手書き分析（kb スナップショット: archive bb10f22、r2�
 | 4 | P1 | Curator と最初の Illumineers の正体・過去・失踪理由（r4 open mysteries #1, #2）。建設と失踪は secondary にとどまる | ルールマニュアル（official）、Lorecast の物語回、Set10 の研究室関連カード | `Lorcana Curator disappeared first Illumineers` / `Lorecast Curator story` |
 | 5 | P1 | 英語版の各セット発売日（ほぼ全部が未収集） | 公式 news、Ravensburger のプレスリリース、ICv2 | `site:icv2.com "Disney Lorcana" release date` / `site:ravensburger.us Lorcana release` |
 | 6 | P1 | the Vine の初出は Set10（二次情報）か Set11（カード）か。Whispers in the Well の時点で Vine は示唆されているか | Set10 の narrative 記事・公式動画、Set10 カード全文 | `"Whispers in the Well" Lorcana Vine story` |
-| 7 | P1 | Martin の位置づけ（r2 は Floodborn と分類し、公式資料では lorebook を開けた Illumineer）。Martin・Shanzay・Venturo の 3 人の役割と、Venturo の公式な扱い | 公式 story、Set7 の Coils 関連カード、ルールブック | `Lorcana Martin Shanzay Venturo Illumineers` / `"Venturo" site:disneylorcana.com` |
+| 7 | P2 | Martin・Shanzay・Venturo の 3 人の役割と、Venturo の公式な扱い（Martin が Illumineer であることは確定済み） | 公式 story、Set7 の Coils 関連カード、ルールブック | `Lorcana Martin Shanzay Venturo Illumineers` / `"Venturo" site:disneylorcana.com` |
 | 8 | P2 | 日本語の公式表記を確定する。大イルミナ／グレート・イルミナリー、シャンザイ／シャンサイ、ヴェンチュロ／ヴェンチューロ、Chromicon・Hexwell Crown のカタカナ、Hana・Amazu の和名。日本語名が無いエンティティは約 70 件 | takaratomy.co.jp の公式サイト（disneylorcana.jp は運営者が未確認）、日本語版のカードテキスト | `site:takaratomy.co.jp ロルカナ 大イルミナ` / `ロルカナ クロミコン` / `ロルカナ ヘックスウェル` |
 | 9 | P2 | Quest of Wonders の形式・語り手・陰謀の中身。Inkcaster が物語上で何を指すか | 版元の商品ページ、レビュー、ルールブックの用語集 | `"Quest of Wonders" review Rayyan` / `Lorcana inkcaster lore meaning` |
-| 10 | P2 | Set14 Hyperia City のフレーバーと物語（「新たな謎」は予想の段階）、Gateway（g1）の位置づけ | 公式カードカタログの次のスナップショット、D23 2026 パネルの記事 | `"Hyperia City" Lorcana story` / `Lorcana Gateway set story` |
+| 10 | P2 | Set14 Hyperia City の公式ストーリー本文（カード断片だけで、関連メディアは 0 件）、Gateway（g1）の位置づけ | Set14 の narrative 記事、D23 2026 パネルの記事 | `"Hyperia City" Lorcana narrative Port Authority` / `Lorcana Gateway set story` |
 
 ### P3（余裕があれば）
 - 動機の記述があるキャラは Ursula・Jafar・Rayyan・Curator の 4 件だけ。ほかの 24 件は空。

@@ -17,7 +17,7 @@
 | raw ブランチ | 取り込んだコミット | 取り込み日 | 備考 |
 |---|---|---|---|
 | claude/lorcana-raw-r3-media | 00d2fff | 2026-12-12 | 全記述が検索要約経由（本文未確認） |
-| claude/lorcana-raw-r2-card-flavor | e840e83 | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv |
+| claude/lorcana-raw-r2-card-flavor | 3d5fcdb（e840e83 → 追加 push） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
 | claude/lorcana-raw-r4-community-ja | 692c838 | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
 | claude/lorcana-raw-r1-official-story | — | — | 未着 |
 
@@ -30,9 +30,10 @@
 | location:edge-of-lorcana | concept:edge-of-lorcana (r2) | 場所として扱う |
 | media:iq-deep-trouble | media:illumineers-quest-deep-trouble, set:q1-deep-trouble (r2) | r3 の ID を正とする |
 | media:iq-palace-heist | media:illumineers-quest-palace-heist, set:q2-palace-heist (r2) | 同上 |
+| media:iq-great-hunny-rescue | media:illumineers-quest-hunny-rescue, set:q3-hunny-rescue (r2) | 同上 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（109 件）
+## エンティティ一覧（115 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -60,6 +61,7 @@
 | [`character:archazia`](characters/archazia.md) | Archazia | アーケイジア | official |
 | [`character:basil`](characters/basil.md) | Basil | — | official |
 | [`character:belle`](characters/belle.md) | Belle | — | official |
+| [`character:cordelia`](characters/cordelia.md) | Cordelia | — | official |
 | [`character:elsa`](characters/elsa.md) | Elsa | — | official |
 | [`character:hades`](characters/hades.md) | Hades | — | official |
 | [`character:hana`](characters/hana.md) | Hana | — | official |
@@ -79,6 +81,7 @@
 | [`character:queen-of-hearts`](characters/queen-of-hearts.md) | Queen of Hearts | — | official |
 | [`character:rayyan`](characters/rayyan.md) | Rayyan | — | secondary |
 | [`character:shanzay`](characters/shanzay.md) | Shanzay | シャンザイ | official |
+| [`character:shere-khan`](characters/shere-khan.md) | Shere Khan | — | official |
 | [`character:the-curator`](characters/the-curator.md) | The Curator | キュレーター | official |
 | [`character:ursula`](characters/ursula.md) | Ursula | アースラ | official |
 | [`character:venturo`](characters/venturo.md) | Venturo | ヴェンチュロ | official |
@@ -97,8 +100,12 @@
 | [`location:hyperia-city`](locations/hyperia-city.md) | Hyperia City | ハイペリアシティ | official |
 | [`location:inklands`](locations/inklands.md) | Inklands | インクランド | official |
 | [`location:inkwell-caverns`](locations/inkwell-caverns.md) | Inkwell Caverns | — | official |
+| [`location:khan-industries`](locations/khan-industries.md) | Khan Industries (Greenway Landmark) | — | official |
+| [`location:khan-stadium`](locations/khan-stadium.md) | Khan Stadium | — | official |
 | [`location:lorcana`](locations/lorcana.md) | Lorcana | ロルカナ | official |
+| [`location:merlins-shop-and-smithy`](locations/merlins-shop-and-smithy.md) | Merlin's Shop and Smithy (Magical Market) | — | official |
 | [`location:mysterious-ruins`](locations/mysterious-ruins.md) | Mysterious Ruins | — | official |
+| [`location:port-authority`](locations/port-authority.md) | Port Authority (Center Hub) | — | official |
 | [`location:remote-inklands`](locations/remote-inklands.md) | Remote Inklands (desert ruins) | — | official |
 | [`location:ring-of-stones`](locations/ring-of-stones.md) | Ring of Stones | — | official |
 
@@ -147,7 +154,7 @@
 | [`media:hanas-herborium`](media/hanas-herborium.md) | Hana's Herborium | — | official |
 | [`media:illumineer-tales`](media/illumineer-tales.md) | "Illumineer Tales" (video series) | — | community |
 | [`media:iq-deep-trouble`](media/iq-deep-trouble.md) | Illumineer's Quest: Deep Trouble | — | official |
-| [`media:iq-great-hunny-rescue`](media/iq-great-hunny-rescue.md) | Illumineer's Quest: The Great Hunny Rescue | — | secondary |
+| [`media:iq-great-hunny-rescue`](media/iq-great-hunny-rescue.md) | Illumineer's Quest: The Great Hunny Rescue | — | official |
 | [`media:iq-palace-heist`](media/iq-palace-heist.md) | Illumineer's Quest: Palace Heist | — | secondary |
 | [`media:ja-edition`](media/ja-edition.md) | Japanese edition (Takara Tomy) | 日本語版（タカラトミー） | secondary |
 | [`media:lore-cards-set7`](media/lore-cards-set7.md) | Archazia's Island Lore cards | — | official |

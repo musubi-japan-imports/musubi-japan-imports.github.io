@@ -13,12 +13,13 @@ sources:
   - https://www.takaratomy.co.jp/products/disneylorcana/story/shimmering-skies/merlin/
   - https://www.si.com/esports/lorcana/disney-lorcana-set-2-leaked-name-the-rise-of-the-floodborn
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts:
   - "日本語表記: タカラトミー公式「大イルミナ」/ disneylorcana.jp（運営者未確認）「グレート・イルミナリー」"
   - "Set2 リーク記事の \"Great Illusionary\" は誤記"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -28,6 +29,7 @@ updated: 2026-12-12
 - 日本語公式（タカラトミー）は「大イルミナ」。「大イルミナ、それは物語のはじまりの場所！」。塔は「イルミナの塔」（Shimmering Skies で倒壊）[official: r4]。プレイヤーは想像力ゆえにここへ召喚され Illumineer になる [official: r4]。
 - 「巨大な物語の鍛冶場」かつロアの保管庫。Shimmering Skies で崩れ始め、Chromicons で修復を図る。Whispers in the Well では放棄された研究室、Winterspell では凍結が及ぶ [official: r2 カード]。
 - [secondary] Curator が建て、機械仕掛けで物語の保管庫（図書館）として機能させた（mushureport / thegamer）。
+- Set14 のジョーク: 光るステージを見て「だから『イルミナ』って呼ぶのか？」（Yax）[official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -97,6 +99,9 @@ updated: 2026-12-12
 - [A] **Lord MacGuffin – Clever Swordsman**（set:12-wilds-unknown 78/204 EN 12）
   - 原文: "'We'll find our way back to the Illuminary if we have to fight through every plant in Lorcana.'"
   - 要約: マクガフィン卿「ロルカナ中の植物と戦ってでもイルミナへの帰り道を見つける」。
+- [A] **Yax – Concert Goer**（set:14-hyperia-city #8）
+  - 原文: "'Oh, wow, man. The stage is lit up like the Great Illuminary. Wait . . . 'Illuminary' . . . Is that why they call it that? Whoa . . .'"
+  - 要約: ヤックス「ステージが大イルミナみたいに光ってる…だから『イルミナ』って呼ぶのか？」。大イルミナの名の由来を示唆するジョーク。
 - [A] **Mickey Mouse – True Friend**（set:g1-gateway 12/204 EN 1、日本語名: ミッキーマウス – いつだって友だち）
   - 原文: "As long as he’s around, newcomers to the Great Illuminary will always get a warm welcome."
   - 日本語公式訳: 「彼がいる限り、大イルミナにやって来た者たちは / いつだって温かく迎えられるんだ。」

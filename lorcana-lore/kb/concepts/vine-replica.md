@@ -5,15 +5,17 @@ type: concept
 first_appearance: set:13-attack-of-the-vine
 related: []
 sources:
+  - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] Vine が生み出すグリマーの複製（Attack of the Vine!）[official: r2]。
+- Great Hunny Rescue では "Made by the Vine"（"A bloom as flawless as any other the vine has created."）[official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -26,6 +28,9 @@ updated: 2026-12-12
 - 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Yzma / Isabela Madrigal / Sulley / 4*Town – Made by the Vine**（media:iq-great-hunny-rescue #7/12/13/22）
+  - 原文: "Every bit as intimidating as the original. / A bloom as flawless as any other the vine has created. / 'Yikes! That vine-created copy could be Top Scarer!'"
+  - 要約: ヴァインが作った複製グリマー（Made by the Vine）。セット13の 'Created by the Vine' の続き。
 - [A] **Ursula – Created by the Vine**（set:13-attack-of-the-vine 26/207 EN 13）
   - 原文: "The vine-created copy of Vanessa was as dangerous as it was beautiful."
   - 要約: ヴァインが生み出したヴァネッサ（アースラ）の複製は美しくも危険だった。「Created by the Vine」＝ヴァインによる複製グリマー。

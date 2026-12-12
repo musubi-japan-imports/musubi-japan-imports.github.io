@@ -1,8 +1,8 @@
 # ロルカナ・ストーリー全体図
 
-_自動生成: `map/build.py` / kb スナップショット 71fc046 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット 0f670e8 2026-12-12_
 
-ノード 109・エッジ 500。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
+ノード 115・エッジ 546。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 
 ## 1. ストーリー年表
 
@@ -22,7 +22,7 @@ timeline
     Winterspell : Vine 出現（カード上）、凍結呪文が裏目
     Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ！ : Vine がロルカナを覆う、Illumineer Amazu : Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡
     Attack of the Vine! / ヴァインズ・アタック! : Vine がインクを吸い尽くす、複製グリマー・vineling : Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーン
-    Hyperia City / ハイペリアシティ : metro meets fantasy の街、Coco 初登場 : Hyperia City（metro meets fantasy の街）。新たな謎の開始（予想） : D23 2026 Disney Lorcana panel
+    Hyperia City / ハイペリアシティ : metro meets fantasy の街、Coco 初登場、インクドロップ、新 Illumineer Cordeli : Hyperia City（水路のある都市）。新しい Illumineer の一団が Port Authority に到着 : D23 2026 Disney Lorcana panel
     Gateway : （出来事未収集）
 ```
 
@@ -41,7 +41,7 @@ timeline
 - ［A. セット発売順（現実世界の時系列）］ 11 / set:11-winterspell / Winterspell / （単独発売なし） / 未収集 / — / Vine 出現（カード上）、凍結呪文が裏目 / r2, r4 / official / secondary
 - ［A. セット発売順（現実世界の時系列）］ 12 / set:12-wilds-unknown / Wilds Unknown / WILDS UNKNOWN 未知なる彼方へ！ / 2026-05-08 / 2026-05-08（日英同時） / Vine がロルカナを覆う、Illumineer Amazu / r2, r4 / official
 - ［A. セット発売順（現実世界の時系列）］ 13 / set:13-attack-of-the-vine / Attack of the Vine! / ヴァインズ・アタック! / 未収集 / 2026-07-17（conflict あり） / Vine がインクを吸い尽くす、複製グリマー・vineling / r2, r4 / official / secondary
-- ［A. セット発売順（現実世界の時系列）］ 14 / set:14-hyperia-city / Hyperia City / ハイペリアシティ / プレリリース 2026-10-16 / 2026-10-16 / metro meets fantasy の街、Coco 初登場 / r3, r4 / official
+- ［A. セット発売順（現実世界の時系列）］ 14 / set:14-hyperia-city / Hyperia City / ハイペリアシティ / プレリリース 2026-10-16 / 2026-10-16 / metro meets fantasy の街、Coco 初登場、インクドロップ、新 Illumineer Cordelia / r2, r3, r4 / official
 - ［A. セット発売順（現実世界の時系列）］ — / set:g1-gateway / Gateway / — / 未収集 / — / 入門製品 / r2 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 0 / Curator が大イルミナを建て、ストーリー・スターの力で物語を集め再構築しようとした。弟子＝最初の Illumineers。何時代も後に Curator と最初の Illumineers が失踪 / — / character:the-curator, concept:story-star / r4（ルールマニュアル=official、建設・失踪=secondary） / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ ? / （過去）Illumineer Rayyan が Peter Pan・Pegasus と行方不明の師 Archazia を探す旅。陰謀と裏切り / set:07 前日譚的 / character:rayyan, character:archazia, media:quest-of-wonders / r3 / official / secondary
@@ -56,8 +56,8 @@ timeline
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 9 / 大イルミナの放棄された研究室で破られたロアブックのページ、Whispers（不完全なグリマー）。Hana's Herborium、Curator の小物、主のいない部屋のインクキャスター / set:10 / concept:whisper, character:hana, media:hanas-herborium / r2 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 10 / ミックスインクに満ちた巨大な Vine 出現。凍結呪文が裏目に出て大イルミナまで凍る（Shanzay）。Elsa の魔法との衝突で終わらない吹雪（secondary） / set:11 / faction:the-vine, character:shanzay, character:elsa / r2, r4 / official / secondary
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 11 / Vine がロルカナを覆い世界が「大きくなった」。Illumineer Amazu、辺境インクランドの砂漠遺跡 / set:12 / faction:the-vine, character:amazu / r2 / official
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 12 / Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Piglet 救出で Vine アーク完結 / set:13 / iq-great-hunny-rescue / faction:the-vine, concept:vine-replica / r2, r3 / official / secondary
-- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 13 / Hyperia City（metro meets fantasy の街）。新たな謎の開始（予想） / set:14 / location:hyperia-city / r3, r4 / official / community
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 12 / Vine が洪水のインクを吸いロルカナのインクを吸い尽くす脅威（Hana）。複製グリマー・vineling、城やストーンサークルを奪う。Hades が便乗。Piglet 救出で Vine アーク完結（Vine はミックスインクを糧にし、"Made by the Vine" の複製を作る） / set:13 / iq-great-hunny-rescue / faction:the-vine, concept:vine-replica / r2, r3 / official / secondary
+- ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ 13 / Hyperia City（水路のある都市）。新しい Illumineer の一団が Port Authority に到着、Cordelia。Merlin が鍛造し Shere Khan の Khan Industries が流通させるインクドロップ。ジオードの出所が謎 / set:14 / location:hyperia-city, concept:ink-drops, character:cordelia / r2, r3, r4 / official
 - ［B. 物語内の出来事順（イルミニア世界の時系列・暫定）］ ? / Shanzay が古い lorebook（Rayyan の日記）を見つけ余白に注を書く（現在時点、時期不明） / — / character:shanzay, media:quest-of-wonders / r3 / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2023-08 / media:video-teaser-2023 / media:video-story-trailer-launch / 物語ティーザー / 発売ストーリートレーラー / set:01 / wdwnt / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2023-11 / media:video-rotf-lore / Rise of the Floodborn ロア動画 / set:02 / wdwnt / official
@@ -70,7 +70,7 @@ timeline
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-02 頃 / media:collectors-guide-sets-5-8 / Official Collector's Guide: Sets 5–8 / set:05–08 / 小売 / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-08 / event:d23-2026-lorcana-panel / D23 2026 パネル / set:14 / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-09-01 / media:quest-of-wonders / Quest of Wonders: An Illumineer's Lorebook / set:07 / Amazon / disneylorcana.com / official
-- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-10 初旬 / media:iq-great-hunny-rescue / Illumineer's Quest: The Great Hunny Rescue / set:13 / 小売 / ScreenRant / secondary
+- ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-10-02（Lorcast） / media:iq-great-hunny-rescue / Illumineer's Quest: The Great Hunny Rescue / set:13 / 小売 / ScreenRant / secondary
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2026-11-01 / media:collectors-guide-sets-9-13 / Official Collector's Guide: Sets 9–13 / set:09–13 / disneylorcana.com / official
 - ［C. 公式メディア展開（小説・コミック・動画・Illumineer's Quest 等）］ 2027（見込み） / media:visual-guide / media:digital-game / Visual Guide / デジタル版 / — / 報道 / secondary
 
@@ -86,28 +86,28 @@ graph LR
     concept_illumineer{{"Illumineer / イルミニア"}}
     character_the_curator(["The Curator / キュレーター"])
     character_ursula(["Ursula / アースラ"])
+    concept_ink_drops{{"Ink drops"}}
     concept_lorebook{{"Lorebook"}}
+    location_hyperia_city[/"Hyperia City / ハイペリアシティ"/]
     character_rayyan(["Rayyan"])
     character_shanzay(["Shanzay / シャンザイ"])
     concept_floodborn{{"Floodborn / フラッドボーン"}}
     character_jafar(["Jafar / ジャファー"])
     character_venturo(["Venturo / ヴェンチュロ"])
     concept_entangled_glimmer{{"Entangled glimmers"}}
+    concept_inkcaster{{"Inkcaster / インクキャスター"}}
     location_archazias_island[/"Archazia's Island"/]
     character_piglet(["Piglet / ピグレット"])
-    concept_inkcaster{{"Inkcaster / インクキャスター"}}
+    character_merlin(["Merlin"])
     concept_lore{{"Lore / ロア"}}
+    concept_story_star{{"Story Star / ストーリー・スター"}}
     character_pegasus(["Pegasus"])
     character_peter_pan(["Peter Pan / ピーター・パン"])
+    character_cordelia(["Cordelia"])
     concept_coil{{"Coils"}}
-    concept_ink_drops{{"Ink drops"}}
-    concept_story_star{{"Story Star / ストーリー・スター"}}
-    location_hyperia_city[/"Hyperia City / ハイペリアシティ"/]
+    location_merlins_shop_and_smithy[/"Merlin's Shop and Smithy (Magical Market)"/]
     character_winnie_the_pooh(["Winnie the Pooh / くまのプーさん"])
     concept_glimmer{{"Glimmer / グリマー"}}
-    character_amazu(["Amazu"])
-    character_basil(["Basil"])
-    character_hana(["Hana"])
     character_archazia -->|related| location_archazias_island
     character_archazia -->|related| character_rayyan
     character_archazia -->|related| concept_hexwell_crown
@@ -115,9 +115,7 @@ graph LR
     character_archazia -->|mentions| character_rayyan
     character_archazia -->|mentions| concept_hexwell_crown
     character_jafar -->|related| concept_hexwell_crown
-    character_jafar -->|related| character_basil
     character_jafar -->|mentions| concept_hexwell_crown
-    character_jafar -->|mentions| character_basil
     character_martin -->|related| concept_lorebook
     character_martin -->|related| concept_floodborn
     character_martin -->|related| location_great_illuminary
@@ -128,6 +126,10 @@ graph LR
     character_martin -->|mentions| location_great_illuminary
     character_martin -->|mentions| concept_coil
     character_martin -->|mentions| character_venturo
+    character_merlin -->|related| concept_ink_drops
+    character_merlin -->|related| location_merlins_shop_and_smithy
+    character_merlin -->|mentions| concept_ink_drops
+    character_merlin -->|mentions| location_merlins_shop_and_smithy
     character_pegasus -->|related| character_rayyan
     character_pegasus -->|mentions| character_rayyan
     character_peter_pan -->|related| character_rayyan
@@ -163,9 +165,11 @@ graph LR
     character_ursula -->|mentions| concept_entangled_glimmer
     character_ursula -->|mentions| concept_hexwell_crown
     character_venturo -->|related| character_martin
+    character_venturo -->|related| character_merlin
     character_venturo -->|related| concept_coil
     character_venturo -->|related| concept_lorebook
     character_venturo -->|mentions| character_martin
+    character_venturo -->|mentions| character_merlin
     character_venturo -->|mentions| concept_coil
     character_venturo -->|mentions| concept_lorebook
     character_winnie_the_pooh -->|related| character_piglet
@@ -183,33 +187,35 @@ graph LR
     concept_hexwell_crown -->|related| character_jafar
     concept_hexwell_crown -->|related| character_ursula
     concept_hexwell_crown -->|related| character_archazia
-    concept_hexwell_crown -->|related| character_basil
     concept_hexwell_crown -->|mentions| character_jafar
     concept_hexwell_crown -->|mentions| character_ursula
     concept_hexwell_crown -->|mentions| character_archazia
-    concept_hexwell_crown -->|mentions| character_basil
     concept_illumineer -->|related| character_the_curator
     concept_illumineer -->|related| location_great_illuminary
     concept_illumineer -->|related| character_venturo
     concept_illumineer -->|related| character_martin
     concept_illumineer -->|related| character_shanzay
-    concept_illumineer -->|related| character_hana
-    concept_illumineer -->|related| character_amazu
     concept_illumineer -->|related| concept_story_star
+    concept_illumineer -->|related| character_cordelia
     concept_illumineer -->|mentions| character_the_curator
     concept_illumineer -->|mentions| location_great_illuminary
     concept_illumineer -->|mentions| character_venturo
     concept_illumineer -->|mentions| character_martin
     concept_illumineer -->|mentions| character_shanzay
-    concept_illumineer -->|mentions| character_hana
-    concept_illumineer -->|mentions| character_amazu
     concept_illumineer -->|mentions| concept_story_star
+    concept_illumineer -->|mentions| character_cordelia
+    concept_ink_drops -->|related| character_merlin
+    concept_ink_drops -->|related| location_merlins_shop_and_smithy
+    concept_ink_drops -->|related| concept_inkcaster
+    concept_ink_drops -->|mentions| character_merlin
+    concept_ink_drops -->|mentions| location_merlins_shop_and_smithy
+    concept_ink_drops -->|mentions| concept_inkcaster
     concept_inkcaster -->|related| concept_story_star
     concept_inkcaster -->|related| concept_lorebook
-    concept_inkcaster -->|related| character_amazu
+    concept_inkcaster -->|related| character_cordelia
     concept_inkcaster -->|mentions| concept_story_star
     concept_inkcaster -->|mentions| concept_lorebook
-    concept_inkcaster -->|mentions| character_amazu
+    concept_inkcaster -->|mentions| character_cordelia
     concept_lore -->|related| concept_illumineer
     concept_lore -->|related| character_the_curator
     concept_lore -->|mentions| concept_illumineer
@@ -219,15 +225,9 @@ graph LR
     concept_lorebook -->|mentions| character_martin
     concept_lorebook -->|mentions| concept_floodborn
     faction_the_vine -->|related| character_piglet
-    faction_the_vine -->|related| character_hana
     faction_the_vine -->|mentions| character_piglet
-    faction_the_vine -->|mentions| character_hana
     location_archazias_island -->|related| character_archazia
     location_archazias_island -->|mentions| character_archazia
-    location_great_illuminary -->|related| character_the_curator
-    location_great_illuminary -->|related| character_martin
-    location_great_illuminary -->|related| concept_lorebook
-    location_great_illuminary -->|mentions| character_the_curator
 ```
 
 形: (キャラ) /場所/ {{概念}} [[勢力]]。点線 = community 出典のみ。

@@ -63,6 +63,20 @@
    ]
   },
   {
+   "id": "character:cordelia",
+   "label": "Cordelia",
+   "type": "character",
+   "names": {
+    "en": "Cordelia"
+   },
+   "confidence": "official",
+   "first_appearance": "set:14-hyperia-city",
+   "path": "kb/characters/cordelia.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+   ]
+  },
+  {
    "id": "character:elsa",
    "label": "Elsa",
    "type": "character",
@@ -167,7 +181,8 @@
     "https://wdwnt.com/2023/12/story-trailer-disney-lorcana-ink-flood-unleashed",
     "https://geekydomain.com/blogs/guides/lorcana-lore-story-so-far",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
-    "https://www.takaratomy.co.jp/products/disneylorcana/story/shimmering-skies/chromicons/"
+    "https://www.takaratomy.co.jp/products/disneylorcana/story/shimmering-skies/chromicons/",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -180,7 +195,9 @@
    "confidence": "official",
    "first_appearance": "set:05-shimmering-skies",
    "path": "kb/characters/merlin.md",
-   "sources": []
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+   ]
   },
   {
    "id": "character:mickey-mouse",
@@ -344,6 +361,20 @@
     "https://www.takaratomy.co.jp/products/disneylorcana/story/",
     "https://disneylorcana.jp/story/29/",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
+   "id": "character:shere-khan",
+   "label": "Shere Khan",
+   "type": "character",
+   "names": {
+    "en": "Shere Khan"
+   },
+   "confidence": "official",
+   "first_appearance": "set:14-hyperia-city",
+   "path": "kb/characters/shere-khan.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -514,7 +545,8 @@
     "https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027",
     "https://www.takaratomy.co.jp/products/disneylorcana/common/pdf/rulemanual_aa.pdf",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
-    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -565,6 +597,7 @@
     "https://www.takaratomy.co.jp/products/disneylorcana/common/pdf/rulemanual_aa.pdf",
     "https://wiki.mushureport.com/wiki/Illumineer",
     "https://lorcana.fandom.com/wiki/Illumineers_(In-Universe)",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
    ]
@@ -610,7 +643,8 @@
    "first_appearance": "set:14-hyperia-city",
    "path": "kb/concepts/ink-drops.md",
    "sources": [
-    "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements"
+    "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -643,6 +677,7 @@
    "sources": [
     "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
     "https://www.takaratomy.co.jp/products/disneylorcana/story/the-first-chapter/",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
    ]
@@ -709,7 +744,8 @@
    "first_appearance": "set:04-ursulas-return",
    "path": "kb/concepts/mixed-ink.md",
    "sources": [
-    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -753,7 +789,9 @@
    "confidence": "official",
    "first_appearance": "set:01-the-first-chapter",
    "path": "kb/concepts/story-star.md",
-   "sources": []
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+   ]
   },
   {
    "id": "concept:thought-scrolls",
@@ -795,6 +833,7 @@
    "first_appearance": "set:13-attack-of-the-vine",
    "path": "kb/concepts/vine-replica.md",
    "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
    ]
   },
@@ -809,7 +848,8 @@
    "first_appearance": "set:13-attack-of-the-vine",
    "path": "kb/concepts/vineling.md",
    "sources": [
-    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -893,7 +933,8 @@
     "https://cinemarascals.com/unraveling-the-ink-the-epic-narrative-arc-and-evolution-of-disney-lorcana/",
     "https://www.gamesradar.com/tabletop-gaming/everything-you-need-to-know-about-disney-lorcana-winterspell/",
     "https://thecardtable.gg/lore/",
-    "https://tvtropes.org/pmwiki/pmwiki.php/TabletopGame/DisneyLorcana"
+    "https://tvtropes.org/pmwiki/pmwiki.php/TabletopGame/DisneyLorcana",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -975,6 +1016,7 @@
     "https://www.takaratomy.co.jp/products/disneylorcana/story/shimmering-skies/merlin/",
     "https://www.si.com/esports/lorcana/disney-lorcana-set-2-leaked-name-the-rise-of-the-floodborn",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
    ]
   },
@@ -1008,7 +1050,8 @@
     "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
     "https://www.gametrader.sg/blog/disney-lorcana-digital-d23-2026-hyperia-city-inkdark/",
     "https://www.disneylorcana.com/en-GB/product/hyperia-city",
-    "https://lorcanacollectors.com/lorcana-sets-release-order/"
+    "https://lorcanacollectors.com/lorcana-sets-release-order/",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -1024,7 +1067,8 @@
    "path": "kb/locations/inklands.md",
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
-    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -1042,6 +1086,34 @@
    ]
   },
   {
+   "id": "location:khan-industries",
+   "label": "Khan Industries (Greenway Landmark)",
+   "type": "location",
+   "names": {
+    "en": "Khan Industries (Greenway Landmark)"
+   },
+   "confidence": "official",
+   "first_appearance": "set:14-hyperia-city",
+   "path": "kb/locations/khan-industries.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+   ]
+  },
+  {
+   "id": "location:khan-stadium",
+   "label": "Khan Stadium",
+   "type": "location",
+   "names": {
+    "en": "Khan Stadium"
+   },
+   "confidence": "official",
+   "first_appearance": "set:14-hyperia-city",
+   "path": "kb/locations/khan-stadium.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+   ]
+  },
+  {
    "id": "location:lorcana",
    "label": "Lorcana / ロルカナ",
    "type": "location",
@@ -1054,7 +1126,22 @@
    "path": "kb/locations/lorcana.md",
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
-    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json"
+    "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
+   ]
+  },
+  {
+   "id": "location:merlins-shop-and-smithy",
+   "label": "Merlin's Shop and Smithy (Magical Market)",
+   "type": "location",
+   "names": {
+    "en": "Merlin's Shop and Smithy (Magical Market)"
+   },
+   "confidence": "official",
+   "first_appearance": "set:14-hyperia-city",
+   "path": "kb/locations/merlins-shop-and-smithy.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -1069,6 +1156,20 @@
    "path": "kb/locations/mysterious-ruins.md",
    "sources": [
     "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"
+   ]
+  },
+  {
+   "id": "location:port-authority",
+   "label": "Port Authority (Center Hub)",
+   "type": "location",
+   "names": {
+    "en": "Port Authority (Center Hub)"
+   },
+   "confidence": "official",
+   "first_appearance": "set:14-hyperia-city",
+   "path": "kb/locations/port-authority.md",
+   "sources": [
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -1231,7 +1332,7 @@
    "names": {
     "en": "Illumineer's Quest: The Great Hunny Rescue"
    },
-   "confidence": "secondary",
+   "confidence": "official",
    "first_appearance": "set:13-attack-of-the-vine",
    "path": "kb/media/iq-great-hunny-rescue.md",
    "sources": [
@@ -1240,7 +1341,8 @@
     "https://screenrant.com/disney-lorcana-great-hunny-rescue-end-current-arc/",
     "https://gamertagmythras.com/blog/disney-lorcana/lorcana-illumineers-quest-great-hunny-rescue",
     "https://mightymeeple.com/products/mickey-mouse-rescued-from-the-entrance-1-37-illumineers-quest-the-great-hunny-rescue",
-    "https://mightymeeple.com/products/sulley-rescued-from-the-garden-4-37-illumineers-quest-the-great-hunny-rescue"
+    "https://mightymeeple.com/products/sulley-rescued-from-the-garden-4-37-illumineers-quest-the-great-hunny-rescue",
+    "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"
    ]
   },
   {
@@ -1838,6 +1940,13 @@
    "confidence": "official"
   },
   {
+   "from": "character:cordelia",
+   "to": "set:14-hyperia-city",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
    "from": "character:hana",
    "to": "set:10-whispers-in-the-well",
    "relation": "first_appearance",
@@ -2025,8 +2134,34 @@
    "from": "character:merlin",
    "to": "set:05-shimmering-skies",
    "relation": "first_appearance",
-   "source": "kb/characters/merlin.md",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
    "confidence": "official"
+  },
+  {
+   "from": "character:merlin",
+   "to": "concept:ink-drops",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
+   "from": "character:merlin",
+   "to": "location:merlins-shop-and-smithy",
+   "relation": "related",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
+   "from": "character:merlin",
+   "to": "concept:ink-drops",
+   "relation": "mentions",
+   "source": "kb/characters/merlin.md"
+  },
+  {
+   "from": "character:merlin",
+   "to": "location:merlins-shop-and-smithy",
+   "relation": "mentions",
+   "source": "kb/characters/merlin.md"
   },
   {
    "from": "character:minnie-mouse",
@@ -2296,6 +2431,13 @@
    "to": "set:11-winterspell",
    "relation": "mentions",
    "source": "kb/characters/shanzay.md"
+  },
+  {
+   "from": "character:shere-khan",
+   "to": "set:14-hyperia-city",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
   },
   {
    "from": "character:the-curator",
@@ -2880,6 +3022,13 @@
   },
   {
    "from": "concept:illumineer",
+   "to": "character:cordelia",
+   "relation": "related",
+   "source": "https://cdn.ravensburger.com/lorcana/s1-playersguide-en",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:illumineer",
    "to": "character:the-curator",
    "relation": "mentions",
    "source": "kb/concepts/illumineer.md"
@@ -2927,6 +3076,12 @@
    "source": "kb/concepts/illumineer.md"
   },
   {
+   "from": "concept:illumineer",
+   "to": "character:cordelia",
+   "relation": "mentions",
+   "source": "kb/concepts/illumineer.md"
+  },
+  {
    "from": "concept:ink-amplifier",
    "to": "set:10-whispers-in-the-well",
    "relation": "first_appearance",
@@ -2956,7 +3111,72 @@
   },
   {
    "from": "concept:ink-drops",
+   "to": "character:merlin",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "character:shere-khan",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "location:khan-industries",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "location:merlins-shop-and-smithy",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "concept:inkcaster",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:ink-drops",
    "to": "set:14-hyperia-city",
+   "relation": "mentions",
+   "source": "kb/concepts/ink-drops.md"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "character:merlin",
+   "relation": "mentions",
+   "source": "kb/concepts/ink-drops.md"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "character:shere-khan",
+   "relation": "mentions",
+   "source": "kb/concepts/ink-drops.md"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "location:khan-industries",
+   "relation": "mentions",
+   "source": "kb/concepts/ink-drops.md"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "location:merlins-shop-and-smithy",
+   "relation": "mentions",
+   "source": "kb/concepts/ink-drops.md"
+  },
+  {
+   "from": "concept:ink-drops",
+   "to": "concept:inkcaster",
    "relation": "mentions",
    "source": "kb/concepts/ink-drops.md"
   },
@@ -3004,6 +3224,13 @@
   },
   {
    "from": "concept:inkcaster",
+   "to": "character:cordelia",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:inkcaster",
    "to": "set:07-archazias-island",
    "relation": "mentions",
    "source": "kb/concepts/inkcaster.md"
@@ -3023,6 +3250,12 @@
   {
    "from": "concept:inkcaster",
    "to": "character:amazu",
+   "relation": "mentions",
+   "source": "kb/concepts/inkcaster.md"
+  },
+  {
+   "from": "concept:inkcaster",
+   "to": "character:cordelia",
    "relation": "mentions",
    "source": "kb/concepts/inkcaster.md"
   },
@@ -3137,7 +3370,7 @@
    "from": "concept:story-star",
    "to": "set:01-the-first-chapter",
    "relation": "first_appearance",
-   "source": "kb/concepts/story-star.md",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
    "confidence": "official"
   },
   {
@@ -3158,7 +3391,7 @@
    "from": "concept:vine-replica",
    "to": "set:13-attack-of-the-vine",
    "relation": "first_appearance",
-   "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
    "confidence": "official"
   },
   {
@@ -3585,7 +3818,98 @@
   },
   {
    "from": "location:hyperia-city",
+   "to": "location:port-authority",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "location:khan-industries",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "location:khan-stadium",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "location:merlins-shop-and-smithy",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "character:cordelia",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "character:shere-khan",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "concept:ink-drops",
+   "relation": "related",
+   "source": "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+   "confidence": "official"
+  },
+  {
+   "from": "location:hyperia-city",
    "to": "set:14-hyperia-city",
+   "relation": "mentions",
+   "source": "kb/locations/hyperia-city.md"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "location:port-authority",
+   "relation": "mentions",
+   "source": "kb/locations/hyperia-city.md"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "location:khan-industries",
+   "relation": "mentions",
+   "source": "kb/locations/hyperia-city.md"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "location:khan-stadium",
+   "relation": "mentions",
+   "source": "kb/locations/hyperia-city.md"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "location:merlins-shop-and-smithy",
+   "relation": "mentions",
+   "source": "kb/locations/hyperia-city.md"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "character:cordelia",
+   "relation": "mentions",
+   "source": "kb/locations/hyperia-city.md"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "character:shere-khan",
+   "relation": "mentions",
+   "source": "kb/locations/hyperia-city.md"
+  },
+  {
+   "from": "location:hyperia-city",
+   "to": "concept:ink-drops",
    "relation": "mentions",
    "source": "kb/locations/hyperia-city.md"
   },
@@ -3604,6 +3928,20 @@
    "confidence": "official"
   },
   {
+   "from": "location:khan-industries",
+   "to": "set:14-hyperia-city",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
+   "from": "location:khan-stadium",
+   "to": "set:14-hyperia-city",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
    "from": "location:lorcana",
    "to": "set:01-the-first-chapter",
    "relation": "first_appearance",
@@ -3611,10 +3949,24 @@
    "confidence": "official"
   },
   {
+   "from": "location:merlins-shop-and-smithy",
+   "to": "set:14-hyperia-city",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
+   "confidence": "official"
+  },
+  {
    "from": "location:mysterious-ruins",
    "to": "set:10-whispers-in-the-well",
    "relation": "first_appearance",
    "source": "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json",
+   "confidence": "official"
+  },
+  {
+   "from": "location:port-authority",
+   "to": "set:14-hyperia-city",
+   "relation": "first_appearance",
+   "source": "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
    "confidence": "official"
   },
   {
@@ -3949,42 +4301,70 @@
    "to": "set:13-attack-of-the-vine",
    "relation": "first_appearance",
    "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
-   "confidence": "secondary"
+   "confidence": "official"
   },
   {
    "from": "media:iq-great-hunny-rescue",
    "to": "set:13-attack-of-the-vine",
    "relation": "related",
    "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
-   "confidence": "secondary"
+   "confidence": "official"
   },
   {
    "from": "media:iq-great-hunny-rescue",
    "to": "faction:the-vine",
    "relation": "related",
    "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
-   "confidence": "secondary"
+   "confidence": "official"
   },
   {
    "from": "media:iq-great-hunny-rescue",
    "to": "character:piglet",
    "relation": "related",
    "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
-   "confidence": "secondary"
+   "confidence": "official"
   },
   {
    "from": "media:iq-great-hunny-rescue",
    "to": "character:winnie-the-pooh",
    "relation": "related",
    "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
-   "confidence": "secondary"
+   "confidence": "official"
   },
   {
    "from": "media:iq-great-hunny-rescue",
    "to": "media:collectors-guide-sets-9-13",
    "relation": "related",
    "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
-   "confidence": "secondary"
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:vine-replica",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:vineling",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:mixed-ink",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:story-star",
+   "relation": "related",
+   "source": "https://lorcanaplayer.com/product/illumineers-quest-the-great-hunny-rescue/",
+   "confidence": "official"
   },
   {
    "from": "media:iq-great-hunny-rescue",
@@ -4013,6 +4393,30 @@
   {
    "from": "media:iq-great-hunny-rescue",
    "to": "media:collectors-guide-sets-9-13",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:vine-replica",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:vineling",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:mixed-ink",
+   "relation": "mentions",
+   "source": "kb/media/iq-great-hunny-rescue.md"
+  },
+  {
+   "from": "media:iq-great-hunny-rescue",
+   "to": "concept:story-star",
    "relation": "mentions",
    "source": "kb/media/iq-great-hunny-rescue.md"
   },
@@ -5004,5 +5408,5 @@
    "source": "kb/sets/14-hyperia-city.md"
   }
  ],
- "generated_from": "71fc046 2026-12-12"
+ "generated_from": "0f670e8 2026-12-12"
 }

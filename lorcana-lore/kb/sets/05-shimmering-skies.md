@@ -41,7 +41,7 @@ updated: 2026-12-12
   - 要約: モアナ「イルミナを隅々まで調べ、クロミコンを見つけ、イルミナを修復する」。セット5の主題＝大イルミナ修復とクロミコン。
 - [A] **Alan-a-Dale – Rockin' Rooster**（set:05-shimmering-skies 20/204 EN 5）
   - 原文: "'Thank you! Now here's a little ditty for our floodborn friends that we call 'Martin and the Flood.''"
-  - 要約: アラン・ア・デイル「フラッドボーンの友へ贈る歌、『マーティンとフラッド』」。オリジナル・フラッドボーン「マーティン」の言及。
+  - 要約: アラン・ア・デイル「フラッドボーンの友へ贈る小唄、『マーティンとフラッド』」。オリジナルキャラ「マーティン」（後に set14 でイルミニアと明記）の初出級。フラッドでの出来事を歌った曲か。
 - [A] **Minnie Mouse – Compassionate Friend**（set:05-shimmering-skies 24/204 EN 5）
   - 原文: "“Oh my! Is that part of the Illuminary? I have to go help!”"
   - 要約: ミニー「あれはイルミナの一部？助けなきゃ！」（大イルミナの崩落）。
