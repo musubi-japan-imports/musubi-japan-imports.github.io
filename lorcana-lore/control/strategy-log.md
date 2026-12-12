@@ -24,3 +24,26 @@
 - R3 の発見: 小説・コミックは無い。物語を載せた書籍は Collector's Guide 1–4 / 5–8 / 9–13 と Quest of Wonders lorebook。Illumineer's Quest は Deep Trouble / Palace Heist / Great Hunny Rescue。
 - 統制の対応: update_environment で許可ホストを追加しようとしたが、環境サービスに拒否された。ユーザーに手動での設定を依頼中。
 - 暫定方針（全調査セッションへ通知済み）: WebSearch の要約を主に使い、文に [via search summary] を付ける。GitHub・npm・PyPI 上のデータを活用する。読めなかった URL は blocked-urls.md に残し、ネットワークが開いたら再巡回する。
+
+### 2026-12-12 01:45 ラウンド1 結果 → Wave 2 投入
+**数字**: kb は 115 エンティティ、出典 121 URL、マップの網羅率は 30% → 58%。
+
+**効いた手法**
+- ◎ GitHub ミラー（R2）: Ravensburger 公式アプリのカード JSON のミラー great-illuminary/lorcana-data と、Lorcast の月次スナップショット bertcafecito/disney-lorcana-datahub から、Set1〜14 の 3,226 枚を全件取得し、フレーバーテキストも揃った。公開リポジトリの git clone は proxy を通る。
+- ◎ disneylorcana.com の WordPress REST API（R1）: ユーザーが許可ホストを追加した後、`/wp-json/wp/v2/posts` と `/pages` で公式本文を全件取得できた。
+- ○ WebSearch の site: 指定（R4）: `site:takaratomy.co.jp/products/disneylorcana/story` で日本語公式の章一覧が取れた。
+- ○ 小売の商品説明・レビュー記事（R3）: 関連メディアのあらすじ。
+
+**効かなかった手法**
+- ✕ WebFetch と curl による公式以外のサイト（wiki、fandom、reddit、takaratomy など）の取得。すべて 403。
+- ✕ `site:reddit.com` 検索（0 件）。
+
+**分かった構造**: 小説やコミックは無い。物語は公式 story ページ、カードのフレーバーテキスト、Collector's Guide、Quest of Wonders lorebook、Illumineer's Quest に分散している。
+
+**Wave 2（切り口を変える）**
+- R5 謎解き検証: 未解決の問い 1 つにつき 1 ファイル。全手段を使って決着させる（Archazia、Curator、Vine の初出、Set9、Quest of Wonders、Inkcaster）。
+- R6 人物中心: オリジナル人物と主筋のヴィランについて、物語全体を通した動機・行動・相関を整理する。
+- R7 到達経路の開拓（起動待ち）: 日本語カードデータ、PDF ミラー、多言語版、wiki ダンプ。
+- 既存セッションの継続: R2 はフレーバー全件の精読、R3 は公式本文での再検証、R4 は日本語データの GitHub 探索。
+
+**制約**: セッションの同時実行数に上限がある。サブ作業は Agent サブエージェントを使うよう全体に指示した。
