@@ -10,7 +10,7 @@ sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-14-hyperia-city.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -75,3 +75,9 @@ updated: 2026-12-12
   - 原文: "Thrilled to have his airfoil back, he launched into the Inklands."
   - 日本語公式訳: 「愛用のスカイボードを取り戻したことに興奮して、彼はインクランドに飛び立った。」
   - 要約: キットはエアフォイルを取り戻し、インクランドへ飛び立った。
+- [B] **Wendy Darling – Talented Sailor**（set:03-into-the-inklands 23/204 EN 3）
+  - 原文: "With Tink’s upgrades in place, Wendy took them to the skies to find the missing mermaid."
+  - 要約: ティンクが改造した船でウェンディは空へ、行方不明の人魚を探しに。セット3の「行方不明の人魚」サブプロット。
+- [B] **Huey – Savvy Nephew**（set:03-into-the-inklands 145/204 EN 3）
+  - 原文: "“This looks like part of a larger crystal!”"
+  - 要約: ヒューイ「これ、もっと大きなクリスタルの一部みたい！」

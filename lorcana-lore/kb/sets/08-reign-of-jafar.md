@@ -13,7 +13,7 @@ confidence: official
 release: ja: 2026-02-21
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -45,6 +45,21 @@ updated: 2026-12-12
 - [A] **Roquefort – Lock Expert**（set:08-reign-of-jafar 172/204 EN 8）
   - 原文: "“Jafar will never expect us to hide lore from him in his own safe! How exciting!'"
   - 要約: ロックフォール「ジャファーの金庫にロアを隠すなんて、ジャファーは予想しないぞ！」
+- [A] **Gadget Hackwrench – Quirky Scientist**（set:08-reign-of-jafar 99/204 EN 8）
+  - 原文: "'The scarab's power source! I knew that if I dug around I'd find it!'"
+  - 要約: ガジェット「スカラベの動力源！掘ればあると思った！」（set8、ジャファーのスカラベ）。
+- [A] **Friend Owl – Cantankerous Neighbor**（set:08-reign-of-jafar 144/204 EN 8）
+  - 原文: "“Sand? In the forest? I’ll bet some magical miscreant’s up to no good. Well, it’s none of my concern. I’m going back to bed.”"
+  - 要約: フレンド・オウル「森に砂？どこかの魔法の悪党が悪さしてるな」。ジャファーの砂が各地に広がる。
+- [A] **Perdita – On the Lookout**（set:08-reign-of-jafar 14/204 EN 8）
+  - 原文: "“Where did the forest go? Stay close, my darlings. Something's amiss here.' / —Perdita"
+  - 要約: パーディタ「森はどこへ行ったの？何かがおかしい」。
+- [A] **Thumper – Young Bunny**（set:08-reign-of-jafar 134/204 EN 8）
+  - 原文: "'C'mon! Let's show that mean old high sultan what’s what.”"
+  - 要約: とんすけ「あの意地悪な『ハイ・サルタン（high sultan）』に思い知らせよう」。戴冠したジャファー＝ハイ・サルタン。
+- [A] **The Mouse Queen – Ruler of Mousedom**（set:08-reign-of-jafar 153/204 EN 8）
+  - 原文: "'After that dreadful Ratigan business, I know about villains. This Jafar is certainly a villain of the highest order.'"
+  - 要約: ネズミの女王「ラティガンの一件の後なので悪党はわかる。このジャファーは最上級の悪党だ」。
 - [B] **Jock – Attentive Uncle**（set:08-reign-of-jafar 112/204 EN 8）
   - 原文: "“Settle in, ye wee pups, and let Uncle Jock tell ye a story about some Illumineers and a mad adventure . . .”"
   - 要約: ジョック「イルミニアたちと狂った冒険の話をしてやろう…」
@@ -54,3 +69,9 @@ updated: 2026-12-12
 - [B] **Go Go Tomago – Mechanical Engineer**（set:08-reign-of-jafar 159/204 EN 8）
   - 原文: "“Check it out! This ‘ink’ offers so many possibilities.”"
   - 要約: ゴー・ゴー「この『インク』には無限の可能性がある」。
+- [B] **The Dodo – Outlandish Storyteller**（set:08-reign-of-jafar 126/204 EN 8）
+  - 原文: "'And there I was in the cave below the palace when suddenly sand began pouring down. Did I stop? No! What's a little sand?'"
+  - 要約: ドードー「宮殿の下の洞窟で砂が降ってきた」。
+- [B] **The Colonel – Old Sheepdog**（set:08-reign-of-jafar 17/204 EN 8）
+  - 原文: "His training was invaluable in infiltrating the palace."
+  - 要約: 大佐（老牧羊犬）の訓練は宮殿潜入に役立った。

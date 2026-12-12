@@ -13,7 +13,7 @@ confidence: official
 release: ja: 2025-09-06
 coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -90,6 +90,12 @@ updated: 2026-12-12
 - [A] **Steel Chromicon**（set:05-shimmering-skies 202/204 EN 5）
   - 原文: "'Strong in will, strong in battle.' / —Inscription"
   - 要約: スチール・クロミコンの銘文「意志強き者、戦いに強し」。
+- [A] **Gathering Knowledge and Wisdom**（set:05-shimmering-skies 62/204 EN 5）
+  - 原文: "“Just think! All this knowledge was under our noses the whole time. We only had to look in the right place.'"
+  - 要約: 「この知識はずっと目の前にあった。正しい場所を見ればよかっただけ」（Gathering Knowledge and Wisdom、set5）。
+- [A] **Donald Duck – Focused Flatfoot**（set:05-shimmering-skies 155/204 EN 5）
+  - 原文: "'There's just gotta be one of those chromi-thingies around here somewhere!'"
+  - 要約: ドナルド「この辺にクロミ…なんとかがあるはず！」。
 - [B] **Nala – Mischievous Cub**（set:05-shimmering-skies 3/P2 EN 5）
   - 原文: "The Lorcana Hide-and-Seek Championship was hers for the taking."
   - 要約: 「ロルカナかくれんぼ選手権」はナラのもの。ロルカナ内の祝祭・イベント。
@@ -105,3 +111,12 @@ updated: 2026-12-12
 - [B] **Kronk – Unlicensed Investigator**（set:05-shimmering-skies 178/204 EN 5）
   - 原文: "'Maybe this one's a chromicon. Probably not. I really should have paid more attention when that wizard guy was talking . . .'"
   - 要約: クロンク「これがクロミコン？たぶん違う。あの魔法使いの話をもっと聞いておけば…」。
+- [B] **Cogsworth – Illuminary Watchman**（set:05-shimmering-skies 37/204 EN 5）
+  - 原文: "'Step to it! Time is of the essence.'"
+  - 要約: コグスワース（イルミナの見張り番）「急げ！時間が肝心だ」。
+- [B] **Maleficent – Vengeful Sorceress**（set:05-shimmering-skies 54/204 EN 5）
+  - 原文: "'Evidently my invitation was lost. How dreadful. Here, let me help with the decorations . . .'"
+  - 要約: マレフィセント「招待状が届かなかったようね。飾り付けを手伝ってあげる…」。set5 の祝賀会（招待客リスト：Prince John, Yzma も「リストにない」と揉める）。
+- [B] **Sir Ector – Castle Lord**（set:05-shimmering-skies 188/204 EN 5）
+  - 原文: "“Well, by Jove. Don’t just stand there. Raise a glass to my son Kay . . . and may we be rid of the trickster wizard Marvin, or whatever his blasted name was.”"
+  - 要約: エクター卿「我が息子ケイに乾杯…あのペテン師の魔法使いマーヴィンとやらには消えてもらおう」。set14 の「マーヴィンのインクドロップ」につながる。

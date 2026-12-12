@@ -12,7 +12,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -94,6 +94,9 @@ updated: 2026-12-12
   - 原文: "He’ll join the hunt for lore after he’s had a quick snack."
   - 日本語公式訳: 「彼もロア狩りに加わるんだ、おやつの後でね。」
   - 要約: シンバもおやつの後でロア狩りに参加する。
+- [B] **Never Land – Mermaid Lagoon**（set:03-into-the-inklands 32/204 EN 3）
+  - 原文: "The mermaids told Peter they’d seen some items floating by several days earlier, but they were more concerned that one of their sisters had gone missing."
+  - 要約: 人魚たちはピーターに、数日前に何かが流れていったと話したが、それより姉妹の一人が行方不明なことを気にしていた（ネバーランド・マーメイドラグーン）。流出したロアと行方不明の人魚。
 - [B] **Flynn Rider – Frenemy**（set:04-ursulas-return 106/204 EN 4、日本語名: フリン・ライダー – 薄情者）
   - 原文: "“You guys look busy—I'll just keep an eye on this lore for you.”"
   - 日本語公式訳: 「「みんな忙しそうだな…このロアは俺が見張っとくよ」」

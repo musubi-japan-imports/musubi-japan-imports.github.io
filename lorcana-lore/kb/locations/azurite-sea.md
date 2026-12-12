@@ -8,7 +8,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -32,6 +32,9 @@ updated: 2026-12-12
 - [A] **Basil – Hypnotized Mouse**（set:06-azurite-sea 79/204 EN 6）
   - 原文: "“Hmm. Footprints from a large . . . owl? With droplets of water? Clearly some avian menace has crossed the Azurite Sea and absconded with the crown!”"
   - 要約: バジル（催眠中）「大きなフクロウの足跡…水滴…鳥類の脅威がアズライト海を渡り王冠を盗んだ！」（フクロウ＝アーケイジアの示唆）。
+- [A] **Daisy Duck – Pirate Captain**（set:06-azurite-sea 16/P3 EN 6）
+  - 原文: "'The answers we’re looking for are on the other side of that maze, I just know it!'"
+  - 要約: デイジー（海賊船長）「探している答えはあの迷路の向こうにある」（set6 プロモ）。Lead the Way「迷路を一緒に抜けよう」と合わせ、アズライト海の迷路（Perilous Maze）。
 - [B] **Monstro – Whale of a Whale**（set:05-shimmering-skies 52/204 EN 5）
   - 原文: "The great beast breached the surface of the Azurite Sea, and the cry went out, “Monstro! Monstro!'"
   - 要約: 巨鯨モンストロがアズライト海の水面に現れる。アズライト海の初出級。
@@ -47,3 +50,6 @@ updated: 2026-12-12
 - [B] **Aladdin – Fearless Navigator**（set:06-azurite-sea 112/204 EN 6）
   - 原文: "Finding your way through the Azurite Sea takes a stout heart, plenty of courage, and more than a little luck."
   - 要約: アズライト海を渡るには勇気と幸運が要る。
+- [B] **Lead the Way**（set:06-azurite-sea 129/204 EN 6）
+  - 原文: "“We have what it takes to find our way through this maze, together! Hold on—we’re going in!”"
+  - 要約: 「この迷路を一緒に抜ける力がある。しっかり掴まって、行くぞ！」（Lead the Way）。

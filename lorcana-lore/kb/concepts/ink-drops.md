@@ -7,10 +7,11 @@ related: [set:14-hyperia-city, character:merlin, character:shere-khan, location:
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts:
   - "ジオード＝インクドロップの原料は r2 の推定（カードは両者を並べて語るのみ）"
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r2-card-flavor/20261212-14-hyperia-city.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -35,6 +36,9 @@ updated: 2026-12-12
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Prophetic Vision**（set:13-attack-of-the-vine 137/207 EN 13）
+  - 原文: "The vision showed the city but not the source of its power."
+  - 要約: （Prophetic Vision）幻視は都市を見せたが、その力の源は見せなかった。set14 ハイペリア・シティへの伏線。
 - [A] **Elisa Maza – Hardworking Detective**（set:14-hyperia-city #16）
   - 原文: "'Where are these geodes coming from?'"
   - 要約: エリサ「このジオード（晶洞石）はどこから来ているの？」。セット14の謎＝ジオード/インクドロップの出所。

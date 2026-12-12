@@ -9,7 +9,7 @@ sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -37,6 +37,9 @@ updated: 2026-12-12
 - [A] **Belle – Accomplished Mystic**（set:04-ursulas-return 41/P3 EN 4）
   - 原文: "The mixed ink had changed more than just the rose."
   - 要約: 混ざり合ったインク（mixed ink）は薔薇以外のものも変えた。ミックスインク概念の初出級。
+- [A] **Belle – Untrained Mystic**（set:04-ursulas-return 37/204 EN 4）
+  - 原文: "No matter what she tried, Belle couldn’t completely heal Beast’s wound."
+  - 要約: ベルはあらゆる手を試したが、野獣の傷を完全には治せなかった（Belle – Untrained Mystic）。set4 のベル/野獣/薔薇のサブプロットの起点。
 - [A] **Hiro Hamada – Future Champion**（set:07-archazias-island 90/204 EN 7）
   - 原文: "Even with a mind as brilliant as his, the mixed ink was a unique puzzle to solve."
   - 要約: ヒロの頭脳でも、ミックスインクは独特なパズルだった。

@@ -12,7 +12,7 @@ sources:
 confidence: official
 conflicts:
   - "Judy Hopps のフレーバー: set2 \"that locked lorebook\" / set9 再録 \"the locked lorebook\"（意味差なし）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-open-mysteries.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-09-fabled.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-open-mysteries.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-09-fabled.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -59,3 +59,15 @@ updated: 2026-12-12
 - [A] **Putting It All Together**（set:10-whispers-in-the-well 196/204 EN 10）
   - 原文: "'Okay, so the ghostly glimmers were first seen here, and the trail of torn lorebook pages started in this part of the Illuminary . . .' / —Judy Hopps"
   - 要約: ジュディ「幽霊のようなグリマーが最初に目撃されたのはここ、破れたロアブックのページの跡はイルミナのこの部分から始まった…」
+- [A] **Begone!**（set:10-whispers-in-the-well 61/204 EN 10）
+  - 原文: "'Alakazam, alakazook, send this page back to its book!'"
+  - 要約: 「アラカザム、アラカズーク、このページを本へ戻せ！」（Begone!）。破れたロアブックのページを本に戻す呪文。
+- [A] **Genie – Investigative Mind**（set:10-whispers-in-the-well 146/204 EN 10）
+  - 原文: "'You know, most books are a lot more compelling when you read the pages in order . . .'"
+  - 要約: ジーニー「本はページを順番に読むほうがずっと面白いよ…」（バラバラのロアブック）。
+- [A] **Promising Lead**（set:10-whispers-in-the-well 162/204 EN 10）
+  - 原文: "“The books on these pages match up with those shelves. And the ley lines . . . The answer's right here!' / —Judy Hopps"
+  - 要約: ジュディ「このページの本はあの棚と一致する。そしてレイライン…答えはここだ！」。大イルミナの書庫とレイライン。
+- [A] **Francine – Eyeing the Evidence**（set:10-whispers-in-the-well 176/204 EN 10）
+  - 原文: "Francine stared at the torn page, trying to take her mind off Higgins and his pursuit of the littering mastermind. Was he ready for the danger of undercover work?"
+  - 要約: フランシーヌは破れたページを見つめた。

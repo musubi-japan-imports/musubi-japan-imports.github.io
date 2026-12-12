@@ -8,7 +8,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -26,6 +26,9 @@ updated: 2026-12-12
 - 注: r2-card-flavor は公式アプリのカードカタログ（GitHub ミラー, 2026-07-12 スナップショット）から取得。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Beast's Castle – Winter Gardens**（set:11-winterspell 136/204 EN 11）
+  - 原文: "While the flowers slept, something else began to bloom."
+  - 要約: （ビーストの城・冬の庭）花が眠る間に、別の何かが芽吹き始めた。set11 でヴァインの出現を予告。
 - [A] **Beast's Castle – Overrun by the Vine**（set:13-attack-of-the-vine 141/207 EN 13）
   - 原文: "A deep rumble echoed through the forest as the vine ripped the castle from its foundation."
   - 要約: 森に轟音が響き、ヴァインが野獣の城を土台から引き剥がした。

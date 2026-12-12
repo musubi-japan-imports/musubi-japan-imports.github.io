@@ -17,10 +17,12 @@ flavor:
   - {card: "Archimedes – Exceptional Owl", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Baymax – Low Battery", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Jasmine – Inspired Researcher", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Tanana – Tribal Elder", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
+  - {card: "Duchess – Elegant Feline", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts:
   - "正体: 公式カード=巨大なフクロウ（she）/ 二次（mushureport）=第一世代 Illumineer。両立する可能性あり（Illumineer がフクロウの姿）だが未確認"
   - "r2 の索引ラベル「巨大フクロウの創造者」は不正確の可能性（カードは Archazia 自身を giant owl と書く）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
 updated: 2026-12-12
 ---
 
@@ -29,6 +31,7 @@ updated: 2026-12-12
 - カード上の Archazia は**巨大なフクロウ**（"Archazia was fun, even if she was a giant owl." Toulouse, set7）。図書館・思考の巻物・罠・花壇を持ち、魔法の糸や宝石の首輪など多くの驚異を作った。フクロウがアズライト海を越えて王冠の片割れを持ち去った痕跡（set6）[official: r2]。
 - [secondary: r4] Curator の下にいた第一世代の Illumineer。Ursula 敗北後に砕けた Hexwell Crown の片割れを持ち帰った（mushureport wiki）。
 - [secondary, via search summary] Storylore（wiki）: 古代の Illumineer。Jafar が Archazia の島を堕落させ、主人公たちは後に砂時計に閉じ込められた Archazia を発見する（Palace Heist のアイテム Giant Hourglass と符合 [community]）。
+- 島の住人は彼女を「the Owl」と呼ぶ（"Pay attention to the Owl and see what she can teach you." Tanana, set7）[official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -61,6 +64,12 @@ updated: 2026-12-12
 - [A] **Jasmine – Inspired Researcher**（set:07-archazias-island 173/204 EN 7）
   - 原文: "'Oh, this is wonderful! I knew Archazia's thought scrolls would be worth a little extra effort!'"
   - 要約: ジャスミン「アーケイジアの思考の巻物は手間をかける価値があると思ってた！」
+- [A] **Tanana – Tribal Elder**（set:07-archazias-island 46/204 EN 7）
+  - 原文: "“This is a place of wonder and learning. Pay attention to the Owl and see what she can teach you.”"
+  - 要約: タナナ「ここは驚異と学びの場所。フクロウ（アーケイジア）に注意を払い、教わりなさい」。
+- [A] **Duchess – Elegant Feline**（set:07-archazias-island 112/204 EN 7）
+  - 原文: "“Now darlings, pay close attention to where we are. What can you learn about the Owl from the house?”"
+  - 要約: ダッチェス「子どもたち、どこにいるかよく見て。この家からフクロウについて何がわかる？」。
 - [B] **Suzy – Master Seamstress**（set:07-archazias-island 8/204 EN 7）
   - 原文: "The devoted mice were excited to surprise Cinderella with a new dress. Smiling, Archazia gave them a spool of magic thread. “This will make it perfect,” she said."
   - 要約: アーケイジアがネズミたちに魔法の糸を渡し、シンデレラのドレス作りを手伝う。
@@ -85,6 +94,9 @@ updated: 2026-12-12
 - [B] **Heihei – Rambling Rooster**（set:07-archazias-island 185/204 EN 7）
   - 原文: "Archazia: “Why is he wearing a coconut?” / Shanzay: “It’s probably better not to ask.”"
   - 要約: アーケイジア「なぜ（ヘイヘイは）ココナッツを被ってるの？」シャンゼイ「聞かない方がいいわ」。
+- [B] **Sir Kay – Unruly Knight**（set:07-archazias-island 144/204 EN 7）
+  - 原文: "'An owl in charge? Pshaw.' He glared at the others. Then his eye fell on the targets set up nearby, and he brightened. 'But as long as I still get to joust . . .'"
+  - 要約: ケイ卿「フクロウが仕切るだと？」…的があると知って機嫌を直す。
 - [B] **Jeweled Collar**（set:08-reign-of-jafar 120/204 EN 8）
   - 原文: "Archazia created many wondrous things, but none as beautiful as this."
   - 要約: アーケイジアは多くの驚異を生み出したが、これ（宝石の首輪）ほど美しいものはない。

@@ -13,7 +13,7 @@ confidence: official
 release: ja: （単独発売なし。キュレーターズ・ライブラリー枠で収録）
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: none, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -79,6 +79,24 @@ updated: 2026-12-12
 - [A] **Putting It All Together**（set:10-whispers-in-the-well 196/204 EN 10）
   - 原文: "'Okay, so the ghostly glimmers were first seen here, and the trail of torn lorebook pages started in this part of the Illuminary . . .' / —Judy Hopps"
   - 要約: ジュディ「幽霊のようなグリマーが最初に目撃されたのはここ、破れたロアブックのページの跡はイルミナのこの部分から始まった…」
+- [A] **Begone!**（set:10-whispers-in-the-well 61/204 EN 10）
+  - 原文: "'Alakazam, alakazook, send this page back to its book!'"
+  - 要約: 「アラカザム、アラカズーク、このページを本へ戻せ！」（Begone!）。破れたロアブックのページを本に戻す呪文。
+- [A] **Genie – Investigative Mind**（set:10-whispers-in-the-well 146/204 EN 10）
+  - 原文: "'You know, most books are a lot more compelling when you read the pages in order . . .'"
+  - 要約: ジーニー「本はページを順番に読むほうがずっと面白いよ…」（バラバラのロアブック）。
+- [A] **Promising Lead**（set:10-whispers-in-the-well 162/204 EN 10）
+  - 原文: "“The books on these pages match up with those shelves. And the ley lines . . . The answer's right here!' / —Judy Hopps"
+  - 要約: ジュディ「このページの本はあの棚と一致する。そしてレイライン…答えはここだ！」。大イルミナの書庫とレイライン。
+- [A] **Francine – Eyeing the Evidence**（set:10-whispers-in-the-well 176/204 EN 10）
+  - 原文: "Francine stared at the torn page, trying to take her mind off Higgins and his pursuit of the littering mastermind. Was he ready for the danger of undercover work?"
+  - 要約: フランシーヌは破れたページを見つめた。
+- [A] **Mickey Mouse – Detective**（set:10-whispers-in-the-well 160/204 EN 10）
+  - 原文: "The clues all pointed toward ghosts, but he knew there was something more going on here."
+  - 要約: 手がかりはすべて幽霊を指していたが、ミッキーはもっと何かあると分かっていた。
+- [A] **Daisy Duck – Ghost Finder**（set:10-whispers-in-the-well 141/204 EN 10）
+  - 原文: "'If I'm reading this right, these aren't actually ghosts at all! Boy, you're lucky I came along on this one.'"
+  - 要約: デイジー「これ、本当は幽霊じゃない！」。幽霊＝囁き（whispers）の正体。
 - [B] **Violet Sabrewing – Senior Junior Woodchuck**（set:10-whispers-in-the-well 44/204 EN 10）
   - 原文: "'At last, an opportunity to earn my Mysterious Ruins Exploration badge!'"
   - 要約: ヴァイオレット「神秘の遺跡探検バッジを取るチャンス！」
@@ -94,3 +112,18 @@ updated: 2026-12-12
 - [B] **Cri-Kee – Good Luck Charm**（set:10-whispers-in-the-well 142/204 EN 10）
   - 原文: "“Small glimmers may feel safe in the jungle around the Mysterious Ruins, where they can easily go unnoticed.”  / —Hana’s Herborium"
   - 要約: 『ハナのハーバリウム』より「小さなグリマーは神秘の遺跡周辺のジャングルで安心できる」。
+- [B] **Elsa – Exploring the Unknown**（set:10-whispers-in-the-well 22/P3 EN 10）
+  - 原文: "“This world still has secrets to uncover.”"
+  - 要約: エルサ（set10 プロモ）「この世界にはまだ明かすべき秘密がある」。
+- [B] **Clawhauser – Donut Detective**（set:10-whispers-in-the-well 175/204 EN 10）
+  - 原文: "It was only a crumb, but Clawhauser knew it was a small piece of a larger mystery."
+  - 要約: クローハウザーはパンくずが大きな謎の小さな一片だと知っていた。
+- [B] **Akela – Forest Runner**（set:10-whispers-in-the-well 90/204 EN 10）
+  - 原文: "'Follow me, if you can,' Akela said, bounding into the Bitterwood. 'The hunt is on!'"
+  - 要約: アケーラ「ついてこい」とビターウッド（the Bitterwood、地下の森）へ飛び込む。
+- [B] **The Twins – Lost Boys**（set:10-whispers-in-the-well 186/204 EN 10）
+  - 原文: "'Hooray! A whole new forest to be lost in!' / 'Yeah, lost in!'"
+  - 要約: 双子「新しい森で迷子になれる！」。
+- [B] **Sebastian – Loyal Crab**（set:10-whispers-in-the-well 16/204 EN 10）
+  - 原文: "'A fine mess you've gotten yourself into this time, Sebastian. If the Sea King finds out something's wrong with Ariel before we find a way to fix it, you really will be in hot water!'"
+  - 要約: セバスチャン「アリエルに何か起きたと海の王に知られる前に直す方法を…」（set10、アリエルの異変）。

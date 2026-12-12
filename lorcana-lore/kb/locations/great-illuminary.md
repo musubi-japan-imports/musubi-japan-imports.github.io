@@ -19,7 +19,7 @@ confidence: official
 conflicts:
   - "日本語表記: タカラトミー公式「大イルミナ」/ disneylorcana.jp（運営者未確認）「グレート・イルミナリー」"
   - "Set2 リーク記事の \"Great Illusionary\" は誤記"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -78,6 +78,9 @@ updated: 2026-12-12
 - [A] **Rudy – Groove Disrupter**（set:05-shimmering-skies 174/204 EN 5）
   - 原文: "“The Illuminary can’t handle this much groove! We have to keep the noise down or it’ll fall apart for sure!”"
   - 要約: ルーディ「イルミナはこれほどのグルーヴに耐えられない！静かにしないと崩れる！」
+- [A] **Gathering Knowledge and Wisdom**（set:05-shimmering-skies 62/204 EN 5）
+  - 原文: "“Just think! All this knowledge was under our noses the whole time. We only had to look in the right place.'"
+  - 要約: 「この知識はずっと目の前にあった。正しい場所を見ればよかっただけ」（Gathering Knowledge and Wisdom、set5）。
 - [A] **Olivia Flaversham – The Toymaker's Daughter**（set:06-azurite-sea 92/204 EN 6）
   - 原文: "She had searched high and low in the Illuminary for any hint of Basil. Instead, she found something completely unexpected . . ."
   - 要約: オリビアはバジルの手がかりを求めてイルミナ中を探したが、まったく予想外のものを見つけた…
@@ -90,6 +93,9 @@ updated: 2026-12-12
 - [A] **Putting It All Together**（set:10-whispers-in-the-well 196/204 EN 10）
   - 原文: "'Okay, so the ghostly glimmers were first seen here, and the trail of torn lorebook pages started in this part of the Illuminary . . .' / —Judy Hopps"
   - 要約: ジュディ「幽霊のようなグリマーが最初に目撃されたのはここ、破れたロアブックのページの跡はイルミナのこの部分から始まった…」
+- [A] **Promising Lead**（set:10-whispers-in-the-well 162/204 EN 10）
+  - 原文: "“The books on these pages match up with those shelves. And the ley lines . . . The answer's right here!' / —Judy Hopps"
+  - 要約: ジュディ「このページの本はあの棚と一致する。そしてレイライン…答えはここだ！」。大イルミナの書庫とレイライン。
 - [A] **Winterspell**（set:11-winterspell 199/204 EN 11）
   - 原文: "'Well, that backfired. Anyone know how to thaw an Illuminary?' / —Shanzay, an Illumineer"
   - 要約: シャンゼイ「裏目に出たわね。イルミナの解凍方法知ってる人？」（Winterspell の呪文が大イルミナを凍らせた）。
@@ -106,6 +112,9 @@ updated: 2026-12-12
   - 原文: "As long as he’s around, newcomers to the Great Illuminary will always get a warm welcome."
   - 日本語公式訳: 「彼がいる限り、大イルミナにやって来た者たちは / いつだって温かく迎えられるんだ。」
   - 要約: ミッキーがいる限り、大イルミナにやって来た新参者はいつも温かく迎えられる。
+- [B] **Magic Broom – Illuminary Keeper**（media:iq-deep-trouble 48/204 EN 4）
+  - 原文: "Just a few barnacles away from retirement . . ."
+  - 要約: 「イルミナの番人」の魔法のほうき：引退まであとフジツボ数個。
 - [B] **Hiram Flaversham – Toymaker**（set:02-rise-of-the-floodborn 149/204 EN 2、日本語名: ヒーラム・フラバーシャム – おもちゃ職人）
   - 原文: "His creations are even more wondrous with the Illuminary's resources at his fingertips."
   - 日本語公式訳: 「大イルミナの資材を使えるようになった今、彼の作品はこれまで以上に素晴らしいものになる。」
@@ -113,6 +122,9 @@ updated: 2026-12-12
 - [B] **Scrooge McDuck – Afficionado of Antiquities**（set:05-shimmering-skies 140/204 EN 5）
   - 原文: "'The secret room should be right here! Ach, I cannot believe I paid a whole penny for this map.'"
   - 要約: スクルージ「秘密の部屋はここのはず！この地図に1ペニーも払ったとは」。
+- [B] **Cogsworth – Illuminary Watchman**（set:05-shimmering-skies 37/204 EN 5）
+  - 原文: "'Step to it! Time is of the essence.'"
+  - 要約: コグスワース（イルミナの見張り番）「急げ！時間が肝心だ」。
 - [B] **Aurora – Tranquil Princess**（set:g1-gateway 141/204 EN 4、日本語名: オーロラ – 平穏なるプリンセス）
   - 原文: "Her music fills the Illuminary’s gardens with joy and light."
   - 日本語公式訳: 「彼女の奏でる調べはイルミナの庭を喜びと光で満たす。」

@@ -10,7 +10,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-04-ursulas-return.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -30,6 +30,9 @@ updated: 2026-12-12
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Ursula's Stolen Trident**（media:iq-deep-trouble 31/31 EN Q1）
+  - 原文: "“With my magic, the trident has powers the foolish sea king never imagined!” / —Ursula"
+  - 要約: アースラ「私の魔法で、三叉槍は愚かな海の王が想像もしなかった力を得た！」（Ursula's Stolen Trident）。
 - [A] **Flotsam – Ursula's "Baby"**（set:04-ursulas-return 43/204 EN 4、日本語名: フロットサム – アースラの”かわいい子分”）
   - 原文: "“Now the crown and the trident are mine!” —Ursula"
   - 日本語公式訳: 「「これで王冠とトライデントは両方ともあたしのものよ！」 / ― アースラ」

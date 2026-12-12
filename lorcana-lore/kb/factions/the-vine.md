@@ -17,7 +17,7 @@ sources:
 confidence: secondary
 conflicts:
   - "初出: r4 の二次情報は Whispers in the Well（Set10）で露見とするが、r2 のカード言及は Set11 から（Set10 カードには vine 語なし）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-q3-hunny-rescue.md, raw/r2-card-flavor/20261212-q3-vine-interior-places.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-11-winterspell.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md]
 updated: 2026-12-12
 ---
 
@@ -27,6 +27,7 @@ updated: 2026-12-12
 - [secondary: r4] Whispers in the Well で侵略的なインクウェル植物として露見。Winterspell で Elsa が凍らせようとして魔法が衝突、終わらない吹雪が起きたが Vine は霜の下で繁茂。The Card Table は Set10–13 を "Arc III: Whispers and the Vine" とまとめる。
 - Great Hunny Rescue のカード: Vine はミックスインクを糧にし、種がさらなるミックスインクを求めて根を伸ばす。囁くような笑い声＝意志の示唆 [official: r2]。
 - Vine の内部は部屋に分かれ、入口・暗闇・庭・階段・部屋・中心（Heart of the Vine）がある。Vine 側キャラは Vineling に分類（"Made by the Vine" の複製も Vineling）[official: r2]。
+- 伏線: Beast's Castle – Winter Gardens（set11）"While the flowers slept, something else began to bloom."。Vine の花には戦意を失わせる精神作用（Young MacGuffin, set12）[official: r2]。
 
 ## 時系列での登場
 - （未収集）
@@ -80,6 +81,9 @@ updated: 2026-12-12
 - [A] **Elsa – Concerned Sister**（set:11-winterspell 125/204 EN 11）
   - 原文: "'The vine is worse than I thought. I'll have to take care of this myself.'"
   - 要約: エルサ「ヴァインは思ったより酷い。私が何とかしなきゃ」。
+- [A] **Beast's Castle – Winter Gardens**（set:11-winterspell 136/204 EN 11）
+  - 原文: "While the flowers slept, something else began to bloom."
+  - 要約: （ビーストの城・冬の庭）花が眠る間に、別の何かが芽吹き始めた。set11 でヴァインの出現を予告。
 - [A] **Woody – Waiting for a Friend**（set:12-wilds-unknown 3/204 EN 12）
   - 原文: "'Starin’ over the jungle from this huge vine / I think back to when I was laughin’ and feelin’ fine / My friends were all around to welcome me back home / But now I’m lost in Lorcana and oh so alone'"
   - 要約: ウッディ（歌）「巨大なヴァインからジャングルを見下ろし…今はロルカナで迷子でひとりぼっち」。
@@ -92,6 +96,9 @@ updated: 2026-12-12
 - [A] **Milo Thatch – Courageous Explorer**（set:12-wilds-unknown 108/204 EN 12）
   - 原文: "“Just think, Amazu—without the vine, we might never have discovered these ruins!'"
   - 要約: マイロ「アマズ、ヴァインがなければこの遺跡は発見できなかった！」
+- [A] **Young MacGuffin – Soft-Spoken Son**（set:12-wilds-unknown 71/204 EN 12）
+  - 原文: "'There's something wrong with these flowers, Da. They make me feel funny, like I dinnae want to fight them.'"
+  - 要約: ヤング・マクガフィン「この花、何かがおかしい。戦いたくない気持ちになる」。ヴァインの花の精神作用。
 - [A] **Pocahontas – Guiding the Tribe**（set:13-attack-of-the-vine 3/PD1 EN 13）
   - 原文: "“These vines are far from natural. They must end somewhere.'"
   - 要約: ポカホンタス「この蔓は自然じゃない。どこかに終わりがあるはず」。
@@ -128,6 +135,12 @@ updated: 2026-12-12
 - [B] **Card Advantage**（set:12-wilds-unknown 198/204 EN 12）
   - 原文: "'I didn't plant the vine! It was the Nine, the Nine!' / —Three of Spades"
   - 要約: スペードの3「ヴァインを植えたのは私じゃない！9だ、9だ！」（ジョーク）。
+- [B] **Buzz Lightyear – Space Ranger**（set:12-wilds-unknown 76/204 EN 12）
+  - 原文: "“Environment appears habitable, but the flora seems to have undergone some strange mutations. Could be Zurg's influence.'"
+  - 要約: バズ「環境は居住可能、だが植物は奇妙な変異を遂げている」。
+- [B] **Zeus – Defiant God**（set:12-wilds-unknown 109/204 EN 12）
+  - 原文: "“I am the ruler of Olympus! I refuse to be defeated by a bunch of flowers!”"
+  - 要約: ゼウス「オリンポスの支配者が花ごときに負けるものか！」
 - [B] **Isabela Madrigal – Kind Cultivator**（set:13-attack-of-the-vine 3/207 EN 13）
   - 原文: "She didn’t just clear the vines from her friends’ path—she turned the tendrils into beautiful scenery."
   - 要約: イザベラは仲間の道からヴァインを除くだけでなく、蔓を美しい景色に変えた。

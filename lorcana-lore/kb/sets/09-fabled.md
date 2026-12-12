@@ -13,7 +13,7 @@ confidence: official
 release: ja: 2025-12-27〜（特別プロモーションパック vol.1 は第7弾 BOX 同梱）
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-09-fabled.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-09-fabled.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -37,3 +37,9 @@ updated: 2026-12-12
 - [A] **Judy Hopps – Optimistic Officer**（set:09-fabled 157/204 EN 9）
   - 原文: "'I’ll get to the bottom of what happened with the locked lorebook. You can count on me!'"
   - 要約: （Fabled 再録版）ジュディ「鍵のかかったロアブックに何が起きたか突き止める」。セット2版とわずかに文言違い（that→the）。
+- [B] **Aurora – Holding Court**（set:09-fabled 6/204 EN 9）
+  - 原文: "The other princesses were especially happy to attend her long-awaited celebration."
+  - 要約: オーロラの待望の祝賀会に、他のプリンセスたちも喜んで出席した。
+- [B] **Powerline – Taking the Stage**（set:09-fabled 109/204 EN 9）
+  - 原文: "'Goin' to the Powerline concert. Ah! It's unbelievable, man.' / —P.J. Pete"
+  - 要約: 「パワーラインのコンサートに行くんだ」（set9）。set14 ハイペリア・シティのパワーライン・コンサートへの伏線。

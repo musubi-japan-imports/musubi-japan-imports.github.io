@@ -9,7 +9,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/ja/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-04-ursulas-return.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -31,6 +31,9 @@ updated: 2026-12-12
   - 原文: "'Why would Bruno break this prophecy? Could it be something dangerous? We have to find out!'"
   - 日本語公式訳: 「「ブルーノはどうしてこの予言を壊したの？何か危険なことなの？確かめなきゃ！」」
   - 要約: ミラベル「なぜブルーノはこの予言を壊したの？危険なもの？突き止めなきゃ」。セット4のマドリガル家の予言探索。
+- [B] **Bruno's Return**（media:iq-deep-trouble 26/204 EN 4）
+  - 原文: "“I feel like I missed something important.”"
+  - 要約: ブルーノ「何か大事なことを見逃した気がする」（Bruno's Return）。
 - [B] **Luisa Madrigal – Magically Strong One**（set:04-ursulas-return 47/204 EN 4、日本語名: ルイーサ・マドリガル – 魔法の力持ち）
   - 原文: "“This rock? No problem. Go get that prophecy, hermana!”"
   - 日本語公式訳: 「「こんな岩？楽勝。ほら、予言を取っておいで！」」

@@ -9,7 +9,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -41,9 +41,24 @@ updated: 2026-12-12
 - [A] **Gaetan Moliere – The Mole**（set:07-archazias-island 158/204 EN 7）
   - 原文: "'Fascinating. This shouldn't exist, yet it does. It may be older than the Great Illuminary itself.'"
   - 要約: ガエタン「ありえないものが存在する。大イルミナよりも古いかもしれない」（アーケイジアの島の古代性）。
+- [A] **Tanana – Tribal Elder**（set:07-archazias-island 46/204 EN 7）
+  - 原文: "“This is a place of wonder and learning. Pay attention to the Owl and see what she can teach you.”"
+  - 要約: タナナ「ここは驚異と学びの場所。フクロウ（アーケイジア）に注意を払い、教わりなさい」。
+- [A] **Duchess – Elegant Feline**（set:07-archazias-island 112/204 EN 7）
+  - 原文: "“Now darlings, pay close attention to where we are. What can you learn about the Owl from the house?”"
+  - 要約: ダッチェス「子どもたち、どこにいるかよく見て。この家からフクロウについて何がわかる？」。
+- [A] **Milo Thatch – Undaunted Scholar**（set:07-archazias-island 145/204 EN 7）
+  - 原文: "“Okay, we rotated the globe to move the mural into position. We have the coordinates. Let's go!'"
+  - 要約: マイロ「地球儀を回して壁画を所定の位置に動かした。座標がわかった。行こう！」。アーケイジアの島の仕掛け。
 - [B] **Pascal – Garden Chameleon**（set:07-archazias-island 19/204 EN 7）
   - 原文: "Once Pascal got into Archazia’s flowerbeds, there was no getting him out."
   - 要約: パスカルはアーケイジアの花壇に入り込んで出てこない。
 - [B] **Magical Maneuvers**（set:07-archazias-island 80/204 EN 7）
   - 原文: "“Oh, I’m sure it’s fine if we move these traps around. Archazia won't mind a little magic.” / —Flora"
   - 要約: フローラ「罠を動かしてもアーケイジアは気にしないわ」（島には罠がある）。
+- [B] **Fa Zhou – War Hero**（set:07-archazias-island 188/204 EN 7）
+  - 原文: "“Every trap you disarm, every test you pass, honors us all. Well done.”"
+  - 要約: ファ・ズー「罠を解除し試練を越えるたびに、我ら皆の誉れとなる」。島は罠と試練の場。
+- [B] **Edgar Balthazar – Ambitious Butler**（set:07-archazias-island 146/204 EN 7）
+  - 原文: "“All these traps, all these locks, all these machines . . . If they think that's going to stop me, they’ve sorely underestimated Edgar Balthazar!”"
+  - 要約: エドガー「罠も錠も機械も、私を止められると思うなら大間違い」。

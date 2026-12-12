@@ -14,7 +14,7 @@ confidence: official
 release: ja: 2025-05-17
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -71,6 +71,9 @@ updated: 2026-12-12
   - 原文: "It stands in the Hall of Lorcana, waiting for someone to speak the secret words."
   - 日本語公式訳: 「ロルカナの殿堂で静かに立つそれは、誰かの秘密の合言葉を待っている。」
   - 要約: ギズモスーツは「ロルカナの殿堂（Hall of Lorcana）」に立ち、誰かが秘密の言葉を唱えるのを待っている。
+- [A] **Captain Amelia – First in Command**（set:03-into-the-inklands 138/204 EN 3）
+  - 原文: "“I’ve spotted a strange structure on the horizon. Hard to port, helmsman!”"
+  - 要約: キャプテン・アメリア「水平線に奇妙な建造物を発見。取舵いっぱい！」。プリンス・エリック（set3）の「ロルカナの果ての謎の建造物」と対応。
 - [B] **Joshua Sweet – The Doctor**（set:03-into-the-inklands 5/204 EN 3、日本語名: ジョシュア・スウィート – ドクター）
   - 原文: "“Heading out to the Inklands? Come on back if you need patching up.”"
   - 日本語公式訳: 「「インクランドへ向かうのか？首が痛くなったらいつでも戻ってきな」」
@@ -126,3 +129,18 @@ updated: 2026-12-12
   - 原文: "'It's only the coolest home in Lorcana!' / —Webby Vanderquack"
   - 日本語公式訳: 「「これこそが、ロルカナで一番クールな家よ！」 / ― ウェビー・ヴァンダークワック」
   - 要約: ウェビー「ロルカナで一番クールな家よ！」（マクダック邸がロルカナに存在）。
+- [B] **Scrooge McDuck – Uncle Moneybags**（set:03-into-the-inklands 39/P1 EN 3）
+  - 原文: "A strange new world is the perfect place to make a strange new fortune!"
+  - 要約: スクルージ「奇妙な新世界は、奇妙な新しい財産を築くのにうってつけ」。
+- [B] **Wendy Darling – Talented Sailor**（set:03-into-the-inklands 23/204 EN 3）
+  - 原文: "With Tink’s upgrades in place, Wendy took them to the skies to find the missing mermaid."
+  - 要約: ティンクが改造した船でウェンディは空へ、行方不明の人魚を探しに。セット3の「行方不明の人魚」サブプロット。
+- [B] **Never Land – Mermaid Lagoon**（set:03-into-the-inklands 32/204 EN 3）
+  - 原文: "The mermaids told Peter they’d seen some items floating by several days earlier, but they were more concerned that one of their sisters had gone missing."
+  - 要約: 人魚たちはピーターに、数日前に何かが流れていったと話したが、それより姉妹の一人が行方不明なことを気にしていた（ネバーランド・マーメイドラグーン）。流出したロアと行方不明の人魚。
+- [B] **Huey – Savvy Nephew**（set:03-into-the-inklands 145/204 EN 3）
+  - 原文: "“This looks like part of a larger crystal!”"
+  - 要約: ヒューイ「これ、もっと大きなクリスタルの一部みたい！」
+- [B] **Pluto – Mickey's Clever Friend**（set:03-into-the-inklands 152/204 EN 3）
+  - 原文: "Pluto’s job was to keep Gustav’s attention so Minnie could get to the cave."
+  - 要約: プルートがグスタフの気を引いている間に、ミニーが洞窟へ向かった。

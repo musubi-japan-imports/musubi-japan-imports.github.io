@@ -10,9 +10,10 @@ sources:
   - https://www.disneylorcana.com/en-GB/product/hyperia-city
   - https://lorcanacollectors.com/lorcana-sets-release-order/
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+  - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -20,6 +21,7 @@ updated: 2026-12-12
 - [official] "metro meets fantasy" の街（Set14）。名は Hyperion Studio に由来 [secondary]。
 - Coco が初登場（Remember Me）[official]。ここで新たな大きな謎が始まり 2027 年まで続くという予想 [community]。
 - カード [official: r2]: 水路のある都市。Port Authority、Central Station、Khan Stadium、Khan Industries、Institute of Technology、Merlin's Shop and Smithy、The Beanstalk、Land of the Dead – Marigold Bridge などのロケーション。新しい Illumineer の一団が Port Authority に到着する。「この街にも秘密が隠れている」（David Xanatos）。
+- 伏線 [official: r2]: Powerline のコンサート（set9）、Prophetic Vision（set13）"The vision showed the city but not the source of its power."、Sir Ector の「マーヴィン」（set5）。
 
 ## 時系列での登場
 - （未収集）
@@ -40,6 +42,9 @@ updated: 2026-12-12
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
+- [A] **Prophetic Vision**（set:13-attack-of-the-vine 137/207 EN 13）
+  - 原文: "The vision showed the city but not the source of its power."
+  - 要約: （Prophetic Vision）幻視は都市を見せたが、その力の源は見せなかった。set14 ハイペリア・シティへの伏線。
 - [A] **David Xanatos – Arcane Industrialist**（set:14-hyperia-city #37）
   - 原文: "'It would seem that our fair city is hiding a few secrets after all.'"
   - 要約: ザナトス「この美しい街（ハイペリア・シティ）にもいくつか秘密が隠れているようだ」。
@@ -52,6 +57,12 @@ updated: 2026-12-12
 - [A] **Belle's City Guide**（set:14-hyperia-city #100）
   - 原文: "'It also has book recommendations and a recipe for something called 'the gray stuff'?' / —Cordelia, an Illumineer"
   - 要約: ベルの街ガイド（コーデリアが読む）。
+- [B] **Powerline – Taking the Stage**（set:09-fabled 109/204 EN 9）
+  - 原文: "'Goin' to the Powerline concert. Ah! It's unbelievable, man.' / —P.J. Pete"
+  - 要約: 「パワーラインのコンサートに行くんだ」（set9）。set14 ハイペリア・シティのパワーライン・コンサートへの伏線。
+- [B] **Belle – Always Reading**（set:13-attack-of-the-vine 148/207 EN 13）
+  - 原文: "“I just finished the most wonderful story about a beanstalk and an ogre . . .'"
+  - 要約: ベル「豆の木と鬼の素晴らしい物語を読み終えた」。set14 の The Beanstalk への伏線か。
 - [B] **Minnie Mouse – Busy Go-Getter**（set:14-hyperia-city #92）
   - 原文: "You can always spot her zipping along the waterways of Hyperia City."
   - 要約: ハイペリア・シティには水路がある。
