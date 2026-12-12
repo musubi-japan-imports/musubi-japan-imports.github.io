@@ -3,7 +3,7 @@ id: character:amazu
 names: {en: "Amazu", ja: "アマズ"}
 type: character
 first_appearance: set:12-wilds-unknown
-related: [location:remote-inklands]
+related: [location:remote-inklands, character:milo-thatch]
 sources:
   - https://dorasuta.jp/disneylorcana/product?pid=686197
   - https://www.c-labo-online.jp/product/382412
@@ -31,6 +31,7 @@ updated: 2026-12-12
 
 ## 関連
 - [[location:remote-inklands]]
+- [[character:milo-thatch]]
 
 ## 矛盾・未解決
 - conflict: アマズのインクキャスターの番号: 134/204 / 134/224（ショップ表記の食い違い）

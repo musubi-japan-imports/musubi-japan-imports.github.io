@@ -44,10 +44,11 @@
 | concept:mixed-ink | concept:flood-ink (r1) | 公式は flood ink / mixed ink を同義に使う |
 | location:archazias-palace | concept:archazia-forge (r1) | 鍛冶場は城塞の一部として統合 |
 | location:magic-hyperia | location:magic-academy (r1) | M.A.G.I.C. |
+| concept:illumineer | character:illumineers (r6) | 集団としての Illumineers は concept に統一 |
 | location:vine-chamber | character:chamber-guardian (r3) | ボスは部屋の番人として部屋エンティティに統合 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（176 件）
+## エンティティ一覧（182 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -73,9 +74,11 @@
 ### キャラクター (characters)
 | ID | English | 日本語 | 信頼度 |
 |---|---|---|---|
+| [`character:alan-a-dale`](characters/alan-a-dale.md) | Alan-a-Dale | — | official |
 | [`character:amazu`](characters/amazu.md) | Amazu | アマズ | official |
 | [`character:archazia`](characters/archazia.md) | Archazia | アーケイジア | official |
 | [`character:ariel`](characters/ariel.md) | Ariel | — | official |
+| [`character:arthur`](characters/arthur.md) | Arthur (Wart) | — | official |
 | [`character:barnaby`](characters/barnaby.md) | Barnaby | — | secondary |
 | [`character:basil`](characters/basil.md) | Basil | バジル | official |
 | [`character:belle`](characters/belle.md) | Belle | ベル | official |
@@ -84,6 +87,7 @@
 | [`character:elsa`](characters/elsa.md) | Elsa | エルサ | official |
 | [`character:hades`](characters/hades.md) | Hades | ハデス | official |
 | [`character:hana`](characters/hana.md) | Hana | — | official |
+| [`character:hans`](characters/hans.md) | Hans | — | official |
 | [`character:jafar`](characters/jafar.md) | Jafar | ジャファー | official |
 | [`character:judy-hopps`](characters/judy-hopps.md) | Judy Hopps | ジュディ・ホップス | official |
 | [`character:kanga`](characters/kanga.md) | Kanga | — | official |
@@ -93,6 +97,7 @@
 | [`character:martin`](characters/martin.md) | Martin | マーティン | official |
 | [`character:merlin`](characters/merlin.md) | Merlin | マーリン | official |
 | [`character:mickey-mouse`](characters/mickey-mouse.md) | Mickey Mouse | ミッキーマウス | official |
+| [`character:milo-thatch`](characters/milo-thatch.md) | Milo Thatch | — | official |
 | [`character:minnie-mouse`](characters/minnie-mouse.md) | Minnie Mouse | ミニーマウス | official |
 | [`character:mirabel-madrigal`](characters/mirabel-madrigal.md) | Mirabel Madrigal | ミラベル・マドリガル | official |
 | [`character:mr-smee`](characters/mr-smee.md) | Mr. Smee | ミスター・スミー | official |
@@ -107,6 +112,8 @@
 | [`character:the-curator`](characters/the-curator.md) | The Curator | キュレーター | official |
 | [`character:the-horned-king`](characters/the-horned-king.md) | The Horned King | — | official |
 | [`character:the-queen`](characters/the-queen.md) | The Queen (Snow White) | — | official |
+| [`character:the-sultan`](characters/the-sultan.md) | The Sultan | — | official |
+| [`character:tinker-bell`](characters/tinker-bell.md) | Tinker Bell | — | official |
 | [`character:ursula`](characters/ursula.md) | Ursula | アースラ | official |
 | [`character:venturo`](characters/venturo.md) | Venturo | ヴェンチュロ | official |
 | [`character:violet-parr`](characters/violet-parr.md) | Violet Parr | — | official |

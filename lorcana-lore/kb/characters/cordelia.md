@@ -3,7 +3,7 @@ id: character:cordelia
 names: {en: "Cordelia", ja: ""}
 type: character
 first_appearance: set:14-hyperia-city
-related: []
+related: [character:tinker-bell]
 sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
@@ -30,7 +30,7 @@ updated: 2026-12-12
 - （未収集）
 
 ## 関連
-- なし
+- [[character:tinker-bell]]
 
 ## 矛盾・未解決
 - conflict: 表記ゆれ: Lady のカードに "Cordellia"（誤植と見る）

@@ -58,7 +58,7 @@ updated: 2026-12-12
 - character:jafar — 催眠して操った → character:basil（set5〜7, official）
 - character:jafar — 宮殿と島を奪った → character:archazia / location:archazias-island（set7〜8, official）
 - character:venturo — 幻影に対抗した → character:jafar（set8, official）
-- character:illumineers — 王冠を盗み返した → character:jafar（Q2, official）
+- concept:illumineer — 王冠を盗み返した → character:jafar（Q2, official）
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
 - [A] **Jafar – Double-Crossing Vizier**（media:iq-deep-trouble 8/31 EN Q1）
