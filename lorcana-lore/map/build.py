@@ -113,7 +113,7 @@ def meaningful(text: str) -> bool:
 def load_kb():
     ents = {}
     for p in sorted(KB.rglob("*.md")):
-        if p.name in ("timeline.md", "sources.md") and p.parent == KB:
+        if p.parent == KB:  # index.md / timeline.md / sources.md はエンティティではない
             continue
         text = p.read_text(encoding="utf-8")
         fm, body = split_frontmatter(text)
@@ -322,11 +322,21 @@ def read_timeline():
     p = KB / "timeline.md"
     if not p.exists():
         return []
-    items = []
+    items, sec, header = [], "", None
     for line in p.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            sec, header = line[3:].strip(), None
+            continue
+        if line.strip().startswith("|"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if header is None:
+                header = cells
+            elif not all(re.fullmatch(r":?-+:?", c) for c in cells) and any(cells):
+                items.append(f"［{sec}］ " + " / ".join(c for c in cells if c))
+            continue
         m = re.match(r"^\s*[-*]\s+(.*)$", line)
-        if m:
-            items.append(m.group(1).strip())
+        if m and meaningful(m.group(1)) and "矛盾" not in sec:
+            items.append(f"［{sec}］ {m.group(1).strip()}")
     return items
 
 
