@@ -7,6 +7,8 @@ queries: ["Disney Lorcana novel book series Illumineers", "Disney Lorcana comic 
 ---
 # 本編外メディア カタログ（r3-media）
 
+> 全行 [via search summary]：WebSearch の要約から採録。ページ本文未確認。
+
 凡例: 信頼度は PROTOCOL 準拠。**全行とも出典ページ本文は未取得（検索要約経由）**なので、保管側は「要本文確認」として扱うこと。
 時系列位置 = ストーリー上どのセット/アークに対応するか。
 
