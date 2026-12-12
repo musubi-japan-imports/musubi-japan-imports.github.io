@@ -1,6 +1,6 @@
 # ロルカナ・ストーリー全体図
 
-_自動生成: `map/build.py` / kb スナップショット 24fd652 2026-12-12_
+_自動生成: `map/build.py` / kb スナップショット b3baf38 2026-12-12_
 
 ノード 122・エッジ 611。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 

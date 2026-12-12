@@ -504,6 +504,8 @@ def write_gaps(ents, graph, rows, stamp):
                 continue
             c = c if not isinstance(c, dict) else json.dumps(c, ensure_ascii=False)
             c = re.sub(r"^conflict[:：]\s*", "", str(c).strip())
+            if re.match(r"^(解決済み|resolved)", c, re.I):
+                continue
             if c not in cs:
                 cs.append(c)
         if cs:
