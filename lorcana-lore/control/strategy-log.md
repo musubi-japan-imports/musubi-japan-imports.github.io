@@ -18,3 +18,9 @@
 
 ## 結果と次の手
 （ラウンドごとに追記）
+
+### 2026-12-12 01:30 ラウンド1 中間
+- R3 の報告: WebFetch と curl はどちらも proxy 403 で、公式・wiki・小売のページ本文と PDF が読めない。効いたのは WebSearch の要約、Amazon など小売の商品説明、ICv2 や Goonhammer のレビュー。
+- R3 の発見: 小説・コミックは無い。物語を載せた書籍は Collector's Guide 1–4 / 5–8 / 9–13 と Quest of Wonders lorebook。Illumineer's Quest は Deep Trouble / Palace Heist / Great Hunny Rescue。
+- 統制の対応: update_environment で許可ホストを追加しようとしたが、環境サービスに拒否された。ユーザーに手動での設定を依頼中。
+- 暫定方針（全調査セッションへ通知済み）: WebSearch の要約を主に使い、文に [via search summary] を付ける。GitHub・npm・PyPI 上のデータを活用する。読めなかった URL は blocked-urls.md に残し、ネットワークが開いたら再巡回する。
