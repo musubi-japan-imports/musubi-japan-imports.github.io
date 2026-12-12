@@ -47,7 +47,7 @@
 | location:vine-chamber | character:chamber-guardian (r3) | ボスは部屋の番人として部屋エンティティに統合 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（177 件）
+## エンティティ一覧（176 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
