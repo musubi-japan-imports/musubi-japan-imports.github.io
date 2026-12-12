@@ -17,8 +17,8 @@
 | q11 | Hyperia City の公式ストーリー（P2 #10） | 解決（骨格） | ink drops の発見と Khan Industries による独占。裏路地の暗躍。新しい Illumineers が大勢到着 |
 
 ## data/
-- `disneylorcana-wp-en-20261212.txt`: disneylorcana.com の WP REST API（posts 176 件、pages 58 件、英語）を本文ごと平文化したもの。2026-12-12 取得。`=== <date> <url>` で区切ってある。
-- `kw.py`: 使い方は `python3 -I kw.py data/disneylorcana-wp-en-20261212.txt "<regex>" 300`。キーワードの前後の文脈を表示する。
+- （公式記事の全文ダンプは、再配布を避ける統制の方針により削除した。各自 WP REST API から取得すること。索引は R1 の wp-index.json を使う）
+- `kw.py`: 使い方は `python3 -I kw.py <手元で取得したダンプ> "<regex>" 300`。キーワードの前後の文脈を表示する。
 
 ## 情報源のコツ
 - 一番効いたのは WP API。旧 /en-US/story/* は 404。wiki.mushureport.com と miniaturemarket は proxy 403。web.archive.org は fetch ツールが拒否。
