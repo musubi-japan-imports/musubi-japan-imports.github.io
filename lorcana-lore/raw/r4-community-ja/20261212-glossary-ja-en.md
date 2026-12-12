@@ -70,27 +70,85 @@ queries: ["site:takaratomy.co.jp/products/disneylorcana/story", "takaratomy disn
 | card types | キャラクター / アイテム / アクション / ロケーション / デュアルインク(第7弾) | official / secondary | ルールマニュアル（3種）、ロケーションは第3弾で追加 https://dengekionline.com/article/202504/38812 |
 
 
-## キーワード能力（英 ⇔ 日）[via search summary]
-- [official][via search summary] タカラトミー公式「遊んでみよう！」のキーワード一覧（13語）: 護衛・果敢・回避・暴勇・耐久・突進・変身・歌声・合唱・支援・霧消・魔除・警戒
-  - 出典: https://www.takaratomy.co.jp/products/disneylorcana/for-beginners/how-to-play/ ; 総合ルール 2.1.0（2026-05-01 施行、第8章で定義） https://takaratomy.co.jp/products/disneylorcana/common/pdf/Disney-Lorcana-Comprehensive-Rules_JP.pdf?20260501=
+## キーワード能力（英 ⇔ 日）— Round2 で official 確定
+- [official] 総合ルール 日本語版 2.3.0（2026-10-16 施行）第8章と英語版第8章の節順を対照して確定。
+  - 日本語原文: GitHub ミラー https://github.com/hexastix/disney-lorcana-tcg-resources/blob/281c03ab67b8e91f8fc5d6242c6283ec71cecba3/text/comprehensive-rules-jp.txt （原本 https://www.takaratomy.co.jp/products/disneylorcana/common/pdf/Disney-Lorcana-Comprehensive-Rules_JP.pdf の PDF とテキスト化、2026-12-12 git clone で取得）
+  - 英語原文: 同リポジトリ text/comprehensive-rules-en.txt
 
-| 日本語 | 英語 | 根拠 |
-|---|---|---|
-| 護衛 | Bodyguard | 効果説明（疲労状態で出せる／チャレンジ先を強制）一致 — 確度高 |
-| 暴勇 | Reckless | 「クエストを行えず…必ずチャレンジ」 — 確度高 |
-| 支援 | Support | 「クエスト時に他キャラの攻撃力に加える」 — 確度高 |
-| 歌声 | Singer | 歌に関わる — 確度高 |
-| 合唱 | Sing Together | 総合ルール「一部の歌は、合唱というキーワード能力を持つ」 — 確度高 |
-| 霧消 | Vanish | 第7弾の新キーワード（Vanish は Archazia's Island で導入） — 確度高 |
-| 回避 | Evasive | 推定（語義） |
-| 突進 | Rush | 推定（語義） |
-| 耐久 | Resist | 推定（語義） |
-| 変身 | Shift | 推定（Shift の日本語訳とする直接ソースなし） |
-| 果敢 | Challenger | 推定（残りの対応から） |
-| 魔除 | Ward | 推定（語義） |
-| 警戒 | Alert | 推定（Set 10 で導入された Alert と思われる。要確認） |
-- 未確認: Boost の日本語訳（公式 13 語の一覧に見当たらない。日本語版未収録の可能性）。
-- 推定行は community 扱い。総合ルール第8章の直読で確定させること。
+| 節(JP) | 日本語 | 英語 | 節(EN) |
+|---|---|---|---|
+| 8.2 | 警戒 | Alert | 8.2 |
+| 8.3 | 護衛 | Bodyguard | 8.3 |
+| — | （日本語版に節なし） | Boost | 8.4 |
+| 8.4 | 果敢 | Challenger | 8.5 |
+| 8.5 | 回避 | Evasive | 8.6 |
+| 8.6 | 暴勇 | Reckless | 8.7 |
+| 8.7 | 耐久 | Resist | 8.8 |
+| 8.8 | 突進 | Rush | 8.9 |
+| 8.9 | 変身 | Shift | 8.10 |
+| 8.10 | 歌声 | Singer | 8.11 |
+| 8.11 | 合唱 | Sing Together | 8.12 |
+| 8.12 | 支援 | Support | 8.13 |
+| 8.13 | 霧消 | Vanish | 8.14 |
+| 8.14 | 魔除 | Ward | 8.15 |
+| 8.15 | 冒険心 | Adventurous | 8.16 |
+
+- conflict / 注: 日本語総合ルール 2.3.0 には Boost の節がない（英語版 Set 10 の能力。日本語版は Set 10 を通常発売していない）。一方 disneylorcana.jp（非公式）は Set 10 に「新能力『ブースト』」と記載 [secondary][via search summary] https://disneylorcana.jp/cardlist/set/whispers-in-the-well/ 。
+- Round1 で「推定」としていた 回避/突進/耐久/変身/果敢/魔除/警戒 はすべて上表どおりで確定。
+
+## ゲーム用語（総合ルール用語集より）[official]
+出典: 上記 comprehensive-rules-jp.txt「用語集」（l.2802–3349）と英語版 GLOSSARY。
+
+| 英語 | 日本語 |
+|---|---|
+| exert / exerted | エグザート / エグザートしている |
+| ready | レディする / レディしている |
+| banish | 退場 |
+| quest | クエスト |
+| challenge | チャレンジ |
+| Strength / Willpower | 攻撃力 / 意志力 |
+| lore value | ロア値 |
+| ink / ink type / inkwell / inkwell symbol | インク / インク・タイプ / インクウェル / インクウェル・シンボル |
+| put into inkwell (Ink a card) | カードをインクにする |
+| classification | クラス |
+| version (subtitle) | バージョン名 |
+| full name | フルネーム |
+| dry / drying | 乾いた / 塗りたて |
+| move cost | 移動・コスト |
+| Illuminary icon | イルミナリー・アイコン |
+| discard | 捨て札 |
+| Bag | バッグ |
+| Game State Check | 状況起因処理 |
+| Pack Rush | パックラッシュ |
+
+## クラス（classification）英 ⇔ 日 [official]
+出典: 総合ルール JP 5.3.3.2（l.1307–1313）と EN 5.3.3.2（l.869–873）。日本語版は英語版の並び順から Boss / Colossus / Entangled / Ghost / Whisper を除いた順で一致（日本語 42 語 = 英語 47 − 5）。
+
+| 英語 | 日本語 | 英語 | 日本語 |
+|---|---|---|---|
+| Alien | エイリアン | Knight | 騎士 |
+| Ally | 仲間 | Madrigal | マドリガル家 |
+| Broom | ほうき | Mentor | 導き手 |
+| Captain | キャプテン | Monster | モンスター |
+| Deity | 神格 | Musketeer | 銃士 |
+| Detective | 探偵 | Pirate | 海賊 |
+| Dinosaur | 恐竜 | Prince | プリンス |
+| Dragon | ドラゴン | Princess | プリンセス |
+| Dreamborn | ドリームボーン | Puppy | 子犬 |
+| Fairy | 妖精 | Queen | 女王 |
+| Floodborn | フラッドボーン | Racer | レーサー |
+| Gargoyle | ガーゴイル | Red Panda | レッサーパンダ |
+| Giant | 巨人 | Robot | ロボット |
+| Hero | ヒーロー | Seven Dwarfs | ７人のこびと |
+| Hunny | ハニー | Sorcerer | 魔法使い |
+| Hyena | ハイエナ | Storyborn | ストーリーボーン |
+| Illusion | イリュージョン | Super | スーパー |
+| Inventor | 発明家 | Team | チーム |
+| King | 王様 | Tigger | ティガー |
+| Titan | タイタン | Toy | トイ |
+| Villain | ヴィランズ | Vineling | ヴァインリング |
+
+- 日本語総合ルールに無いクラス: Boss, Colossus, Entangled, Ghost, Whisper。Whisper は非公式サイトで「ささやき」[secondary][via search summary]。
 
 ## カード分類（Storyborn 等）[via search summary]
 - [official][via search summary] タカラトミー公式コラム: 原作の姿で描かれるのが「ストーリーボーン」、「もしも」の世界を描いた「ドリームボーン」「フラッドボーン」という種類のカードがある。
