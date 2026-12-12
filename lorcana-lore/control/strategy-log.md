@@ -59,3 +59,10 @@
 - WP REST API で全 234 件（posts 176 件、pages 58 件）を取得できた。未発売の set15 Into the Inkdark（2027-02-12、ハデス）と set16 Cosmic Quest の公式あらすじがある。
 - **訂正**: このリポジトリは public で、GitHub Pages も有効になっている。全文ダンプの依頼は撤回した。今後は索引（wp-index.json）と、短い引用＋要約だけを置く。個別の記事を確認したいときは、R1 に「URL＋問い」を問い合わせる運用にする。
 - 要判断（ユーザー）: R2 のブランチに全カードのフレーバー CSV（約 580KB、日本語公式訳を含む）が置かれている。public リポジトリに置いたままでよいか。
+
+### 2026-12-12 01:52 R1 の 1 周目完了
+- Set1〜16（未発売の 15 Into the Inkdark と 16 Cosmic Quest を含む）のあらすじを official で確定した。
+- 主筋の流れ: 洪水 → インクランド → アースラとヘクスウェルの王冠 → アーカジア島、ジャファーが王冠を再鍛造 → Fabled（区切り） → Whispers とインクウェル洞窟 → Winterspell → Wilds Unknown → Attack of the Vine!（Vineling） → Hyperia City（インクドロップ） → Inkdark（ハデス） → Cosmic Quest。
+- 効いた方法: WP REST API と、製品ページの冒頭段落・Collector's Guide の紹介文。効かなかった方法: パスを指定した site: 検索。
+- 役割の再編: R1 を「公式窓口（他セッションからの問い合わせに引用と要約で答える）＋公式で決着する問いの担当」に変更した。
+- 最大の穴: 旧 /story の章本文。web.archive.org と wiki.mushureport.com の許可をユーザーに依頼中。
