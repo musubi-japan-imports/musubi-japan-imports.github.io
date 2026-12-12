@@ -3,15 +3,17 @@ id: character:archazia
 names: {en: "Archazia", ja: "アーケイジア"}
 type: character
 first_appearance: set:07-archazias-island
-related: [set:07-archazias-island, location:archazias-island, media:quest-of-wonders, character:rayyan, concept:thought-scrolls, location:azurite-sea, concept:hexwell-crown]
+related: [set:07-archazias-island, location:archazias-island, media:quest-of-wonders, character:rayyan, concept:thought-scrolls, location:azurite-sea, concept:hexwell-crown, concept:dual-inkcasting, concept:inkcaster]
 sources:
   - https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative
   - https://www.gamespot.com/articles/disney-lorcana-quest-of-wonders-art-book/1100-6539698/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
   - https://wiki.mushureport.com/wiki/Archazia
   - https://wiki.mushureport.com/wiki/Lorcana_Storylore
+  - https://disneylorcana.com/en/news/2025/02/2025-2-10_archazias-island-narrative/
+  - https://disneylorcana.com/en/news/2025/02/2025-2-10_dual-ink/
 confidence: official
-motivation: {summary: "", source: "", confidence: ""}
+motivation: {summary: "挑戦を越えた者に失われた技法 dual-inkcasting を教える（Illumineers の師としての役割）", source: "https://disneylorcana.com/en/news/2025/02/2025-2-10_dual-ink/", confidence: "official"}
 flavor:
   - {card: "Basil – Hypnotized Mouse", set: set:06-azurite-sea, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Archimedes – Exceptional Owl", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
@@ -19,10 +21,8 @@ flavor:
   - {card: "Jasmine – Inspired Researcher", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Tanana – Tribal Elder", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Duchess – Elegant Feline", set: set:07-archazias-island, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
-conflicts:
-  - "正体: 公式カード=巨大なフクロウ（she）/ 二次（mushureport）=第一世代 Illumineer。両立する可能性あり（Illumineer がフクロウの姿）だが未確認"
-  - "r2 の索引ラベル「巨大フクロウの創造者」は不正確の可能性（カードは Archazia 自身を giant owl と書く）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
+conflicts: []
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-quest-of-wonders-lorebook.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r5-questions/q01-archazia-identity.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md]
 updated: 2026-12-12
 ---
 
@@ -32,6 +32,7 @@ updated: 2026-12-12
 - [secondary: r4] Curator の下にいた第一世代の Illumineer。Ursula 敗北後に砕けた Hexwell Crown の片割れを持ち帰った（mushureport wiki）。
 - [secondary, via search summary] Storylore（wiki）: 古代の Illumineer。Jafar が Archazia の島を堕落させ、主人公たちは後に砂時計に閉じ込められた Archazia を発見する（Palace Heist のアイテム Giant Hourglass と符合 [community]）。
 - 島の住人は彼女を「the Owl」と呼ぶ（"Pay attention to the Owl and see what she can teach you." Tanana, set7）[official: r2]。
+- **正体（r5 で決着, official）**: "Meet Archazia, an ancient Illumineer with wisdom from a forgotten age."／"a figure cloaked in elegant owl regalia … her eyes, hidden behind a mask"（2025-02-06）。"one of the original Illumineers and owner of the mysterious inkcaster"（Dual-Ink 記事 2025-02-10）。失われた技法 dual-inkcasting を教える。城は "a mysterious owl-shaped castle"。Art Set Lead: "Archazia is a Sapphire-Emerald Illumineer"。カードの "giant owl"（Toulouse）は子猫の視点の描写で、島の人々は称号として「the Owl」と呼ぶ。
 
 ## 時系列での登場
 - （未収集）
@@ -44,11 +45,15 @@ updated: 2026-12-12
 - [[concept:thought-scrolls]]
 - [[location:azurite-sea]]
 - [[concept:hexwell-crown]]
+- [[concept:dual-inkcasting]]
+- [[concept:inkcaster]]
 
 ## 矛盾・未解決
-- conflict: 正体: 公式カード=巨大なフクロウ（she）/ 二次（mushureport）=第一世代 Illumineer。両立する可能性あり（Illumineer がフクロウの姿）だが未確認
-- conflict: r2 の索引ラベル「巨大フクロウの創造者」は不正確の可能性（カードは Archazia 自身を giant owl と書く）
+- なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
+- 注: 解決: 「巨大なフクロウ」と「第一世代 Illumineer」は両立（フクロウは装束と象徴）。r2 の索引ラベル「巨大フクロウの創造者」は誤り。
+- 注: 残る謎: 翼が本物か装束か。失踪した師（Quest of Wonders）としての失踪時期。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

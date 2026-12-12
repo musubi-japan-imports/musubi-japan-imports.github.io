@@ -8,12 +8,14 @@ sources:
   - https://www.disneylorcana.com/en-US/news/2025/05/2025-5_narrative
   - https://disneylorcana.jp/card/7443/
   - https://uribimog.com/disney-lorcana-reign-of-jafar/
+  - https://disneylorcana.com/en/product-archive/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-release: {ja: "2026-02-21"}
-coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
-conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+release: {en: "先行 2025-05-30 / 一般 2025-06-06", ja: "2026-02-21"}
+coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
+conflicts:
+  - "英語版一般発売日: 告知記事 2025-06-06 / product-archive 06-05"
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -31,8 +33,9 @@ updated: 2026-12-12
 - [[media:collectors-guide-sets-5-8]]
 
 ## 矛盾・未解決
-- なし
+- conflict: 英語版一般発売日: 告知記事 2025-06-06 / product-archive 06-05
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

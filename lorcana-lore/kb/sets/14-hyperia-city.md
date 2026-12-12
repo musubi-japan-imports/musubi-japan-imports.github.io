@@ -12,12 +12,13 @@ sources:
   - https://toyget.com/maker/takara-tomy/195291/
   - https://www.disneylorcana.com/en-GB/product/hyperia-city
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
+  - https://disneylorcana.com/en/product-archive/
 confidence: official
-release: {en: "2026-10-23", ja: "2026-10-16"}
+release: {en: "先行 2026-10-16 / 一般 2026-10-23", ja: "2026-10-16"}
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r3-media/20261212-round2-conflict-resolution.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q07-en-release-dates.md]
 updated: 2026-12-12
 ---
 
@@ -39,6 +40,7 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - conflict: 和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

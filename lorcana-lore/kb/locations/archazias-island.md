@@ -6,15 +6,17 @@ first_appearance: set:07-archazias-island
 related: [character:archazia, set:07-archazias-island]
 sources:
   - https://www.disneylorcana.com/en-US/news/2025/02/2025-2-10_archazias-island-narrative
+  - https://disneylorcana.com/en/news/2025/02/2025-2-10_dual-ink/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r5-questions/q01-archazia-identity.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] 賢く強大な Archazia が治める島 [r3]。Illumineers が Great Illuminary 復興のため向かう。
+- 島には "a mysterious owl-shaped castle" がある [official: r5]。Set8 では Jafar が「Archazia の宮殿の奥」で王冠を鍛え直す [official]。
 
 ## 時系列での登場
 - （未収集）
@@ -26,6 +28,7 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - なし
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

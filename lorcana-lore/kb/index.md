@@ -18,8 +18,8 @@
 |---|---|---|---|
 | claude/lorcana-raw-r3-media | 3933ae9（00d2fff → de83abc → 9e51d4f → 3933ae9） | 2026-12-12 | 大半は検索要約経由（[via search summary]）。Illumineer's Quest Q1/Q2 のカード本文のみ npm lorcana-oracle（LorcanaJSON 由来）で本文確認 |
 | claude/lorcana-raw-r2-card-flavor | c2ec91e（e840e83 → 3d5fcdb → fd053cb → c2ec91e） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
-| claude/lorcana-raw-r4-community-ja | 3a4d82a（692c838 → 3a4d82a） | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
-| claude/lorcana-raw-r1-official-story | 初回（official-source-map, sets-01-04, wp-index.json） | 2026-12-12 | 製品ページ・ニュースは WP REST API で本文取得。旧 /story/* は 404 で検索要約のみ。05–16 は続報待ち |
+| claude/lorcana-raw-r4-community-ja | 3ff5ad5（692c838 → 3a4d82a → 3ff5ad5） | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
+| claude/lorcana-raw-r1-official-story | ab69792（official-source-map, sets-01-04, wp-index.json） | 2026-12-12 | 製品ページ・ニュースは WP REST API で本文取得。旧 /story/* は 404 で検索要約のみ。05–16 は続報待ち |
 
 ## 正規 ID と raw 側の別 ID（エイリアス）
 | 正規 ID | raw で使われた別 ID | 理由 |
@@ -40,7 +40,7 @@
 | location:vine-chamber | character:chamber-guardian (r3) | ボスは部屋の番人として部屋エンティティに統合 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（148 件）
+## エンティティ一覧（151 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -59,12 +59,14 @@
 | [`set:12-wilds-unknown`](sets/12-wilds-unknown.md) | Wilds Unknown | WILDS UNKNOWN 未知なる彼方へ！ | secondary |
 | [`set:13-attack-of-the-vine`](sets/13-attack-of-the-vine.md) | Attack of the Vine! | ヴァインズ・アタック! | official |
 | [`set:14-hyperia-city`](sets/14-hyperia-city.md) | Hyperia City | ハイペリアシティ | official |
+| [`set:15-into-the-inkdark`](sets/15-into-the-inkdark.md) | Into the Inkdark | — | official |
+| [`set:cosmic-quest`](sets/cosmic-quest.md) | Cosmic Quest | — | official |
 | [`set:g1-gateway`](sets/g1-gateway.md) | Gateway | — | official |
 
 ### キャラクター (characters)
 | ID | English | 日本語 | 信頼度 |
 |---|---|---|---|
-| [`character:amazu`](characters/amazu.md) | Amazu | — | official |
+| [`character:amazu`](characters/amazu.md) | Amazu | アマズ | official |
 | [`character:archazia`](characters/archazia.md) | Archazia | アーケイジア | official |
 | [`character:basil`](characters/basil.md) | Basil | — | official |
 | [`character:belle`](characters/belle.md) | Belle | — | official |
@@ -135,9 +137,10 @@
 ### 概念 (concepts)
 | ID | English | 日本語 | 信頼度 |
 |---|---|---|---|
-| [`concept:chromicon`](concepts/chromicon.md) | Chromicons | （章題「神秘の秘宝」、カタカナ表記未確認） | official |
-| [`concept:coil`](concepts/coil.md) | Coils | — | official |
+| [`concept:chromicon`](concepts/chromicon.md) | Chromicons | クロミコン（例: アメジストのクロミコン） | official |
+| [`concept:coil`](concepts/coil.md) | Coils | コイル（アンバー・コイル 等） | official |
 | [`concept:dreamborn`](concepts/dreamborn.md) | Dreamborn | ドリームボーン | official |
+| [`concept:dual-inkcasting`](concepts/dual-inkcasting.md) | Dual-inkcasting | デュアルインク（カード種別の和名） | official |
 | [`concept:entangled-glimmer`](concepts/entangled-glimmer.md) | Entangled glimmers | — | official |
 | [`concept:floodborn`](concepts/floodborn.md) | Floodborn | フラッドボーン | official |
 | [`concept:glimmer`](concepts/glimmer.md) | Glimmer | グリマー | official |
@@ -151,7 +154,7 @@
 | [`concept:ink-colors`](concepts/ink-colors.md) | Ink colors (six) | アンバー / アメジスト / エメラルド / ルビー / サファイア / スティール | official |
 | [`concept:ink-drops`](concepts/ink-drops.md) | Ink drops | — | official |
 | [`concept:inkcaster`](concepts/inkcaster.md) | Inkcaster | インクキャスター | official |
-| [`concept:inkrunner`](concepts/inkrunner.md) | Inkrunner | — | official |
+| [`concept:inkrunner`](concepts/inkrunner.md) | Inkrunner | インクランナー | official |
 | [`concept:ley-lines`](concepts/ley-lines.md) | Ley lines | — | official |
 | [`concept:lore`](concepts/lore.md) | Lore | ロア | official |
 | [`concept:lorebook`](concepts/lorebook.md) | Lorebook | — | official |
@@ -168,7 +171,7 @@
 | [`concept:villain-council`](concepts/villain-council.md) | The Council (villains) | 評議会（r2 訳） | official |
 | [`concept:vine-replica`](concepts/vine-replica.md) | Vine replicas ("Created by the Vine") | — | official |
 | [`concept:vineling`](concepts/vineling.md) | Vineling | — | official |
-| [`concept:whisper`](concepts/whisper.md) | Whispers | — | official |
+| [`concept:whisper`](concepts/whisper.md) | Whispers | ささやき（disneylorcana.jp 表記、公式未確認） | official |
 
 ### 勢力 (factions)
 | ID | English | 日本語 | 信頼度 |
@@ -232,23 +235,26 @@
 | concept:ink-colors | Steel=スティール（スチールではない） | 公式日本語 |
 
 ## ゲーム用語の日英対応（参考・物語外）
-出典: r4-community-ja glossary（タカラトミー how-to-play / 総合ルール 2.1.0、検索抜粋経由）。「推定」は community。
+出典: r4-community-ja glossary（日本語総合ルール 2.3.0 と英語版第 8 章の節順対照、GitHub ミラー hexastix/disney-lorcana-tcg-resources@281c03a）。official。
 
-| 英語 | 日本語 | 確度 |
-|---|---|---|
-| Bodyguard | 護衛 | 高（効果説明一致） |
-| Reckless | 暴勇 | 高 |
-| Support | 支援 | 高 |
-| Singer | 歌声 | 高 |
-| Sing Together | 合唱 | 高 |
-| Vanish | 霧消 | 高 |
-| Evasive | 回避 | 推定 |
-| Rush | 突進 | 推定 |
-| Resist | 耐久 | 推定 |
-| Shift | 変身 | 推定 |
-| Challenger | 果敢 | 推定 |
-| Ward | 魔除 | 推定 |
-| Alert | 警戒 | 推定 |
-| Boost | 未確認 | — |
-| inkwell | インクウェル | official |
-| Story Star | ストーリー・スター | official |
+| 英語 | 日本語 |
+|---|---|
+| Alert | 警戒 |
+| Bodyguard | 護衛 |
+| Boost | （日本語総合ルールに節なし。disneylorcana.jp は「ブースト」= 非公式） |
+| Challenger | 果敢 |
+| Evasive | 回避 |
+| Reckless | 暴勇 |
+| Resist | 耐久 |
+| Rush | 突進 |
+| Shift | 変身 |
+| Singer | 歌声 |
+| Sing Together | 合唱 |
+| Support | 支援 |
+| Vanish | 霧消 |
+| Ward | 魔除 |
+| Adventurous | 冒険心 |
+| inkwell | インクウェル |
+| Illuminary icon | イルミナリー・アイコン |
+| Story Star | ストーリー・スター |
+| classification | クラス（42 語の英日対応は raw/r4-community-ja/20261212-glossary-ja-en.md。Boss / Colossus / Entangled / Ghost / Whisper は日本語版に無い） |

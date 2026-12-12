@@ -1,19 +1,22 @@
 ---
 id: concept:chromicon
-names: {en: "Chromicons", ja: "（章題「神秘の秘宝」、カタカナ表記未確認）"}
+names: {en: "Chromicons", ja: "クロミコン（例: アメジストのクロミコン）"}
 type: concept
 first_appearance: set:05-shimmering-skies
 related: []
 sources:
+  - https://myca.dmm.com/disney-lorcana/items/single-card/470007165
+  - https://www.torecabirth.jp/product/9683
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] インク 6 色に結びついた 6 つの秘宝。崩れ始めた大イルミナを修復するために集める（Shimmering Skies）。Martin はそれがより大きな謎の一部にすぎないと気づく [official: r2 カード / r4 タカラトミー story]。
+- カード和名: 「アメジストのクロミコン」(066/204 JA-5)。他 5 色も「<色>のクロミコン」形式と推定 [secondary: ショップ単品ページ, via search summary]。
 
 ## 時系列での登場
 - （未収集）

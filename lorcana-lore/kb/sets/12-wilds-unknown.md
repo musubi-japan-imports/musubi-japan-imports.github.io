@@ -11,13 +11,15 @@ sources:
   - https://x.com/DisneyLOR_JP/status/2046514287456436327
   - https://www.gamer.ne.jp/news/202604160017/
   - https://www.takaratomy.co.jp/products/disneylorcana/news/other/66614/
+  - https://disneylorcana.com/en/product-archive/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: secondary
-release: {ja: "2026-05-08（英語版と同時）"}
+release: {en: "先行 2026-05-08 / 一般 2026-05-15", ja: "2026-05-08（英語版と同時）"}
 coverage: {official_story: none, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+  - "日本語版は「英語版と同時」2026-05-08 とされるが、英語版の 05-08 は先行（プレリリース）日で一般は 05-15"
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -35,7 +37,9 @@ updated: 2026-12-12
 
 ## 矛盾・未解決
 - conflict: 解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定
+- conflict: 日本語版は「英語版と同時」2026-05-08 とされるが、英語版の 05-08 は先行（プレリリース）日で一般は 05-15
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
+- 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）
