@@ -61,10 +61,36 @@ queries: ["ロルカナ ヴァインズ・アタック 野獣の城 ストーン
 - [official] Illumineer = イルミニア（3-82, 4-145, 2-68）、Venturo = ヴェンチュロ（3-163「イルミニアのヴェンチュロ」）→ 公式表記はヴェンチュロ（ヴェンチューロは非公式）。
 - [official] Mystical Rose = 神秘の薔薇（4-64）、Hidden Inkcaster = 隠されしインクキャスター（4-98）、Aurelian Gyrosensor = オーレリアン・ジャイロセンサー（3-163）、Belle's House – Maurice's Workshop = ベルの家 - モーリスの工房（3-168）、McDuck Manor = マクダック邸（3-169）、Never Land – Mermaid Lagoon = ネバーランド - 人魚の入り江（3-32）。
 
+## Set10/11 のキュレーターズ・ライブラリー（カード単位の追加調査）[secondary][via search summary]
+日本語版では Set10 は「キュレーターズ・ライブラリー WHISPERS IN THE WELL」として JA10 型番で収録（買取サイト掲載 102 枚: https://card-value.jp/lorcana/cards/pack/ja10/ ）。カード名はメルカード（merdisney.jp）の単品ページ。
+
+| 英語（番号） | 日本語 | 出典 |
+|---|---|---|
+| The Great Illuminary – Abandoned Laboratory (10-68) | 大イルミナ【放棄された研究室】 | https://www.merdisney.jp/product/4808 |
+| Illuminary Tunnels – Linked Caverns (10-202) | イルミナのトンネル【繋がり合った洞窟網】 | https://www.merdisney.jp/product/4204 |
+| Inkrunner (10-169) | インクランナー | https://www.merdisney.jp/product/5375 |
+| Enigmatic Inkcaster (10-100) | 謎めいたインクキャスター | https://www.merdisney.jp/product/6167 |
+| The Black Cauldron (10-32) | ブラック・コルドロン | https://www.merdisney.jp/product/4176 |
+| Duckburg – Funso's Funzone (10-34) | ダックバーグ【ファンゾーのファンゾーン】 | https://www.merdisney.jp/product/4177 |
+| White Agony Plains – Golden Lagoon (10-102) | ホワイトアゴニー平原【黄金の沼】 | https://www.merdisney.jp/product/4185 |
+| Horned King's Castle (10-170) | ホーンド・キングの城 - 悪の要塞 | https://www.merdisney.jp/product/6178 |
+| Zootopia – Police Headquarters (10-203) | ズートピア【警察本部】 | https://www.merdisney.jp/product/6145 |
+| Frozen Vine – Botanical Oddity (11-68) | 凍りついたつる【怪奇なる植物】 | https://www.merdisney.jp/product/4749 |
+| Beast's Castle – Winter Gardens (11-136) | 野獣の城【冬の庭園】 | https://www.merdisney.jp/product/4756 |
+| Zootopia – Tundratown (11-34) | ズートピア【ツンドラ・タウン】 | https://www.merdisney.jp/product/6213 |
+| (Sanctuary – Protected Land) (11-102) | 禁猟区【護られた土地】 | https://www.merdisney.jp/product/5463 |
+
+- 注: 英語の版名（ダッシュ以降）は日本語ショップ名からの逆推定を含む。カード番号で R2 の CSV と突合して確定すること。
+- 注: 11-68 は「凍りついた**つる**」で、Set13 以降の「ヴァインズ」と訳語が異なる（vine = つる / ヴァインズ の揺れ）→ conflict として記録。
+- 新たに補完: location:inkwell-caverns → 洞窟網（「繋がり合った洞窟網」）と表現される。固有名「Inkwell Caverns」の直訳形は未確認。
+- 見つからず（キュレーターズ・ライブラリー未収録と推定）: The Bitterwood – Underground Forest (10-135), Ink Amplifier (10-167), Webby Vanderquack – Knowledge Seeker (10-9), Emily Quackfaster (10-80) など Hana / Hana's Herborium 関連カード。→ character:hana, media:hanas-herborium, location:the-bitterwood, concept:ink-amplifier は **日本語版未収録（推定）**。
+
 ## 補完できなかったもの（63 件）と理由
-- **日本語版で未発売/未収録の可能性が高い（和名が存在しない見込み）**: set:g1-gateway、media:iq-deep-trouble / iq-palace-heist / iq-great-hunny-rescue（Illumineer's Quest の日本語版発売情報は見つからず）と、その中のロケーション 15 件（location:vine-*, heart-of-the-vine, clockwork-sawblades, cobra-pit, crystal-gate, deepwell-labyrinth, endless-staircase, hall-of-illusions, ink-moat, jafars-palace, royal-armory）、concept:story-star-cage / reforged-crown、media のうち英語のみの動画・ポッドキャスト・アプリ・短編・書籍（official-short-stories, players-guide, story-page-video, video-*, we-are-royale-trailers, lore-cards-set7, collectors-guide-*, companion-app, digital-game, illumineer-tales, lorecast, quest-of-wonders, quick-start-books, short-story-*, visual-guide）、event:d23-2026-lorcana-panel / epcot-festival-of-the-arts。
-- **Set10/11 由来で日本語版の収録状況が不明**: location:inkwell-caverns / mysterious-ruins / the-bitterwood、concept:ink-amplifier / ley-lines、media:hanas-herborium、character:hana。→ キュレーターズ・ライブラリー収録カードに該当カードがあれば和名あり。次回、カード単位（例 "The Bitterwood - Underground Forest" 10-135）でショップ検索。
-- **検索で取れず**: character:rayyan, cordelia；location:remote-inklands, vine-entrance, port-authority；concept:thought-scrolls, hunnymancy；event:anna-abduction（訳語ではなく出来事名。関連フレーバー 4-42「アナの姿はどこにもなかった」, 4-146 ハンス「アナをアースラの元に連れて行ける」は official）, event:jafars-reign；character:hana。
+凡例: **【日本語版なし（推定）】** = 日本語版に製品・カードが存在しない見込みのため和名が無いもの。**【未確認】** = 日本語版にあり得るが和名が取れていないもの。
+
+- **【日本語版なし（推定）】**: set:g1-gateway、media:iq-deep-trouble / iq-palace-heist / iq-great-hunny-rescue（Illumineer's Quest の日本語版発売情報は見つからず）と、その中のロケーション 15 件（location:vine-*, heart-of-the-vine, clockwork-sawblades, cobra-pit, crystal-gate, deepwell-labyrinth, endless-staircase, hall-of-illusions, ink-moat, jafars-palace, royal-armory）、concept:story-star-cage / reforged-crown、media のうち英語のみの動画・ポッドキャスト・アプリ・短編・書籍（official-short-stories, players-guide, story-page-video, video-*, we-are-royale-trailers, lore-cards-set7, collectors-guide-*, companion-app, digital-game, illumineer-tales, lorecast, quest-of-wonders, quick-start-books, short-story-*, visual-guide）、event:d23-2026-lorcana-panel / epcot-festival-of-the-arts。
+- **【日本語版なし（推定）】（Set10/11 のキュレーターズ・ライブラリー未収録と推定、上節参照）**: location:inkwell-caverns / mysterious-ruins / the-bitterwood、concept:ink-amplifier / ley-lines、media:hanas-herborium、character:hana。→ キュレーターズ・ライブラリー収録カードに該当カードがあれば和名あり。次回、カード単位（例 "The Bitterwood - Underground Forest" 10-135）でショップ検索。
+- **【未確認】**: character:rayyan, cordelia；location:remote-inklands, vine-entrance, port-authority；concept:thought-scrolls, hunnymancy；event:anna-abduction（訳語ではなく出来事名。関連フレーバー 4-42「アナの姿はどこにもなかった」, 4-146 ハンス「アナをアースラの元に連れて行ける」は official）, event:jafars-reign；character:hana。
 
 ## 使えた/使えなかった情報源・検索のコツ
 - 効いた: 公式 ja カタログ × en カタログのカード番号突合 → Set1–4 のフレーバー中の訳語が official で一括で取れる（ロアの書, ロルカナの殿堂, ロルカナの果て, カラミティ 等）。
