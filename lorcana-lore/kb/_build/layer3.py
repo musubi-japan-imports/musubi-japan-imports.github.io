@@ -69,3 +69,16 @@ add("media:iq-great-hunny-rescue","r2-card-flavor",R2VI,[Q3J],
 add("faction:the-vine","r2-card-flavor",R2VI,[Q3J],related=[x[0] for x in VI],summary="Vine の内部は部屋に分かれ、入口・暗闇・庭・階段・部屋・中心（Heart of the Vine）がある。Vine 側キャラは Vineling に分類（\"Made by the Vine\" の複製も Vineling）[official: r2]。")
 add("concept:vineling","r2-card-flavor",R2VI,[Q3J],summary="Great Hunny Rescue では Vine 側キャラクターの分類名（\"Made by the Vine\" の Floodborn 複製もすべて Vineling）[official: r2]。")
 add("concept:story-star","r2-card-flavor",R2VI,[Q3J],related=["concept:story-star-cage"])
+
+# --- r4 3a4d82a: Storyborn / Dreamborn ---
+COL = "https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/"
+for (id,en,ja,summ) in [
+ ("concept:storyborn","Storyborn","ストーリーボーン","グリマーの分類の一つ（カードの分類表記）。日本語公式は「ストーリーボーン」[official: タカラトミー公式コラム、r4 検索抜粋経由]。各セットの枚数は r2 のセット別ファイル参照（例: Set7 は 140 枚）。"),
+ ("concept:dreamborn","Dreamborn","ドリームボーン","グリマーの分類の一つ（カードの分類表記）。日本語公式は「ドリームボーン」[official: タカラトミー公式コラム、r4 検索抜粋経由]。Storyborn / Dreamborn / Floodborn の分類に関するファン説にナラティブリードが「一理ある」と発言 [community: thegamer]。"),
+]:
+    e = get(id, en, ja, "official", "", "set:01-the-first-chapter")
+    add(id, "r4-community-ja", R4G, [COL], summary=summ, ja=ja, related=["concept:floodborn","concept:glimmer"])
+    e["summary"] = e["summary"].lstrip("\n- ")
+    e["notes"] = ["r4-community-ja は検索抜粋経由（ページ本文未確認）。"]
+add("concept:dreamborn","r4-community-ja",R4M,["https://www.thegamer.com/disney-lorcana-narrative-lead-interview-lore-story-reveal/"])
+add("concept:floodborn","r4-community-ja",R4G,related=["concept:storyborn","concept:dreamborn"])

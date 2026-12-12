@@ -6,16 +6,18 @@ method: WebSearch のみ（本セッションのネットワーク方針で taka
 queries: ["site:takaratomy.co.jp/products/disneylorcana/story", "takaratomy disneylorcana story 大イルミナ グリマー イルミニア フラッドボーン インクランド", "site:disneylorcana.jp story", "ロルカナ 日本語版 第6弾 大いなるアズライト ...", "\"物語のおもいで\" ロルカナ FABLED 日本語版", "ロルカナ HYPERIA CITY 日本語版 タイトル タカラトミー", "ディズニー・ロルカナ 日本語版 ヴァインズ・アタック! 発売日"]
 ---
 
+> **注（統制方針 2026-12-12）**: このファイルの表・箇条はすべて WebSearch の要約/抜粋から採録した **[via search summary]**。原ページは本環境から未読（blocked-urls.md 参照）。
+
 # 公式日本語訳 対応表（Lorcana 用語・キャラ・場所・セット名）
 
 ## 前提：日本語版の発売状況
-- [official] 日本語版はタカラトミーが発売元。2024年8月29日のプレスリリースで 2025年1月発売を発表（東京おもちゃショー2024 で発表）。
+- [official][via search summary] 日本語版はタカラトミーが発売元。2024年8月29日のプレスリリースで 2025年1月発売を発表（東京おもちゃショー2024 で発表）。
   - 出典: https://www.takaratomy.co.jp/product_release/pdf/p240829.pdf (2026-12-12 検索で確認) / https://www.disney.co.jp/shopping/itemnews/20240911_01
-- [official] 日本語版公式サイトは `https://www.takaratomy.co.jp/products/disneylorcana/`（ストーリー章ページあり: `/story/`, `/story/the-first-chapter/`, `/story/rise-of-the-floodborn/`, `/story/ursulas-return/`, `/story/ursulas-return/belle/`, `/story/ursulas-return/storm/`, `/story/shimmering-skies/merlin/`, `/story/shimmering-skies/chromicons/`, `/story/azurite-sea/`）。公式 X は @DisneyLOR_JP。
+- [official][via search summary] 日本語版公式サイトは `https://www.takaratomy.co.jp/products/disneylorcana/`（ストーリー章ページあり: `/story/`, `/story/the-first-chapter/`, `/story/rise-of-the-floodborn/`, `/story/ursulas-return/`, `/story/ursulas-return/belle/`, `/story/ursulas-return/storm/`, `/story/shimmering-skies/merlin/`, `/story/shimmering-skies/chromicons/`, `/story/azurite-sea/`）。公式 X は @DisneyLOR_JP。
   - 出典: 検索結果に現れた URL 群 (2026-12-12)
-- [official] 「WILDS UNKNOWN 未知なる彼方へ！」（2026-05-08）で初めて英語版と同時発売。英語版 Set 9–11 は通常ブースターとしてはスキップ。
+- [official][via search summary] 「WILDS UNKNOWN 未知なる彼方へ！」（2026-05-08）で初めて英語版と同時発売。英語版 Set 9–11 は通常ブースターとしてはスキップ。
   - 出典: https://www.takaratomy.co.jp/products/disneylorcana/news/other/66614/ / https://gamebiz.jp/news/419663
-- [secondary] 日本語版ではローテーションは英語版に追いつくまで実施しない旨のお知らせ。
+- [secondary][via search summary] 日本語版ではローテーションは英語版に追いつくまで実施しない旨のお知らせ。
   - 出典: https://www.takaratomy.co.jp/products/disneylorcana/news/other/20909/
 
 ## セット名（英語 ⇔ 日本語版）
@@ -53,7 +55,7 @@ queries: ["site:takaratomy.co.jp/products/disneylorcana/story", "takaratomy disn
 | Illuminary（塔） | イルミナの塔 | official | Merlin 章「イルミナの塔の倒壊に巻き込まれながらも」 https://www.takaratomy.co.jp/products/disneylorcana/story/shimmering-skies/merlin/ |
 | Inklands | インクランド | official | Belle 章（薔薇が洪水で大イルミナからインクランドの奥地へ運ばれる） https://www.takaratomy.co.jp/products/disneylorcana/story/ursulas-return/belle/ ; セット名「インクランド探訪」 |
 | Floodborn | フラッドボーン | official | セット名「フラッドボーンの渾沌」、story/rise-of-the-floodborn |
-| Storyborn / Dreamborn | ストーリーボーン / ドリームボーン（推定） | community | 公式日本語の確認できず。要確認 |
+| Storyborn / Dreamborn | ストーリーボーン / ドリームボーン | official | タカラトミー公式コラム https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/ |
 | Inkcaster | インクキャスター | official | first-chapter 章「それはインクキャスターだ。」 |
 | Story Star | ストーリー・スター | official | ルールマニュアル「ディズニーの物語の断片であるストーリー・スター」 |
 | Curator | キュレーター | official | ルールマニュアル（キュレーターが世界を作り、ストーリー・スターの力で物語を集め再構築しようとした） rulemanual_ss.pdf https://takaratomy.co.jp/products/disneylorcana/common/pdf/rulemanual_ss.pdf |
@@ -63,9 +65,38 @@ queries: ["site:takaratomy.co.jp/products/disneylorcana/story", "takaratomy disn
 | card back icon | イルミナリー・アイコン | official | 総合ルール（標準カード裏面のアイコン） |
 | Chromicons | （章題）神秘の秘宝 / カタカナ表記未確認 | official(章題のみ) | https://www.takaratomy.co.jp/products/disneylorcana/story/shimmering-skies/chromicons/ |
 | Vanish（キーワード） | 霧消（むしょう） | secondary | https://torecamap.co.jp/column/lorcana-archazias-island/ |
-| Bodyguard / Evasive / Rush / Reckless / Resist 等 | 護衛 / 回避 / 突進 / 暴勇 / 耐久 / 果敢 など（英語との一対一対応は未検証） | official(語のみ) | 総合ルール「キーワード能力」章。対応付けは要 PDF 直読 |
+| keyword abilities | 下の「キーワード能力」節を参照 | official(語) / 一部推定 | |
 | ink colors | アンバー / アメジスト / エメラルド / ルビー / サファイア / **スティール** | official | 構築済みデッキ「アメジスト・スティール」「アンバー・サファイア」 https://www.takaratomy.co.jp/products/disneylorcana/product/rise-of-the-floodborn/starter-decks/ （Steel は「スチール」ではなく「スティール」） |
 | card types | キャラクター / アイテム / アクション / ロケーション / デュアルインク(第7弾) | official / secondary | ルールマニュアル（3種）、ロケーションは第3弾で追加 https://dengekionline.com/article/202504/38812 |
+
+
+## キーワード能力（英 ⇔ 日）[via search summary]
+- [official][via search summary] タカラトミー公式「遊んでみよう！」のキーワード一覧（13語）: 護衛・果敢・回避・暴勇・耐久・突進・変身・歌声・合唱・支援・霧消・魔除・警戒
+  - 出典: https://www.takaratomy.co.jp/products/disneylorcana/for-beginners/how-to-play/ ; 総合ルール 2.1.0（2026-05-01 施行、第8章で定義） https://takaratomy.co.jp/products/disneylorcana/common/pdf/Disney-Lorcana-Comprehensive-Rules_JP.pdf?20260501=
+
+| 日本語 | 英語 | 根拠 |
+|---|---|---|
+| 護衛 | Bodyguard | 効果説明（疲労状態で出せる／チャレンジ先を強制）一致 — 確度高 |
+| 暴勇 | Reckless | 「クエストを行えず…必ずチャレンジ」 — 確度高 |
+| 支援 | Support | 「クエスト時に他キャラの攻撃力に加える」 — 確度高 |
+| 歌声 | Singer | 歌に関わる — 確度高 |
+| 合唱 | Sing Together | 総合ルール「一部の歌は、合唱というキーワード能力を持つ」 — 確度高 |
+| 霧消 | Vanish | 第7弾の新キーワード（Vanish は Archazia's Island で導入） — 確度高 |
+| 回避 | Evasive | 推定（語義） |
+| 突進 | Rush | 推定（語義） |
+| 耐久 | Resist | 推定（語義） |
+| 変身 | Shift | 推定（Shift の日本語訳とする直接ソースなし） |
+| 果敢 | Challenger | 推定（残りの対応から） |
+| 魔除 | Ward | 推定（語義） |
+| 警戒 | Alert | 推定（Set 10 で導入された Alert と思われる。要確認） |
+- 未確認: Boost の日本語訳（公式 13 語の一覧に見当たらない。日本語版未収録の可能性）。
+- 推定行は community 扱い。総合ルール第8章の直読で確定させること。
+
+## カード分類（Storyborn 等）[via search summary]
+- [official][via search summary] タカラトミー公式コラム: 原作の姿で描かれるのが「ストーリーボーン」、「もしも」の世界を描いた「ドリームボーン」「フラッドボーン」という種類のカードがある。
+  - 出典: https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/
+  - → Storyborn = ストーリーボーン、Dreamborn = ドリームボーン を official に確定。
+- [secondary][via search summary] 日本語カードの分類行は「ストーリーボーン・ヒーロー・プリンセス」のように「・」区切り。出典: https://lorcana-club33.com/ (各弾カードリスト)
 
 ## オリジナルキャラクター名
 
@@ -87,7 +118,8 @@ queries: ["site:takaratomy.co.jp/products/disneylorcana/story", "takaratomy disn
 - `lorcanalab.com`, `lorcanajyohokyoku.com`, `lorcana-club33.com`, `cuberoomblog.com`, `w.atwiki.jp/lorcana/` = 日本語ファン/攻略サイト（secondary/community）。
 
 ## 未確認・追加調査候補
-- Storyborn / Dreamborn の公式日本語訳（総合ルール or カード下部の分類表記を直読）。
+- GitHub のファンデータ: LorcanaJSON（https://github.com/LorcanaJSON）, great-illuminary/lorcana-data（https://github.com/great-illuminary/lorcana-data）は検索抜粋上 en/fr/de 等で ja フィールドは確認できず。日英カード名対応はカード番号で突き合わせる必要あり。日本語用語集を公開する GitHub リポジトリは見つからず。
+- 日本語版第1弾は 204 枚（英語版 216 枚）との報道（mushureport, [via search summary]）。
 - キーワード能力の英日一対一対応（Shift, Singer, Ward, Support, Challenger, Sing Together, Boost 等）。総合ルール PDF の直読が必要。
 - Chromicons, Hexwell Crown, Lorebook, Hana, Whispers, the Vine の日本語表記。
 - disneylorcana.jp の運営者。

@@ -113,6 +113,7 @@
 | https://www.ravensburger.us/en-US/products/disney-lorcana/books/collectors-guide-58-13000008 | www.ravensburger.us | official | r3-media | 2026-12-12 | media:collectors-guide-sets-5-8, set:05-shimmering-skies, set:06-azurite-sea |
 | https://www.si.com/esports/lorcana/disney-lorcana-set-2-leaked-name-the-rise-of-the-floodborn | www.si.com | secondary | r4-community-ja | 2026-12-12 | location:great-illuminary |
 | https://www.takaratomy.co.jp/products/disneylorcana/common/pdf/rulemanual_aa.pdf | www.takaratomy.co.jp | official | r4-community-ja | 2026-12-12 | concept:glimmer, concept:illumineer, concept:lore |
+| https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/ | www.takaratomy.co.jp | official | r4-community-ja | 2026-12-12 | concept:dreamborn, concept:storyborn |
 | https://www.takaratomy.co.jp/products/disneylorcana/news/column/48104/ | www.takaratomy.co.jp | official | r4-community-ja | 2026-12-12 | set:09-fabled |
 | https://www.takaratomy.co.jp/products/disneylorcana/news/other/20909/ | www.takaratomy.co.jp | official | r4-community-ja | 2026-12-12 | media:ja-edition |
 | https://www.takaratomy.co.jp/products/disneylorcana/news/other/66614/ | www.takaratomy.co.jp | official | r4-community-ja | 2026-12-12 | set:12-wilds-unknown |
@@ -123,7 +124,7 @@
 | https://www.takaratomy.co.jp/products/disneylorcana/story/shimmering-skies/merlin/ | www.takaratomy.co.jp | official | r4-community-ja | 2026-12-12 | location:great-illuminary |
 | https://www.takaratomy.co.jp/products/disneylorcana/story/the-first-chapter/ | www.takaratomy.co.jp | official | r4-community-ja | 2026-12-12 | concept:inkcaster, set:01-the-first-chapter |
 | https://www.takaratomy.co.jp/products/disneylorcana/story/ursulas-return/ | www.takaratomy.co.jp | official | r4-community-ja | 2026-12-12 | set:04-ursulas-return |
-| https://www.thegamer.com/disney-lorcana-narrative-lead-interview-lore-story-reveal/ | www.thegamer.com | secondary | r4-community-ja | 2026-12-12 | event:d23-2026-lorcana-panel |
+| https://www.thegamer.com/disney-lorcana-narrative-lead-interview-lore-story-reveal/ | www.thegamer.com | secondary | r4-community-ja | 2026-12-12 | concept:dreamborn, event:d23-2026-lorcana-panel |
 | https://www.thegamer.com/the-disney-lorcana-story-so-far-explained/ | www.thegamer.com | secondary | r4-community-ja | 2026-12-12 | character:the-curator |
 | https://x.com/DisneyLOR_JP/status/1928768890185855141 | x.com | official | r4-community-ja | 2026-12-12 | set:05-shimmering-skies |
 | https://x.com/DisneyLOR_JP/status/1974768382106009868 | x.com | official | r4-community-ja | 2026-12-12 | set:09-fabled |
@@ -139,3 +140,4 @@
 - [r4-community-ja] takaratomy.co.jp/products/disneylorcana/ = 日本語版公式。公式 X @DisneyLOR_JP が商品名・カード名の確定に有効。site:takaratomy.co.jp/products/disneylorcana/story で章ページ一覧が引ける。ルールマニュアル PDF（rulemanual_aa/_ss/_er）冒頭に世界観説明。
 - [r4-community-ja] disneylorcana.jp は運営者未確認 → secondary 扱い（表記が公式と異なる）。Reddit は取得不可、thecardtable.gg/lore は年表型でアーク区分に便利。
 - [r2-card-flavor] 読めなかった URL の一覧と迂回策は raw/r2-card-flavor/blocked-urls.md。
+- [r4-community-ja] 全行に [via search summary] タグ付与済み（3a4d82a）。読めなかった URL は raw/r4-community-ja/20261212-blocked-urls.md。
