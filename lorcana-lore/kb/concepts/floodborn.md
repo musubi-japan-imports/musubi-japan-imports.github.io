@@ -3,7 +3,7 @@ id: concept:floodborn
 names: {en: "Floodborn", ja: "フラッドボーン"}
 type: concept
 first_appearance: set:02-rise-of-the-floodborn
-related: [character:martin, concept:lorebook, set:02-rise-of-the-floodborn, event:the-flood]
+related: [character:martin, concept:lorebook, set:02-rise-of-the-floodborn, event:the-flood, concept:storyborn, concept:dreamborn]
 sources:
   - https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn
   - https://disneylorcana.com/en-US/story/roar
@@ -14,7 +14,7 @@ sources:
 confidence: official
 conflicts:
   - "起源: 公式は大イルミナの洪水 / ファン説「製図板にインクがこぼれて生まれた」[community]（公式と矛盾）"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r4-community-ja/20261212-community-claims.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md]
 updated: 2026-12-12
 ---
 
@@ -30,6 +30,8 @@ updated: 2026-12-12
 - [[concept:lorebook]]
 - [[set:02-rise-of-the-floodborn]]
 - [[event:the-flood]]
+- [[concept:storyborn]]
+- [[concept:dreamborn]]
 
 ## 矛盾・未解決
 - conflict: 起源: 公式は大イルミナの洪水 / ファン説「製図板にインクがこぼれて生まれた」[community]（公式と矛盾）

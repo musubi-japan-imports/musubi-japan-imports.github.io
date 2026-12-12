@@ -2,7 +2,7 @@
 
 _自動生成: `map/build.py` / kb スナップショット b3baf38 2026-12-12_
 
-ノード 122・エッジ 611。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
+ノード 124・エッジ 625。インタラクティブ版は [index.html](index.html)（`python3 -m http.server` で lorcana-lore/ を開く）。
 
 ## 1. ストーリー年表
 
@@ -82,6 +82,7 @@ graph LR
     character_martin(["Martin / マーティン"])
     character_archazia(["Archazia / アーケイジア"])
     location_great_illuminary[/"Great Illuminary / 大イルミナ"/]
+    concept_floodborn{{"Floodborn / フラッドボーン"}}
     concept_hexwell_crown{{"Hexwell Crown"}}
     concept_illumineer{{"Illumineer / イルミニア"}}
     character_the_curator(["The Curator / キュレーター"])
@@ -91,7 +92,6 @@ graph LR
     location_hyperia_city[/"Hyperia City / ハイペリアシティ"/]
     character_rayyan(["Rayyan"])
     character_shanzay(["Shanzay / シャンザイ"])
-    concept_floodborn{{"Floodborn / フラッドボーン"}}
     character_jafar(["Jafar / ジャファー"])
     character_venturo(["Venturo / ヴェンチュロ"])
     concept_entangled_glimmer{{"Entangled glimmers"}}
@@ -100,6 +100,7 @@ graph LR
     concept_story_star{{"Story Star / ストーリー・スター"}}
     location_archazias_island[/"Archazia's Island"/]
     character_piglet(["Piglet / ピグレット"])
+    concept_glimmer{{"Glimmer / グリマー"}}
     character_merlin(["Merlin"])
     concept_lore{{"Lore / ロア"}}
     location_heart_of_the_vine[/"Heart of the Vine"/]
@@ -107,7 +108,6 @@ graph LR
     location_vine_darkness[/"Darkness (inside the Vine)"/]
     location_vine_entrance[/"Vine Entrance"/]
     location_vine_garden[/"Garden (inside the Vine)"/]
-    location_vine_staircase[/"Staircase (inside the Vine)"/]
     character_archazia -->|related| location_archazias_island
     character_archazia -->|related| character_rayyan
     character_archazia -->|related| concept_hexwell_crown
@@ -157,11 +157,15 @@ graph LR
     character_venturo -->|mentions| character_merlin
     character_venturo -->|mentions| concept_lorebook
     concept_entangled_glimmer -->|related| character_ursula
+    concept_entangled_glimmer -->|related| concept_glimmer
     concept_entangled_glimmer -->|mentions| character_ursula
+    concept_entangled_glimmer -->|mentions| concept_glimmer
     concept_floodborn -->|related| character_martin
     concept_floodborn -->|related| concept_lorebook
     concept_floodborn -->|mentions| character_martin
     concept_floodborn -->|mentions| concept_lorebook
+    concept_glimmer -->|related| concept_entangled_glimmer
+    concept_glimmer -->|mentions| concept_entangled_glimmer
     concept_hexwell_crown -->|related| character_jafar
     concept_hexwell_crown -->|related| character_ursula
     concept_hexwell_crown -->|related| character_archazia
@@ -204,7 +208,6 @@ graph LR
     faction_the_vine -->|related| location_vine_entrance
     faction_the_vine -->|related| location_vine_darkness
     faction_the_vine -->|related| location_vine_garden
-    faction_the_vine -->|related| location_vine_staircase
     faction_the_vine -->|related| location_vine_chamber
     faction_the_vine -->|related| location_heart_of_the_vine
     faction_the_vine -->|related| concept_story_star_cage
@@ -212,7 +215,6 @@ graph LR
     faction_the_vine -->|mentions| location_vine_entrance
     faction_the_vine -->|mentions| location_vine_darkness
     faction_the_vine -->|mentions| location_vine_garden
-    faction_the_vine -->|mentions| location_vine_staircase
     faction_the_vine -->|mentions| location_vine_chamber
     faction_the_vine -->|mentions| location_heart_of_the_vine
     faction_the_vine -->|mentions| concept_story_star_cage
@@ -226,8 +228,6 @@ graph LR
     location_great_illuminary -->|mentions| concept_lorebook
     location_heart_of_the_vine -->|related| faction_the_vine
     location_heart_of_the_vine -->|mentions| faction_the_vine
-    location_hyperia_city -->|related| concept_ink_drops
-    location_hyperia_city -->|mentions| concept_ink_drops
 ```
 
 形: (キャラ) /場所/ {{概念}} [[勢力]]。点線 = community 出典のみ。

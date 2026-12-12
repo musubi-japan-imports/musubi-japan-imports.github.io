@@ -18,7 +18,7 @@
 |---|---|---|---|
 | claude/lorcana-raw-r3-media | 00d2fff | 2026-12-12 | 全記述が検索要約経由（本文未確認） |
 | claude/lorcana-raw-r2-card-flavor | fd053cb（e840e83 → 3d5fcdb → fd053cb） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
-| claude/lorcana-raw-r4-community-ja | 692c838 | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
+| claude/lorcana-raw-r4-community-ja | 3a4d82a（692c838 → 3a4d82a） | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
 | claude/lorcana-raw-r1-official-story | — | — | 未着 |
 
 ## 正規 ID と raw 側の別 ID（エイリアス）
@@ -33,7 +33,7 @@
 | media:iq-great-hunny-rescue | media:illumineers-quest-hunny-rescue, set:q3-hunny-rescue (r2) | 同上 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（122 件）
+## エンティティ一覧（124 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -120,6 +120,7 @@
 |---|---|---|---|
 | [`concept:chromicon`](concepts/chromicon.md) | Chromicons | （章題「神秘の秘宝」、カタカナ表記未確認） | official |
 | [`concept:coil`](concepts/coil.md) | Coils | — | official |
+| [`concept:dreamborn`](concepts/dreamborn.md) | Dreamborn | ドリームボーン | official |
 | [`concept:entangled-glimmer`](concepts/entangled-glimmer.md) | Entangled glimmers | — | official |
 | [`concept:floodborn`](concepts/floodborn.md) | Floodborn | フラッドボーン | official |
 | [`concept:glimmer`](concepts/glimmer.md) | Glimmer | グリマー | official |
@@ -139,6 +140,7 @@
 | [`concept:sorcerers-spellbook`](concepts/sorcerers-spellbook.md) | The Sorcerer's Spellbook | — | official |
 | [`concept:story-star`](concepts/story-star.md) | Story Star | ストーリー・スター | official |
 | [`concept:story-star-cage`](concepts/story-star-cage.md) | Story Star Cage | — | official |
+| [`concept:storyborn`](concepts/storyborn.md) | Storyborn | ストーリーボーン | official |
 | [`concept:thought-scrolls`](concepts/thought-scrolls.md) | Thought scrolls | — | official |
 | [`concept:triton-trident`](concepts/triton-trident.md) | Triton's trident | — | official |
 | [`concept:vine-replica`](concepts/vine-replica.md) | Vine replicas ("Created by the Vine") | — | official |
@@ -196,3 +198,25 @@
 | media:official-short-stories | "The Roar of Rushing Ink" = "The Hall of Lorcana" | wiki による別名 |
 | media:lorecast | Lorcast | 公式 URL のスラッグ |
 | concept:ink-colors | Steel=スティール（スチールではない） | 公式日本語 |
+
+## ゲーム用語の日英対応（参考・物語外）
+出典: r4-community-ja glossary（タカラトミー how-to-play / 総合ルール 2.1.0、検索抜粋経由）。「推定」は community。
+
+| 英語 | 日本語 | 確度 |
+|---|---|---|
+| Bodyguard | 護衛 | 高（効果説明一致） |
+| Reckless | 暴勇 | 高 |
+| Support | 支援 | 高 |
+| Singer | 歌声 | 高 |
+| Sing Together | 合唱 | 高 |
+| Vanish | 霧消 | 高 |
+| Evasive | 回避 | 推定 |
+| Rush | 突進 | 推定 |
+| Resist | 耐久 | 推定 |
+| Shift | 変身 | 推定 |
+| Challenger | 果敢 | 推定 |
+| Ward | 魔除 | 推定 |
+| Alert | 警戒 | 推定 |
+| Boost | 未確認 | — |
+| inkwell | インクウェル | official |
+| Story Star | ストーリー・スター | official |

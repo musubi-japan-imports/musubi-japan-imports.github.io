@@ -1,4 +1,4 @@
-_Mapper の手書き分析（kb スナップショット: archive 7bf82c4、r2（set14・Q3・Vine の場所を追加）・r3・r4 を取り込んだ後。エンティティ 122 件）。下の「自動検出」の一覧と合わせて読む。_
+_Mapper の手書き分析（kb スナップショット: archive b10f69a、r2（set14・Q3・Vine の場所を追加）・r3・r4（Storyborn・Dreamborn を追加）を取り込んだ後。エンティティ 124 件）。下の「自動検出」の一覧と合わせて読む。_
 
 ### 全体の所見
 - **前回から解決したこと:** セット番号（Wilds Unknown=12 / Attack of the Vine!=13）。フレーバーテキストが Set1〜14 で揃った（r2、公式カードカタログ由来で本文確認済み）。物語内の出来事順（timeline B 表 0〜13）。Martin は Illumineer で確定（r2 が自ら訂正）。Set14 は Port Authority・Cordelia・Khan Industries などで物語の要点が入った。

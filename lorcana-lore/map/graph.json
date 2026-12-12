@@ -494,6 +494,22 @@
    ]
   },
   {
+   "id": "concept:dreamborn",
+   "label": "Dreamborn / ドリームボーン",
+   "type": "concept",
+   "names": {
+    "en": "Dreamborn",
+    "ja": "ドリームボーン"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/concepts/dreamborn.md",
+   "sources": [
+    "https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/",
+    "https://www.thegamer.com/disney-lorcana-narrative-lead-interview-lore-story-reveal/"
+   ]
+  },
+  {
    "id": "concept:entangled-glimmer",
    "label": "Entangled glimmers",
    "type": "concept",
@@ -806,6 +822,21 @@
    "sources": [
     "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets",
     "https://github.com/bertcafecito/disney-lorcana-datahub/blob/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets/set_5a55ed51fe9144248bc9d1b5656bc6b4.json"
+   ]
+  },
+  {
+   "id": "concept:storyborn",
+   "label": "Storyborn / ストーリーボーン",
+   "type": "concept",
+   "names": {
+    "en": "Storyborn",
+    "ja": "ストーリーボーン"
+   },
+   "confidence": "official",
+   "first_appearance": "set:01-the-first-chapter",
+   "path": "kb/concepts/storyborn.md",
+   "sources": [
+    "https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/"
    ]
   },
   {
@@ -2824,6 +2855,39 @@
    "confidence": "official"
   },
   {
+   "from": "concept:dreamborn",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:dreamborn",
+   "to": "concept:floodborn",
+   "relation": "related",
+   "source": "https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:dreamborn",
+   "to": "concept:glimmer",
+   "relation": "related",
+   "source": "https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:dreamborn",
+   "to": "concept:floodborn",
+   "relation": "mentions",
+   "source": "kb/concepts/dreamborn.md"
+  },
+  {
+   "from": "concept:dreamborn",
+   "to": "concept:glimmer",
+   "relation": "mentions",
+   "source": "kb/concepts/dreamborn.md"
+  },
+  {
    "from": "concept:entangled-glimmer",
    "to": "set:04-ursulas-return",
    "relation": "first_appearance",
@@ -2906,6 +2970,20 @@
   },
   {
    "from": "concept:floodborn",
+   "to": "concept:storyborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "concept:dreamborn",
+   "relation": "related",
+   "source": "https://wdwnt.com/2023/11/new-lorcana-lore-video-rise-of-the-floodborn",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:floodborn",
    "to": "character:martin",
    "relation": "mentions",
    "source": "kb/concepts/floodborn.md"
@@ -2925,6 +3003,18 @@
   {
    "from": "concept:floodborn",
    "to": "event:the-flood",
+   "relation": "mentions",
+   "source": "kb/concepts/floodborn.md"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "concept:storyborn",
+   "relation": "mentions",
+   "source": "kb/concepts/floodborn.md"
+  },
+  {
+   "from": "concept:floodborn",
+   "to": "concept:dreamborn",
    "relation": "mentions",
    "source": "kb/concepts/floodborn.md"
   },
@@ -3520,6 +3610,39 @@
    "to": "concept:story-star-cage",
    "relation": "mentions",
    "source": "kb/concepts/story-star.md"
+  },
+  {
+   "from": "concept:storyborn",
+   "to": "set:01-the-first-chapter",
+   "relation": "first_appearance",
+   "source": "https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:storyborn",
+   "to": "concept:floodborn",
+   "relation": "related",
+   "source": "https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:storyborn",
+   "to": "concept:glimmer",
+   "relation": "related",
+   "source": "https://www.takaratomy.co.jp/products/disneylorcana/news/column/30082/",
+   "confidence": "official"
+  },
+  {
+   "from": "concept:storyborn",
+   "to": "concept:floodborn",
+   "relation": "mentions",
+   "source": "kb/concepts/storyborn.md"
+  },
+  {
+   "from": "concept:storyborn",
+   "to": "concept:glimmer",
+   "relation": "mentions",
+   "source": "kb/concepts/storyborn.md"
   },
   {
    "from": "concept:thought-scrolls",
