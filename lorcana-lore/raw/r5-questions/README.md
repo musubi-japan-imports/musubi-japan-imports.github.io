@@ -15,6 +15,17 @@
 | q09 | Pegasus プロモの版名 | 解決（official） | Pegasus＝Searching High and Low、Peter Pan＝Searching Far and Wide（wiki は入れ替えた誤り） |
 | q10 | Martin・Shanzay・Venturo の役割（P2 #7） | 解決 | Martin＝音楽家で洪水の当事者、のちにリーダー。Shanzay＝神秘・記録。Venturo＝発明家。Cordelia・Amazu・Hana も公式の Illumineer |
 | q11 | Hyperia City の公式ストーリー（P2 #10） | 解決（骨格） | ink drops の発見と Khan Industries による独占。裏路地の暗躍。新しい Illumineers が大勢到着 |
+| q12 | the Council の正体、Set13〜15 とのつながり | 一部解決 | Council＝The Queen のグリマーたちの評議会。Hades は単独の陰謀家で Set15 の黒幕。Prophetic Vision の伏線は Hyperia City と ink drops |
+| q13 | Reforged Crown と Hexwell Crown | R3 が決着（raw/r3-media/20261212-official-verification-via-r1.md） | 欠番（統制の指示でスキップ） |
+| q14 | mixed ink、Story Star、支配の 3 型 | 解決 | mixed ink＝Vine の原動力。Story Star は捕らわれる側。支配は Ursula＝entangle、Jafar＝催眠と幻影、Vine＝複製 |
+| q15 | Case Files の隠し大文字 | 一部解決 | 太字の D・O・S・B（#1〜#4）。正解は Sleepy Hollow（公式）。文字から正解への変換は未解決 |
+| q16 | 悪役のルールの欠番 | 解決 | 9 個が判明（最大 13）。3・7・10・11 は 2026-12 時点で未発表 |
+| q17 | アリエルの異変、行方不明の人魚 | 一部解決 | アリエルが Whisper になり、声を取り戻す流れ。人魚の結末は公式では未回収 |
+| q18 | 三叉槍の「影」、Ursula の解放 | 一部解決 | 経路：洪水で流出 → 影が回収 → 裏切られたグリマーから Jetsam が奪う。影の正体は未公表。Ursula は Martin が開けた本から解放された可能性が高い |
+
+## 補足
+- 統制の担当整理によれば、q07（発売日）と q08（セット別の骨格）は R1、q10（人物）は R6、q11（Hyperia City）は R1 の担当。R5 のファイルは参考として残す。
+- q12 以降のカードデータは bertcafecito/disney-lorcana-datahub（Lorcast 2026-12-01 スナップショット。能力テキスト入り）を使った。
 
 ## data/
 - （公式記事の全文ダンプは、再配布を避ける統制の方針により削除した。各自 WP REST API から取得すること。索引は R1 の wp-index.json を使う）
