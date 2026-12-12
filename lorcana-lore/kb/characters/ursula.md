@@ -22,9 +22,9 @@ flavor:
   - {card: "Elsa – Storm Chaser", set: media:iq-deep-trouble, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
   - {card: "Flotsam – Riffraff", set: set:03-into-the-inklands, source: "https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json"}
 conflicts:
-  - "Ursula が「大イルミナから解き放たれた」経緯（洪水との関係）は公式に記述なし"
   - "Ursula's Trickery の「もう一人のグリマー」（Ursula を裏切った女性グリマー）は誰か未記載（set4 Ursula – Mad Sea Witch \"After her\"）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r6-characters/ursula.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+  - "Ursula が「Martin の開けた lorebook」から解き放たれたというのは推論（公式は \"unleashed from the Great Illuminary\" のみ）"
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r6-characters/ursula.md, raw/r6-characters/relationships.md, raw/r5-questions/q18-trident-shadow-and-ursula-release.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -33,6 +33,7 @@ updated: 2026-12-12
 - 「計画のため」最強のロアを求め（set3）、Hexwell Crown と Triton の三叉槍を狙い、グリマーを絡め取る（set4）[official: r2]。
 - ヴィランを勧誘していた（Nessus は海の魔女の申し出を追い返した）。Anna 誘拐 [official: r2]。
 - 公式 [r1]: "A powerful Ursula glimmer, unleashed from the Great Illuminary, is at last ready to put plans into motion. How far will the sea witch go to gain power over all Lorcana?" 後の記事は「Ursula glimmer が Hexwell Crown を悪用した」と書く。
+- **解き放たれた経緯（r5 の推論）**: Set4 製品ページ "unleashed from the Great Illuminary" [official]。Martin が開けた鍵のかかった lorebook は、海藻に覆われた Ursula の本（wiki: かつて未知の Illumineer が危険な Ursula のグリマーを封じた本）だった可能性が高く、洪水と同時に Ursula が解き放たれ、Set3 で失われたロアを集めた（"Ursula needs lore to complete her plan"）[推論: official カード + secondary 動画報道 + wiki]。
 
 ## 時系列での登場
 - （未収集）
@@ -49,12 +50,13 @@ updated: 2026-12-12
 - [[character:jafar]]
 
 ## 矛盾・未解決
-- conflict: Ursula が「大イルミナから解き放たれた」経緯（洪水との関係）は公式に記述なし
 - conflict: Ursula's Trickery の「もう一人のグリマー」（Ursula を裏切った女性グリマー）は誰か未記載（set4 Ursula – Mad Sea Witch "After her"）
+- conflict: Ursula が「Martin の開けた lorebook」から解き放たれたというのは推論（公式は "unleashed from the Great Illuminary" のみ）
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
 - 注: first_appearance はカード初出（set:01-the-first-chapter）。物語の主筋での初登場は set:03-into-the-inklands（r6）。
+- 注: r5-questions: 公式カード（Lorcast スナップショット）と公式 WP 本文から推論。推論部分は community と明記。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## 関係（r6 相関表）

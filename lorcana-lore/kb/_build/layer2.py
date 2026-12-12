@@ -216,6 +216,7 @@ exec(open(os.path.join(os.path.dirname(__file__),'layer4.py')).read())
 exec(open(os.path.join(os.path.dirname(__file__),'layer5.py')).read())
 exec(open(os.path.join(os.path.dirname(__file__),'layer6.py')).read())
 exec(open(os.path.join(os.path.dirname(__file__),'layer7.py')).read())
+exec(open(os.path.join(os.path.dirname(__file__),'layer8.py')).read())
 # ---------- r2 フレーバー割当 ----------
 for it in items:
     targets = set(it["ents"]) | {it["setid"]}

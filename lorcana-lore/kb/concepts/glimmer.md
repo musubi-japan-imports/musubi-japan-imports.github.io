@@ -3,7 +3,7 @@ id: concept:glimmer
 names: {en: "Glimmer", ja: "グリマー"}
 type: concept
 first_appearance: 
-related: [media:quest-of-wonders, concept:entangled-glimmer]
+related: [media:quest-of-wonders, concept:entangled-glimmer, concept:illusion-glimmer, concept:vine-replica]
 sources:
   - https://dengekionline.com/article/202504/38812
   - https://www.amazon.com/Disney-Lorcana-Quest-Wonders-Illumineers/dp/3380000027
@@ -13,13 +13,14 @@ sources:
   - https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets
 confidence: official
 conflicts: []
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q14-mixed-ink-story-star-control-types.md, raw/r2-card-flavor/20261212-01-the-first-chapter.md, raw/r2-card-flavor/20261212-04-ursulas-return.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
 ## 概要
 - [official] 日本語版用語「グリマー」。Quest of Wonders では Peter Pan・Pegasus が「glimmer companions」と書かれる [official]。
 - 日本語ルールマニュアル「グリマーと呼ばれるディズニーのキャラクターやアイテムを召喚し」[official: r4]。グリマーは魔法のインクで「再創造」されロルカナに来る。倒されると「ロアブックに追放」される（Glimmer vs Glimmer）[official: r2]。
+- **グリマー支配の 3 型（r5 の比較）**: Ursula = entangle（黒いインクの触手で実在グリマーの心を操る、意志が強いと難しい、協力で癒せる）/ Jafar = 催眠（Basil）＋光と砂の幻影（実体なし、Vanish）/ Vine = 捕獲して mixed ink で植物製の複製（Vineling、最初から Floodborn、Vine だけを守る、本人の救出で解く）。
 
 ## 時系列での登場
 - （未収集）
@@ -27,6 +28,8 @@ updated: 2026-12-12
 ## 関連
 - [[media:quest-of-wonders]]
 - [[concept:entangled-glimmer]]
+- [[concept:illusion-glimmer]]
+- [[concept:vine-replica]]
 
 ## 矛盾・未解決
 - なし

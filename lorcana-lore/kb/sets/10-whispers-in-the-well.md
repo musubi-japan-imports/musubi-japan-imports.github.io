@@ -3,7 +3,7 @@ id: set:10-whispers-in-the-well
 names: {en: "Whispers in the Well", ja: "キュレーターズ・ライブラリー WHISPERS IN THE WELL（英題のまま）"}
 type: set
 first_appearance: set:10-whispers-in-the-well
-related: [media:collectors-guide-sets-9-13, concept:the-black-cauldron, character:the-horned-king, location:inkwell-caverns, concept:whisper]
+related: [media:collectors-guide-sets-9-13, concept:the-black-cauldron, character:the-horned-king, location:inkwell-caverns, concept:whisper, media:case-files]
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/04/books-announcement
   - https://lorcanalab.com/article-25/
@@ -18,7 +18,7 @@ confidence: official
 release: {en: "先行 2025-11-07 / 一般 2025-11-14", ja: "（単独発売なし。キュレーターズ・ライブラリー枠で収録）"}
 coverage: {official_story: done, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts: []
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r5-questions/q08-official-story-backbone.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r5-questions/q08-official-story-backbone.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r5-questions/q15-case-files-hidden-capitals.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -38,6 +38,7 @@ updated: 2026-12-12
 - [[character:the-horned-king]]
 - [[location:inkwell-caverns]]
 - [[concept:whisper]]
+- [[media:case-files]]
 
 ## 矛盾・未解決
 - なし
