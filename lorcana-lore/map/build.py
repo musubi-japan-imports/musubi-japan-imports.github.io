@@ -569,6 +569,44 @@ def write_gaps(ents, graph, rows, stamp):
     return items
 
 
+# ---------------------------------------------------------------- missing ja
+CARD_RE = re.compile(r"\*\*(.+?)\*\*（(set:[A-Za-z0-9_\-]+)\s+(\d+/\d+)")
+
+
+def write_missing_ja(ents, stamp):
+    """日本語名が無いエンティティの一覧（R4 の和名補完用）。kb の記述だけを使う。"""
+    rows = []
+    for eid, fm in sorted(ents.items()):
+        names = fm.get("names") if isinstance(fm.get("names"), dict) else {}
+        if filled(names.get("ja")):
+            continue
+        cards = []
+        for m in CARD_RE.finditer(fm["_body"]):
+            c = f"{m.group(1)}（{m.group(2)} {m.group(3)}）"
+            if c not in cards:
+                cards.append(c)
+        if not cards:
+            for f in as_list(fm.get("flavor")):
+                if isinstance(f, dict) and f.get("card"):
+                    c = f"{f['card']}（{f.get('set') or '?'}）"
+                    if c not in cards:
+                        cards.append(c)
+        rows.append((eid.split(":")[0], eid, str(names.get("en") or eid.split(":", 1)[1]),
+                     str(fm.get("first_appearance") or "—"), cards))
+    order = {t: i for i, t in enumerate(TYPES)}
+    rows.sort(key=lambda r: (order.get(r[0], 99), r[3], r[1]))
+    L = ["# 日本語名が無いエンティティ（R4 の和名補完用）", "",
+         f"_自動生成: `map/build.py` / kb スナップショット {stamp}_", "",
+         f"**{len(rows)} 件。** カード列は、kb のフレーバー節で名前が出てくるカード（カード名・セット・番号）。"
+         "そのエンティティ自身のカードとは限らない。和名を探すときの手がかりとして使う。", "",
+         "| 種別 | ID | 英語名 | 初出セット | 関連カード（最大 3 枚） |", "|---|---|---|---|---|"]
+    for t, eid, en, fa, cards in rows:
+        cs = " / ".join(cards[:3]) + (f" ほか {len(cards) - 3} 枚" if len(cards) > 3 else "")
+        L.append(f"| {t} | `{eid}` | {en.replace('|', '/')} | `{fa}` | {cs.replace('|', '/') or '—'} |")
+    (MAP / "missing-ja.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    return len(rows)
+
+
 # ---------------------------------------------------------------- main
 def main():
     stamp = sys.argv[1] if len(sys.argv) > 1 else ""
@@ -587,8 +625,9 @@ def main():
     write_coverage(rows, stamp)
     write_overview(ents, graph, rows, stamp)
     items = write_gaps(ents, graph, rows, stamp)
+    nja = write_missing_ja(ents, stamp)
     print(f"entities={len(ents)} nodes={len(graph['nodes'])} edges={len(graph['edges'])} "
-          f"sets={len(rows)} coverage={score(rows)}% gaps={len(items)}")
+          f"sets={len(rows)} coverage={score(rows)}% gaps={len(items)} missing_ja={nja}")
 
 
 if __name__ == "__main__":
