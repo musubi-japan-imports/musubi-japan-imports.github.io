@@ -3,15 +3,15 @@ id: location:inkwell-caverns
 names: {en: "Inkwell Caverns", ja: ""}
 type: location
 first_appearance: set:10-whispers-in-the-well
-related: [location:the-bitterwood, concept:the-black-cauldron, location:mysterious-ruins]
+related: [location:the-bitterwood, concept:the-black-cauldron, location:mysterious-ruins, location:inkdark]
 sources:
   - https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/
   - https://www.merdisney.jp/product/4204
+  - https://disneylorcana.com/en/d23/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-conflicts:
-  - "Inkdark（Set15）と Inkwell Caverns（Set10）が同じ地下世界かは未確認"
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
+conflicts: []
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r1-official-story/20261212-round2-open-questions.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
 updated: 2026-12-12
 ---
 
@@ -27,10 +27,12 @@ updated: 2026-12-12
 - [[location:the-bitterwood]]
 - [[concept:the-black-cauldron]]
 - [[location:mysterious-ruins]]
+- [[location:inkdark]]
 
 ## 矛盾・未解決
-- conflict: Inkdark（Set15）と Inkwell Caverns（Set10）が同じ地下世界かは未確認
+- なし
 - 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
+- 注: r1: 公式の書き方では別の場所（Inkdark =「インクランドの下の深み」、Inkwell Caverns =「大イルミナの奥深く」）。どちらも地下でつながる可能性は残る（未確認）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

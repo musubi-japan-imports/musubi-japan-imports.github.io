@@ -13,7 +13,7 @@
 | 4 | set:04-ursulas-return | Ursula's Return | 逆襲のアースラ | 2024-05-17 / 2024-05-31 | 2025-07-12 | Ursula が Hexwell Crown・三叉槍、エピローグ The Missing Piece | r1, r2, r3, r5 | official |
 | — | media:iq-deep-trouble | Illumineer's Quest: Deep Trouble | — | — / 2024-05-31 | — | Ursula と entangled glimmers | r3, r5 | official |
 | 5 | set:05-shimmering-skies | Shimmering Skies | 星々の輝き | 2024-08-09 / 2024-08-23 | 2025-09-06 | 大イルミナ崩壊、Merlin の幻視、6 Chromicons | r2, r4, r5 | official |
-| 6 | set:06-azurite-sea | Azurite Sea | 大いなるアズライト | 2024-11-15 / 2024-11-27（archive 11-25） | 2025-10-31 | 海賊の章（Smee）、フクロウの足跡 | r2, r4, r5 | official |
+| 6 | set:06-azurite-sea | Azurite Sea | 大いなるアズライト | 2024-11-15 / 2024-11-25（告知記事のみ 11-27） | 2025-10-31 | 海賊の章（Smee）、フクロウの足跡 | r2, r4, r5 | official |
 | 7 | set:07-archazias-island | Archazia's Island | アーケイジアと魔法の島 | 2025-03-07 / 2025-03-21 | 2025-12-27 | 古代の Illumineer Archazia、dual-inkcasting、Coils、Jafar 戴冠 | r2, r3, r5 | official |
 | 8 | set:08-reign-of-jafar | Reign of Jafar | ジャファーの王権 | 2025-05-30 / 2025-06-06（archive 06-05） | 2026-02-21 | high sultan Jafar の治世、幻影 | r2, r5 | official |
 | — | media:iq-palace-heist | Illumineer's Quest: Palace Heist | — | — / 2025-06-06 | — | Reforged Crown 奪還 | r3, r5 | official |
@@ -88,7 +88,10 @@
 - conflict: Jafar が王冠片を得た順序（公式記事 vs カード）。Cosmic Quest は Set16。
 - 解決: 公式和名 大イルミナ / ヴェンチュロ（非公式サイトの表記は誤り）。
 - conflict: 「Martin が lorebook を開けた」は公式本文に無い（公式は "one of them accidentally"）。Martin＝洪水の当人はカードの歌の題名で裏付け。
-- conflict: Sulley のデビュー（Wilds Unknown の検索要約 / 公式は Attack of the Vine!）、Winterspell の発売時期 Q1/Q2 表記、Set13 の Enchanted 様式名 Cinemagic/Cinemayhem。
+- 解決: Sulley のデビューは Attack of the Vine!、Winterspell は Q1（2026-02-20）、Azurite Sea 一般は 11-25 が多数。
+- conflict: Set13 の Enchanted 様式名 Cinemagic（アートディレクター）/ Cinemayhem（外部寄稿）。
+- 解決（公式の書き方）: Inkdark（インクランドの下）と Inkwell Caverns（大イルミナの奥）は別の場所。
+- 未読の一次資料: 公式 PDF「CORE - Lore Guide」（Curator・洪水の当人の決着候補）。
 - conflict: "A Fantastic Discovery" / "Adventures on the Horizon" が公式サイト短編か Collector's Guide 書き下ろしか。
 - 解決: Archazia は古代の Illumineer（最初の Illumineers の一人）で、フクロウは装束・称号（公式記事 2025-02）。
 - 解決: Martin は Illumineer（set14 "Martin the Illumineer"、r2 が自ら訂正）。

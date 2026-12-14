@@ -18,7 +18,7 @@ sources:
 confidence: official
 conflicts:
   - "プレイ人数: 1–2 人（小売）/ 最大 4 人（wiki）"
-raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r3-media/20261212-official-verification-via-r1.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-illumineers-quest.md, raw/r3-media/media-catalog.md, raw/r4-community-ja/20261212-community-claims.md, raw/r3-media/20261212-illumineers-quest-card-text.md, raw/r3-media/20261212-official-verification-via-r1.md, raw/r1-official-story/20261212-qa-log.md, raw/r2-card-flavor/20261212-q2-palace-heist.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -28,6 +28,7 @@ updated: 2026-12-12
 - 公式 narrative 記事 "HIS REIGN BEGINS"（2025-05）が物語導入 [official、本文未取得]。
 - 公式エピローグ "Missing Piece: An Epilogue" あり [official: r4、本文未確認]。
 - カード本文 [official via dataset]: 35 枚、2025-06-06。争奪対象はカード上 "The Reforged Crown"。Jafar の幻影 glimmer、宮殿の動く石像、宮殿内ロケーション 8 か所（Ink Moat → … → Crystal Gate）。アイテム Mechanical Snake, Fiery Basin, Giant Hourglass。プレイヤーは "Illumineers" と呼ばれる。
+- 公式製品ページは直す王冠を "Hexwell Crown"、盗む王冠を "Reforged Crown" と書き分ける [official: r1]。
 
 ## 時系列での登場
 - 2025-06-06 発売（ICv2）

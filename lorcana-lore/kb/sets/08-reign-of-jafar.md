@@ -14,11 +14,11 @@ sources:
   - https://disneylorcana.com/en/product/palace-heist/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-release: {en: "先行 2025-05-30 / 一般 2025-06-06", ja: "2026-02-21"}
+release: {en: "先行 2025-05-30 / 一般 2025-06-06（プロダクトアーカイブは 06-05）", ja: "2026-02-21"}
 coverage: {official_story: done, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "英語版一般発売日: 告知記事 2025-06-06 / product-archive 06-05"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r5-questions/q08-official-story-backbone.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r5-questions/q08-official-story-backbone.md, raw/r1-official-story/20261212-round2-open-questions.md, raw/r2-card-flavor/20261212-08-reign-of-jafar.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 

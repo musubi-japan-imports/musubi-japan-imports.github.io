@@ -22,7 +22,7 @@
 | https://disneylorcana.com/en-US/story/roar | disneylorcana.com | official | r4-community-ja | 2026-12-12 | concept:floodborn |
 | https://disneylorcana.com/en/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | media:official-short-stories |
 | https://disneylorcana.com/en/amber/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | concept:ink-colors |
-| https://disneylorcana.com/en/d23/ | disneylorcana.com | official | r1-official-story, r3-media, r5-questions | 2026-12-12 | location:cosmos, location:inkdark, media:quest-of-wonders, set:15-into-the-inkdark, set:16-cosmic-quest |
+| https://disneylorcana.com/en/d23/ | disneylorcana.com | official | r1-official-story, r3-media, r5-questions | 2026-12-12 | location:cosmos, location:inkdark, location:inkwell-caverns, media:quest-of-wonders, set:15-into-the-inkdark, set:16-cosmic-quest |
 | https://disneylorcana.com/en/digital/ | disneylorcana.com | official | r3-media | 2026-12-12 | media:digital-game |
 | https://disneylorcana.com/en/news/2023/09/s2-announcement/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | concept:dreamborn, concept:floodborn, concept:storyborn, concept:triton-trident, event:the-flood, set:02-rise-of-the-floodborn |
 | https://disneylorcana.com/en/news/2023/12/s3-announcement-1/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | location:hall-of-lorcana, location:inklands, set:03-into-the-inklands |
@@ -32,19 +32,19 @@
 | https://disneylorcana.com/en/news/2025/05/2025-5_narrative/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | character:basil, concept:hexwell-crown, event:jafars-reign, location:archazias-palace, location:jafars-palace, set:08-reign-of-jafar |
 | https://disneylorcana.com/en/news/2025/05/2025-5_next-chapter/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | set:08-reign-of-jafar, set:09-fabled |
 | https://disneylorcana.com/en/news/2025/09/2025-6-qa-enchanted-iconic/ | disneylorcana.com | official | r5-questions | 2026-12-12 | set:09-fabled |
-| https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | character:the-horned-king, concept:inkcaster, concept:the-black-cauldron, faction:the-vine, location:inkwell-caverns, location:the-bitterwood, media:case-files, set:10-whispers-in-the-well |
+| https://disneylorcana.com/en/news/2025/10/2025-10-ducktales/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | character:the-horned-king, concept:inkcaster, concept:the-black-cauldron, faction:the-vine, location:inkdark, location:inkwell-caverns, location:the-bitterwood, media:case-files, set:10-whispers-in-the-well |
 | https://disneylorcana.com/en/news/2025/10/2025-10-gargoyles/ | disneylorcana.com | official | r5-questions | 2026-12-12 | media:case-files |
 | https://disneylorcana.com/en/news/2025/10/2025-10-prizes-and-promos/ | disneylorcana.com | official | r5-questions | 2026-12-12 | character:venturo |
 | https://disneylorcana.com/en/news/2025/10/2025-10-whispers-new-classifications/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | concept:whisper, set:10-whispers-in-the-well |
 | https://disneylorcana.com/en/news/2025/10/2025-10_whispers-in-the-well-press-release/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | set:09-fabled, set:10-whispers-in-the-well |
-| https://disneylorcana.com/en/news/2026/01/2026-01-winterspell-press-release/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | event:endless-winter, faction:the-vine, set:11-winterspell |
+| https://disneylorcana.com/en/news/2026/01/2026-01-winterspell-press-release/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | event:endless-winter, faction:the-vine, set:11-winterspell, set:12-wilds-unknown |
 | https://disneylorcana.com/en/news/2026/02/winterspell-whats-in-a-set/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | event:endless-winter, faction:the-vine, set:11-winterspell |
 | https://disneylorcana.com/en/news/2026/06/flood-ink-evolved/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | character:martin, character:shanzay, character:venturo, concept:floodborn, event:the-flood, set:12-wilds-unknown |
 | https://disneylorcana.com/en/news/2026/08/d23-announcements/ | disneylorcana.com | official | r3-media | 2026-12-12 | media:visual-guide |
 | https://disneylorcana.com/en/news/2026/09/disney-lorcana-trading-card-game-heads-to-hyperia-city/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | set:14-hyperia-city |
-| https://disneylorcana.com/en/news/2026/09/get-ready-for-some-city-living/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | concept:ink-drops, concept:inkcaster, location:city-center, location:magic-hyperia, location:marigold-district, location:old-towne-hyperia, location:wandering-straits, set:14-hyperia-city |
+| https://disneylorcana.com/en/news/2026/09/get-ready-for-some-city-living/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | concept:ink-drops, concept:inkcaster, location:city-center, location:magic-hyperia, location:marigold-district, location:old-towne-hyperia, location:wandering-straits, media:hyperia-city-town-map, set:14-hyperia-city |
 | https://disneylorcana.com/en/news/2026/12/recap-2026-disney-lorcana-tcg-world-championship/ | disneylorcana.com | official | r5-questions | 2026-12-12 | media:quest-of-wonders |
-| https://disneylorcana.com/en/product-archive/ | disneylorcana.com | official | r5-questions | 2026-12-12 | media:iq-deep-trouble, set:01-the-first-chapter, set:02-rise-of-the-floodborn, set:03-into-the-inklands, set:04-ursulas-return, set:05-shimmering-skies, set:06-azurite-sea, set:07-archazias-island, set:08-reign-of-jafar, set:09-fabled, set:10-whispers-in-the-well, set:11-winterspell, set:12-wilds-unknown, set:13-attack-of-the-vine, set:14-hyperia-city |
+| https://disneylorcana.com/en/product-archive/ | disneylorcana.com | official | r1-official-story, r5-questions | 2026-12-12 | media:iq-deep-trouble, set:01-the-first-chapter, set:02-rise-of-the-floodborn, set:03-into-the-inklands, set:04-ursulas-return, set:05-shimmering-skies, set:06-azurite-sea, set:07-archazias-island, set:08-reign-of-jafar, set:09-fabled, set:10-whispers-in-the-well, set:11-winterspell, set:12-wilds-unknown, set:13-attack-of-the-vine, set:14-hyperia-city |
 | https://disneylorcana.com/en/product/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | location:great-illuminary |
 | https://disneylorcana.com/en/product/attack-of-the-vine/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | concept:mixed-ink, concept:team-shift, concept:vine-replica, concept:vineling, faction:the-vine, set:13-attack-of-the-vine |
 | https://disneylorcana.com/en/product/azurite-sea/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | set:06-azurite-sea |
@@ -63,6 +63,7 @@
 | https://disneylorcana.com/en/product/ursulas-return/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | character:ursula, set:04-ursulas-return |
 | https://disneylorcana.com/en/product/wilds-unknown/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | set:12-wilds-unknown |
 | https://disneylorcana.com/en/product/winterspell/ | disneylorcana.com | official | r5-questions | 2026-12-12 | faction:the-vine |
+| https://disneylorcana.com/en/resources/ | disneylorcana.com | official | r1-official-story | 2026-12-12 | media:core-lore-guide |
 | https://disneylorcana.jp/card/7443/ | disneylorcana.jp | secondary | r4-community-ja | 2026-12-12 | set:08-reign-of-jafar |
 | https://disneylorcana.jp/cardlist/archazias-island/7112/ | disneylorcana.jp | secondary | r4-community-ja | 2026-12-12 | concept:coil |
 | https://disneylorcana.jp/cardlist/archazias-island/7142/ | disneylorcana.jp | secondary | r4-community-ja | 2026-12-12 | concept:coil |
@@ -71,6 +72,7 @@
 | https://disneylorcana.jp/story/29/ | disneylorcana.jp | secondary | r4-community-ja | 2026-12-12 | character:shanzay, location:great-illuminary |
 | https://disneyparksblog.com/products/reveals-and-announcements-from-the-disney-lorcana-panel-at-d23-2026/ | disneyparksblog.com | secondary | r3-media | 2026-12-12 | event:d23-2026-lorcana-panel, media:quest-of-wonders, media:visual-guide |
 | https://dorasuta.jp/disneylorcana/product?pid=686197 | dorasuta.jp | secondary | r4-community-ja | 2026-12-12 | character:amazu |
+| https://files.disneylorcana.com/CORE%20-%20Lore%20Guide%20Document.pdf | files.disneylorcana.com | official | r1-official-story | 2026-12-12 | media:core-lore-guide |
 | https://files.disneylorcana.com/S3_Quick_Start_Book_EN.pdf | files.disneylorcana.com | official | r3-media | 2026-12-12 | media:quick-start-books |
 | https://files.disneylorcana.com/Shimmering-Skies_Quick_Start_Book_EN.pdf | files.disneylorcana.com | official | r3-media | 2026-12-12 | media:quick-start-books |
 | https://gamebiz.jp/news/413719 | gamebiz.jp | secondary | r4-community-ja | 2026-12-12 | set:06-azurite-sea |
@@ -221,3 +223,4 @@
 - [r2-card-flavor] データ取得経路のまとめは raw/r2-card-flavor/access-routes.md。
 - [r1-official-story] 未発売セットの製品ページ（/en/product/into-the-inkdark/, /en/product/cosmic-quest/）は公開済みであらすじが読める。プレスリリース（"SEATTLE, WA" で始まる記事）に次の 1〜3 セットの予告がまとまっている。
 - [r6-characters] 人物名でカード全件（[C] 公式カタログ CSV / [L] Lorcast CSV）を抽出し、公式 WP と検索要約で補った人物中心の再構成。手法は raw/r6-characters/method-notes.md。
+- [r1-official-story] WP 検索 API（/wp-json/wp/v2/search?search=）で語の出現ページを横断でき、不在の証明に使える。/en/resources/ に公式 PDF（**CORE - Lore Guide Document.pdf**、各言語 Release Notes、Comprehensive Rules）。Lore Guide は未読（取得が権限判定で拒否）。

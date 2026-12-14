@@ -12,7 +12,7 @@ sources:
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
 conflicts: []
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r5-questions/q18-trident-shadow-and-ursula-release.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-community-claims.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r5-questions/q18-trident-shadow-and-ursula-release.md, raw/r1-official-story/20261214-wave3-official-checks.md, raw/r2-card-flavor/20261212-02-rise-of-the-floodborn.md, raw/r2-card-flavor/20261212-03-into-the-inklands.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md, raw/r2-card-flavor/20261212-g1-gateway.md, raw/r2-card-flavor/20261212-q1-deep-trouble.md]
 updated: 2026-12-12
 ---
 
@@ -21,6 +21,7 @@ updated: 2026-12-12
 - 公式本文 [official: r1, WP API]: "A sudden explosion rocks the Great Illuminary. Inside, magical ink crashes together and a flood rushes through the hallways." 6 色が混ざった混合インクに storyborn / dreamborn が触れると floodborn に変わる。流出したロアには King Triton's trident。2026 年の記事: "Soon after Illumineers Shanzay, Martin, and Venturo arrived in the realm of Lorcana, magical mixed ink mistakenly flooded through the halls of the Great Illuminary and into the Inklands below."
 - 削除済み章ページ "The Roar of Rushing Ink"（/story/roar, 2024-09-03）の検索要約: Martin が奥の通路で鍵のかかったロアブックを見つけ、インクキャスターで音を奏でて開いてしまう。爆発の後、洪水の中から Venturo を引き上げる [r1, via search summary]。
 - 公式 lore 動画の報道 [secondary]: Mickey は邪悪な気配のある海藻を、Basil は Ursula が残した不気味な本のある隠し部屋を見つける。→ 開けられた lorebook が Ursula を封じた本だった可能性 [推論: r5]。
+- 旧 /story/roar の検索要約: Martin が鍵のかかったロアブックの錠（歌の錠）に欠けた音をインクキャスターで奏でて開く → 爆発と洪水 → Martin が Venturo を洪水から引き上げ、Shanzay がバルコニーで合流 [r1, 検索要約]。「爆発」（製品ページ）と「1 人が誤って解き放った」（Collector's Guide）は、ロアブックを開いた結果インクが混ざって爆発した、と読めば両立 [r1 の判断]。
 
 ## 時系列での登場
 - （未収集）

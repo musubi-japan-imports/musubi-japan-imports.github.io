@@ -14,7 +14,7 @@ flavor:
   - {card: "Khan Transport Delivery / Khan Industries – Greenway Landmark", set: set:14-hyperia-city, source: "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"}
 conflicts:
   - "Set15 の Hades の \"corrupt cohort\" と Khan Industries のつながりは公式に記述なし（地下の鉱山 ⇔ ジオードの仮説は community）"
-raw: [raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r5-questions/q11-hyperia-city.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/shere-khan.md, raw/r6-characters/relationships.md]
+raw: [raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r5-questions/q11-hyperia-city.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/shere-khan.md, raw/r6-characters/relationships.md, raw/r1-official-story/20261214-wave3-official-checks.md]
 updated: 2026-12-12
 ---
 
@@ -34,6 +34,7 @@ updated: 2026-12-12
 - 注: set14 のカード本文は Lorcast API スナップショット（GitHub ミラー）由来。
 - 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
 - 注: first_appearance はカード初出（set:02-rise-of-the-floodborn）。物語の主筋での初登場は set:14-hyperia-city（r6）。
+- 注: r1: "Khan Industries" は公式文ではカード名 Shere Khan – Khan Industries CEO の中にしか出ない。Hades・ink drops・Inkdark との関係を書いた公式文はない。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## 関係（r6 相関表）

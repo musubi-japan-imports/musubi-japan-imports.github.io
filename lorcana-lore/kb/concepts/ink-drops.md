@@ -14,7 +14,7 @@ confidence: official
 conflicts:
   - "ジオード＝インクドロップの原料は r2 の推定（カードは両者を並べて語るのみ）"
   - "ink drops の出所（Merlin が作る / Inkdark で採れる / Vine 後のインクの行方と関係?）は未解決"
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r4-community-ja/20261212-missing-ja-fill.md, raw/r6-characters/relationships.md, raw/r1-official-story/20261212-round2-open-questions.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -22,6 +22,7 @@ updated: 2026-12-12
 - [official] Set14 Hyperia City の新メカニクス。物語上の意味は未確認。
 - カード [official: r2 set14]: 「力のしずく」。ジオード（晶洞石）が原料と推定され、Merlin が鍛造（"You need a strong arm and a strong mind to craft these ink drops."）、Shere Khan の Khan Industries（「インクドロップ帝国」）が流通させ、Big Hero 6 の面々が研究（効果 6%・80% 向上、インクキャスター強化の構想、研究事故 Ink Explosion）。ジオードの出所が Set14 の謎（Elisa Maza「このジオードはどこから来ているの？」）。
 - 公式: "the recent discovery and development of ink drops now allows Illumineers to supercharge their inkcasting abilities"。"You never know who might be trying to get their paws on this precious resource." [official: r1/r5]
+- Hyperia City で ink drops の出現を調べるのは Judy Hopps と Nick Wilde（"glimmers of Judy Hopps and Nick Wilde are investigating the emergence of ink drops"）。資源を狙う者を "paws" と表現 → 動物のキャラクターを示唆 [community: r1]。Hades・Inkdark との関係を書いた公式文はない（同じプレスリリース内で段落が別）[official: r1]。
 
 ## 時系列での登場
 - （未収集）

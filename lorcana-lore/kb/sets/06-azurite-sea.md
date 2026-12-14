@@ -14,11 +14,11 @@ sources:
   - https://disneylorcana.com/en/product/azurite-sea/
   - https://github.com/great-illuminary/lorcana-data/blob/8e7f301d6ff640606d15d0c52654f0314a18e591/data_existing/catalog/en/full.json
 confidence: official
-release: {en: "先行 2024-11-15 / 一般 2024-11-27", ja: "2025-10-31"}
+release: {en: "先行 2024-11-15 / 一般 2024-11-25（告知記事は 11-27）", ja: "2025-10-31"}
 coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
-  - "英語版一般発売日: 告知記事 2024-11-27 / product-archive 11-25"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r5-questions/q08-official-story-backbone.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+  - "英語版一般発売日: 11-25 が多数（製品ページ \"Everywhere: 11/25/24\"・プロダクトアーカイブ）/ 発売前の告知記事（2024-11-13）だけ 11-27"
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-05-08.md, raw/r5-questions/q08-official-story-backbone.md, raw/r1-official-story/20261212-round2-open-questions.md, raw/r2-card-flavor/20261212-06-azurite-sea.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -35,7 +35,7 @@ updated: 2026-12-12
 - [[event:festival-and-cryptic-map]]
 
 ## 矛盾・未解決
-- conflict: 英語版一般発売日: 告知記事 2024-11-27 / product-archive 11-25
+- conflict: 英語版一般発売日: 11-25 が多数（製品ページ "Everywhere: 11/25/24"・プロダクトアーカイブ）/ 発売前の告知記事（2024-11-13）だけ 11-27
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。

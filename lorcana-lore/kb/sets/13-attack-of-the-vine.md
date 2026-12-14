@@ -20,7 +20,7 @@ conflicts:
   - "解決済み: r3-media は Attack of the Vine! を「Set12?」としたが、公式カードカタログ（r2）と日本語版カード番号（r4）で Wilds Unknown=12 / Attack of the Vine!=13 と確定"
   - "日本語版発売日: 2026-07-17（複数の二次情報）/ タカラトミーモール一覧の「2026年11月24日から順次お届け」（再販配送日と推定）"
   - "Enchanted のアート様式名: \"Cinemagic\"（Creative Spotlight）/ \"Cinemayhem\"（What's New 記事）。参考年代も '50s〜'70s / '60s〜'80s で食い違う"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q08-official-story-backbone.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q08-official-story-backbone.md, raw/r1-official-story/20261212-round2-open-questions.md, raw/r2-card-flavor/20261212-13-attack-of-the-vine.md, raw/r2-card-flavor/20261212-full-read-supplement.md]
 updated: 2026-12-12
 ---
 
@@ -28,6 +28,7 @@ updated: 2026-12-12
 - [official] the Vine アークのセット。Illumineer's Quest: The Great Hunny Rescue が完結編 [secondary]。
 - 日本語版（タカラトミー）: 「ヴァインズ・アタック!」 発売 2026-07-17 [r4]。
 - 公式: Vine は Wilds Unknown の間に混合インク（flood ink）をすべて吸い上げ、不安定になって際限なく育つ。flood ink から新種 Vineling が生まれた（生まれたときから Floodborn で Shift 不要）。Vine は自分を守るためグリマーを捕らえて葉の Vineling（"Created by the Vine"）として複製し、複製は元の善悪にかかわらず宿主を守ることしか知らない。flood ink が無くなったため、グリマーたちは絆の力で flood ink なしに Shift できるようになった（Team / Duo Shift / Combo Shift）。新作品は Monsters, Inc.（Scare Floor）、Turning Red（4*Town のコンサート）、Up。製品ページ: "勇敢な園遊会（garden party）が根の奥深くへ遠征" → Great Hunny Rescue へ [official: r1]。
+- Monsters, Inc.（Mike Wazowski, James P. Sullivan）のデビューセット [official: r1]。
 
 ## 時系列での登場
 - （未収集）
@@ -45,6 +46,7 @@ updated: 2026-12-12
 - 注: r3-media は検索要約経由で収集（ページ本文未確認）。本文確認が済むまで記述は暫定。
 - 注: r5-questions は公式サイト WP REST API の全文（234 件）を grep して検証（official 本文確認済み）。
 - 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
+- 注: Enchanted 様式名: Senior Art Director のインタビュー（2026-07-02）は "Cinemagic"、外部キャスター寄稿（2026-07-30）は "Cinemayhem"。未決着（アートディレクターの発言を優先するなら Cinemagic）。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

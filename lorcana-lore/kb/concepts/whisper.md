@@ -11,7 +11,7 @@ sources:
 confidence: official
 conflicts:
   - "和名「ささやき」が公式（キュレーターズ・ライブラリー収録時の訳）か非公式サイト独自訳か未確認"
-raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r5-questions/q17-ariel-and-missing-mermaid.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
+raw: [raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r4-community-ja/20261212-round2-ja-data.md, raw/r1-official-story/20261212-sets-09-12.md, raw/r5-questions/q17-ariel-and-missing-mermaid.md, raw/r1-official-story/20261212-round2-open-questions.md, raw/r2-card-flavor/20261212-10-whispers-in-the-well.md]
 updated: 2026-12-12
 ---
 
@@ -31,6 +31,7 @@ updated: 2026-12-12
 ## 矛盾・未解決
 - conflict: 和名「ささやき」が公式（キュレーターズ・ライブラリー収録時の訳）か非公式サイト独自訳か未確認
 - 注: r1-official-story: 公式 WP 本文（製品ページ・ニュース）。旧 /story/* 由来は検索要約。
+- 注: r1: Whispers の黒幕（Curator 説）は公式現存記事では未決着。ページを破った者は明かされていない。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## カードフレーバー（r2-card-flavor / 公式カードカタログ, official）

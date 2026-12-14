@@ -3,7 +3,7 @@ id: location:hyperia-city
 names: {en: "Hyperia City", ja: "ハイペリアシティ"}
 type: location
 first_appearance: set:14-hyperia-city
-related: [set:14-hyperia-city, location:port-authority, location:khan-industries, location:khan-stadium, location:merlins-shop-and-smithy, character:cordelia, character:shere-khan, concept:ink-drops, location:city-center, location:wandering-straits, location:old-towne-hyperia, location:marigold-district, location:magic-hyperia, character:lionheart]
+related: [set:14-hyperia-city, location:port-authority, location:khan-industries, location:khan-stadium, location:merlins-shop-and-smithy, character:cordelia, character:shere-khan, concept:ink-drops, location:city-center, location:wandering-straits, location:old-towne-hyperia, location:marigold-district, location:magic-hyperia, character:lionheart, media:hyperia-city-town-map]
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements
   - https://www.gametrader.sg/blog/disney-lorcana-digital-d23-2026-hyperia-city-inkdark/
@@ -14,7 +14,7 @@ sources:
 confidence: official
 conflicts:
   - "Hyperia City の「裏路地と水路の何か」の正体、Set15 Inkdark（Hades）との関係は未確認"
-raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q11-hyperia-city.md, raw/r5-questions/q12-the-council.md]
+raw: [raw/r3-media/20261212-events-digital-announcements.md, raw/r4-community-ja/20261212-community-claims.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r2-card-flavor/20261212-full-read-supplement.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q11-hyperia-city.md, raw/r5-questions/q12-the-council.md, raw/r1-official-story/20261214-wave3-official-checks.md]
 updated: 2026-12-12
 ---
 
@@ -44,6 +44,7 @@ updated: 2026-12-12
 - [[location:marigold-district]]
 - [[location:magic-hyperia]]
 - [[character:lionheart]]
+- [[media:hyperia-city-town-map]]
 
 ## 矛盾・未解決
 - conflict: Hyperia City の「裏路地と水路の何か」の正体、Set15 Inkdark（Hades）との関係は未確認

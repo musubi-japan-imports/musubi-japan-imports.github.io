@@ -19,7 +19,7 @@
 | claude/lorcana-raw-r3-media | f9e3af9（… → 3933ae9 → f9e3af9: official-verification-via-r1） | 2026-12-12 | 大半は検索要約経由（[via search summary]）。Illumineer's Quest Q1/Q2 のカード本文のみ npm lorcana-oracle（LorcanaJSON 由来）で本文確認 |
 | claude/lorcana-raw-r2-card-flavor | 738bc9b（… → c2ec91e → 738bc9b: access-routes.md） | 2026-12-12 | 公式カードカタログ（GitHub ミラー）。A/B 重要度の項目を各エンティティに展開。全件は raw/r2-card-flavor/data/cards-flavor.csv。set14/Q3 は Lorcast スナップショット（cards-flavor-lorcast-20261201.csv） |
 | claude/lorcana-raw-r4-community-ja | 743dd8f（… → 3ff5ad5 → 743dd8f: missing-ja-fill） | 2026-12-12 | 検索抜粋経由。公式和名・コミュニティ主張・未解決の謎 |
-| claude/lorcana-raw-r1-official-story | 4150550（ab69792 → 4150550: sets-05-08, 09-12, 13-16-and-media） | 2026-12-12 | 製品ページ・ニュースは WP REST API で本文取得。旧 /story/* は 404 で検索要約のみ |
+| claude/lorcana-raw-r1-official-story | 4f9d551（… → 4150550 → 4f9d551: Wave3 round2-open-questions, qa-log, wave3-official-checks） | 2026-12-12 | 製品ページ・ニュースは WP REST API で本文取得。旧 /story/* は 404 で検索要約のみ |
 
 ## 正規 ID と raw 側の別 ID（エイリアス）
 | 正規 ID | raw で使われた別 ID | 理由 |
@@ -48,7 +48,7 @@
 | location:vine-chamber | character:chamber-guardian (r3) | ボスは部屋の番人として部屋エンティティに統合 |
 | set:12-wilds-unknown / set:13-attack-of-the-vine | set:wilds-unknown / set:attack-of-the-vine（保管の旧暫定 ID） | r2 公式カタログと r4 日本語版番号で 12/13 が確定 |
 
-## エンティティ一覧（182 件）
+## エンティティ一覧（184 件）
 
 ### セット (sets)
 | ID | English | 日本語 | 信頼度 |
@@ -221,8 +221,10 @@
 | [`media:collectors-guide-sets-5-8`](media/collectors-guide-sets-5-8.md) | Official Collector's Guide: Sets 5–8 | — | official |
 | [`media:collectors-guide-sets-9-13`](media/collectors-guide-sets-9-13.md) | Official Collector's Guide: Sets 9–13 | — | official |
 | [`media:companion-app`](media/companion-app.md) | Official companion app | — | official |
+| [`media:core-lore-guide`](media/core-lore-guide.md) | CORE - Lore Guide Document (official PDF) | — | official |
 | [`media:digital-game`](media/digital-game.md) | Disney Lorcana digital game | — | official |
 | [`media:hanas-herborium`](media/hanas-herborium.md) | Hana's Herborium | — | official |
+| [`media:hyperia-city-town-map`](media/hyperia-city-town-map.md) | Hyperia City town map (prerelease box insert) | — | official |
 | [`media:illumineer-tales`](media/illumineer-tales.md) | "Illumineer Tales" (video series) | — | community |
 | [`media:iq-deep-trouble`](media/iq-deep-trouble.md) | Illumineer's Quest: Deep Trouble | — | official |
 | [`media:iq-great-hunny-rescue`](media/iq-great-hunny-rescue.md) | Illumineer's Quest: The Great Hunny Rescue | — | official |

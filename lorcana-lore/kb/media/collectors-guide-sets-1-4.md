@@ -13,7 +13,7 @@ sources:
 confidence: official
 release: 2026-02-01
 conflicts: []
-raw: [raw/r3-media/20261212-collectors-guides.md, raw/r3-media/media-catalog.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r3-media/20261212-official-verification-via-r1.md]
+raw: [raw/r3-media/20261212-collectors-guides.md, raw/r3-media/media-catalog.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r3-media/20261212-official-verification-via-r1.md, raw/r1-official-story/20261212-qa-log.md]
 updated: 2026-12-12
 ---
 

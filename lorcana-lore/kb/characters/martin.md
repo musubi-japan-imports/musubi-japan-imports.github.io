@@ -22,7 +22,7 @@ flavor:
   - {card: "Gazelle – Pop Diva", set: set:14-hyperia-city, source: "https://github.com/bertcafecito/disney-lorcana-datahub/tree/6c1fa485a8beec1f348239c05bef4ff2c4fc90ab/data/raw/lorcast/2026-12-01/sets"}
 conflicts:
   - "洪水の起点の根拠: 公式ロア動画（2023-11、キャプション \"Martin finds a mysterious, locked lorebook hidden in the Great Illuminary…\"、wdwnt 経由）とカードの歌題「Martin and the Flood」は Martin を示す / 公式記事・Collector's Guide のあらすじは名前を伏せる（\"one of them accidentally\"）。動画本体は未視聴"
-raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r6-characters/martin.md, raw/r6-characters/relationships.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
+raw: [raw/r3-media/20261212-videos-and-in-pack-story.md, raw/r2-card-flavor/20261212-recurring-proper-nouns.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r1-official-story/20261212-sets-01-04.md, raw/r5-questions/q10-martin-shanzay-venturo-roles.md, raw/r6-characters/martin.md, raw/r6-characters/relationships.md, raw/r1-official-story/20261214-wave3-official-checks.md, raw/r2-card-flavor/20261212-05-shimmering-skies.md, raw/r2-card-flavor/20261212-07-archazias-island.md, raw/r2-card-flavor/20261212-12-wilds-unknown.md]
 updated: 2026-12-12
 ---
 
@@ -57,6 +57,7 @@ updated: 2026-12-12
 - 注: r1-official-story: 製品ページ・ニュースは WP REST API で本文取得（official）。旧 /story/* 章ページは削除済みで検索要約のみ。
 - 注: r6-characters: 人物ごとの再構成（カード全件 [C][L]、公式 WP、検索要約）。詳細は raw/r6-characters/<slug>.md。
 - 注: first_appearance は 2023-11 のロア動画（set:02）。カード上の初出は set5。
+- 注: r1 Wave3: 公式 WP 全文（posts 176 / pages 58）の grep と検索 API による確認。 判断: 「Martin が洪水を起こした」と一文で書いた公式テキストは無いが、①公式あらすじ「1 人が好奇心から誤って解き放った」②公式動画キャプション「Martin が鍵のかかったロアブックを見つける」③旧章ページ（検索要約）「Martin がインクキャスターで欠けた音を奏でて開く」④カードの歌題 "Martin and the Flood" を合わせると、公式の範囲で強く支えられる。
 - 注: r2-card-flavor（カード本文）は公式カタログ由来で本文確認済み。
 
 ## 関係（r6 相関表）

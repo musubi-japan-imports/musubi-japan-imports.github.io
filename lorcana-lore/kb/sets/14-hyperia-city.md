@@ -3,7 +3,7 @@ id: set:14-hyperia-city
 names: {en: "Hyperia City", ja: "ハイペリアシティ"}
 type: set
 first_appearance: set:14-hyperia-city
-related: [location:hyperia-city, concept:ink-drops, event:d23-2026-lorcana-panel, location:city-center, location:wandering-straits, location:old-towne-hyperia, location:marigold-district, location:magic-hyperia, character:lionheart]
+related: [location:hyperia-city, concept:ink-drops, event:d23-2026-lorcana-panel, location:city-center, location:wandering-straits, location:old-towne-hyperia, location:marigold-district, location:magic-hyperia, character:lionheart, media:hyperia-city-town-map]
 sources:
   - https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements
   - https://www.gametrader.sg/blog/disney-lorcana-digital-d23-2026-hyperia-city-inkdark/
@@ -21,7 +21,7 @@ release: {en: "先行 2026-10-16 / 一般 2026-10-23", ja: "2026-10-16"}
 coverage: {official_story: partial, flavor_text: done, media: partial, ja_names: partial, motivations: none}
 conflicts:
   - "和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」"
-raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q08-official-story-backbone.md]
+raw: [raw/r3-media/media-catalog.md, raw/r3-media/20261212-collectors-guides.md, raw/r4-community-ja/20261212-glossary-ja-en.md, raw/r2-card-flavor/20261212-14-hyperia-city.md, raw/r3-media/20261212-round2-conflict-resolution.md, raw/r5-questions/q07-en-release-dates.md, raw/r1-official-story/20261212-sets-13-16-and-media.md, raw/r5-questions/q08-official-story-backbone.md, raw/r1-official-story/20261214-wave3-official-checks.md]
 updated: 2026-12-12
 ---
 
@@ -46,6 +46,7 @@ updated: 2026-12-12
 - [[location:marigold-district]]
 - [[location:magic-hyperia]]
 - [[character:lionheart]]
+- [[media:hyperia-city-town-map]]
 
 ## 矛盾・未解決
 - conflict: 和名: 一部販売ページで「ハイベリアシティ」と誤記。公式は「ハイペリアシティ」
