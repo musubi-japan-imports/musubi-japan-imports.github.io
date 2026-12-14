@@ -84,3 +84,20 @@
 1. R1: 公式本文の P1 群 — official_story が partial の Set1・5・6・12・14・15・16、洪水を起こした Illumineer（公式ロア動画のキャプション）、Curator の世界創造を英語版で確認。
 2. R5: Winterspell の呪文の主、王冠の行方、Inkdark と Inkwell、Khan と Hades、Ursula を裏切った女性グリマー。
 3. 許可ホスト次第: takaratomy（和名 85 件）、web.archive.org（旧 /story 章）、mushureport（短編・Storylore 表）、reddit/goodreads（Quest of Wonders）。
+
+### 2026-12-14 Wave 3 開始（効率重視の体制）
+**費用の実績（Wave 1〜2）**: 1 セッションあたり $7〜12。コストの大半は、途中経過のたびに 保管 → マップ の再処理が連鎖していたことによる。
+
+**効率化の施策**
+- 並行は 4 本（R1・R5・保管・マップ）にした。R2・R3・R4・R6 は役目を終えたのでアーカイブした（成果はブランチに残っている）。
+- 報告は「ラウンド完了時に 1 回」とし、途中経過は送らない。
+- 保管はラウンドごとにまとめて取り込み、マップは保管の完了時に build.py で機械的に再生成する。
+- サブエージェントは原則使わない。統制への報告は 3 行以内か、変化分のみとする。
+
+**分担**
+- R1（公式本文）: Set1・5・6・12・14・15・16 の本文補強、洪水を起こした人物、Curator の世界創造を英語版で確認、Inkdark・Khan・Hades、secondary の格上げ。
+- R5（推論と突き合わせ）: Winterspell の呪文の主、Jafar 後の王冠、Ursula を裏切った者と Basil、Case Files の解読、Set3 の「影」。
+
+**決定事項**: R5 ブランチの force-push は行わない。PR #13 が旧コミットを保持するため完全には消せず、戻せないリスクだけが残るから。
+
+**保留**（ホストの許可が必要）: 和名 94 件（takaratomy）、旧 /story の章（web.archive.org）、短編（mushureport）、Quest of Wonders の中身（reddit / goodreads）。
