@@ -22,6 +22,11 @@
 | q16 | 悪役のルールの欠番 | 解決 | 9 個が判明（最大 13）。3・7・10・11 は 2026-12 時点で未発表 |
 | q17 | アリエルの異変、行方不明の人魚 | 一部解決 | アリエルが Whisper になり、声を取り戻す流れ。人魚の結末は公式では未回収 |
 | q18 | 三叉槍の「影」、Ursula の解放 | 一部解決 | 経路：洪水で流出 → 影が回収 → 裏切られたグリマーから Jetsam が奪う。影の正体は未公表。Ursula は Martin が開けた本から解放された可能性が高い |
+| q19 | Winterspell の凍結の術者 | 解決 | 術者は Elsa。mixed ink のせいで暴走した。Shanzay は Elsa を呼んだ側（推論） |
+| q20 | 王冠片の入手順と、Jafar 敗北後の王冠 | 順番は解決 | 割れる → Jafar が片方 → フクロウが島へ運んだ片方を Basil が回収 → Hexwell で再鍛造。敗北後の行方は未記載 |
+| q21 | Ursula を裏切った女性グリマー、Basil の催眠 | 解決（構図） | 裏切ったのはもう 1 体の Ursula。催眠は Set7 と Set8 の間に解けた（推論） |
+| q22 | Case Files の D/O/S/B の解読 | 未完（中断） | 調べた事実：ドイツ語版の Case File には太字の文字が無い（英語だけの仕掛け）。Set10 #4 は Headless Manhorse（偶然の可能性）。文字の意味は未解読 |
+| q23 | Set3 の「影」と lorebook | 未完（中断） | 手がかり：P1 #8 Mickey – Detective "Wherever the seaweed had come from…"。Ursula は Storyborn と Dreamborn の 2 体（q21） |
 
 ## 補足
 - 統制の担当整理によれば、q07（発売日）と q08（セット別の骨格）は R1、q10（人物）は R6、q11（Hyperia City）は R1 の担当。R5 のファイルは参考として残す。
